@@ -3,9 +3,9 @@ import type { Article } from '../../types';
 export const handballKreislaeuferSpielen: Article = {
   slug: 'handball-kreislaeufer-spielen',
   title: 'Kreisläufer: Anforderungsprofil und wie du die Position besetzt',
-  metaTitle: 'Kreisläufer im Handball: Anforderungen und Besetzung',
+  metaTitle: 'Kreisläufer im Handball: Aufgaben, Profil und Besetzung',
   metaDescription:
-    'Der Kreisläufer im Handball: Aufgaben in Angriff und Abwehr, Anforderungsprofil für die Besetzung, Grenzfälle rund um Sperre und Torraum, und was du misst.',
+    'Der Kreisläufer spielt im Angriff an der gegnerischen 6-Meter-Linie. Seine Aufgaben, das Anforderungsprofil und worauf du bei der Besetzung achtest.',
   keywords: [
     'kreisläufer handball',
     'kreisläufer aufgaben',
@@ -24,7 +24,9 @@ export const handballKreislaeuferSpielen: Article = {
     'Die körperlich härteste Feldposition und die am häufigsten falsch besetzte. Was ein Kreisläufer leisten muss, worauf du bei der Auswahl achtest und was du an ihm messen kannst.',
   imagePath: '/turniertabelle-ki-analyse.jpg',
   imageAlt: 'Auswertung der Abschlusspositionen einer Mannschaft in der Statix-App',
-  body: `Der Kreisläufer arbeitet die gesamte Spielzeit im Körperkontakt, stellt Sperren für andere, löst sich, bietet sich an – und bekommt dafür in einem Amateurspiel vielleicht sechs bis acht Bälle. Seine Wirkung liegt fast vollständig außerhalb der Statistik: Er bindet zwei Verteidiger, auch wenn er nie angespielt wird.
+  body: `Der Kreisläufer ist der Angreifer, der direkt an der 6-Meter-Linie zwischen den gegnerischen Abwehrspielern steht. Er stellt Sperren für den Rückraum und schließt selbst aus der Nahdistanz ab.
+
+Er arbeitet die gesamte Spielzeit im Körperkontakt, stellt Sperren für andere, löst sich, bietet sich an – und bekommt dafür in einem Amateurspiel vielleicht sechs bis acht Bälle. Seine Wirkung liegt fast vollständig außerhalb der Statistik: Er bindet zwei Verteidiger, auch wenn er nie angespielt wird.
 
 Deshalb wird die Position so oft falsch besetzt. Wer den Kreisläufer nach Toren bewertet, stellt dort irgendwann jemanden hin, der Tore macht statt Räume zu erzeugen.
 

@@ -3,9 +3,9 @@ import type { Article } from '../../types';
 export const handballSpielfeldMasse: Article = {
   slug: 'handball-spielfeld-masse',
   title: 'Handballfeld: Maße, Linien und Markierungen einfach erklärt',
-  metaTitle: 'Handballfeld: Maße & Markierungen',
+  metaTitle: 'Handballfeld Größe: 40 x 20 m – alle Maße & Linien',
   metaDescription:
-    'Das Handballfeld im Detail: Maße von 40 mal 20 Metern, Torraumlinie, Freiwurflinie, Siebenmeterlinie, Torwart-Grenzlinie und Torgröße – alle Markierungen verständlich erklärt.',
+    'Ein Handballfeld ist 40 m lang und 20 m breit. Torraum 6 m, Freiwurflinie 9 m, 7-m-Linie, Tor 3 x 2 m. Alle Maße auf einen Blick, mit Tabelle.',
   keywords: [
     'handballfeld maße',
     'handball spielfeld',
@@ -24,7 +24,7 @@ export const handballSpielfeldMasse: Article = {
   heroEyebrow: 'Grundlagen & Regeln',
   imagePath: '/heroImage.png',
   imageAlt: 'Handballfeld mit eingezeichneten Linien und Maßen',
-  body: `Wer Handball spielt oder trainiert, bewegt sich ständig zwischen Linien, die alle einen Zweck haben: der 6-Meter-Kreis, der den Torraum abgrenzt, die gestrichelte 9-Meter-Linie für Freiwürfe, der 7-Meter-Punkt für den Strafwurf. Wer diese Markierungen und die Maße des Feldes kennt, versteht die Regeln viel leichter – und weiß im Spiel jederzeit, wo er steht.
+  body: `Ein Handballfeld ist 40 Meter lang und 20 Meter breit. Wer Handball spielt oder trainiert, bewegt sich darauf ständig zwischen Linien, die alle einen Zweck haben: der 6-Meter-Kreis, der den Torraum abgrenzt, die gestrichelte 9-Meter-Linie für Freiwürfe, der 7-Meter-Punkt für den Strafwurf. Wer diese Markierungen und die Maße des Feldes kennt, versteht die Regeln viel leichter – und weiß im Spiel jederzeit, wo er steht.
 
 ## Die Grundmaße des Spielfelds
 

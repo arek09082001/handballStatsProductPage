@@ -3,9 +3,9 @@ import type { Article } from '../../types';
 export const handballTempogegenstoss: Article = {
   slug: 'handball-tempogegenstoss',
   title: 'Tempogegenstoß: die drei Wellen und wie du sie einführst',
-  metaTitle: 'Tempogegenstoß trainieren: die 3 Wellen im Handball',
+  metaTitle: 'Tempogegenstoß im Handball: 3 Wellen, Laufwege, Training',
   metaDescription:
-    'Tempogegenstoß im Handball: die drei Wellen, wer wohin läuft, warum Umschalten eine Entscheidung ist und der Aufbau in drei Einheiten – mit Richtwerten.',
+    'Tempogegenstoß im Handball: der schnelle Angriff nach dem Ballgewinn. Die drei Wellen, wer wohin läuft und wie du ihn in drei Einheiten trainierst.',
   keywords: [
     'tempogegenstoß handball',
     'gegenstoß handball',
@@ -24,7 +24,7 @@ export const handballTempogegenstoss: Article = {
     'Der billigste Weg zu Toren im Handball – und der am schlechtesten trainierte. Die drei Wellen, die Aufgaben je Position und wie du das Umschalten in drei Einheiten aufbaust.',
   imagePath: '/recordStatsInGame.png',
   imageAlt: 'Erfassung von Gegenstoßtoren und Tempospiel in der Statix Handball-App',
-  body: `Ein Tor aus dem Tempogegenstoß ist das günstigste Tor im Handball: kein Positionsangriff, keine sortierte Abwehr, oft ein freier Abschluss gegen den Torwart. Trotzdem trainieren die meisten Amateurmannschaften den Gegenstoß nur als Laufform am Ende der Einheit – und wundern sich, dass im Spiel niemand losläuft.
+  body: `Der Tempogegenstoß ist der schnelle Angriff direkt nach dem Ballgewinn, bevor sich die gegnerische Abwehr ordnen kann. Ein Tor daraus ist das günstigste Tor im Handball: kein Positionsangriff, keine sortierte Abwehr, oft ein freier Abschluss gegen den Torwart. Trotzdem trainieren die meisten Amateurmannschaften den Gegenstoß nur als Laufform am Ende der Einheit – und wundern sich, dass im Spiel niemand losläuft.
 
 Der Grund ist fast immer derselbe: Umschalten ist keine Laufaufgabe, sondern eine Entscheidungsaufgabe. Wer erst hinschaut, ob der Ball erobert wurde, ist zu spät.
 

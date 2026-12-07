@@ -16,9 +16,9 @@ export const metadata: Metadata = createPageMetadata({
   // The old title promised three verbs and no content. This one names what
   // the page actually holds — the figures, their formulas and benchmarks —
   // and the description the two free tools, which are what a click buys.
-  title: 'Handball-Statistiken: Kennzahlen, Formeln, Richtwerte',
+  title: 'Handball-Statistiken: Formeln, Richtwerte & gratis Vorlage',
   description:
-    'Handballstatistiken verständlich erklärt: Wurfquote, Paradenquote, Angriffseffektivität, Tempoanteil – mit Formeln, Richtwerten und kostenloser Excel-Vorlage.',
+    'Kostenlose Excel-Vorlage für Handballstatistiken: Wurfquote, Paradenquote und Angriffseffektivität mit Formeln und Richtwerten verständlich erklärt.',
   path: STATS_PAGE_PATH,
   keywords: [
     'handball statistiken',
