@@ -5601,6 +5601,14 @@
         ],
         "faq": [
           {
+            "question": "Czym jest mapa rzutów w skrócie?",
+            "answer": "W skrócie: to mapa wszystkich rzutów. Na boisku widać, skąd rzucono, w bramce – gdzie poleciała piłka; bramki i pudła osobno. Od razu widać, z których stref trafia zawodniczka lub drużyna."
+          },
+          {
+            "question": "Czy jest szablon mapy rzutów w PDF?",
+            "answer": "Tak. Na tej stronie jest darmowy szablon mapy rzutów w PDF do wydruku: połowa boiska z 8 strefami, bramka z 9 strefami, pola na zawodniczkę, mecz i datę oraz podsumowanie stref. Statix tworzy mapę automatycznie podczas rejestracji na żywo."
+          },
+          {
             "question": "Ile trwa zapis razem z pozycją rzutu?",
             "answer": "Jedno dotknięcie więcej na rzut. W praktyce wielu trenerów zapisuje pozycję przy własnych atakach, a przy rywalu ją pomija — z tego też wychodzi użyteczna mapa."
           },
@@ -5616,7 +5624,20 @@
             "question": "Czy mogę zrobić mapę rzutów bez aplikacji?",
             "answer": "Tak, w uproszczonej formie: nasz bezpłatny szablon Excel do statystyk piłki ręcznej ma arkusz „Wurfbild”, który liczy rzuty, bramki i skuteczność według stref – skrzydło, koło, druga linia, przebicie, kontra i siedem metrów, dla jednego meczu lub całego sezonu. Dokładnej pozycji na boisku, strony lewej i prawej ani strefy bramki arkusz nie pokaże; to robi mapa rzutów w Statix."
           }
-        ]
+        ],
+        "filmTitle": "Jak stworzyć mapę rzutów",
+        "faqTitle": "Najczęstsze pytania o mapy rzutów",
+        "definition": {
+          "title": "Czym jest mapa rzutów?",
+          "body": "Mapa rzutów pokazuje przy każdym rzucie dwie rzeczy: skąd na boisku rzucono (pozycja rzutu) i gdzie w bramce poleciała piłka (strefa). Bramki i pudła zaznacza się osobno, żeby widzieć, z których stref i w które rogi trafia zawodniczka lub drużyna."
+        },
+        "download": {
+          "title": "Szablon mapy rzutów w PDF (za darmo)",
+          "body": "Pusty szablon do wydruku: połowa boiska z 8 strefami rzutów, bramka z 9 strefami, pola na zawodniczkę, mecz i datę oraz podsumowanie dla każdej strefy. Na podkładkę, trening lub scouting.",
+          "cta": "Pobierz PDF",
+          "note": "Bez kartki: Statix rysuje mapę rzutów na żywo i automatycznie, gdy rejestrujesz mecz jednym dotknięciem.",
+          "href": "/downloads/wurfbild-vorlage-handball.pdf"
+        }
       },
       {
         "slug": "ki-analyse",

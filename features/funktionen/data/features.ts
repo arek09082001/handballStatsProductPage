@@ -165,6 +165,27 @@ export interface FeatureCopy {
   shots: { alt: string; label: string }[];
   limits: string[];
   faq: FeatureFaqItem[];
+  /** Optional overrides for the film and FAQ headings — for pages whose `<h2>` should carry the searched phrase. */
+  filmTitle?: string;
+  faqTitle?: string;
+  /** A short "Was ist …?" definition right under the `<h1>`. */
+  definition?: FeatureDefinition;
+  /** A free download offered on the page (e.g. a printable template). */
+  download?: FeatureDownload;
+}
+
+export interface FeatureDefinition {
+  title: string;
+  body: string;
+}
+
+export interface FeatureDownload {
+  title: string;
+  body: string;
+  cta: string;
+  note: string;
+  /** File under /public, same in every language. */
+  href: string;
 }
 
 /** Everything about a feature that stays the same in every language. */
@@ -248,6 +269,10 @@ export interface Feature extends FeatureRecord {
    */
   limits: string[];
   faq: FeatureFaqItem[];
+  filmTitle?: string;
+  faqTitle?: string;
+  definition?: FeatureDefinition;
+  download?: FeatureDownload;
 }
 
 export const FEATURE_RECORDS: FeatureRecord[] = [
@@ -412,19 +437,22 @@ export const FEATURE_RECORDS: FeatureRecord[] = [
     resources: ['excelTemplate', 'shotQuotaCalculator', 'statsGuide'],
     ogImage: '/shotMaps.png',
     meta: {
-      // Searched in the plural ("wurfbilder handball", "handball wurfbilder":
-      // ~270 impressions, position 4–5, Search Console Oct 2026), so the
-      // title leads with it. The description names the free template, which
-      // is the answer for whoever searches before having an app.
-      title: 'Wurfbilder im Handball: Wurfbild & Heatmap',
+      // Search Console Dec 2026: "wurfbilder handball", "wurfbild", "wurfbild
+      // kurz" (653 impressions, 0 clicks) and "wurfbilder handball pdf". The
+      // title leads with "Wurfbild" and names the free PDF template; the
+      // description stays under 155 characters.
+      title: 'Wurfbild Handball: Vorlage als PDF & Wurfbilder live',
       description:
-        'Handball-Wurfbilder aus der Live-Erfassung: acht Wurfzonen, neun Torzonen, Tore und Fehlwürfe getrennt – je Spiel oder Saison. Ohne App: Excel-Vorlage mit Wurfbild.',
+        'Wurfbild im Handball kurz erklärt: Wurfposition + Torzone, Tore und Fehlwürfe getrennt. Kostenlose Wurfbild-Vorlage als PDF – oder live in Statix.',
       keywords: [
         'wurfbilder handball',
         'handball wurfbilder',
         'handball wurfbild',
         'handball heatmap',
         'handball wurfbilder erstellen',
+        'wurfbild',
+        'wurfbild vorlage pdf',
+        'wurfbilder handball pdf',
         'handball wurfpositionen auswerten',
       ],
     },
@@ -907,6 +935,10 @@ export function withCopy(record: FeatureRecord, copy: FeatureCopy): Feature {
     })),
     limits: copy.limits,
     faq: copy.faq,
+    ...(copy.filmTitle ? { filmTitle: copy.filmTitle } : {}),
+    ...(copy.faqTitle ? { faqTitle: copy.faqTitle } : {}),
+    ...(copy.definition ? { definition: copy.definition } : {}),
+    ...(copy.download ? { download: copy.download } : {}),
   };
 }
 

@@ -5601,6 +5601,14 @@
         ],
         "faq": [
           {
+            "question": "¿Qué es un mapa de lanzamientos, en breve?",
+            "answer": "En breve: un mapa de todos los tiros. En la pista, desde dónde se lanzó; en la portería, adónde fue el balón; goles y fallos por separado. Así se ve de un vistazo desde qué zonas marca una jugadora o un equipo."
+          },
+          {
+            "question": "¿Hay una plantilla de mapa de lanzamientos en PDF?",
+            "answer": "Sí. En esta página hay una plantilla gratuita e imprimible en PDF: media pista con 8 zonas, portería con 9 zonas, campos para jugadora, partido y fecha y un recuento por zona. Statix crea el mapa automáticamente durante el registro en directo."
+          },
+          {
             "question": "¿Cuánto se tarda en registrar con la posición de lanzamiento?",
             "answer": "Un toque más por lanzamiento. En la práctica, muchos entrenadores registran la posición en los ataques propios y la omiten en el rival: también así sale un mapa útil."
           },
@@ -5616,7 +5624,20 @@
             "question": "¿Puedo hacer un mapa de tiro sin la app?",
             "answer": "Sí, de forma aproximada: nuestra plantilla de Excel gratuita para estadísticas de balonmano tiene una hoja «Wurfbild» que cuenta tiros, goles y porcentaje por zona (extremo, pivote, primera línea, penetración, contraataque y siete metros), para un partido o toda la temporada. La posición exacta en la pista, el lado izquierdo o derecho y la zona de la portería quedan fuera de una hoja de cálculo; eso lo hace el mapa de tiro de Statix."
           }
-        ]
+        ],
+        "filmTitle": "Cómo crear un mapa de lanzamientos",
+        "faqTitle": "Preguntas frecuentes sobre mapas de lanzamientos",
+        "definition": {
+          "title": "¿Qué es un mapa de lanzamientos?",
+          "body": "Un mapa de lanzamientos muestra dos cosas de cada tiro: desde dónde se lanzó en la pista (posición) y adónde fue el balón en la portería (zona). Goles y fallos se marcan por separado, para ver desde qué zonas y a qué esquinas marca una jugadora o un equipo."
+        },
+        "download": {
+          "title": "Plantilla de mapa de lanzamientos en PDF (gratis)",
+          "body": "Plantilla vacía para imprimir: media pista con 8 zonas de lanzamiento, portería con 9 zonas, campos para jugadora, partido y fecha y un recuento por zona. Para la carpeta, el entrenamiento o el scouting.",
+          "cta": "Descargar PDF",
+          "note": "Sin papel: Statix dibuja el mapa de lanzamientos en directo y de forma automática mientras registras el partido con un toque.",
+          "href": "/downloads/wurfbild-vorlage-handball.pdf"
+        }
       },
       {
         "slug": "ki-analyse",

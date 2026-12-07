@@ -5601,6 +5601,14 @@
         ],
         "faq": [
           {
+            "question": "What is a shot chart, in short?",
+            "answer": "In short: a shot chart is a map of all shots. The court shows where each shot was taken, the goal shows where the ball went – goals and misses marked separately. You see at a glance from which zones a player or team scores and where not."
+          },
+          {
+            "question": "Is there a shot chart template as a PDF?",
+            "answer": "Yes. This page offers a free, printable shot chart template as a PDF: half court with 8 shot zones, goal with 9 zones, fields for player, match and date, and a tally per zone. If you would rather not count on paper: Statix creates the shot chart automatically during live recording."
+          },
+          {
             "question": "How long does recording with the shooting position take?",
             "answer": "One extra tap per shot. In practice many coaches record the position for their own attacks and leave it out for the opponent — that too gives a usable map."
           },
@@ -5616,7 +5624,20 @@
             "question": "Can I make a shot map without the app?",
             "answer": "Yes, in rough form: our free handball statistics Excel template has a “Wurfbild” sheet that counts shots, goals and rate per zone – wing, pivot, back court, breakthrough, fast break and seven metres, for one match or the whole season. The exact position on the court, left and right side and the goal zone are beyond a spreadsheet; that is what the shot map in Statix does."
           }
-        ]
+        ],
+        "filmTitle": "How to create a shot chart",
+        "faqTitle": "Frequently asked questions about shot charts",
+        "definition": {
+          "title": "What is a shot chart?",
+          "body": "A shot chart shows two things for every shot: where on the court it was taken (shot position) and where in the goal the ball went (target zone). Goals and misses are marked separately, so you can see from which zones and into which corners a player or team scores."
+        },
+        "download": {
+          "title": "Shot chart template as PDF (free)",
+          "body": "A blank template to print: half court with 8 shot zones, goal with 9 zones, fields for player, match and date plus a tally per zone. For the clipboard, training or scouting.",
+          "cta": "Download PDF",
+          "note": "No paper needed: Statix draws the shot chart live and automatically while you record the match with a tap – per player, match and season.",
+          "href": "/downloads/wurfbild-vorlage-handball.pdf"
+        }
       },
       {
         "slug": "ki-analyse",
