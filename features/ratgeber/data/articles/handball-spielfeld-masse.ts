@@ -103,9 +103,9 @@ Weil das Feld überall gleich vermessen ist, lassen sich Wurfpositionen sauber v
   modules: [
     {
       kind: 'film',
-      after: 'Die Grundmaße des Spielfelds',
       film: 'handballfeld-masse',
-      caption: 'Alle Linien und Maße in 30 Sekunden',
+      caption: 'Alle Linien und Maße in 20 Sekunden',
+      autoplay: true,
     },
   ],
   relatedSlugs: [
