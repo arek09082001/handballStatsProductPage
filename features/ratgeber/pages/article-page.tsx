@@ -65,7 +65,7 @@ export default function ArticlePage({
         <ArticleFaqSection faqs={article.faqs} />
       ) : null}
       <ArticleAuthorBox />
-      <ArticleCta />
+      <ArticleCta copy={article.cta} />
       {relatedFirst ? null : relatedSection}
     </article>
   );

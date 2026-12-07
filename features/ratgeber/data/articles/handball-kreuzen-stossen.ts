@@ -94,9 +94,9 @@ Beide Bewegungen zahlen auf dieselben drei Zahlen ein:
 
 **Abschlüsse aus der Nahdistanz und vom Kreis.** Der direkteste Ertrag. Wenn Stoßen und Kreuzen funktionieren, entstehen Lücken vor dem Tor – nicht bessere Distanzwürfe.
 
-**Anteil der Abschlüsse gegen geschlossenen Block.** Diese Zahl fällt, wenn die Bewegungen greifen. Sie ist der beste Frühindikator, weil sie sich verändert, bevor die Torzahl steigt.
+**Anteil der Abschlüsse gegen geschlossenen Block.** Ablesen lässt er sich am [Wurfbild mit allen Wurfpositionen](/funktionen/wurfbilder). Diese Zahl fällt, wenn die Bewegungen greifen. Sie ist der beste Frühindikator, weil sie sich verändert, bevor die Torzahl steigt.
 
-**Erzwungene Siebenmeter und Zeitstrafen.** Ein Stoß, der den Verteidiger zwingt, ist häufig ein Foul. Beide Werte stehen ohnehin im Spielbericht.
+**Erzwungene Siebenmeter und Zeitstrafen.** Ein Stoß, der den Verteidiger zwingt, ist häufig ein Foul. Beide Werte stehen ohnehin im Spielbericht, und mit einer [kostenlosen Handball-Statistik-App](/handball-statistik-app-kostenlos) hast du sie je Spielerin.
 
 Ergänzend eine Trainingszahl, die im Spiel schwer zu erheben, in der Spielform aber leicht zu zählen ist: **Wie viele Stoßbewegungen kommen pro Durchgang vor?** In vielen Amateurmannschaften liegt die Zahl bei unter fünf. Wenn du sie verdoppelst, verändert sich euer Angriff mehr als durch jeden neuen Spielzug.`,
   modules: [
@@ -108,6 +108,11 @@ Ergänzend eine Trainingszahl, die im Spiel schwer zu erheben, in der Spielform 
         'Die 3:3-Aufstellung (orange): Die Rückraumspieler stehen leicht gestaffelt mit sechs bis acht Metern Abstand – die Ausgangslage für Stoßen wie Kreuzen.',
     },
   ],
+  cta: {
+    title: 'Kommen eure Würfe näher ans Tor?',
+    text: 'Statix zeigt dir Spiel für Spiel, ob Stoßen und Kreuzen mehr Abschlüsse aus der Nahdistanz bringen.',
+    buttonLabel: 'Statix ausprobieren',
+  },
   relatedSlugs: [
     'handball-angriffssysteme-einsteiger',
     'handball-1-gegen-1-verbessern',

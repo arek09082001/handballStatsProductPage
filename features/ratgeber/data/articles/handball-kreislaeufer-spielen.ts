@@ -79,9 +79,9 @@ Vier Beobachtungen, für die du keine Statistik brauchst:
 
 Drei Konsequenzen für Training und Auswertung:
 
-**Zähl Kreisanspiele, nicht Kreistore.** Die Zahl der Anspiele beschreibt, ob euer Angriffssystem funktioniert. Unter fünf pro Spiel ist der Kreisläufer eine Dekoration – dann liegt das Problem bei den Halbspielern, nicht bei ihm.
+**Zähl Kreisanspiele, nicht Kreistore.** Eine Spalte dafür gehört in jede [Excel-Vorlage für die Handball-Statistik](/handball-statistik-excel-vorlage). Die Zahl der Anspiele beschreibt, ob euer Angriffssystem funktioniert. Unter fünf pro Spiel ist der Kreisläufer eine Dekoration – dann liegt das Problem bei den Halbspielern, nicht bei ihm.
 
-**Zähl Ballverluste beim Kreisanspiel getrennt.** Ein bis zwei pro Spiel sind normal, vier und mehr sind ein klarer Trainingsauftrag. Die Ursache liegt fast immer beim Passgeber oder beim Timing, nicht beim Fangen.
+**Zähl Ballverluste beim Kreisanspiel getrennt.** Ein bis zwei pro Spiel sind normal, vier und mehr sind ein klarer Trainingsauftrag. Im [Wurfbild vom Kreis](/funktionen/wurfbilder) siehst du zusätzlich, ob die Bälle auch im Tor landen. Die Ursache liegt fast immer beim Passgeber oder beim Timing, nicht beim Fangen.
 
 **Trainiere die Sperre gegen aktive Verteidiger.** Eine Sperre gegen einen passiven Verteidiger ist kein Training. Der Verteidiger muss versuchen, sich zu lösen – erst dann lernt der Kreisläufer, den Kontakt zu halten, ohne zu foulen.
 
@@ -130,6 +130,11 @@ Drei Konsequenzen für Training und Auswertung:
         'Zähl Anspiele, nicht Tore. Unter fünf pro Spiel bedeutet, dass euer Kreisläufer nicht eingebunden ist – und die Ursache liegt dann bei den Halbspielern, nicht bei ihm. Ballverluste beim Anspiel führst du getrennt: ein bis zwei pro Spiel sind normal, vier und mehr sind ein Trainingsauftrag.',
     },
   ],
+  cta: {
+    title: 'Wie oft bekommt dein Kreisläufer überhaupt den Ball?',
+    text: 'Statix zählt Anspiele, Tore und Ballverluste am Kreis mit, damit seine Arbeit endlich in der Statistik auftaucht.',
+    buttonLabel: 'Kostenlos registrieren',
+  },
   relatedSlugs: [
     'handball-positionen-erklaert',
     'handball-passtraining-uebungen',

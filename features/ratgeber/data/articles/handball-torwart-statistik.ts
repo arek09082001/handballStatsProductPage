@@ -42,7 +42,7 @@ Zwei Punkte musst du für die ganze Saison festlegen, sonst sind deine Werte nic
 
 ## Ein Spiel nach Wurfzonen aufgeschlüsselt
 
-Hier wird die Zahl brauchbar. Notiere zu jedem Gegentor und jeder Parade nur die Zone – fünf Kategorien reichen:
+Hier wird die Zahl brauchbar. Notiere zu jedem Gegentor und jeder Parade nur die Zone, auf Papier, in einer [Excel-Vorlage](/handball-statistik-excel-vorlage) oder direkt in der App. Fünf Kategorien reichen:
 
 | Zone | Paraden | Gegentore | Paradenquote |
 | --- | --- | --- | --- |
@@ -55,7 +55,7 @@ Hier wird die Zahl brauchbar. Notiere zu jedem Gegentor und jeder Parade nur die
 
 Die Gesamtquote von 42,9 % ist ein guter Wert. Trotzdem stehen 24 Gegentore auf der Anzeige. Die Aufschlüsselung sagt dir sofort, warum: neun Gegentore aus Nahdistanz und Gegenstoß, also aus Situationen, in denen ein Torwart strukturell wenig ausrichten kann. Das ist kein Torwartthema, das ist ein Abwehr- und Rückzugsthema.
 
-Umgekehrt: Wären die 52,9 % aus neun Metern auf 35 % gefallen, hättest du ein echtes Torwartthema – denn genau dort ist der Torwart der entscheidende Faktor.
+Genau diese Aufteilung liefern die [Wurfbilder für Torhüter](/funktionen/wurfbilder) nach jedem Spiel von selbst. Umgekehrt: Wären die 52,9 % aus neun Metern auf 35 % gefallen, hättest du ein echtes Torwartthema – denn genau dort ist der Torwart der entscheidende Faktor.
 
 ## Richtwerte je Zone
 
@@ -139,6 +139,11 @@ Zonen mitzuschreiben ist auf Papier mühsam, weil es schnell gehen muss. Wenn du
         'Nicht nach zwei Gegentoren – das ist Zufall. Begründet ist er, wenn eine bestimmte Zone über mehrere Spiele deutlich unter dem eigenen Schnitt liegt, oder wenn im laufenden Spiel eine klare Zonenschwäche sichtbar wird, die der zweite Torwart erfahrungsgemäß besser abdeckt.',
     },
   ],
+  cta: {
+    title: 'Hält dein Torwart schlecht oder lässt die Abwehr zu viel zu?',
+    text: 'Statix rechnet die Paradenquote je Zone und Siebenmeter getrennt aus, live während des Spiels.',
+    buttonLabel: 'Paradenquote messen',
+  },
   relatedSlugs: [
     'handball-torwarttraining',
     'wurfquote-berechnen',
