@@ -30,7 +30,7 @@ Der häufigste Fehler in der Vermittlung: Ballhandling wird ins Aufwärmen abges
 
 ## Ziel und Altersstufe: wann du was ansetzt
 
-Der Schwerpunkt verschiebt sich mit dem Alter. In der E- und D-Jugend geht es um **Vielfalt** – möglichst viele unterschiedliche Ballkontakte, beidseitig, ohne Druck. Ab der C-Jugend geht es um **Sicherheit unter Bedingungen**: mit Blickabwendung, in der Bewegung, gegen Gegnerkontakt. Bei Erwachsenen ist Ballhandling kein Ausbildungs-, sondern ein Erhaltungsthema – zehn Minuten in jedem Training reichen, aber sie müssen anspruchsvoll sein.
+Der Schwerpunkt verschiebt sich mit dem Alter. In der E- und D-Jugend geht es um **Vielfalt** – möglichst viele unterschiedliche Ballkontakte, beidseitig, ohne Druck. Ab der C-Jugend geht es um **Sicherheit unter Bedingungen**: mit Blickabwendung, in der Bewegung, gegen Gegnerkontakt. Bei Erwachsenen ist Ballhandling kein Ausbildungs-, sondern ein Erhaltungsthema – zehn Minuten in jedem Training reichen, aber sie müssen anspruchsvoll sein. Gerade im Nachwuchs lässt es sich gut mit dem [Koordinationstraining](/ratgeber/handball-koordinationstraining) verbinden.
 
 Die goldene Regel für alle Stufen: **Ballkontakte statt Wartezeit.** Eine Übung, in der acht Spieler in einer Reihe stehen und einer prellt, ist keine Ballhandling-Übung. Plane so, dass jeder Spieler in der Minute mindestens zwanzig Ballkontakte hat.
 
@@ -48,7 +48,7 @@ Zwei dieser fünf Fehler kannst du in einer Einheit angehen. Fünf auf einmal ü
 
 ## Die Einheit im Ablauf
 
-Diese Einheit ist für eine 90-Minuten-Trainingszeit gedacht und lässt sich ab der D-Jugend einsetzen. Bei Erwachsenen kürzt du den ersten Block und erhöhst das Tempo in den Blöcken drei und vier.
+Diese Einheit ist für eine 90-Minuten-Trainingszeit gedacht und lässt sich ab der D-Jugend einsetzen. Bei Erwachsenen kürzt du den ersten Block und erhöhst das Tempo in den Blöcken drei und vier. Wer das Ballhandling direkt in den Pass überführen will, findet passende Formen im [Passtraining mit Übungen](/ratgeber/handball-passtraining-uebungen).
 
 ## Fünf Übungen mit Coaching-Punkten
 
@@ -63,6 +63,8 @@ In der Trainingswoche einer Jugendmannschaft mit drei Einheiten sieht eine sinnv
 In der Wettkampfphase bleibt der tägliche Kurzblock, der Schwerpunkt weicht dem taktischen Training. Im letzten Training vor dem Spiel gehört Ballhandling ins Aufwärmen, aber ohne neue Bewegungsaufgaben – wer am Freitag eine neue Fangtechnik lernt, ist am Samstag unsicherer als vorher.
 
 ## Was du danach messen kannst
+
+Im Spiel zeigt sich der Fortschritt an den technischen Fehlern, die du mit einer [Handball-Statistik-App](/handball-statistik-app-kostenlos) je Spielerin siehst.
 
 Ballhandling zahlt auf eine einzige Zahl ein, und die steht nicht im Spielbericht: **technische Fehler**. Zähl in drei Kategorien mit, das reicht und ist am Spielfeldrand machbar:
 

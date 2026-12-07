@@ -30,6 +30,8 @@ Kommunikation im Handball ist eine Technik wie das Blocken: Sie hat einen defini
 
 ## Was du vermitteln willst und ab wann
 
+Am meisten fällt fehlende Ansage in der Abwehr auf, etwa bei der Übergabe in der [6:0-Abwehr](/ratgeber/handball-6-0-abwehr).
+
 Es geht um vier Ansagetypen, mehr braucht keine Amateurmannschaft:
 
 **Zuordnung** – "Ich hab die Sieben", "Übernehmen", "Wechsel". Der wichtigste Typ, weil er Gegentore verhindert.
@@ -58,7 +60,7 @@ Kommunikation braucht keinen eigenen Trainingstag. Sie wird in bestehende Formen
 
 ## Vier Übungen, die Reden erzwingen
 
-Der gemeinsame Nenner: Die Regel macht Schweigen teuer. Appelle machen es nicht.
+Der gemeinsame Nenner: Die Regel macht Schweigen teuer. Appelle machen es nicht. Viele davon funktionieren als [Spielformen im Training](/ratgeber/handball-spielformen-training) mit einer Zusatzregel.
 
 ## Wo das Thema in deine Trainingswoche gehört
 
@@ -73,6 +75,8 @@ Kommunikation ist kein Belastungsthema, sondern ein Gewöhnungsthema. Daraus fol
 Und der wichtigste Punkt für dich selbst: Wenn du während der Spielform durchgehend coachst, redest **du** statt der Mannschaft. Halte in den Kommunikationsblöcken bewusst den Mund und lass sie das Vakuum füllen.
 
 ## Woran du im Spiel siehst, ob es sitzt
+
+Gegentore nach Kreisanspiel und Durchbruch sind die Zahlen dazu, mehr in der Übersicht der [wichtigsten Handball-Statistiken](/handball-statistiken).
 
 Kommunikation hat keine eigene Kennzahl, aber sie schlägt in mehreren durch:
 

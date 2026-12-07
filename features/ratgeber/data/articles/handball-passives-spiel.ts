@@ -70,7 +70,7 @@ Wird das Zeichen von beiden Schiedsrichtern gezeigt, ist die Auslegung eindeutig
 
 ## Was das für dich praktisch bedeutet
 
-Passives Spiel ist fast nie ein Tempoproblem. Es ist ein **Mittelproblem**: Die Mannschaft findet gegen die aktuelle Abwehr keine Lösung und spielt deshalb quer. Mehr Laufen hilft dagegen nicht.
+Passives Spiel ist fast nie ein Tempoproblem. Es ist ein **Mittelproblem**: Die Mannschaft findet gegen die aktuelle Abwehr keine Lösung und spielt deshalb quer. Mehr Laufen hilft dagegen nicht. Wie oft ihr ohne Abschluss bleibt, gehört zu den [wichtigsten Handball-Statistiken](/handball-statistiken).
 
 Drei Dinge, die tatsächlich helfen:
 

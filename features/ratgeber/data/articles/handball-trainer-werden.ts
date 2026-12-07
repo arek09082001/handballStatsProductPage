@@ -65,6 +65,8 @@ Was sie **nicht** vermittelt: den Umgang mit einer Gruppe von 18 Jugendlichen an
 
 ## Was das für dich im ersten Jahr praktisch bedeutet
 
+Eine einfache Statistik hilft vom ersten Spiel an, etwa mit einer [kostenlosen Handball-Statistik-App](/handball-statistik-app-kostenlos).
+
 Drei Dinge entscheiden über dein erstes Jahr, und keines davon steht auf einer Lizenz:
 
 **Eine Struktur, die du durchhältst.** Ein Schwerpunkt pro Woche, aufgeschrieben, in jeder Einheit derselbe. Wie das aussieht, steht unter [Handballtraining planen](/ratgeber/handball-training-planen).

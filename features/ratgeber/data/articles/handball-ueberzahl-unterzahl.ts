@@ -30,6 +30,8 @@ Der Ertrag ist entsprechend groß: Wer diese Phasen strukturiert spielt, gewinnt
 
 ## Die Grundordnungen für beide Fälle
 
+Wann eine Zeitstrafe fällig ist und wie lange sie läuft, steht unter [Zeitstrafe im Handball](/ratgeber/handball-zeitstrafe-regeln).
+
 **Überzahl im Angriff (6 gegen 5).** Die wirksamste Ordnung ist 4:2 – vier Rückraumspieler und zwei Kreisläufer. Die beiden Kreisläufer binden die drei verbliebenen Innenverteidiger, und außen entsteht ein Überzahlspiel. Alternativ funktioniert 3:3 mit einem zusätzlichen Spieler in der Mitte, wenn ihr nur einen ausgebildeten Kreisläufer habt.
 
 **Unterzahl in der Abwehr (5 gegen 6).** Es bleibt bei einer geschlossenen 5:0 am Kreis – also fünf Spieler auf einem Bogen, mit größeren Abständen. Alles Offensive ist in Unterzahl falsch: Wer herausrückt, öffnet einen Raum, den niemand mehr schließen kann.
@@ -60,7 +62,7 @@ Der **Torwart** wird in Unterzahl entscheidend, weil mehr freie Abschlüsse ents
 
 ## Gegen welchen Gegner was funktioniert
 
-Gegen eine **kompakte 6:0** in Überzahl: 4:2 mit zwei Kreisläufern, damit der Innenblock beschäftigt ist.
+Gegen eine **kompakte 6:0** in Überzahl: 4:2 mit zwei Kreisläufern, damit der Innenblock beschäftigt ist. Eine Überzahl ist auch ein guter Moment für eine [Auszeit](/ratgeber/handball-timeout-nutzen).
 
 Gegen eine **offensive Abwehr** in Überzahl: 3:3 mit schneller Verlagerung – gegen offensive Systeme entsteht der Vorteil außen fast von allein.
 
@@ -88,6 +90,8 @@ Gegen eine Mannschaft, die den **siebten Feldspieler** bringt: nicht panisch wer
 **Einheit 3 – die echten zwei Minuten.** Zwei Minuten am Stück, mit Uhr, mit Wechseln, mit allem. Danach direkt Rollentausch. Das ist die Übung, die im Spiel den Unterschied macht, weil sie die Ermüdung mit einbezieht.
 
 ## Kennzahlen zur Kontrolle
+
+Tore und Gegentore in Über- und Unterzahl zählt eine [kostenlose Handball-Statistik-App](/handball-statistik-app-kostenlos) automatisch getrennt mit.
 
 Über- und Unterzahl lassen sich sauber getrennt auswerten, und kaum jemand tut es:
 

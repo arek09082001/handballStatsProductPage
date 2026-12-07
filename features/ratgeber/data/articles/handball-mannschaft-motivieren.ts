@@ -30,6 +30,8 @@ Das sind Trainerwerkzeuge, keine Charakterfragen. Und sie lassen sich planen wie
 
 ## Was du erreichen willst und wo du ansetzt
 
+Eng verwandt ist das [Mentaltraining im Handball](/ratgeber/handball-mentaltraining), das beim Umgang mit Druck ansetzt.
+
 Drei Hebel, die im Amateurbereich fast alles erklären:
 
 **Rollenklarheit.** Der häufigste Grund für Frust ist nicht die fehlende Einsatzzeit, sondern die fehlende Begründung dafür. Ein Spieler, der weiß, warum er die Rolle hat, die er hat, und was sich ändern muss, bleibt dabei.
@@ -56,7 +58,7 @@ Motivation ist kein Trainingsinhalt, sondern eine Struktur. Diese Zeitleiste zei
 
 ## Fünf Werkzeuge, die über eine Saison tragen
 
-Keins davon kostet Trainingszeit. Alle kosten Vorbereitung – und genau daran scheitern sie meistens.
+Keins davon kostet Trainingszeit. Alle kosten Vorbereitung – und genau daran scheitern sie meistens. Konkrete Aufgaben für den Zusammenhalt stehen in den [Teambuilding-Übungen für Handball](/ratgeber/handball-teambuilding-uebungen).
 
 ## Wie du das in eine reale Trainerwoche bekommst
 
@@ -73,6 +75,8 @@ Der ehrliche Teil: Fünf Werkzeuge klingen nach viel. In der Praxis sind es etwa
 Was du weglassen kannst: die große Ansprache. Heb sie dir für die zwei bis drei Spiele im Jahr auf, in denen sie wirklich etwas bedeutet. Wer jede Woche eine hält, hat keine mehr.
 
 ## Woran du siehst, dass es wirkt
+
+Sichtbare Fortschritte motivieren am stärksten, etwa die eigene Wurfquote in den [Handball-Statistiken](/handball-statistiken) über die Saison.
 
 Motivation ist nicht direkt messbar, aber vier Indikatoren kommen nah heran:
 

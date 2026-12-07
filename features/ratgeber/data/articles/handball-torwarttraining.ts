@@ -62,7 +62,7 @@ Wichtig für alle: Die Wurfhärte ist zu Beginn reduziert. Ein Torwart, der Angs
 
 ## Siebenmeter halten
 
-Der Siebenmeter ist die einzige Situation, in der der Torwart mehr zu gewinnen als zu verlieren hat – statistisch ist der Schütze klar im Vorteil, jede Parade ist ein Bonus. Diese Haltung solltest du deinem Torwart vermitteln, bevor du an Technik arbeitest.
+Der Siebenmeter ist die einzige Situation, in der der Torwart mehr zu gewinnen als zu verlieren hat – statistisch ist der Schütze klar im Vorteil, jede Parade ist ein Bonus. Diese Haltung solltest du deinem Torwart vermitteln, bevor du an Technik arbeitest. Die Gegenseite beschreibt der Ratgeber [Siebenmeter trainieren](/ratgeber/siebenmeter-trainieren).
 
 Drei Dinge, die tatsächlich funktionieren:
 
@@ -87,6 +87,8 @@ Was **nicht** funktioniert: eine feste Reihenfolge von Ecken oder ein System, da
 Ein organisatorischer Hinweis, der viel bringt: Wenn ihr zwei Torhüter habt, trainieren sie gemeinsam und werfen sich gegenseitig an. Das halbiert deinen Betreuungsaufwand und verdoppelt die Qualität, weil beide dieselben Coaching-Punkte hören.
 
 ## Was du an der Statistik abliest
+
+Wohin die Gegentore gehen, zeigen die [Wurfbilder für Torhüter](/funktionen/wurfbilder) nach Torzonen.
 
 Torwartleistung ist die am schwersten zu bewertende Größe im Handball, weil sie von der Abwehr abhängt. Führe deshalb nie nur die Gesamtquote:
 

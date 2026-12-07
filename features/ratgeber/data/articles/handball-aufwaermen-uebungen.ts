@@ -56,9 +56,11 @@ Zwölf Minuten für ein Training, fünfzehn bis achtzehn vor einem Spiel. Der Un
 
 ## Fünf Bausteine für das Aufwärmen
 
-Du brauchst nicht alle fünf in jeder Einheit – aber Baustein 1, 3 und 5 gehören in jedes Aufwärmen.
+Du brauchst nicht alle fünf in jeder Einheit – aber Baustein 1, 3 und 5 gehören in jedes Aufwärmen. Viele Bausteine stammen aus dem [Koordinationstraining](/ratgeber/handball-koordinationstraining).
 
 ## Wie das Aufwärmen zur restlichen Einheit passt
+
+Den Rest der Einheit baust du mit [Handballtraining planen](/ratgeber/handball-training-planen).
 
 **Vor Technik: kürzer und ruhiger.** Zehn Minuten reichen, das Nervensystem soll frisch bleiben.
 

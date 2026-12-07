@@ -40,6 +40,8 @@ Die Folge ist ein Reflex, den fast jeder Trainer kennt: Der einzige Linkshänder
 
 ## Die Kriterien und was sie wiegen
 
+Welche Position welches Profil verlangt, beschreibt [Handballpositionen erklärt](/ratgeber/handball-positionen-erklaert).
+
 Vier Kriterien reichen, aber sie wiegen nicht gleich viel:
 
 **Wurfkraft und Körpergröße (hohes Gewicht).** Rückraum rechts verlangt einen Abschluss von neun Metern gegen Block. Fehlt die Wurfhärte, wird die Position zur Sackgasse – dann ist Rechtsaußen die deutlich sinnvollere Wahl.
@@ -67,6 +69,8 @@ Lies die Matrix von links nach rechts: Du suchst die Zeile, die zum Profil deine
 **Lage D – Jugend, offene Ausbildung:** Bilde bis zur B-Jugend beide Positionen aus, mit Schwerpunkt auf dem Rückraum. Ein Rückraumspieler kann später jederzeit auf Außen wechseln, umgekehrt fast nie – die Wurfausbildung aus der Distanz lässt sich mit siebzehn nicht mehr nachholen. Das ist die wichtigste Regel dieses Artikels.
 
 ## Dein nächster Schritt
+
+Ob die Umstellung trägt, zeigen die [Wurfbilder je Spielerin](/funktionen/wurfbilder) nach ein paar Spielen.
 
 Nimm dir deinen Kader vor und beantworte drei Fragen, bevor die nächste Saison beginnt:
 

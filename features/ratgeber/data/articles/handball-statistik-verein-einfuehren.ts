@@ -41,7 +41,7 @@ Dieser Text beschreibt den Weg dahin: was ihr entscheidet, bevor jemand den erst
 
 ## Die sechs Werte, auf die ihr euch einigt
 
-Weniger ist hier tatsächlich mehr: Sechs Werte, die überall vollständig erfasst werden, sind einem Verein mehr wert als zwanzig, die drei Mannschaften halb führen. Die folgende Auswahl ist bewusst so geschnitten, dass sie eine Person nebenbei schafft.
+Weniger ist hier tatsächlich mehr: Sechs Werte, die überall vollständig erfasst werden, sind einem Verein mehr wert als zwanzig, die drei Mannschaften halb führen. Die folgende Auswahl ist bewusst so geschnitten, dass sie eine Person nebenbei schafft. Eine Übersicht aller gängigen Werte findest du bei den [wichtigsten Handball-Statistiken](/handball-statistiken).
 
 Entscheidend sind dabei nicht die Werte selbst, sondern die Zählregeln dahinter. Zählt ein geblockter Ball als Wurf? Werden Siebenmeter getrennt geführt? Ist ein Fehlpass ein technischer Fehler oder ein Ballverlust? Schreibt eure Antworten auf eine halbe Seite und hängt sie in die Kabine. Dieses Blatt entscheidet darüber, ob die Zahlen der D-Jugend und die der A-Jugend im Mai dasselbe bedeuten. Eine App, die für alle Mannschaften dieselben Aktionen anbietet, nimmt euch diese Abstimmung zum großen Teil ab – aber die Fälle an den Rändern klärt trotzdem ihr.
 
@@ -54,6 +54,8 @@ Realistisch sind drei Besetzungen: ein verletzter Spieler, der auf der Bank sitz
 Was ihr dieser Person schuldet: eine Einweisung von zehn Minuten, ein Gerät, das nicht ihr eigenes ist, und die Zusage, dass die Zahlen tatsächlich benutzt werden.
 
 ## Drei Wege, das im Verein zu organisieren
+
+Für den Anfang genügt oft eine [kostenlose Handball-Statistik-App](/handball-statistik-app-kostenlos), die jede Mannschaft selbst nutzt.
 
 **Jede Mannschaft für sich.** Der Ausgangszustand. Kostet keine Absprache, liefert aber nichts, was über eine Mannschaft hinausreicht – und beim Trainerwechsel verschwindet alles.
 

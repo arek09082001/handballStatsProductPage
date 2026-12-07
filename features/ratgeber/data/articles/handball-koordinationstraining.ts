@@ -30,6 +30,8 @@ Koordination im Handball heißt: den Ball verarbeiten, während der Körper aus 
 
 ## Was du erreichen willst und wann das Fenster offen ist
 
+In der jüngsten Altersstufe ist Koordination ohnehin der Kern, siehe [Minihandball mit Kindern](/ratgeber/handball-minihandball-kinder).
+
 Für den Handball zählen vier koordinative Fähigkeiten, und du kannst sie einzeln ansteuern:
 
 **Orientierung** – wissen, wo Tor, Mitspieler und Gegner sind, ohne hinzusehen. Der größte Hebel im Spiel und der am seltensten trainierte.
@@ -60,6 +62,8 @@ Die Regel für alle: Sobald eine Bewegung sitzt, kommt eine zweite Aufgabe dazu 
 
 ## Wo der Block in deiner Trainingswoche steht
 
+Gut passt er direkt ins [Aufwärmen im Handball](/ratgeber/handball-aufwaermen-uebungen).
+
 Drei Regeln, die den Unterschied machen:
 
 **Immer früh, nie nach Belastung.** Koordination trainiert das Nervensystem. Nach einem Konditionsblock trainierst du nur noch Ermüdungsbewegungen.
@@ -71,6 +75,8 @@ Drei Regeln, die den Unterschied machen:
 In der Jugend darf ein eigener Schwerpunktblock von 20 Minuten einmal pro Woche dazukommen, in der Wettkampfphase bei Erwachsenen reicht das Aufwärmen. Am Tag vor dem Spiel: kurze, bekannte Formen, keine neuen Bewegungsaufgaben.
 
 ## Woran du im Spiel siehst, ob es sitzt
+
+Weniger technische Fehler sind dafür ein guter Hinweis, und die zählst du mit einer [Handball-Statistik-App](/handball-statistik-app-kostenlos) nebenher.
 
 Koordination hat keine eigene Kennzahl, aber sie zeigt sich in bestehenden Werten:
 

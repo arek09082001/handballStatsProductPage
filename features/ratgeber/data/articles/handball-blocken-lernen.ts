@@ -30,6 +30,8 @@ Beides hilft, aber entscheidend ist etwas anderes: **Timing und Absprache**. Ein
 
 ## Was du vermitteln willst und ab wann
 
+Der Block gehört fest zur [6:0-Abwehr](/ratgeber/handball-6-0-abwehr), wo er gegen Würfe aus dem Rückraum am meisten bringt.
+
 Der Aufbau geht in drei Schritten, und du kannst keinen überspringen:
 
 **Handstellung und Körperspannung** (ab C-Jugend). Arme gestreckt nach oben, Finger gespreizt und aktiv angespannt, Daumen nicht verschränkt. Die Grundlage – und gleichzeitig der Punkt, an dem Verletzungsangst entsteht oder verschwindet.
@@ -56,7 +58,7 @@ Ein Blockblock von 30 Minuten passt gut in die Mitte einer Einheit – nach dem 
 
 ## Vier Übungen für Timing und Absprache
 
-Reduzierte Wurfhärte in den ersten beiden Übungen ist kein Nachgeben, sondern eine methodische Entscheidung: Wer Angst vor dem Ball hat, zieht die Hände weg und lernt genau das.
+Reduzierte Wurfhärte in den ersten beiden Übungen ist kein Nachgeben, sondern eine methodische Entscheidung: Wer Angst vor dem Ball hat, zieht die Hände weg und lernt genau das. Die Absprache mit dem Torwart vertieft der Ratgeber zum [Torwarttraining](/ratgeber/handball-torwarttraining).
 
 ## Wo der Blockschwerpunkt in die Woche passt
 
@@ -69,6 +71,8 @@ Blocken ist muskulär unauffällig, aber es kostet Konzentration und erzeugt Pre
 Die Kombination, die am meisten bringt: Blocktraining direkt vor einem Torwarttraining ansetzen und die letzten zehn Minuten gemeinsam machen. Genau dort entsteht die Absprache, die im Spiel entscheidet.
 
 ## Woran du im Spiel siehst, ob es sitzt
+
+Ob die Würfe am Block hängen bleiben, zeigen die [Wurfbilder mit allen Wurfpositionen](/funktionen/wurfbilder) Spiel für Spiel.
 
 Blocks tauchen in keinem Spielbericht auf. Wenn du die Wirkung sehen willst, musst du selbst zählen – und zwar nicht nur die Blocks:
 

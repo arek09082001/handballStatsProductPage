@@ -44,6 +44,8 @@ Der Siebenmeter ist der zweite Stolperstein. Zählst du ihn in die reguläre Wur
 
 ## Ein Spiel durchgerechnet
 
+Zum Nachrechnen eigener Spiele eignet sich die [kostenlose Excel-Vorlage für Handball](/handball-statistik-excel-vorlage).
+
 Nehmen wir eine Halbzeit deiner Mannschaft. Du hast mitgeschrieben, wer wie oft abgeschlossen hat und was dabei herauskam:
 
 | Position | Tore | Würfe | Wurfquote |

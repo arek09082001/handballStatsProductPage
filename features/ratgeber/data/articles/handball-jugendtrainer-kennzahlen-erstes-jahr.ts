@@ -50,7 +50,7 @@ Die schwierigere Erkenntnis: Im Jugendbereich misst die naheliegendste Zahl das 
 
 ## Kennzahlen gegen diese Kriterien geprüft
 
-Die Matrix zeigt, welche Werte im Jugendbereich tragen und welche nicht.
+Die Matrix zeigt, welche Werte im Jugendbereich tragen und welche nicht. Wie die wichtigste davon gerechnet wird, steht unter [Wurfquote berechnen](/ratgeber/wurfquote-berechnen).
 
 ## Empfehlung je Ausgangslage
 
@@ -70,6 +70,8 @@ Bewusst **nicht** erfassen: Tore je Spieler, Wurfquote als Rangliste, Zweikampfb
 Auch hier gilt: Halbserien vergleichen, nicht einzelne Spiele, und nur innerhalb derselben Position.
 
 ## Dein nächster Schritt
+
+Für den Start reicht eine [kostenlose Handball-Statistik-App](/handball-statistik-app-kostenlos) auf dem Handy der Co-Trainerin.
 
 Fünf Dinge, die du in deinem ersten Jahr konkret machen kannst:
 

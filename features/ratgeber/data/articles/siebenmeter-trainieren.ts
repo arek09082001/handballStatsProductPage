@@ -50,7 +50,7 @@ Ein Siebenmeterblock funktioniert nicht als eigenes Training – er funktioniert
 
 ## Vier Übungen, die Druck erzeugen
 
-Alle vier Übungen haben eines gemeinsam: Der Wurf hat eine Konsequenz. Ein Siebenmeter ohne Konsequenz ist ein Aufwärmwurf.
+Alle vier Übungen haben eines gemeinsam: Der Wurf hat eine Konsequenz. Ein Siebenmeter ohne Konsequenz ist ein Aufwärmwurf. Wie du den Kopf dabei mittrainierst, beschreibt das [Mentaltraining im Handball](/ratgeber/handball-mentaltraining).
 
 ## Wo der Block in der Trainingswoche steht
 
@@ -62,7 +62,7 @@ In der Woche vor einem wichtigen Spiel änderst du nichts mehr an der Technik. W
 
 ## Was du danach an der Quote abliest
 
-Die Siebenmeterquote ist eine der wenigen Kennzahlen, die sich sauber isolieren lässt – kein Verteidiger, keine Chancenqualität, kein Anspiel. Führe sie getrennt von der allgemeinen Wurfquote, sonst schönt sie eure Angriffszahlen.
+Die Siebenmeterquote ist eine der wenigen Kennzahlen, die sich sauber isolieren lässt – kein Verteidiger, keine Chancenqualität, kein Anspiel. Führe sie getrennt von der allgemeinen Wurfquote, sonst schönt sie eure Angriffszahlen. Siebenmeter getrennt zu führen klappt schon mit der [Excel-Vorlage für die Handball-Statistik](/handball-statistik-excel-vorlage).
 
 Drei Auswertungen lohnen sich:
 

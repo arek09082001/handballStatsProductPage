@@ -32,7 +32,7 @@ Ein Hinweis vorweg: Hier geht es um Trainings- und Belastungsplanung. Bei Schmer
 
 ## Warum gleichmäßige Wochen nicht funktionieren
 
-Eine Trainingseinheit ist ein Reiz, auf den der Körper mit Anpassung reagiert – aber erst in der Erholung danach. Bleibt der Reiz immer gleich, bleibt die Anpassung aus. Ist die Erholung zu kurz, summiert sich Ermüdung.
+Eine Trainingseinheit ist ein Reiz, auf den der Körper mit Anpassung reagiert – aber erst in der Erholung danach. Bleibt der Reiz immer gleich, bleibt die Anpassung aus. Ist die Erholung zu kurz, summiert sich Ermüdung. Besonders deutlich wird das in der [Saisonvorbereitung](/ratgeber/handball-saisonvorbereitung), wenn die Umfänge steigen.
 
 Für dich als Trainer folgt daraus eine einfache Struktur: **In einer Woche mit einem Spiel gibt es genau eine harte Einheit.** Die zweite ist mittel, die dritte – falls vorhanden – ist technisch und kurz. Wer zwei harte Einheiten und ein Spiel in eine Woche legt, bekommt drei mittelmäßige Belastungen und keine Anpassung.
 
@@ -40,7 +40,7 @@ Die zweite Regel betrifft den Abstand zum Spiel: **Die letzten 48 Stunden gehör
 
 ## Die Woche um den Spieltag
 
-Diese Zeitleiste zeigt keine Einheit, sondern eine typische Woche mit Spiel am Samstag und drei Trainingsterminen. Sie ist der Rahmen, in den du deine Inhalte legst.
+Diese Zeitleiste zeigt keine Einheit, sondern eine typische Woche mit Spiel am Samstag und drei Trainingsterminen. Sie ist der Rahmen, in den du deine Inhalte legst. Wie die einzelne Einheit darin aussieht, zeigt der Ratgeber [Handballtraining planen](/ratgeber/handball-training-planen).
 
 ## Woran du Überlastung erkennst, bevor sie teuer wird
 
@@ -84,6 +84,8 @@ Drei Dinge, alle ohne Anleitung durchführbar:
 **Der Umgang mit der eigenen Woche.** Ältere Jugendliche und Erwachsene trainieren oft zusätzlich – Fitnessstudio, Laufen, andere Sportarten. Das ist in Ordnung, muss aber bekannt sein. Frag einmal pro Halbserie konkret nach, sonst planst du gegen eine Belastung, die du nicht siehst.
 
 ## Was du danach messen kannst
+
+Einsatzzeiten und Leistung je Spiel hast du mit einer [kostenlosen Handball-Statistik-App](/handball-statistik-app-kostenlos) ohne Mehraufwand im Blick.
 
 Belastungssteuerung wirkt nicht in einem Test, sondern im Spielverlauf. Vier Größen:
 

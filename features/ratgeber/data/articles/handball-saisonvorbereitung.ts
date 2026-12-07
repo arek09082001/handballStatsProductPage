@@ -73,7 +73,7 @@ Das letzte Testspiel liegt idealerweise zehn bis vierzehn Tage vor dem ersten Pu
 
 ## Was du am Ende der Vorbereitung misst
 
-Miss zu Beginn und am Ende dasselbe, sonst hast du keinen Vergleich. Vier Tests, die in 20 Minuten mit der ganzen Mannschaft machbar sind, stehen im [Athletiktraining](/ratgeber/handball-athletiktraining) – Antritt über zehn Meter, Sprunghöhe, Rumpfhaltetest und ein Wiederholungssprint.
+Miss zu Beginn und am Ende dasselbe, sonst hast du keinen Vergleich. Vier Tests, die in 20 Minuten mit der ganzen Mannschaft machbar sind, stehen im [Athletiktraining](/ratgeber/handball-athletiktraining) – Antritt über zehn Meter, Sprunghöhe, Rumpfhaltetest und ein Wiederholungssprint. Die Testspiele erfasst du am besten schon mit einer [kostenlosen Handball-Statistik-App](/handball-statistik-app-kostenlos).
 
 Dazu kommen drei handballerische Größen aus den Testspielen:
 

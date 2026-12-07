@@ -58,6 +58,8 @@ Für den Amateurbereich lautet die praktikable Regel: **Bei Kreuzbewegungen wird
 
 ## Gegen welchen Gegner sie passt
 
+Gegen die offensive Deckung hilft dem Gegner vor allem der [Tempogegenstoß](/ratgeber/handball-tempogegenstoss), weil die Rückwege lang sind.
+
 Manndeckung lohnt sich in vier Situationen:
 
 **Rückstand in der Schlussphase.** Ihr braucht Ballgewinne und akzeptiert dafür Gegentore. Das ist der klassische Einsatz und der einzige, den fast jede Mannschaft kennt.
@@ -87,6 +89,8 @@ Ein praktischer Punkt: Manndeckung über zehn Minuten kostet eine Amateurmannsch
 **Einheit 3 – Aushilfe.** Jetzt wird bewusst jemand überlaufen, und die Mannschaft muss aushelfen und den freigewordenen Angreifer wieder aufnehmen. Das ist die Situation, die im Spiel über das System entscheidet.
 
 ## Kennzahlen zur Kontrolle
+
+Ballgewinne und Gegentore nach Durchbruch zählst du am einfachsten mit einer [Handball-Statistik-App](/handball-statistik-app-kostenlos).
 
 Manndeckung wird fast immer nach Gefühl bewertet – "hat nichts gebracht" nach zwei Gegentoren. Zähl stattdessen die Phase getrennt aus:
 

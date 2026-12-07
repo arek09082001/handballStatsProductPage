@@ -33,7 +33,7 @@ Deshalb wird der Zweikampf hier von beiden Seiten behandelt. Wer ihn nur aus der
 
 ## Warum euer Angriff am 1-gegen-1 hängt
 
-Ein gewonnener Zweikampf führt fast immer zu einer der drei besten Situationen im Handball: Durchbruch mit Abschluss aus der Nahdistanz, Siebenmeter oder Zeitstrafe, oder ein freier Mitspieler, weil die Abwehr aushelfen muss. Alle drei sind wertvoller als jeder herausgespielte Distanzwurf.
+Ein gewonnener Zweikampf führt fast immer zu einer der drei besten Situationen im Handball: Durchbruch mit Abschluss aus der Nahdistanz, Siebenmeter oder Zeitstrafe, oder ein freier Mitspieler, weil die Abwehr aushelfen muss. Alle drei sind wertvoller als jeder herausgespielte Distanzwurf. Aus dem gewonnenen Zweikampf entstehen die Lücken für [Kreuzen und Stoßen](/ratgeber/handball-kreuzen-stossen).
 
 Das lässt sich prüfen. Zähl in einem Spiel mit, wie oft eure Angreifer überhaupt ins direkte Duell gehen. In vielen Amateurmannschaften liegt die Zahl bei unter zehn pro Spiel – bei rund 50 Angriffen. Wenn ihr das auf zwanzig bringt, verändert sich euer Angriffsspiel mehr als durch jeden neuen Spielzug.
 
@@ -83,6 +83,8 @@ Der Zweikampf wird nicht schwieriger, indem der Verteidiger härter wird, sonder
 Der häufigste Planungsfehler ist, U16-Bedingungen bei U12 anzusetzen. Kinder, die früh gegen harten Kontakt spielen, entwickeln Ausweichverhalten statt Zweikampftechnik.
 
 ## Wie du Zweikampfstärke bewertest
+
+Durchbrüche, erzwungene Siebenmeter und Zeitstrafen gehören zu den [wichtigsten Handball-Statistiken](/handball-statistiken).
 
 Zweikampfstärke steht in keinem Spielbericht, lässt sich aber gut erfassen. Vier Größen, alle am Spielfeldrand zählbar:
 

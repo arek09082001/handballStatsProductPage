@@ -54,11 +54,11 @@ Teambuilding braucht keinen eigenen Termin. Diese Zeitleiste zeigt, wie ein 25-M
 
 ## Fünf Aufgaben, die nur gemeinsam lösbar sind
 
-Der gemeinsame Nenner: Die Aufgabe ist so gestellt, dass Einzelleistung nicht reicht. Alles andere – Reden, Zuständigkeit, Rücksicht – stellt sich dann von selbst ein.
+Der gemeinsame Nenner: Die Aufgabe ist so gestellt, dass Einzelleistung nicht reicht. Alles andere – Reden, Zuständigkeit, Rücksicht – stellt sich dann von selbst ein. Über die Saison trägt das nur mit dem Rahmen aus [Mannschaft motivieren](/ratgeber/handball-mannschaft-motivieren).
 
 ## Wie du das über die Saison verteilst
 
-Teambuilding wirkt über Häufigkeit, nicht über Intensität. Ein Block alle zwei bis drei Wochen über die ganze Saison schlägt jeden Wochenendausflug.
+Teambuilding wirkt über Häufigkeit, nicht über Intensität. Ein Block alle zwei bis drei Wochen über die ganze Saison schlägt jeden Wochenendausflug. Ein guter Anlass ist das [Trainingslager](/ratgeber/handball-trainingslager-planen), wo die Mannschaft ohnehin Zeit miteinander hat.
 
 **In der Vorbereitung:** häufiger, alle zwei Wochen, mit Schwerpunkt auf gemischten Kleingruppen. Hier entstehen die Verbindungen, die später tragen.
 
@@ -69,6 +69,8 @@ Teambuilding wirkt über Häufigkeit, nicht über Intensität. Ein Block alle zw
 **Was du nicht tun solltest:** Teambuilding als Reaktion auf einen Konflikt ansetzen. Ein ungelöster Konflikt zwischen zwei Spielern wird durch eine Gruppenübung nicht kleiner – der gehört ins Einzelgespräch.
 
 ## Woran du siehst, dass sich etwas verändert
+
+Auf dem Feld zeigt sich das oft in der [Kommunikation auf dem Spielfeld](/ratgeber/handball-kommunikation-spielfeld).
 
 Zusammenhalt lässt sich nicht messen, aber er hinterlässt Spuren, die du beobachten kannst:
 

@@ -88,6 +88,8 @@ Drei Einheiten reichen für die 3:2:1 nicht aus, um sie spielreif zu machen – 
 
 ## Kennzahlen zur Kontrolle
 
+Wo die Gegentore fallen, zeigen die [Wurfbilder der Gegentore](/funktionen/wurfbilder) auf einen Blick.
+
 Die 3:2:1 lohnt sich nur, wenn ihr Ertrag ihren Preis übersteigt. Beides ist zählbar:
 
 **Ballgewinne pro Spiel.** Der Ertrag. Wenn die 3:2:1 nicht deutlich mehr Ballgewinne bringt als eure 6:0, arbeitet sie nicht offensiv genug – oder ihr spielt sie gegen den falschen Gegner.

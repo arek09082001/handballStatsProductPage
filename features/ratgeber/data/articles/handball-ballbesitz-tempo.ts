@@ -34,7 +34,7 @@ Alles, was danach kommt – Angriffseffektivität, Fehlerquote, Tempoanteil – 
 
 ## So zählst du Ballbesitze, ohne mitzuschreiben
 
-Du musst Ballbesitze nicht einzeln strichliste führen. Jeder Angriff endet auf genau eine von drei Arten – mit einem Abschluss, mit einem technischen Fehler oder mit einem Siebenmeter. Alle drei erfasst du ohnehin, also lässt sich die Angriffszahl einfach ausrechnen.
+Du musst Ballbesitze nicht einzeln strichliste führen. Jeder Angriff endet auf genau eine von drei Arten – mit einem Abschluss, mit einem technischen Fehler oder mit einem Siebenmeter. Alle drei erfasst du ohnehin, also lässt sich die Angriffszahl einfach ausrechnen. Wer doch mitschreiben will, startet mit einer [Excel-Vorlage für die Handball-Statistik](/handball-statistik-excel-vorlage).
 
 Kleiner Sonderfall: Ein Angriff mit Abschluss, Abpraller und zweitem Abschluss ist **ein** Ballbesitz mit zwei Würfen. Wenn du es genau nimmst, ziehst du die zweiten Abschlüsse nach eigenem Abpraller wieder ab. Für den Amateurbereich ist der Unterschied klein genug, um ihn zu ignorieren – solange du es die ganze Saison gleich handhabst.
 
@@ -65,6 +65,8 @@ Die folgenden Spannen beziehen sich auf Erwachsenenhandball im Amateurbereich. I
 Die wichtigere Referenz bist du selbst: Sobald du acht Spiele erfasst hast, kennst du den natürlichen Rhythmus deiner Mannschaft. Ein Spiel, das zehn Angriffe über eurem Schnitt liegt, war ein anderes Spiel – auch wenn das Ergebnis normal aussieht.
 
 ## Vier Fehlschlüsse rund um Tempo
+
+Wie das Tempospiel selbst aufgebaut ist, steht im Ratgeber zum [Tempogegenstoß](/ratgeber/handball-tempogegenstoss).
 
 **Tempo mit Hektik verwechseln.** Tempo heißt: schnell umschalten, wenn der Vorteil da ist. Es heißt nicht, jeden Angriff nach zwölf Sekunden abzuschließen. Der zweite Fall erzeugt schlechte Abschlüsse und ist an einer hohen Angriffszahl bei fallender Effektivität sofort erkennbar.
 

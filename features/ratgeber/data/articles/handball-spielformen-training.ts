@@ -30,6 +30,8 @@ Der Unterschied zwischen Spiel und Spielform ist eine einzige Entscheidung: **We
 
 ## Der Auftrag: ein Ziel, eine Regel, eine Wertung
 
+Wie Spielformen in die ganze Einheit passen, zeigt [Handballtraining planen](/ratgeber/handball-training-planen).
+
 Drei Stellschrauben reichen, und du solltest nie mehr als zwei gleichzeitig drehen:
 
 **Feld und Zahl** – kleinere Felder und weniger Spieler erzeugen mehr Ballkontakte und mehr Zweikämpfe pro Person. 4 gegen 4 hat etwa doppelt so viele Aktionen je Spieler wie 6 gegen 6.
@@ -54,7 +56,7 @@ Diese Einheit besteht fast vollständig aus Spielformen, mit steigender Spielern
 
 ## Fünf Spielformen mit klarem Auftrag
 
-Jede Form hat genau ein Ziel. Wenn du zwei Ziele in eine Form packst, bekommst du keins davon.
+Jede Form hat genau ein Ziel. Wenn du zwei Ziele in eine Form packst, bekommst du keins davon. Für das Umschalten eignen sich Formen aus dem Ratgeber zum [Tempogegenstoß](/ratgeber/handball-tempogegenstoss).
 
 ## Wie viel Spielform deine Woche verträgt
 
@@ -67,6 +69,8 @@ Spielformen sind intensiv – deutlich intensiver, als sie aussehen. Ein 4 gegen
 Für die Vorbereitung gilt das Gegenteil: Dort ersetzen Spielformen einen großen Teil des Konditionstrainings. Wer sechs Durchgänge 4 gegen 4 spielt, braucht danach keinen Laufblock mehr – und hat die Zeit handballspezifisch genutzt.
 
 ## Was du aus einer Spielform mitnimmst
+
+Die Wertung lässt sich wie im Spiel führen, für den Anfang reicht eine [Excel-Vorlage für die Handball-Statistik](/handball-statistik-excel-vorlage).
 
 Spielformen lassen sich auswerten, und zwar leichter als ein Spiel, weil du die Bedingung selbst gesetzt hast:
 

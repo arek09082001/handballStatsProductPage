@@ -40,11 +40,13 @@ Was du dagegen **nicht** über Zahlen messen kannst: Spielverständnis, Übernah
 
 ## Die Rechnung: Leistung je Einsatzzeit
 
-Der Trick ist eine einzige Normierung. Statt Rohwerte zu vergleichen, rechnest du jeden Wert auf 60 Minuten hoch. Damit werden ein Spieler mit 20 Minuten und einer mit 50 Minuten vergleichbar.
+Der Trick ist eine einzige Normierung. Statt Rohwerte zu vergleichen, rechnest du jeden Wert auf 60 Minuten hoch. Damit werden ein Spieler mit 20 Minuten und einer mit 50 Minuten vergleichbar. Die Grundlage dafür liefert der Ratgeber [Wurfquote berechnen](/ratgeber/wurfquote-berechnen).
 
 Die Einsatzzeit musst du dafür nicht auf die Sekunde erfassen. Für den Amateurbereich reicht es, nach jedem Spiel grob zu notieren, wie viele Minuten jemand auf dem Feld war – auf fünf Minuten genau ist genau genug.
 
 ## Eine Halbserie einer Spielerin durchgerechnet
+
+Wer das ohne App nachrechnen will, nimmt die [Excel-Vorlage für die Handball-Statistik](/handball-statistik-excel-vorlage).
 
 Eine Rückraumspielerin, zwölf Spiele, jeweils Hin- und Rückrunde nebeneinandergelegt:
 

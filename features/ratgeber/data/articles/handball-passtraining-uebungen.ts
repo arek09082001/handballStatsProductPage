@@ -30,7 +30,7 @@ Deshalb ist die wichtigste Entscheidung beim Passtraining nicht, welche Übung d
 
 ## Der Trainingsauftrag und ab welchem Alter er greift
 
-Vier Passarten reichen für den gesamten Amateurbereich: der Schlagwurfpass aus der Wurfauslage, der Druckpass aus dem Handgelenk, der Bodenpass und der Anspielpass an den Kreis. Alles Weitere – Rückhandpass, Nackenpass, Kempa-Anspiel – ist Kür und gehört frühestens in die B-Jugend, wenn die vier Grundformen unter Druck sitzen.
+Vier Passarten reichen für den gesamten Amateurbereich: der Schlagwurfpass aus der Wurfauslage, der Druckpass aus dem Handgelenk, der Bodenpass und der Anspielpass an den Kreis. Alles Weitere – Rückhandpass, Nackenpass, Kempa-Anspiel – ist Kür und gehört frühestens in die B-Jugend, wenn die vier Grundformen unter Druck sitzen. Die Grundlage dafür ist sicheres [Ballhandling](/ratgeber/handball-ballhandling-verbessern).
 
 Die Altersstaffelung: In der E- und D-Jugend baust du die **Technik** auf, mit Partnerübungen und ohne Gegnerdruck. Ab der C-Jugend geht es um das **Timing** – wann kommt der Pass, nicht wie. Ab der B-Jugend passt du unter Gegnerdruck und mit Blickabwendung. Bei Erwachsenen ist der Schwerpunkt fast immer das Anspiel an den Kreis, weil dort die meisten Ballverluste entstehen.
 
@@ -48,7 +48,7 @@ Ausgelegt für 90 Minuten ab der C-Jugend. Der Anteil ohne Gegner nimmt nach hin
 
 ## Fünf Übungen, die im Spiel ankommen
 
-Die Übungen sind nach steigender Bedingung sortiert. Wähle zwei bis drei je Einheit und coache sie, statt alle fünf abzuarbeiten.
+Die Übungen sind nach steigender Bedingung sortiert. Wähle zwei bis drei je Einheit und coache sie, statt alle fünf abzuarbeiten. Das Anspiel an den Kreis vertieft der Ratgeber [Kreisläufer spielen](/ratgeber/handball-kreislaeufer-spielen).
 
 ## Wo die Einheit in deiner Trainingswoche steht
 
@@ -63,6 +63,8 @@ Passtraining ist energetisch günstig und lässt sich fast überall einbauen –
 In der Vorbereitung kannst du zwei Einheiten pro Woche mit Passschwerpunkt fahren. In der Wettkampfphase reicht ein Block von 20 Minuten pro Woche plus tägliche zehn Minuten im Aufwärmen.
 
 ## Was du danach am Spiel abliest
+
+Passfehler und Kreisanspiele zählst du am einfachsten mit einer [kostenlosen Handball-Statistik-App](/handball-statistik-app-kostenlos).
 
 Passfehler tauchen im Spielbericht nicht auf, deshalb musst du sie selbst zählen. Drei Kategorien reichen:
 

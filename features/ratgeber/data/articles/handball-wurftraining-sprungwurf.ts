@@ -31,6 +31,8 @@ Ein Wurftraining, das im Spiel ankommt, unterscheidet sich in drei Punkten: Es h
 
 ## Welche Wurfart wann drankommt
 
+Für die Rückraumposition gibt es eigene Hinweise in den [Tipps für Rückraumspieler](/ratgeber/handball-rueckraumspieler-tipps).
+
 Die Reihenfolge ist keine Geschmacksfrage. Jede Wurfart setzt die vorherige voraus:
 
 **Schlagwurf mit Stemmschritt** ist die Grundform, aus der alles andere abgeleitet wird. Ab E-Jugend. Wer den Schlagwurf nicht sauber beherrscht, kann keinen Sprungwurf lernen, weil die Wurfarmbewegung dieselbe ist.
@@ -80,6 +82,8 @@ Nimm drei bis vier je Einheit. Übung 1 und 2 gehören in jede Wurfeinheit, unab
 Im Jugendbereich kommt ein Punkt dazu: In Wachstumsphasen zwischen etwa 12 und 15 Jahren ist die Wurfschulter empfindlicher. Reduziere dann das Volumen harter Würfe und arbeite an Technik und Rhythmus, statt an Härte.
 
 ## Was du danach am Spiel abliest
+
+Aus welchen Zonen getroffen wird, zeigen die [Wurfbilder mit Torzonen](/funktionen/wurfbilder).
 
 Wurftraining ist der Bereich mit der besten Datenlage, weil du Abschlüsse ohnehin zählst:
 

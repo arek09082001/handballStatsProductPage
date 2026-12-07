@@ -40,7 +40,7 @@ Für dich als Trainer ist der dritte Fall der interessanteste, weil er auf ein S
 
 ## Die Rechnung – und warum du keine Datenbank brauchst
 
-In der Bundesliga wird xG aus großen Datensätzen modelliert. Im Amateurbereich hast du diese Daten nicht, und du brauchst sie auch nicht. Du kannst mit einer groben Zoneneinteilung arbeiten und die Trefferwahrscheinlichkeit je Zone durch die eigene Erfahrung ersetzen – oder, sauberer, durch deinen eigenen Saisonwert.
+In der Bundesliga wird xG aus großen Datensätzen modelliert. Im Amateurbereich hast du diese Daten nicht, und du brauchst sie auch nicht. Du kannst mit einer groben Zoneneinteilung arbeiten und die Trefferwahrscheinlichkeit je Zone durch die eigene Erfahrung ersetzen – oder, sauberer, durch deinen eigenen Saisonwert. Die Basis ist die klassische Quote, siehe [Wurfquote berechnen](/ratgeber/wurfquote-berechnen).
 
 Das ist der entscheidende Punkt: Nimm nicht irgendwelche fremden Wahrscheinlichkeiten, sondern die Quoten, die deine Mannschaft in dieser Zone tatsächlich erreicht hat. Damit ist der Wert kein Zauberwert, sondern eine ehrliche Aussage über die Verteilung eurer Abschlüsse.
 

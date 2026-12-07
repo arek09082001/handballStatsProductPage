@@ -36,6 +36,8 @@ Der zweite Punkt ist der praktisch wichtigere: **Du kannst nicht ziehen, wann du
 
 ## Vier Ausgangslagen, in denen du überlegst
 
+Häufig fällt die Auszeit in eine [Über- oder Unterzahl](/ratgeber/handball-ueberzahl-unterzahl).
+
 **Lage A: Der Gegner hat einen Lauf.** Drei oder mehr Tore in Folge, ohne dass ihr getroffen habt. Die klassische Situation und die, in der ein Timeout am meisten bringt.
 
 **Lage B: Eure eigene Struktur ist weg.** Ihr verliert Bälle in Serie, die Zuordnung in der Abwehr stimmt nicht, niemand redet. Kein Ergebnisproblem, ein Ordnungsproblem.
@@ -71,6 +73,8 @@ Lies die Matrix nach Situation, nicht nach Gesamtpunkten: Nicht jedes Timeout mu
 **Lage D – ihr führt und der Gegner kommt heran:** Zieh früher, als es sich anfühlt. Der Vorsprung schmilzt selten in einem Sprung, sondern über sechs bis acht Minuten – und genau in dieser Phase ist ein Timeout billig, weil du noch alle drei hast. Inhalt: Ruhe herstellen, Angriffe langsamer spielen, keine Einzelaktionen.
 
 ## Dein nächster Schritt
+
+Wie sich Läufe des Gegners entwickeln, siehst du in einer [Handball-Statistik-App](/handball-statistik-app-kostenlos) live am Spielstand.
 
 Drei Dinge, die deine Timeouts sofort besser machen:
 

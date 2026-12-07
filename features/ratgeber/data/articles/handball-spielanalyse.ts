@@ -38,7 +38,7 @@ Alles, was du erfasst, sollte auf eine dieser drei Fragen einzahlen. Werte, die 
 
 ## Die Rechnung hinter dem Spielbericht
 
-Der Spielbericht liefert dir Tore und Zeitstrafen. Was fehlt, ist die Bezugsgröße: Wie oft hattet ihr überhaupt den Ball? Ohne sie kannst du zwei Spiele nicht vergleichen, weil ein Spiel mit 60 Angriffen anders aussieht als eines mit 44.
+Der Spielbericht liefert dir Tore und Zeitstrafen. Was fehlt, ist die Bezugsgröße: Wie oft hattet ihr überhaupt den Ball? Ohne sie kannst du zwei Spiele nicht vergleichen, weil ein Spiel mit 60 Angriffen anders aussieht als eines mit 44. Wie die Quoten darin entstehen, steht unter [Wurfquote berechnen](/ratgeber/wurfquote-berechnen).
 
 Angriffe zählst du nicht einzeln mit – du rechnest sie. Jeder Ballbesitz endet auf genau eine von drei Arten: mit einem Abschluss, mit einem technischen Fehler oder mit einem Siebenmeter. Die Summe ist die Zahl deiner Angriffe.
 

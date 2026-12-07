@@ -48,7 +48,7 @@ Der Aufbau folgt drei Regeln: Koordinatives und Explosives an den Anfang, Belast
 
 ## Fünf Bausteine, aus denen jede Einheit besteht
 
-Jede Einheit lässt sich aus diesen fünf Bausteinen zusammensetzen. Was sich ändert, ist ihre Gewichtung – nicht ihre Reihenfolge.
+Jede Einheit lässt sich aus diesen fünf Bausteinen zusammensetzen. Was sich ändert, ist ihre Gewichtung – nicht ihre Reihenfolge. Für den Einstieg in jede Einheit hilft der Ratgeber [Aufwärmen im Handball](/ratgeber/handball-aufwaermen-uebungen).
 
 ## Was du an die Spieler auslagerst
 
@@ -79,6 +79,8 @@ Eine einzelne gute Einheit hilft wenig, wenn die Woche nicht passt. Zwei Regeln:
 Für die Wettkampfphase heißt das konkret: montags oder dienstags die harte Einheit mit dem Wochenschwerpunkt, donnerstags dieselbe Sache in spielnaher Form, freitags kurz und bekannt.
 
 ## Was du danach prüfst
+
+Ob das Thema im Spiel ankommt, zeigen dir die [wichtigsten Handball-Statistiken](/handball-statistiken).
 
 Eine Einheit lässt sich auswerten, und zwar einfacher als ein Spiel:
 

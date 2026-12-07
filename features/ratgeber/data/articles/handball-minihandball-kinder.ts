@@ -30,6 +30,8 @@ Minihandball ist kein verkleinerter Handball. Es ist Bewegungsschule mit Ball, b
 
 ## Was du in dieser Altersstufe erreichen willst
 
+Wie es danach weitergeht, beschreibt der Ratgeber [Jugendhandball trainieren](/ratgeber/jugendhandball-trainieren).
+
 Drei Dinge, in dieser Reihenfolge:
 
 **Wiederkommen.** Ein Kind, das Spaß hatte, kommt nächste Woche wieder. Alles andere folgt daraus. Ein Kind, das zwanzig Minuten in einer Reihe gestanden hat, kommt nicht.
@@ -56,7 +58,7 @@ Diese Einheit ist für 60 Minuten und 16 bis 24 Kinder ausgelegt, mit zwei Betre
 
 ## Fünf Formen, die alle beschäftigen
 
-Keine dieser Formen braucht eine Erklärung von mehr als drei Sätzen. Wenn du länger brauchst, ist die Form zu kompliziert.
+Keine dieser Formen braucht eine Erklärung von mehr als drei Sätzen. Wenn du länger brauchst, ist die Form zu kompliziert. Weitere Ideen findest du bei den [Koordinationsübungen mit Handballbezug](/ratgeber/handball-koordinationstraining).
 
 ## Wie die Woche einer Mini-Gruppe aussieht
 
@@ -70,7 +72,7 @@ Ein organisatorischer Hinweis, der mehr bringt als jede Übung: Sorge für eine 
 
 ## Was du beobachtest statt misst
 
-In dieser Altersstufe misst du nichts. Kein Torzähler, keine Quote, keine Rangliste – jede Zahl in dieser Stufe belohnt körperliche Frühentwicklung und sonst nichts.
+In dieser Altersstufe misst du nichts. Kein Torzähler, keine Quote, keine Rangliste – jede Zahl in dieser Stufe belohnt körperliche Frühentwicklung und sonst nichts. Welche Zahlen später im Nachwuchs sinnvoll werden, steht unter [Kennzahlen im ersten Jahr als Jugendtrainer](/ratgeber/handball-jugendtrainer-kennzahlen-erstes-jahr).
 
 Was du stattdessen notierst, nach jeder Einheit in zwei Minuten:
 

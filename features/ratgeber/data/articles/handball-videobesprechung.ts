@@ -50,6 +50,8 @@ Die Zeitleiste unten ist ein Rahmen für 20 Minuten in der Kabine, vor dem Train
 
 ## Bausteine einer guten Besprechung
 
+Die Zahlen zur Szene liefern die [Wurfbilder](/funktionen/wurfbilder), die du gleich daneben zeigen kannst.
+
 **Die Frage vorweg.** Schreib sie an die Tafel oder sag sie, bevor das erste Bild läuft. Wer weiß, worauf er achten soll, sieht es auch.
 
 **Anhalten und zeichnen.** Ein Pfeil für den Pass, eine gestrichelte Linie für den Laufweg, ein Kreis um die Lücke: Was eingezeichnet ist, muss nicht erklärt werden. Halte das Bild in dem Moment an, in dem die Entscheidung fällt – nicht danach.

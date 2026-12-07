@@ -68,7 +68,7 @@ Mentale Arbeit funktioniert nicht als Vortrag. Sie funktioniert als Bedingung in
 
 ## Fünf Übungen, die Druck in die Halle holen
 
-Alle fünf haben eines gemeinsam: Sie erzeugen Konsequenzen. Ohne Konsequenz gibt es keinen Druck, und ohne Druck lässt sich der Umgang damit nicht üben.
+Alle fünf haben eines gemeinsam: Sie erzeugen Konsequenzen. Ohne Konsequenz gibt es keinen Druck, und ohne Druck lässt sich der Umgang damit nicht üben. Die klassische Drucksituation übt der Ratgeber [Siebenmeter trainieren](/ratgeber/siebenmeter-trainieren).
 
 ## Wo mentale Arbeit in deine Woche gehört
 
@@ -83,6 +83,8 @@ Alle fünf haben eines gemeinsam: Sie erzeugen Konsequenzen. Ohne Konsequenz gib
 Ein Hinweis zur Vorsicht: Öffentliche Übungen mit Konsequenz sind wirksam und können verletzend sein. Wenn ein Spieler sichtbar leidet, brichst du ab. Die Übung soll Druck erzeugen, den man aushalten und bewältigen kann – nicht Beschämung.
 
 ## Woran du im Spiel siehst, ob es sitzt
+
+Ein guter Gradmesser sind Quoten in engen Schlussphasen, die du in den [Handball-Statistiken](/handball-statistiken) findest.
 
 Vier Beobachtungen, drei davon zählbar:
 

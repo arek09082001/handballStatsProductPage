@@ -46,6 +46,8 @@ Handball ist keine Ausdauersportart mit Ball. Ein Spiel besteht aus 40 bis 60 ku
 
 ## Was in welchem Alter drankommt
 
+Für die Jüngeren lohnt der Blick in das [Koordinationstraining mit Handballbezug](/ratgeber/handball-koordinationstraining).
+
 Der Aufbau folgt der körperlichen Entwicklung, nicht dem Ehrgeiz:
 
 **Bis zur D-Jugend (etwa 12 Jahre)** braucht es kein Athletiktraining im engeren Sinn. Was zählt, ist Bewegungsvielfalt: springen, klettern, werfen, ausweichen, abstoppen. Das ist in dieser Phase wirksamer als jedes gezielte Programm – und es ist die Grundlage, ohne die spätere Athletik nicht greift.
@@ -67,6 +69,8 @@ Diese Einheit ist die Variante für eine Mannschaft, die einen ganzen Hallenterm
 Alle sechs funktionieren ohne Geräte. Wenn ein Kraftraum verfügbar ist, ersetzt du Baustein 2 und 3 – die anderen bleiben, weil sie handballspezifisch sind.
 
 ## Wie viel Athletik in eine Trainingswoche passt
+
+Wie du die Woche um den Spieltag herum aufteilst, steht im Ratgeber zur [Belastungssteuerung im Handball](/ratgeber/handball-belastungssteuerung).
 
 Hier entscheidet sich, ob Athletik hilft oder schadet. Drei Regeln, die fast alles abdecken:
 
@@ -93,6 +97,8 @@ Was du **nicht** auslagerst: alles mit Zusatzgewicht, Sprungserien mit hoher Int
 Praktisch funktioniert das Auslagern nur mit drei Dingen: einer sehr kurzen Liste (maximal fünf Übungen), einer festen Frequenz ("an jedem trainingsfreien Tag"), und einer Nachfrage im Training. Ohne Nachfrage macht es nach drei Wochen niemand mehr.
 
 ## Was du danach messen kannst
+
+Ob sich die Athletik im Spiel zeigt, verraten Tempotore und Fehler in der Schlussphase, die du mit einer [kostenlosen Handball-Statistik-App](/handball-statistik-app-kostenlos) nebenbei mitzählst.
 
 Athletik ist der Bereich, in dem Messen am einfachsten ist – und trotzdem misst kaum jemand. Vier Tests, alle in einer Halle durchführbar, alle in 20 Minuten mit der ganzen Mannschaft:
 

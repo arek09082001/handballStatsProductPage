@@ -31,7 +31,7 @@ Diese Checkliste ist so aufgebaut, dass du sie als Trainer direkt an Eltern weit
 
 ## Die richtige Ballgröße
 
-Die Ballgröße ist der einzige Ausrüstungspunkt, bei dem eine falsche Wahl direkt schadet: Ein zu großer Ball verhindert eine saubere Wurftechnik und wird stattdessen mit beiden Händen oder aus dem Handgelenk geworfen. Die Zuordnung nach Altersstufe ist verbandsseitig geregelt und in den Durchführungsbestimmungen deines Landesverbandes nachlesbar – die folgende Tabelle gibt die übliche Zuordnung wieder.
+Die Ballgröße ist der einzige Ausrüstungspunkt, bei dem eine falsche Wahl direkt schadet: Ein zu großer Ball verhindert eine saubere Wurftechnik und wird stattdessen mit beiden Händen oder aus dem Handgelenk geworfen. Die Zuordnung nach Altersstufe ist verbandsseitig geregelt und in den Durchführungsbestimmungen deines Landesverbandes nachlesbar – die folgende Tabelle gibt die übliche Zuordnung wieder. Die Ballgröße hängt eng mit den Wettkampfregeln zusammen, die der Artikel [Handballregeln einfach erklärt](/ratgeber/handball-regeln-einfach-erklaert) zusammenfasst.
 
 Für das Training gilt zusätzlich: Im Kinderbereich sind Weich- und Schaumstoffbälle keine Notlösung, sondern das passende Gerät. Ein Kind, das Angst vor dem Ball hat, lernt nichts.
 
@@ -65,6 +65,8 @@ Für die Praxis:
 
 ## Was der Verein stellen sollte
 
+Für die Kleinsten gibt es eigene Bälle und Tore, mehr dazu im Ratgeber zum [Minihandball mit Kindern](/ratgeber/handball-minihandball-kinder).
+
 Diese Punkte gehören nicht auf die Elternliste, sondern in die Vereinsplanung:
 
 **Bälle in ausreichender Zahl.** Faustregel: mindestens ein Ball je zwei Spieler, im Kinderbereich einer je Kind. Wenn acht Kinder auf einen Ball warten, ist es keine Ausrüstungs-, sondern eine Trainingsfrage – und sie kostet dich die halbe Einheit.
@@ -88,6 +90,8 @@ Diese Punkte gehören nicht auf die Elternliste, sondern in die Vereinsplanung:
 **Schutzausrüstung.** Knieschützer sind bei Torhütern und Kreisläufern verbreitet, ein Mundschutz ist im Handball unüblich, aber möglich. Was medizinisch angezeigt ist, entscheidet nicht der Trainer – bei bekannten Vorschäden gehört die Frage in ärztliche Hände.
 
 ## Was das für dich praktisch bedeutet
+
+Und wenn das Material steht, reicht für die erste Statistik eine [kostenlose Excel-Vorlage für Handball](/handball-statistik-excel-vorlage) oder das Handy.
 
 Drei Dinge, mit denen du dir eine Saison lang Diskussionen sparst:
 
