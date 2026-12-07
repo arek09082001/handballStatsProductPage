@@ -3570,7 +3570,62 @@
           "bad": "Potrzebujesz telefonu albo tabletu i konta. Dla analiz AI i udostępnianych raportów obowiązują limity dzienne."
         }
       ],
-      "closing": "Jeśli chcesz zostać przy arkuszu, weź taki, który już liczy: nasz <template>bezpłatny szablon Excel do statystyk piłki ręcznej</template> zawiera kadrę, protokół meczu, analizę, mapę rzutów i arkusz sezonu z gotowymi formułami – pobranie bez rejestracji. Do pojedynczego wskaźnika wystarczy <calculator>kalkulator skuteczności rzutów</calculator>, a w poradniku opisujemy, jak <guide>porządnie prowadzić statystykę piłki ręcznej</guide>."
+      "closing": "Jeśli chcesz zostać przy arkuszu, weź taki, który już liczy: nasz <template>bezpłatny szablon Excel do statystyk piłki ręcznej</template> zawiera kadrę, protokół meczu, analizę, mapę rzutów i arkusz sezonu z gotowymi formułami – pobranie bez rejestracji. Do pojedynczego wskaźnika wystarczy <calculator>kalkulator skuteczności rzutów</calculator>, a w poradniku opisujemy, jak <guide>porządnie prowadzić statystykę piłki ręcznej</guide>.",
+      "compare": {
+        "title": "Kartka vs. Excel vs. Statix",
+        "caption": "Porównanie: statystyki piłki ręcznej na kartce, w szablonie Excel i w aplikacji Statix",
+        "colCriterion": "Kryterium",
+        "rows": [
+          {
+            "criterion": "Rejestracja na żywo w hali",
+            "values": [
+              "Tak, jeśli ktoś tylko notuje",
+              "Raczej nie – przepisywanie wieczorem",
+              "Tak, jedno dotknięcie na akcję"
+            ]
+          },
+          {
+            "criterion": "Mapy rzutów",
+            "values": [
+              "Rysowane ręcznie",
+              "Nie",
+              "Automatycznie według zawodniczki i strefy"
+            ]
+          },
+          {
+            "criterion": "Automatyczna skuteczność",
+            "values": [
+              "Nie, trzeba liczyć",
+              "Tak, po przepisaniu",
+              "Tak, na żywo po gwizdku"
+            ]
+          },
+          {
+            "criterion": "Udostępnianie drugiemu trenerowi",
+            "values": [
+              "Zdjęcie kartki",
+              "Plik mailem, wersje się rozjeżdżają",
+              "Wspólna drużyna, do 5 trenerów"
+            ]
+          },
+          {
+            "criterion": "Offline i na telefonie",
+            "values": [
+              "Tak (papier)",
+              "Uciążliwe na telefonie",
+              "Tak, synchronizacja później"
+            ]
+          },
+          {
+            "criterion": "Koszt",
+            "values": [
+              "0 €",
+              "0 €",
+              "Basis zawsze 0 €"
+            ]
+          }
+        ]
+      }
     },
     "faq": {
       "kicker": "Pytania i odpowiedzi",
@@ -3580,6 +3635,22 @@
         {
           "question": "Czy istnieje naprawdę bezpłatna aplikacja do statystyk piłki ręcznej?",
           "answer": "Tak. Do 31 grudnia 2026 Statix można używać bezpłatnie w pełnym zakresie, a potem poziom Baza pozostaje bezpłatny na zawsze: rejestrowanie meczów na żywo, analiza, planowanie terminów, karty kadry, publiczna relacja na żywo. W aplikacji nie ma żadnej płatności ani pytania o kartę kredytową."
+        },
+        {
+          "question": "Czy aplikacja do statystyk piłki ręcznej działa offline?",
+          "answer": "Tak. Statix zapisuje każdą akcję najpierw na telefonie lub tablecie. Gdy w hali padnie wifi, po prostu rejestrujesz dalej; po powrocie sieci wszystko synchronizuje się automatycznie."
+        },
+        {
+          "question": "Czy mój drugi trener może współpracować?",
+          "answer": "Tak. Zapraszasz drugiego trenera do drużyny linkiem – w darmowym dostępie do 5 trenerów na drużynę. Widzicie te same mecze, tę samą kadrę i te same analizy, bez przesyłania plików."
+        },
+        {
+          "question": "Czy jest aplikacja na Androida?",
+          "answer": "Statix działa bezpośrednio w przeglądarce na Androidzie, iPhonie, iPadzie i laptopie. Na Androidzie zainstalujesz go przez „Zainstaluj aplikację” w Chrome: uruchamia się wtedy na pełnym ekranie z własną ikoną i działa offline. Aplikacja w Google Play Store jest w przygotowaniu – do tego czasu nie musisz niczego pobierać ze sklepu."
+        },
+        {
+          "question": "Czym są xGoals?",
+          "answer": "xGoals (oczekiwane gole, xG) mówią, ile goli powinny dać rzuty w meczu, zależnie od pozycji rzutu. Zawodniczka powyżej swojego xG lepiej wykorzystuje okazje; odpowiednikiem dla bramkarek są oczekiwane obrony. Statix liczy oba na żywo z rejestracji, dla meczu i sezonu."
         },
         {
           "question": "Czy do bezpłatnego korzystania muszę podać dane do płatności?",
@@ -3608,6 +3679,31 @@
       "title": "Zacznij za darmo, jeszcze dziś",
       "description": "Do własnej drużyny wystarczy adres e-mail – bez karty kredytowej i bez płatności. A jeśli wolisz najpierw się rozejrzeć: demo na żywo działa na prawdziwych danych meczowych, bez żadnych danych od ciebie.",
       "linkLabel": "Ile kosztuje Statix"
+    },
+    "steps": {
+      "kicker": "W trzech krokach",
+      "title": "Jak to działa w 3 krokach",
+      "description": "Od rejestracji do gotowej analizy wystarczy jeden wieczór przed następnym meczem.",
+      "items": [
+        {
+          "title": "Utwórz drużynę i kadrę",
+          "text": "Wpisz e-mail, nazwij drużynę i dodaj zawodniczki z numerami. Drugiego trenera zaprosisz linkiem.",
+          "alt": "Aplikacja do statystyk piłki ręcznej: tworzenie kadry z numerami na telefonie",
+          "label": "Utwórz kadrę"
+        },
+        {
+          "title": "Rejestruj mecz na żywo",
+          "text": "W hali dotykasz zawodniczki, a potem akcji – gol, pudło, obrona, strata. Jedno dotknięcie na akcję, także bez zasięgu.",
+          "alt": "Aplikacja do statystyk piłki ręcznej: rejestrowanie akcji na żywo jednym dotknięciem",
+          "label": "Na żywo"
+        },
+        {
+          "title": "Czytaj mapy rzutów i skuteczność",
+          "text": "Po końcowym gwizdku skuteczność, mapy rzutów zawodniczek i obrony bramkarki są gotowe. Udostępniasz linkiem, bez przepisywania.",
+          "alt": "Mapa rzutów w aplikacji do statystyk piłki ręcznej: rzuty według pozycji i strefy bramki",
+          "label": "Mapa rzutów"
+        }
+      ]
     }
   },
   "templatePage": {

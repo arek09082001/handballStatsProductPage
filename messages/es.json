@@ -3570,7 +3570,62 @@
           "bad": "Necesitas un móvil o una tableta y una cuenta. Para los análisis con IA y los informes compartidos rigen cupos diarios."
         }
       ],
-      "closing": "Si quieres seguir con la hoja de cálculo, usa una que ya calcule: nuestra <template>plantilla de Excel gratuita para estadísticas de balonmano</template> incluye plantilla, acta de partido, análisis, mapa de tiro y hoja de temporada con fórmulas ya hechas, y se descarga sin registro. Para un porcentaje suelto basta la <calculator>calculadora de efectividad de tiro</calculator>, y en la guía se explica cómo <guide>llevar bien una estadística de balonmano</guide>."
+      "closing": "Si quieres seguir con la hoja de cálculo, usa una que ya calcule: nuestra <template>plantilla de Excel gratuita para estadísticas de balonmano</template> incluye plantilla, acta de partido, análisis, mapa de tiro y hoja de temporada con fórmulas ya hechas, y se descarga sin registro. Para un porcentaje suelto basta la <calculator>calculadora de efectividad de tiro</calculator>, y en la guía se explica cómo <guide>llevar bien una estadística de balonmano</guide>.",
+      "compare": {
+        "title": "Papel vs. Excel vs. Statix",
+        "caption": "Comparativa: estadísticas de balonmano en papel, en plantilla Excel y en la app Statix",
+        "colCriterion": "Criterio",
+        "rows": [
+          {
+            "criterion": "Registrar en directo en el pabellón",
+            "values": [
+              "Sí, si alguien solo anota",
+              "Apenas – se pasa a limpio por la noche",
+              "Sí, un toque por acción"
+            ]
+          },
+          {
+            "criterion": "Mapas de tiro",
+            "values": [
+              "Dibujados a mano",
+              "No",
+              "Automáticos por jugadora y zona"
+            ]
+          },
+          {
+            "criterion": "Porcentajes automáticos",
+            "values": [
+              "No, hay que calcular",
+              "Sí, tras pasarlo a limpio",
+              "Sí, en directo al final"
+            ]
+          },
+          {
+            "criterion": "Compartir con el segundo entrenador",
+            "values": [
+              "Foto de la hoja",
+              "Archivo por e-mail, versiones distintas",
+              "Equipo compartido, hasta 5 entrenadores"
+            ]
+          },
+          {
+            "criterion": "Sin conexión y en el móvil",
+            "values": [
+              "Sí (papel)",
+              "Incómodo en el móvil",
+              "Sí, se sincroniza después"
+            ]
+          },
+          {
+            "criterion": "Coste",
+            "values": [
+              "0 €",
+              "0 €",
+              "Basis siempre 0 €"
+            ]
+          }
+        ]
+      }
     },
     "faq": {
       "kicker": "Preguntas frecuentes",
@@ -3580,6 +3635,22 @@
         {
           "question": "¿Existe una app de estadísticas de balonmano realmente gratuita?",
           "answer": "Sí. Hasta el 31 de diciembre de 2026 Statix se puede usar gratis con todas sus funciones, y después el nivel Básico sigue siendo gratuito para siempre: registrar partidos en directo, analizarlos, planificar citas, fichas de plantilla y marcador público en directo. No hay ningún proceso de pago en la app ni petición de tarjeta de crédito."
+        },
+        {
+          "question": "¿Funciona la app de estadísticas de balonmano sin conexión?",
+          "answer": "Sí. Statix guarda cada acción primero en tu móvil o tablet. Si falla el wifi del pabellón, sigue registrando; en cuanto vuelva la conexión, todo se sincroniza automáticamente."
+        },
+        {
+          "question": "¿Puede colaborar mi segundo entrenador?",
+          "answer": "Sí. Invitas a tu segundo entrenador al equipo con un enlace; en el acceso gratuito, hasta 5 entrenadores por equipo. Veis los mismos partidos, la misma plantilla y los mismos análisis sin enviaros archivos."
+        },
+        {
+          "question": "¿Hay una app para Android?",
+          "answer": "Statix funciona directamente en el navegador en Android, iPhone, iPad y portátil. En Android la instalas con «Instalar aplicación» en Chrome: se abre a pantalla completa con su propio icono y funciona sin conexión. Una app en Google Play Store está en preparación; hasta entonces no necesitas descargar nada de una tienda."
+        },
+        {
+          "question": "¿Qué son los xGoals?",
+          "answer": "Los xGoals (goles esperados, xG) indican cuántos goles cabía esperar de los tiros de un partido según la posición de tiro. Una jugadora por encima de su xG aprovecha mejor sus ocasiones; el equivalente para porteras son las paradas esperadas. Statix calcula ambos en directo, por partido y temporada."
         },
         {
           "question": "¿Tengo que dar datos de pago para el uso gratuito?",
@@ -3608,6 +3679,31 @@
       "title": "Empezar gratis, hoy mismo",
       "description": "Para tu propio equipo basta una dirección de correo: sin tarjeta de crédito y sin proceso de pago. Y si prefieres mirar primero, la demo en directo funciona con datos reales de partido sin ningún dato tuyo.",
       "linkLabel": "Cuánto cuesta Statix"
+    },
+    "steps": {
+      "kicker": "En tres pasos",
+      "title": "Así funciona en 3 pasos",
+      "description": "Del registro al análisis terminado basta una tarde antes del próximo partido.",
+      "items": [
+        {
+          "title": "Crear equipo y plantilla",
+          "text": "Introduce tu e-mail, pon nombre al equipo y añade a las jugadoras con su dorsal. Invita a tu segundo entrenador con un enlace.",
+          "alt": "App de estadísticas de balonmano: crear la plantilla con dorsales en el móvil",
+          "label": "Crear plantilla"
+        },
+        {
+          "title": "Registrar el partido en directo",
+          "text": "En el pabellón tocas a la jugadora y luego la acción: gol, fallo, parada, pérdida. Un toque por acción, también sin conexión.",
+          "alt": "App de estadísticas de balonmano: registrar acciones en directo con un toque",
+          "label": "Registrar en directo"
+        },
+        {
+          "title": "Leer mapas de tiro y porcentajes",
+          "text": "Con el pitido final tienes porcentajes de tiro, mapas de tiro por jugadora y paradas de la portera. Compártelos por enlace, sin teclear nada.",
+          "alt": "Mapa de tiro en la app de estadísticas de balonmano: tiros por posición y zona de portería",
+          "label": "Mapa de tiro"
+        }
+      ]
     }
   },
   "templatePage": {

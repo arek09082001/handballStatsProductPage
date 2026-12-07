@@ -7,7 +7,7 @@ import {
   SectionHeading,
 } from '@/features/landing-page/components/tactic';
 import { inlineLink } from '@/components/custom-ui/rich-text';
-import type { FreeAlternative } from '../data/free-content';
+import type { FreeAlternative, FreeCompareRow } from '../data/free-content';
 
 /**
  * The three genuinely free options a coach weighs — including the two that
@@ -18,6 +18,7 @@ import type { FreeAlternative } from '../data/free-content';
 export default function FreeAlternatives() {
   const t = useTranslations('freePage.alternatives');
   const options = t.raw('items') as FreeAlternative[];
+  const compareRows = t.raw('compare.rows') as FreeCompareRow[];
 
   return (
     <section className='relative w-full overflow-hidden bg-paper py-20 md:py-28'>
@@ -29,6 +30,60 @@ export default function FreeAlternatives() {
           title={t('title')}
           description={t('description')}
         />
+
+        <div className='mt-12 overflow-x-auto'>
+          <h3 className='font-display text-xl font-bold tracking-tight text-ink'>
+            {t('compare.title')}
+          </h3>
+          <table className='mt-5 w-full min-w-[640px] border-collapse text-left text-[15px]'>
+            <caption className='sr-only'>{t('compare.caption')}</caption>
+            <thead>
+              <tr className='border-b-2 border-ink/25'>
+                <th
+                  scope='col'
+                  className='py-3 pr-4 font-display text-sm font-bold text-ink'>
+                  {t('compare.colCriterion')}
+                </th>
+                {options.map((option, index) => (
+                  <th
+                    key={option.name}
+                    scope='col'
+                    className={
+                      index === 2
+                        ? 'py-3 pr-4 font-display text-sm font-bold text-primary'
+                        : 'py-3 pr-4 font-display text-sm font-bold text-ink'
+                    }>
+                    {option.name}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {compareRows.map((row, rowIndex) => (
+                <tr
+                  key={row.criterion}
+                  className={rowIndex % 2 === 1 ? 'bg-paper-2/60' : undefined}>
+                  <th
+                    scope='row'
+                    className='py-3 pr-4 align-top font-medium text-ink'>
+                    {row.criterion}
+                  </th>
+                  {row.values.map((value, index) => (
+                    <td
+                      key={options[index]?.name ?? index}
+                      className={
+                        index === 2
+                          ? 'py-3 pr-4 align-top font-semibold text-ink'
+                          : 'py-3 pr-4 align-top text-ink/70'
+                      }>
+                      {value}
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
 
         <div className='mt-12 grid gap-6 md:grid-cols-3'>
           {options.map((option, index) => (
