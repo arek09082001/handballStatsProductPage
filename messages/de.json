@@ -3570,7 +3570,62 @@
           "bad": "Du brauchst ein Handy oder Tablet und ein Konto. Für die KI-Analysen und geteilte Berichte gelten Tageskontingente."
         }
       ],
-      "closing": "Wenn du bei der Tabelle bleiben willst, nimm eine, die schon rechnet: Unsere <template>kostenlose Handball-Statistik Excel-Vorlage</template> bringt Kader, Spielprotokoll, Auswertung, Wurfbild und Saisonblatt mit fertigen Formeln mit – Download ohne Anmeldung. Für eine einzelne Quote zwischendurch reicht der <calculator>Wurfquoten-Rechner</calculator>, und im Ratgeber steht, wie du <guide>eine Handball-Statistik sauber führst</guide>."
+      "closing": "Wenn du bei der Tabelle bleiben willst, nimm eine, die schon rechnet: Unsere <template>kostenlose Handball-Statistik Excel-Vorlage</template> bringt Kader, Spielprotokoll, Auswertung, Wurfbild und Saisonblatt mit fertigen Formeln mit – Download ohne Anmeldung. Für eine einzelne Quote zwischendurch reicht der <calculator>Wurfquoten-Rechner</calculator>, und im Ratgeber steht, wie du <guide>eine Handball-Statistik sauber führst</guide>.",
+      "compare": {
+        "title": "Zettel vs. Excel vs. Statix",
+        "caption": "Vergleich: Handball-Statistik mit Zettel, Excel-Vorlage und der Statix-App",
+        "colCriterion": "Kriterium",
+        "rows": [
+          {
+            "criterion": "Live in der Halle erfassen",
+            "values": [
+              "Ja, wenn jemand nur mitschreibt",
+              "Kaum – meist abends abtippen",
+              "Ja, ein Tap pro Aktion"
+            ]
+          },
+          {
+            "criterion": "Wurfbilder",
+            "values": [
+              "Von Hand gezeichnet",
+              "Nein",
+              "Automatisch je Spielerin und Torzone"
+            ]
+          },
+          {
+            "criterion": "Quoten automatisch",
+            "values": [
+              "Nein, nachrechnen",
+              "Ja, nach dem Abtippen",
+              "Ja, live beim Schlusspfiff"
+            ]
+          },
+          {
+            "criterion": "Teilen mit dem Co-Trainer",
+            "values": [
+              "Foto vom Zettel",
+              "Datei per Mail, Versionen laufen auseinander",
+              "Gemeinsames Team, bis zu 5 Trainer"
+            ]
+          },
+          {
+            "criterion": "Offline und am Handy",
+            "values": [
+              "Ja (Papier)",
+              "Am Handy mühsam",
+              "Ja, synchronisiert später"
+            ]
+          },
+          {
+            "criterion": "Kosten",
+            "values": [
+              "0 €",
+              "0 €",
+              "Basis dauerhaft 0 €"
+            ]
+          }
+        ]
+      }
     },
     "faq": {
       "kicker": "Nachgefragt",
@@ -3580,6 +3635,22 @@
         {
           "question": "Gibt es eine wirklich kostenlose Handball-Statistik-App?",
           "answer": "Ja. Bis zum 31. Dezember 2026 ist Statix mit vollem Funktionsumfang kostenlos nutzbar, und danach bleibt die Basis-Stufe dauerhaft kostenlos: Spiele live erfassen, auswerten, Termine planen, Kaderkarten, öffentlicher Live-Ticker. Es gibt keinen Bezahlvorgang in der App und keine Kreditkartenabfrage."
+        },
+        {
+          "question": "Funktioniert die Handball-Statistik-App offline in der Halle?",
+          "answer": "Ja. Statix speichert jede erfasste Aktion zuerst auf deinem Handy oder Tablet. Fällt das WLAN in der Halle aus, erfasst du einfach weiter; sobald wieder Netz da ist, wird alles automatisch synchronisiert."
+        },
+        {
+          "question": "Kann mein Co-Trainer mittragen?",
+          "answer": "Ja. Du lädst deinen Co-Trainer per Link in die Mannschaft ein, im kostenlosen Zugang bis zu 5 Trainer pro Team. Ihr seht dieselben Spiele, denselben Kader und dieselben Auswertungen – ohne Dateien hin- und herzuschicken."
+        },
+        {
+          "question": "Gibt es eine Android-App?",
+          "answer": "Statix läuft direkt im Browser auf Android, iPhone, iPad und Laptop. Auf Android installierst du es über „App installieren“ in Chrome auf dem Startbildschirm: Dann startet es im Vollbild mit eigenem Symbol und funktioniert offline – eine Installation aus dem App Store ist nicht nötig."
+        },
+        {
+          "question": "Was ist xGoals?",
+          "answer": "xGoals (Expected Goals, xG) gibt an, wie viele Tore aus den Würfen eines Spiels zu erwarten waren – je nach Wurfposition. Liegt eine Spielerin über ihrem xG, macht sie mehr aus ihren Chancen; das Gegenstück für Torhüter sind die Expected Saves. Statix rechnet beides live aus der Erfassung, je Spiel und Saison."
         },
         {
           "question": "Muss ich für die kostenlose Nutzung Zahlungsdaten hinterlegen?",
@@ -3608,6 +3679,31 @@
       "title": "Kostenlos anfangen, heute noch",
       "description": "Für dein eigenes Team reicht eine E-Mail-Adresse – keine Kreditkarte, kein Bezahlvorgang. Und wenn du erst schauen willst: Die Live-Demo läuft mit echten Spieldaten ohne jede Angabe von dir.",
       "linkLabel": "Was Statix kostet"
+    },
+    "steps": {
+      "kicker": "In drei Schritten",
+      "title": "So funktioniert's in 3 Schritten",
+      "description": "Vom Anmelden bis zur fertigen Auswertung brauchst du keinen Nachmittag, sondern einen Abend vor dem nächsten Spiel.",
+      "items": [
+        {
+          "title": "Team und Kader anlegen",
+          "text": "E-Mail-Adresse eintragen, Mannschaft benennen, Spielerinnen und Spieler mit Rückennummer erfassen. Den Co-Trainer lädst du per Link dazu.",
+          "alt": "Handball-Statistik-App: Kader mit Rückennummern auf dem Handy anlegen",
+          "label": "Kader anlegen"
+        },
+        {
+          "title": "Spiel live erfassen",
+          "text": "In der Halle tippst du die Spielerin an und dann die Aktion – Tor, Fehlwurf, Parade, technischer Fehler. Ein Tap pro Aktion, auch ohne Netz.",
+          "alt": "Handball-Statistik-App: Spielaktionen live per Tap am Spielfeldrand erfassen",
+          "label": "Live erfassen"
+        },
+        {
+          "title": "Wurfbilder und Quoten lesen",
+          "text": "Beim Schlusspfiff stehen Wurfquoten, Wurfbilder je Spielerin und Torhüter-Paraden fertig da. Teilen per Link, ohne abzutippen.",
+          "alt": "Wurfbild in der Handball-Statistik-App: Würfe nach Position und Torzone",
+          "label": "Wurfbild auswerten"
+        }
+      ]
     }
   },
   "templatePage": {

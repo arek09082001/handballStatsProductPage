@@ -3570,7 +3570,62 @@
           "bad": "You need a phone or tablet and an account. Daily quotas apply to AI analyses and shared reports."
         }
       ],
-      "closing": "If you want to stay with a spreadsheet, take one that already does the arithmetic: our <template>free handball statistics Excel template</template> comes with squad, match sheet, analysis, shot map and season sheet with finished formulas – download without signing up. For a single percentage in between, the <calculator>shooting percentage calculator</calculator> is enough, and the guide explains how to <guide>keep handball statistics properly</guide>."
+      "closing": "If you want to stay with a spreadsheet, take one that already does the arithmetic: our <template>free handball statistics Excel template</template> comes with squad, match sheet, analysis, shot map and season sheet with finished formulas – download without signing up. For a single percentage in between, the <calculator>shooting percentage calculator</calculator> is enough, and the guide explains how to <guide>keep handball statistics properly</guide>.",
+      "compare": {
+        "title": "Paper vs. Excel vs. Statix",
+        "caption": "Comparison: handball statistics on paper, in an Excel template and in the Statix app",
+        "colCriterion": "Criterion",
+        "rows": [
+          {
+            "criterion": "Record live courtside",
+            "values": [
+              "Yes, if someone only writes",
+              "Hardly – usually retyped at night",
+              "Yes, one tap per action"
+            ]
+          },
+          {
+            "criterion": "Shot charts",
+            "values": [
+              "Drawn by hand",
+              "No",
+              "Automatic per player and goal zone"
+            ]
+          },
+          {
+            "criterion": "Automatic percentages",
+            "values": [
+              "No, calculate yourself",
+              "Yes, after retyping",
+              "Yes, live at the final whistle"
+            ]
+          },
+          {
+            "criterion": "Share with assistant coach",
+            "values": [
+              "Photo of the sheet",
+              "File by email, versions drift apart",
+              "Shared team, up to 5 coaches"
+            ]
+          },
+          {
+            "criterion": "Offline and on a phone",
+            "values": [
+              "Yes (paper)",
+              "Tedious on a phone",
+              "Yes, syncs later"
+            ]
+          },
+          {
+            "criterion": "Cost",
+            "values": [
+              "€0",
+              "€0",
+              "Basic free forever"
+            ]
+          }
+        ]
+      }
     },
     "faq": {
       "kicker": "Frequently asked",
@@ -3580,6 +3635,22 @@
         {
           "question": "Is there a genuinely free handball statistics app?",
           "answer": "Yes. Until 31 December 2026 Statix is free to use with its full feature set, and after that the Basic tier stays free forever: record matches live, analyse them, plan fixtures, squad cards, public live ticker. There is no payment process in the app and no credit card prompt."
+        },
+        {
+          "question": "Does the handball statistics app work offline in the gym?",
+          "answer": "Yes. Statix stores every recorded action on your phone or tablet first. If the gym Wi-Fi drops, just keep recording; as soon as you are back online, everything syncs automatically."
+        },
+        {
+          "question": "Can my assistant coach work with me?",
+          "answer": "Yes. Invite your assistant coach to the team by link – up to 5 coaches per team on free access. You see the same matches, squad and analyses without sending files back and forth."
+        },
+        {
+          "question": "Is there an Android app?",
+          "answer": "Statix runs directly in the browser on Android, iPhone, iPad and laptop. On Android, use “Install app” in Chrome to add it to your home screen: it then opens full-screen with its own icon and works offline – no app store download needed."
+        },
+        {
+          "question": "What is xGoals?",
+          "answer": "xGoals (expected goals, xG) tells you how many goals a match's shots should have produced, based on shooting position. A player above her xG makes more of her chances; the goalkeeper counterpart is expected saves. Statix calculates both live from your recording, per match and season."
         },
         {
           "question": "Do I have to store payment details for free use?",
@@ -3608,6 +3679,31 @@
       "title": "Start for free, today",
       "description": "For your own team an email address is enough – no credit card, no payment process. And if you would rather look first: the live demo runs on real match data without a single detail from you.",
       "linkLabel": "What Statix costs"
+    },
+    "steps": {
+      "kicker": "In three steps",
+      "title": "How it works in 3 steps",
+      "description": "From sign-up to a finished analysis takes one evening before your next match, not an afternoon.",
+      "items": [
+        {
+          "title": "Create your team and squad",
+          "text": "Enter your email, name the team and add your players with shirt numbers. Invite your assistant coach with a link.",
+          "alt": "Handball statistics app: setting up the squad with shirt numbers on a phone",
+          "label": "Set up squad"
+        },
+        {
+          "title": "Record the match live",
+          "text": "Courtside you tap the player, then the action – goal, miss, save, turnover. One tap per action, even without signal.",
+          "alt": "Handball statistics app: recording match actions live with one tap",
+          "label": "Record live"
+        },
+        {
+          "title": "Read shot charts and percentages",
+          "text": "At the final whistle, shooting percentages, shot charts per player and goalkeeper saves are ready. Share them by link, no retyping.",
+          "alt": "Shot chart in the handball statistics app: shots by position and goal zone",
+          "label": "Shot chart"
+        }
+      ]
     }
   },
   "templatePage": {
