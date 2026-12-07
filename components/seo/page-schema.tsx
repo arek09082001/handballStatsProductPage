@@ -1,10 +1,12 @@
 import JsonLdScript from './json-ld-script';
-import { absoluteUrl, SITE_URL } from '@/lib/seo';
-
-type BreadcrumbItem = {
-    name: string;
-    path: string;
-};
+import { absoluteUrl } from '@/lib/seo';
+import {
+    breadcrumbListNode,
+    ORGANIZATION_ID,
+    ref,
+    WEBSITE_ID,
+    type BreadcrumbEntry,
+} from '@/lib/json-ld';
 
 interface PageSchemaProps {
     id: string;
@@ -13,7 +15,7 @@ interface PageSchemaProps {
     path: string;
     type?: 'WebPage' | 'CollectionPage' | 'AboutPage';
     imagePath?: string;
-    breadcrumbs?: BreadcrumbItem[];
+    breadcrumbs?: BreadcrumbEntry[];
 }
 
 export default function PageSchema({
@@ -28,19 +30,14 @@ export default function PageSchema({
     const pageUrl = absoluteUrl(path);
 
     const webPageSchema = {
-        '@context': 'https://schema.org',
         '@type': type,
         '@id': `${pageUrl}#webpage`,
         url: pageUrl,
         name,
         description,
         inLanguage: 'de-DE',
-        isPartOf: {
-            '@id': `${SITE_URL}/#website`,
-        },
-        about: {
-            '@id': `${SITE_URL}/#organization`,
-        },
+        isPartOf: ref(WEBSITE_ID),
+        about: ref(ORGANIZATION_ID),
         primaryImageOfPage: {
             '@type': 'ImageObject',
             url: absoluteUrl(imagePath),
@@ -48,19 +45,7 @@ export default function PageSchema({
     };
 
     const breadcrumbSchema =
-        breadcrumbs.length > 0
-            ? {
-                '@context': 'https://schema.org',
-                '@type': 'BreadcrumbList',
-                '@id': `${pageUrl}#breadcrumb`,
-                itemListElement: breadcrumbs.map((item, index) => ({
-                    '@type': 'ListItem',
-                    position: index + 1,
-                    name: item.name,
-                    item: absoluteUrl(item.path),
-                })),
-            }
-            : null;
+        breadcrumbs.length > 0 ? breadcrumbListNode(pageUrl, breadcrumbs) : null;
 
     return (
         <>
