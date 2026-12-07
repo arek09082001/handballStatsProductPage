@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import HandballTaktikboardPage from '@/features/handball-taktikboard/pages/handball-taktikboard-page';
 import PageSchema from '@/components/seo/page-schema';
 import JsonLdScript from '@/components/seo/json-ld-script';
+import { faqPageNode } from '@/lib/json-ld';
 import { absoluteUrl, createPageMetadata, SITE_URL } from '@/lib/seo';
 import {
   TAKTIKBOARD_FAQS,
@@ -83,19 +84,7 @@ export default function Page() {
       />
       <JsonLdScript
         id='handball-taktikboard-faq-schema'
-        data={{
-          '@context': 'https://schema.org',
-          '@type': 'FAQPage',
-          '@id': `${pageUrl}#faq`,
-          mainEntity: TAKTIKBOARD_FAQS.map((faq) => ({
-            '@type': 'Question',
-            name: faq.question,
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: faq.answer,
-            },
-          })),
-        }}
+        data={faqPageNode(pageUrl, TAKTIKBOARD_FAQS)}
       />
       <HandballTaktikboardPage />
     </>

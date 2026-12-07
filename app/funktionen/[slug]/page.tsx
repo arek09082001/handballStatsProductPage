@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import JsonLdScript from '@/components/seo/json-ld-script';
+import { faqPageNode } from '@/lib/json-ld';
 import PageSchema from '@/components/seo/page-schema';
 import { absoluteUrl, createPageMetadata } from '@/lib/seo';
 import FeaturePage from '@/features/funktionen/pages/feature-page';
@@ -69,19 +70,7 @@ export default async function Page({ params }: RouteParams) {
 
       <JsonLdScript
         id={`funktion-${feature.slug}-faq-schema`}
-        data={{
-          '@context': 'https://schema.org',
-          '@type': 'FAQPage',
-          '@id': `${pageUrl}#faq`,
-          mainEntity: feature.faq.map((faq) => ({
-            '@type': 'Question',
-            name: faq.question,
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: faq.answer,
-            },
-          })),
-        }}
+        data={faqPageNode(pageUrl, feature.faq)}
       />
 
       <FeaturePage slug={feature.slug} />

@@ -16,6 +16,20 @@ export interface FreeAlternative {
   bad: string;
 }
 
+/** One criterion of the paper / Excel / Statix table, values in that order. */
+export interface FreeCompareRow {
+  criterion: string;
+  values: [string, string, string];
+}
+
+/** One step of "So funktioniert's", with the screenshot it pins. */
+export interface FreeStep {
+  title: string;
+  text: string;
+  alt: string;
+  label: string;
+}
+
 /**
  * The honest scope table in German, for whatever the server needs it for: what
  * a free account gets **until 31.12.2026**. Every cap in the bundle is the

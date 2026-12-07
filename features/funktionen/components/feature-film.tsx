@@ -59,7 +59,7 @@ export default function FeatureFilm({
         <SectionHeading
           align='left'
           kicker={t('filmKicker')}
-          title={t('filmTitle', { feature: name })}
+          title={feature.filmTitle ?? t('filmTitle', { feature: name })}
           tone={tone}
         />
         <div className='mt-10'>

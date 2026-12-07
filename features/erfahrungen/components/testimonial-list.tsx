@@ -66,12 +66,27 @@ export default function TestimonialList() {
                 <blockquote className='mt-3 text-[15px] leading-7 text-ink/80'>
                   „{testimonial.quote}“
                 </blockquote>
-                <p className='mt-4 font-display text-sm font-bold text-ink'>
-                  {testimonial.name}
-                </p>
-                <p className='text-sm text-ink/60'>
-                  {testimonial.role} · {testimonial.club}
-                </p>
+                <div className='mt-4 flex items-center gap-3'>
+                  {testimonial.photo ? (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img
+                      src={testimonial.photo}
+                      alt={testimonial.name}
+                      width={48}
+                      height={48}
+                      loading='lazy'
+                      className='size-12 shrink-0 rounded-full object-cover'
+                    />
+                  ) : null}
+                  <div>
+                    <p className='font-display text-sm font-bold text-ink'>
+                      {testimonial.name}
+                    </p>
+                    <p className='text-sm text-ink/60'>
+                      {testimonial.role} · {testimonial.club}
+                    </p>
+                  </div>
+                </div>
               </BoardCard>
             ))}
           </div>

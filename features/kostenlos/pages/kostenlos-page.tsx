@@ -6,6 +6,7 @@ import BoardFaq from '@/components/custom-ui/board-faq';
 import FreeHeader from '../components/free-header';
 import FreeScope from '../components/free-scope';
 import FreeDemo from '../components/free-demo';
+import FreeSteps from '../components/free-steps';
 import FreeWhy from '../components/free-why';
 import FreeAlternatives from '../components/free-alternatives';
 
@@ -23,6 +24,7 @@ export default function KostenlosPage() {
   return (
     <div className='flex w-full flex-col items-center justify-center bg-paper'>
       <FreeHeader />
+      <FreeSteps />
       <FreeScope />
       <FreeDemo />
       <FreeWhy />

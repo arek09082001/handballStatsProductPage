@@ -84,7 +84,7 @@ Ein praktischer Hinweis zur Besetzung: Der Vorgezogene sollte nicht euer wichtig
 
 ## Kennzahlen zur Kontrolle
 
-Die 5:1 lässt sich präziser bewerten als jedes andere System, weil ihre Schwächen an bestimmten Orten auftreten:
+Die 5:1 lässt sich präziser bewerten als jedes andere System, vor allem mit einem [Wurfbild der Gegentore](/funktionen/wurfbilder), weil ihre Schwächen an bestimmten Orten auftreten:
 
 **Gegentore nach Durchbruch durch die Mitte.** Die direkteste Rückmeldung auf das Nachrücken. Steigt diese Zahl nach der Umstellung, funktioniert die Kette nicht.
 
@@ -94,7 +94,7 @@ Die 5:1 lässt sich präziser bewerten als jedes andere System, weil ihre Schwä
 
 **Zeitstrafen des Vorgezogenen.** Führe sie getrennt. Mehr als eine pro Spiel bedeutet, dass er zu spät kommt und mit den Armen korrigiert – dann ist entweder die Position falsch besetzt oder der Laufweg zu lang.
 
-Vergleiche diese vier Zahlen mit denselben aus eurer 6:0-Zeit. Wenn die Gegentore insgesamt nicht sinken, aber die Ballgewinne steigen, ist die Umstellung trotzdem ein Gewinn – ihr habt dann Tempotore dazugewonnen.`,
+Vergleiche diese vier Zahlen mit denselben aus eurer Zeit in der [6:0-Abwehr](/ratgeber/handball-6-0-abwehr). Welche weiteren Werte sich lohnen, steht in der Übersicht der [wichtigsten Handball-Statistiken](/handball-statistiken). Wenn die Gegentore insgesamt nicht sinken, aber die Ballgewinne steigen, ist die Umstellung trotzdem ein Gewinn – ihr habt dann Tempotore dazugewonnen.`,
   modules: [
     {
       after: 'Die Grundordnung',
@@ -126,6 +126,11 @@ Vergleiche diese vier Zahlen mit denselben aus eurer 6:0-Zeit. Wenn die Gegentor
         'Die hinteren fünf müssen dieselbe Breite mit einem Spieler weniger decken, also mit größeren Abständen. Dazu kommt der hohe Laufaufwand für den Vorgezogenen und eine höhere Zeitstrafenanfälligkeit, weil mehr Zweikämpfe im offenen Raum stattfinden. Der Vorgezogene sollte deshalb nicht euer wichtigster Angriffsspieler sein.',
     },
   ],
+  cta: {
+    title: 'Bringt deine 5:1 wirklich mehr Ballgewinne?',
+    text: 'Statix zählt Ballgewinne, Durchbrüche und Gegentore von Außen mit, damit du die Umstellung schwarz auf weiß siehst.',
+    buttonLabel: '5:1 auswerten',
+  },
   relatedSlugs: [
     'handball-6-0-abwehr',
     'handball-abwehrsystem-auswaehlen',

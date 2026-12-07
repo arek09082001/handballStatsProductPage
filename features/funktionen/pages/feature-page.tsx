@@ -15,6 +15,7 @@ import FeatureRelated from '../components/feature-related';
 import TaggingBenchMock from '../components/tagging-bench-mock';
 import HoldGestureShowcase from '../components/hold-gesture-showcase';
 import FeatureFilm from '../components/feature-film';
+import FeatureDownload from '../components/feature-download';
 import { FEATURE_FILMS } from '@/features/films/data/films';
 
 /**
@@ -68,6 +69,7 @@ export default function FeaturePage({ slug }: { slug: string }) {
     <div className='flex w-full flex-col items-center bg-paper'>
       <FeatureHeader feature={feature} />
       <FeatureOverview feature={feature} />
+      <FeatureDownload feature={feature} />
       {film ? <FeatureFilm feature={feature} film={film} tone={courtAfterFilm ? 'paper' : 'court'} /> : null}
       {feature.mock === 'tagging-bench' ? <TaggingBenchMock /> : null}
       {feature.showcase === 'hold-gesture' ? <HoldGestureShowcase /> : null}
@@ -78,7 +80,7 @@ export default function FeaturePage({ slug }: { slug: string }) {
       <BoardFaq
         id='faq'
         kicker={t('faqKicker')}
-        title={t('faqTitle', { feature: feature.short || feature.name })}
+        title={feature.faqTitle ?? t('faqTitle', { feature: feature.short || feature.name })}
         items={feature.faq}
       />
       <FeatureRelated feature={feature} />

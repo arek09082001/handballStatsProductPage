@@ -67,11 +67,11 @@ Die **Mittellinie** teilt das Feld in zwei Hälften. Der Anwurf zu Spielbeginn u
 
 ## Das Tor
 
-Das Handballtor ist **3 Meter breit und 2 Meter hoch**. Es ist in zwei Farben markiert und muss fest verankert oder gesichert sein. Diese feste Torgröße macht Kennzahlen wie Wurfquoten nach Torecken überhaupt vergleichbar – egal in welcher Halle gespielt wird.
+Das Handballtor ist **3 Meter breit und 2 Meter hoch**. Es ist in zwei Farben markiert und muss fest verankert oder gesichert sein. Diese feste Torgröße macht Kennzahlen wie Wurfquoten nach Torecken überhaupt vergleichbar, und genau darauf bauen die [Wurfbilder mit Torzonen und Wurfpositionen](/funktionen/wurfbilder) auf – egal in welcher Halle gespielt wird.
 
 ## Warum die Maße für das Spielverständnis wichtig sind
 
-Viele taktische Prinzipien ergeben sich direkt aus dem Feld: Warum die Abwehr am 6-Meter-Kreis steht, warum Distanzwürfe von der 9-Meter-Linie kommen, warum Außenspieler aus so spitzen Winkeln werfen. Wer das Feld liest, versteht die Positionen und Systeme sofort besser.
+Viele taktische Prinzipien ergeben sich direkt aus dem Feld: Warum die Abwehr am 6-Meter-Kreis steht, warum Distanzwürfe von der 9-Meter-Linie kommen, warum Außenspieler aus so spitzen Winkeln werfen. Wer das Feld liest, versteht die Positionen und Systeme sofort besser. Welche Zahlen du daraus pro Spiel ziehen kannst, zeigt die Übersicht der [wichtigsten Handball-Statistiken](/handball-statistiken).
 
 Wenn du eine Aufstellung mit genau diesen Maßen zeichnen willst, nutz das kostenlose [Handball-Taktikboard](/handball-taktikboard): Dort ist die Torraumlinie wie in der Halle aus zwei Viertelkreisen und einem geraden Stück gebaut, die Freiwurflinie liegt gestrichelt bei 9 Metern – Magnete draufziehen, Laufwege einzeichnen, als Bild oder Link weitergeben.
 
@@ -108,6 +108,11 @@ Weil das Feld überall gleich vermessen ist, lassen sich Wurfpositionen sauber v
       autoplay: true,
     },
   ],
+  cta: {
+    title: 'Weißt du, aus welcher Zone eure Tore fallen?',
+    text: 'Mit Statix tippst du jeden Wurf auf das Feld und siehst nach dem Spiel sofort, wo eure Tore herkommen.',
+    buttonLabel: 'Kostenlos ausprobieren',
+  },
   relatedSlugs: [
     'handball-regeln-einfach-erklaert',
     'handball-positionen-erklaert',

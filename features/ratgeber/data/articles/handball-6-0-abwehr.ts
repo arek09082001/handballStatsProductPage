@@ -86,7 +86,7 @@ Wer mit Einheit 3 beginnt, bekommt eine Abwehr, die einzeln kämpft und als Bloc
 
 ## Kennzahlen zur Kontrolle
 
-Ob eure 6:0 arbeitet, siehst du an vier Zahlen. Notiere zu jedem Gegentor die Zone – mehr braucht es nicht:
+Ob eure 6:0 arbeitet, siehst du an vier Zahlen aus den [wichtigsten Handball-Statistiken](/handball-statistiken). Notiere zu jedem Gegentor die Zone – mehr braucht es nicht:
 
 **Gegentore aus dem Rückraum, neun Meter.** Die Zahl, gegen die eine 6:0 strukturell schwach ist. Über sechs bis acht pro Spiel ist ein Blockthema, kein Systemthema.
 
@@ -96,7 +96,7 @@ Ob eure 6:0 arbeitet, siehst du an vier Zahlen. Notiere zu jedem Gegentor die Zo
 
 **Zeitstrafen.** Über vier pro Spiel bedeutet meist, dass eure Verteidiger zu spät am Gegenspieler sind und mit den Armen korrigieren.
 
-Diese vier Zahlen unterscheiden zuverlässig zwischen "das System passt nicht" und "das System wird nicht richtig gespielt" – und die zweite Diagnose ist im Amateurbereich die deutlich häufigere.`,
+Mit einer [kostenlosen Handball-Statistik-App](/handball-statistik-app-kostenlos) hast du sie nach dem Abpfiff zusammen, ohne Nacharbeit. Diese vier Zahlen unterscheiden zuverlässig zwischen "das System passt nicht" und "das System wird nicht richtig gespielt" – und die zweite Diagnose ist im Amateurbereich die deutlich häufigere.`,
   modules: [
     {
       after: 'Die Grundordnung',
@@ -132,6 +132,11 @@ Diese vier Zahlen unterscheiden zuverlässig zwischen "das System passt nicht" u
         'Der fehlende Druck auf Distanzschützen. Ein Rückraumspieler, der aus neun Metern konstant trifft, wird von einer 6:0 nicht ausreichend gestört. Die zweite Schwäche ist schnelles Ballverschieben des Gegners – Verschieben braucht Zeit, und wer den Ball in zwei Sekunden von links nach rechts spielt, findet immer eine offene Seite.',
     },
   ],
+  cta: {
+    title: 'Wo fallen die Gegentore gegen deine 6:0?',
+    text: 'Statix legt jedes Gegentor auf das Feld, und nach dem Spiel siehst du, ob es am Block oder an der Übergabe hakt.',
+    buttonLabel: 'Abwehr auswerten',
+  },
   relatedSlugs: [
     'handball-abwehrsystem-auswaehlen',
     'handball-5-1-abwehr',

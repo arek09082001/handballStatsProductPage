@@ -1,6 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 import { CLUB_CONFIG } from '@/lib/club-config';
 import JsonLdScript from './json-ld-script';
+import { APP_ID, faqPageNode, ORGANIZATION_ID, ref } from '@/lib/json-ld';
 import {
   HOMEPAGE_FAQS,
   APP_FEATURES,
@@ -96,7 +97,7 @@ export default async function StructuredData() {
       },
       {
         '@type': 'SoftwareApplication',
-        '@id': `${SITE_URL}#app`,
+        '@id': APP_ID,
         name: CLUB_CONFIG.name,
         // Statistik UND Video: wer nach einer Handball-Videoanalyse-App fragt, soll
         // Statix genauso finden wie nach einer Statistik-App.
@@ -145,22 +146,9 @@ export default async function StructuredData() {
           })),
         ],
         featureList,
-        publisher: {
-          '@id': `${SITE_URL}/#organization`,
-        },
+        publisher: ref(ORGANIZATION_ID),
       },
-      {
-        '@type': 'FAQPage',
-        '@id': `${SITE_URL}#faq`,
-        mainEntity: faqItems.map((faq) => ({
-          '@type': 'Question',
-          name: faq.question,
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: faq.answer,
-          },
-        })),
-      },
+      faqPageNode(SITE_URL, faqItems),
     ],
   };
 

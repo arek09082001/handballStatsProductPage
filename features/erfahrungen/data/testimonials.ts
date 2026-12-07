@@ -28,10 +28,33 @@ export interface Testimonial {
   ratingValue?: number;
   /** ISO date 'YYYY-MM-DD' the feedback was given. */
   date: string;
+  /** Optional portrait under `public/`, only one the person sent for this purpose. */
+  photo?: string;
 }
 
-/** Empty until real coaches have given quotes. See the rules above. */
-export const TESTIMONIALS: Testimonial[] = [];
+/** Real quotes only. See the rules above. */
+export const TESTIMONIALS: Testimonial[] = [
+  {
+    // Freigabe per Mail vom 15.10.2026 („mit meinem Namen und meiner
+    // Trainerfunktion veröffentlichen“), Foto aus derselben Mail.
+    name: 'Marcel Geßner',
+    role: 'Trainer der weiblichen A-Jugend',
+    club: 'HC Fraureuth e. V.',
+    quote:
+      'Ein super Tool zur Spielbewertung, das uns einen ganz neuen Blick auf das Spielgeschehen eröffnet. Besonders toll: Statix reagiert schnell auf Fragen und greift Anregungen für Verbesserungen direkt auf. Es lohnt sich, diesen Weg zu unterstützen!',
+    date: '2026-10-15',
+    photo: '/testimonials/marcel-gessner.jpg',
+  },
+  {
+    name: 'Francisco „Franz“ Fernandez Bautista',
+    role: 'Trainer 2. Herren',
+    club: 'TV Anrath',
+    quote:
+      'Statix hat mir geholfen, Spielverläufe schneller klar einzuordnen und die richtigen Trainingsschwerpunkte abzuleiten. Gerade im Amateurbereich ist das ein starkes Tool, weil aus einem Bauchgefühl endlich konkrete Entwicklung wird.',
+    date: '2026-12-07',
+    photo: '/testimonials/francisco-fernandez-bautista.jpg',
+  },
+];
 
 /** Minimum number of real ratings before an aggregate is meaningful. */
 export const MIN_RATINGS_FOR_AGGREGATE = 3;

@@ -88,7 +88,7 @@ Der wichtigste Test ist aber der an der eigenen Mannschaft: Tempo bringt Tore un
 
 Der Gegenstoß ist der am einfachsten zu bewertende Teil des Handballs, weil sein Ertrag direkt sichtbar ist:
 
-**Tore nach Gegenstoß, absolut und als Anteil.** Im Amateurbereich liegen 15 bis 25 % der eigenen Tore aus dem Tempospiel in einem üblichen Rahmen. Unter 10 % heißt: Ihr schaltet nicht um.
+**Tore nach Gegenstoß, absolut und als Anteil.** Wie man sie sauber zählt, steht in der Übersicht der [wichtigsten Handball-Statistiken](/handball-statistiken). Im Amateurbereich liegen 15 bis 25 % der eigenen Tore aus dem Tempospiel in einem üblichen Rahmen. Unter 10 % heißt: Ihr schaltet nicht um.
 
 **Wurfquote im Gegenstoß.** Sollte deutlich über eurer Gesamtquote liegen – 85 bis 95 % sind ein realistischer Bereich. Liegt sie darunter, schließt ihr aus dem Tempo zu hektisch ab.
 
@@ -96,7 +96,7 @@ Der Gegenstoß ist der am einfachsten zu bewertende Teil des Handballs, weil sei
 
 **Gegentore nach eigenem Ballverlust.** Die Gegenrechnung. Wenn diese Zahl mit eurem Tempo steigt, verschenkt ihr am anderen Ende, was ihr vorn gewinnt.
 
-Die einfachste Auswertung: Tore nach Gegenstoß minus Gegentore nach eigenem Ballverlust im Umschaltspiel. Ist die Zahl positiv, lohnt sich euer Tempo.`,
+Wer nicht mit Zettel und Stift an der Bank sitzen will, findet in der [kostenlosen Handball-Statistik-App](/handball-statistik-app-kostenlos) einen eigenen Knopf für das Tempotor. Die einfachste Auswertung: Tore nach Gegenstoß minus Gegentore nach eigenem Ballverlust im Umschaltspiel. Ist die Zahl positiv, lohnt sich euer Tempo.`,
   modules: [
     {
       after: 'Kennzahlen zur Kontrolle',
@@ -143,6 +143,11 @@ Die einfachste Auswertung: Tore nach Gegenstoß minus Gegentore nach eigenem Bal
         'Sie sollte deutlich über eurer Gesamtquote liegen; 85 bis 95 % sind im Amateurbereich ein realistischer Bereich, weil der Abschluss meist frei gegen den Torwart erfolgt. Liegt eure Quote darunter, schließt ihr aus dem Tempo zu hektisch ab – dann lohnt sich die dritte Welle statt des sofortigen Wurfs.',
     },
   ],
+  cta: {
+    title: 'Wie viele Tore machst du aus dem Tempo?',
+    text: 'Statix zählt das im Spiel automatisch mit und zeigt dir gleich daneben, was euch die Ballverluste im Umschalten kosten.',
+    buttonLabel: 'Tempotore zählen lassen',
+  },
   relatedSlugs: [
     'handball-ballbesitz-tempo',
     'handball-athletiktraining',

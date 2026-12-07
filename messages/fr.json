@@ -3570,7 +3570,62 @@
           "bad": "Il vous faut un téléphone ou une tablette et un compte. Des quotas journaliers s’appliquent aux analyses IA et aux rapports partagés."
         }
       ],
-      "closing": "Si vous voulez rester au tableur, prenez-en un qui calcule déjà : notre <template>modèle Excel gratuit de statistiques de handball</template> contient effectif, feuille de match, analyse, carte de tirs et feuille de saison avec des formules toutes faites – téléchargement sans inscription. Pour un pourcentage isolé, le <calculator>calculateur de pourcentage de tir</calculator> suffit, et le guide explique comment <guide>tenir proprement une statistique de handball</guide>."
+      "closing": "Si vous voulez rester au tableur, prenez-en un qui calcule déjà : notre <template>modèle Excel gratuit de statistiques de handball</template> contient effectif, feuille de match, analyse, carte de tirs et feuille de saison avec des formules toutes faites – téléchargement sans inscription. Pour un pourcentage isolé, le <calculator>calculateur de pourcentage de tir</calculator> suffit, et le guide explique comment <guide>tenir proprement une statistique de handball</guide>.",
+      "compare": {
+        "title": "Papier vs. Excel vs. Statix",
+        "caption": "Comparaison : statistiques de handball sur papier, dans un modèle Excel et dans l'application Statix",
+        "colCriterion": "Critère",
+        "rows": [
+          {
+            "criterion": "Saisir en direct au gymnase",
+            "values": [
+              "Oui, si quelqu'un ne fait que noter",
+              "À peine – ressaisie le soir",
+              "Oui, un geste par action"
+            ]
+          },
+          {
+            "criterion": "Cartes de tirs",
+            "values": [
+              "Dessinées à la main",
+              "Non",
+              "Automatiques par joueuse et zone"
+            ]
+          },
+          {
+            "criterion": "Pourcentages automatiques",
+            "values": [
+              "Non, à recalculer",
+              "Oui, après ressaisie",
+              "Oui, en direct au coup de sifflet"
+            ]
+          },
+          {
+            "criterion": "Partager avec l'entraîneur adjoint",
+            "values": [
+              "Photo de la feuille",
+              "Fichier par e-mail, versions divergentes",
+              "Équipe commune, jusqu'à 5 entraîneurs"
+            ]
+          },
+          {
+            "criterion": "Hors ligne et sur téléphone",
+            "values": [
+              "Oui (papier)",
+              "Pénible sur téléphone",
+              "Oui, synchronisé ensuite"
+            ]
+          },
+          {
+            "criterion": "Coût",
+            "values": [
+              "0 €",
+              "0 €",
+              "Basis gratuit pour toujours"
+            ]
+          }
+        ]
+      }
     },
     "faq": {
       "kicker": "Questions fréquentes",
@@ -3580,6 +3635,22 @@
         {
           "question": "Existe-t-il une application de statistiques de handball vraiment gratuite ?",
           "answer": "Oui. Jusqu’au 31 décembre 2026, Statix est utilisable gratuitement avec toutes ses fonctions, et ensuite le niveau Base reste gratuit pour toujours : saisir les matchs en direct, les analyser, planifier les rendez-vous, fiches d’effectif, direct public. Il n’y a aucun paiement dans l’application et aucune demande de carte bancaire."
+        },
+        {
+          "question": "L'application de statistiques de handball fonctionne-t-elle hors ligne ?",
+          "answer": "Oui. Statix enregistre d'abord chaque action sur ton téléphone ou ta tablette. Si le wifi du gymnase tombe, continue simplement ; dès que le réseau revient, tout est synchronisé automatiquement."
+        },
+        {
+          "question": "Mon entraîneur adjoint peut-il participer ?",
+          "answer": "Oui. Tu invites ton adjoint dans l'équipe par lien – jusqu'à 5 entraîneurs par équipe en accès gratuit. Vous voyez les mêmes matchs, le même effectif et les mêmes analyses, sans vous envoyer de fichiers."
+        },
+        {
+          "question": "Existe-t-il une application Android ?",
+          "answer": "Statix fonctionne directement dans le navigateur sur Android, iPhone, iPad et ordinateur. Sur Android, utilise « Installer l'application » dans Chrome : elle s'ouvre alors en plein écran avec sa propre icône et fonctionne hors ligne. Une application sur le Google Play Store est en préparation – d'ici là, aucun téléchargement depuis un store n'est nécessaire."
+        },
+        {
+          "question": "Qu'est-ce que les xGoals ?",
+          "answer": "Les xGoals (buts attendus, xG) indiquent combien de buts les tirs d'un match auraient dû produire selon la position de tir. Une joueuse au-dessus de son xG tire mieux parti de ses occasions ; l'équivalent pour les gardiennes, ce sont les arrêts attendus. Statix calcule les deux en direct, par match et par saison."
         },
         {
           "question": "Dois-je enregistrer des données de paiement pour l’utilisation gratuite ?",
@@ -3608,6 +3679,31 @@
       "title": "Commencer gratuitement, dès aujourd’hui",
       "description": "Pour votre propre équipe, une adresse e-mail suffit – pas de carte bancaire, pas de paiement. Et si vous préférez d’abord regarder : la démo en direct tourne avec de vraies données de match sans la moindre information de votre part.",
       "linkLabel": "Ce que coûte Statix"
+    },
+    "steps": {
+      "kicker": "En trois étapes",
+      "title": "Comment ça marche en 3 étapes",
+      "description": "De l'inscription à l'analyse terminée, il suffit d'une soirée avant le prochain match.",
+      "items": [
+        {
+          "title": "Créer l'équipe et l'effectif",
+          "text": "Saisis ton e-mail, nomme l'équipe et ajoute les joueuses avec leur numéro. Invite ton entraîneur adjoint par lien.",
+          "alt": "Application de statistiques de handball : créer l'effectif avec les numéros sur le téléphone",
+          "label": "Créer l'effectif"
+        },
+        {
+          "title": "Saisir le match en direct",
+          "text": "Au bord du terrain, tu touches la joueuse puis l'action : but, tir manqué, arrêt, perte de balle. Un geste par action, même sans réseau.",
+          "alt": "Application de statistiques de handball : saisir les actions en direct d'un seul geste",
+          "label": "Saisie en direct"
+        },
+        {
+          "title": "Lire cartes de tirs et pourcentages",
+          "text": "Au coup de sifflet final, pourcentages de réussite, cartes de tirs par joueuse et arrêts de la gardienne sont prêts. Partage par lien, sans ressaisie.",
+          "alt": "Carte de tirs dans l'application de statistiques de handball : tirs par position et zone du but",
+          "label": "Carte de tirs"
+        }
+      ]
     }
   },
   "templatePage": {
@@ -5505,6 +5601,14 @@
         ],
         "faq": [
           {
+            "question": "Qu'est-ce qu'une carte des tirs, en bref ?",
+            "answer": "En bref : une carte de tous les tirs. Sur le terrain, d'où le tir est parti ; dans le but, où le ballon est allé ; buts et tirs manqués séparés. On voit d'un coup d'œil depuis quelles zones une joueuse ou une équipe marque."
+          },
+          {
+            "question": "Existe-t-il un modèle de carte des tirs en PDF ?",
+            "answer": "Oui. Cette page propose un modèle gratuit et imprimable en PDF : demi-terrain avec 8 zones, but avec 9 zones, champs pour joueuse, match et date et un décompte par zone. Statix crée la carte automatiquement pendant la saisie en direct."
+          },
+          {
             "question": "Combien de temps prend la saisie avec la position de tir ?",
             "answer": "Une touche de plus par tir. Dans la pratique, beaucoup d'entraîneurs saisissent la position sur leurs propres attaques et la laissent de côté pour l'adversaire — cela donne aussi une carte exploitable."
           },
@@ -5520,7 +5624,20 @@
             "question": "Puis-je faire une carte de tirs sans l’application ?",
             "answer": "Oui, de façon grossière : notre modèle Excel gratuit de statistiques de handball contient une feuille « Wurfbild » qui compte tirs, buts et pourcentage par zone – aile, pivot, arrière, percée, contre-attaque et sept mètres, pour un match ou toute la saison. La position exacte sur le terrain, le côté gauche ou droit et la zone du but dépassent un tableur ; c’est ce que fait la carte de tirs de Statix."
           }
-        ]
+        ],
+        "filmTitle": "Comment créer une carte des tirs",
+        "faqTitle": "Questions fréquentes sur les cartes des tirs",
+        "definition": {
+          "title": "Qu'est-ce qu'une carte des tirs ?",
+          "body": "Une carte des tirs montre deux choses pour chaque tir : d'où il a été pris sur le terrain (position) et où le ballon est allé dans le but (zone). Buts et tirs manqués sont marqués séparément, pour voir depuis quelles zones et dans quels coins une joueuse ou une équipe marque."
+        },
+        "download": {
+          "title": "Modèle de carte des tirs en PDF (gratuit)",
+          "body": "Modèle vierge à imprimer : demi-terrain avec 8 zones de tir, but avec 9 zones, champs pour joueuse, match et date et un décompte par zone. Pour le bloc-notes, l'entraînement ou le scouting.",
+          "cta": "Télécharger le PDF",
+          "note": "Pas besoin de papier : Statix dessine la carte des tirs en direct et automatiquement pendant que vous saisissez le match d'un tap.",
+          "href": "/downloads/wurfbild-vorlage-handball.pdf"
+        }
       },
       {
         "slug": "ki-analyse",

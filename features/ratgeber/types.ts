@@ -158,6 +158,20 @@ export interface ArticleFaq {
   answer: string;
 }
 
+/**
+ * Article-specific product CTA at the foot of the page. Each field is optional
+ * and falls back to the generic `guidePage.article.cta*` copy, so an article
+ * without `cta` keeps the shared block.
+ */
+export interface ArticleCtaCopy {
+  /** Headline, e.g. a question the article just raised. */
+  title?: string;
+  /** One sentence on what Statix does for exactly that question. */
+  text?: string;
+  /** Label of the primary (registration) button. */
+  buttonLabel?: string;
+}
+
 export interface Article {
   /** URL slug, kebab-case, ASCII-folded (ä→ae). Path is `/ratgeber/<slug>`. */
   slug: string;
@@ -195,6 +209,8 @@ export interface Article {
   modules?: ArticleModule[];
   /** Optional FAQ – rendered as a visible accordion and as FAQPage schema. */
   faqs?: ArticleFaq[];
+  /** Optional context CTA at the foot of the article – see `ArticleCtaCopy`. */
+  cta?: ArticleCtaCopy;
   /** Slugs of related articles for cross-linking (falls back to same category). */
   relatedSlugs?: string[];
 }

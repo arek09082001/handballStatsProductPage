@@ -102,13 +102,13 @@ Der häufigste Fehler ist, mit Einheit 3 anzufangen. Eine Mannschaft, die die Or
 
 ## Kennzahlen zur Kontrolle
 
-Ob euer Angriffssystem trägt, siehst du an vier Zahlen:
+Ob euer Angriffssystem trägt, siehst du an vier Zahlen. Mehr dazu, wie du sie sauber erhebst, steht in der Übersicht der [wichtigsten Handball-Statistiken](/handball-statistiken).
 
-**Verteilung der Abschlüsse.** Wenn mehr als 60 % aus dem Rückraum kommen, bindet euer Kreisläufer die Abwehr nicht oder die Halbspieler bedienen ihn nicht.
+**Verteilung der Abschlüsse.** Im [Wurfbild nach Positionen](/funktionen/wurfbilder) erkennst du sie auf einen Blick. Wenn mehr als 60 % aus dem Rückraum kommen, bindet euer Kreisläufer die Abwehr nicht oder die Halbspieler bedienen ihn nicht.
 
 **Kreisanspiele je Spiel.** Nicht die Tore – die Anspiele. Diese Zahl beschreibt, ob euer System überhaupt funktioniert. Unter fünf pro Spiel ist der Kreisläufer eine Dekoration.
 
-**Angriffe ohne Abschluss.** Technische Fehler geteilt durch Angriffe. Über 20 % ist zu hoch, und im Angriffssystem ist die häufigste Ursache das Timing beim Anspiel.
+**Angriffe ohne Abschluss.** Technische Fehler geteilt durch Angriffe, was eine [Handball-Statistik-App](/handball-statistik-app-kostenlos) automatisch ausrechnet. Über 20 % ist zu hoch, und im Angriffssystem ist die häufigste Ursache das Timing beim Anspiel.
 
 **Abschlüsse gegen geschlossenen Block.** Je höher der Anteil, desto weniger erarbeitet ihr euch. Diese Zahl fällt, wenn das Spiel ohne Ball besser wird – oft bevor sich die Torzahl verändert.`,
   modules: [
@@ -175,6 +175,11 @@ Ob euer Angriffssystem trägt, siehst du an vier Zahlen:
         'In drei Einheiten: erst die Ordnung ohne Ball und ohne Gegner stehen lassen, dann die Bewegung mit Ball gegen halbaktive Abwehr, zuletzt Entscheidungen gegen aktive Abwehr mit Abschluss. Der häufigste Fehler ist, direkt mit dem dritten Schritt anzufangen – eine Mannschaft, die die Ordnung nicht kennt, entscheidet nicht besser, nur schneller.',
     },
   ],
+  cta: {
+    title: 'Kommt euer Angriff wirklich zum Kreis?',
+    text: 'Statix zeigt dir nach jedem Spiel, woher eure Abschlüsse kommen und wie oft der Ball im Angriff verloren geht.',
+    buttonLabel: 'Angriff messen',
+  },
   relatedSlugs: [
     'handball-kreuzen-stossen',
     'handball-abwehrsysteme',

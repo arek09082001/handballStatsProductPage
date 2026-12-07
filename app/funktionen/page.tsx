@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import JsonLdScript from '@/components/seo/json-ld-script';
+import { faqPageNode } from '@/lib/json-ld';
 import PageSchema from '@/components/seo/page-schema';
 import { absoluteUrl, createPageMetadata } from '@/lib/seo';
 import FeaturesIndexPage from '@/features/funktionen/pages/features-index-page';
@@ -67,19 +68,7 @@ export default function Page() {
 
       <JsonLdScript
         id='funktionen-faq-schema'
-        data={{
-          '@context': 'https://schema.org',
-          '@type': 'FAQPage',
-          '@id': `${pageUrl}#faq`,
-          mainEntity: FEATURES_INDEX_FAQS.map((faq) => ({
-            '@type': 'Question',
-            name: faq.question,
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: faq.answer,
-            },
-          })),
-        }}
+        data={faqPageNode(pageUrl, FEATURES_INDEX_FAQS)}
       />
 
       <FeaturesIndexPage />

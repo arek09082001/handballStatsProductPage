@@ -113,13 +113,13 @@ Bei Erwachsenen ist die Frage eine andere: Dort geht es nicht um Ausbildung, son
 
 Prüfe deine Besetzung mit drei Zahlen statt mit dem Bauchgefühl:
 
-**Abschlussverteilung je Position.** Wenn 70 % eurer Abschlüsse aus dem Rückraum kommen, ist entweder der Kreis nicht eingebunden oder die Außen bekommen keine Bälle. Beides ist ein Besetzungs- oder Systemthema, kein Abschlussthema.
+**Abschlussverteilung je Position.** Am schnellsten siehst du sie in den [Wurfbildern je Spielerin und Position](/funktionen/wurfbilder). Wenn 70 % eurer Abschlüsse aus dem Rückraum kommen, ist entweder der Kreis nicht eingebunden oder die Außen bekommen keine Bälle. Beides ist ein Besetzungs- oder Systemthema, kein Abschlussthema.
 
 **Technische Fehler je Position.** Häufen sich Ballverluste beim Kreisanspiel, liegt das Problem oft beim Halbspieler, nicht beim Kreisläufer.
 
 **Wurfquote je Position gegen die Richtwerte.** Ein Außenspieler bei 40 % und ein Rückraumspieler bei 40 % sind zwei völlig verschiedene Befunde – zur Einordnung hilft der Artikel zur [Wurfquote](/ratgeber/wurfquote-berechnen).
 
-Nimm dir diese drei Auswertungen einmal pro Halbserie vor. Öfter braucht es nicht, seltener übersiehst du eine Fehlbesetzung eine ganze Saison lang.`,
+Für den Anfang reicht dafür eine [kostenlose Excel-Vorlage für die Handball-Statistik](/handball-statistik-excel-vorlage). Nimm dir diese drei Auswertungen einmal pro Halbserie vor. Öfter braucht es nicht, seltener übersiehst du eine Fehlbesetzung eine ganze Saison lang.`,
   modules: [
     {
       kind: 'answerBox',
@@ -179,6 +179,11 @@ Nimm dir diese drei Auswertungen einmal pro Halbserie vor. Öfter braucht es nic
         'Der Kreis ist die Position, die sich am ehesten neu lernen lässt, vorausgesetzt der Spieler bringt Kontaktbereitschaft mit. Wurftechnik aus zwei Metern lässt sich in wenigen Monaten aufbauen, Kontaktbereitschaft nicht. Wähle also nach Bereitschaft, nicht nach Statur.',
     },
   ],
+  cta: {
+    title: 'Passt deine Aufstellung zu den Zahlen?',
+    text: 'Statix zeigt dir Tore, Fehler und Wurfquote je Position, ohne dass du nach dem Spiel noch Strichlisten abtippst.',
+    buttonLabel: 'Statix kostenlos testen',
+  },
   relatedSlugs: [
     'handball-kreislaeufer-spielen',
     'handball-rueckraumspieler-tipps',

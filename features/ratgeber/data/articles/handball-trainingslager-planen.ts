@@ -74,11 +74,11 @@ Im Jugendbereich reduzierst du zusätzlich: eine Einheit weniger pro Tag als bei
 
 Ein Trainingslager lässt sich prüfen, wenn du vorher festlegst, woran. Drei Größen:
 
-**Das taktische Thema im ersten Spiel danach.** Wenn ihr drei Tage an der 5:1 gearbeitet habt, muss sich das in der Gegentorverteilung zeigen. Ein Camp ohne sichtbare Veränderung im nächsten Spiel hatte kein Thema, sondern nur Einheiten.
+**Das taktische Thema im ersten Spiel danach.** Wenn ihr drei Tage an der 5:1 gearbeitet habt, muss sich das in der Gegentorverteilung zeigen, am besten sichtbar in einem [Wurfbild der Gegentore](/funktionen/wurfbilder). Ein Camp ohne sichtbare Veränderung im nächsten Spiel hatte kein Thema, sondern nur Einheiten.
 
 **Die Trainingsbeteiligung in den zwei Wochen danach.** Der ehrlichste Indikator dafür, ob das Camp die Mannschaft gestärkt oder ausgelaugt hat. Bricht sie ein, war die Belastung zu hoch.
 
-**Ausfälle und Beschwerden.** Führ eine einfache Liste. Mehr als ein bis zwei Beschwerden bei einer Mannschaft von fünfzehn sind ein Hinweis auf zu viel Volumen – meist an Wurfschulter oder Knie.
+**Ausfälle und Beschwerden.** Führ eine einfache Liste, zum Beispiel als zusätzliches Blatt in deiner [Excel-Vorlage für die Handball-Statistik](/handball-statistik-excel-vorlage). Mehr als ein bis zwei Beschwerden bei einer Mannschaft von fünfzehn sind ein Hinweis auf zu viel Volumen – meist an Wurfschulter oder Knie.
 
 Und die Frage, die du dir vor der Planung stellen solltest: **Was soll nach dem Trainingslager anders sein als davor?** Wenn du darauf eine Antwort in einem Satz hast, planst du das Camp darum herum. Wenn nicht, wird es vier Tage Training, und das kannst du zu Hause billiger haben.`,
   modules: [
@@ -212,6 +212,11 @@ Und die Frage, die du dir vor der Planung stellen solltest: **Was soll nach dem 
         'Zu viel am ersten Tag und die härteste Einheit am letzten. Die Belastung sollte bis zur Mitte steigen und danach fallen – wer am Abreisetag die intensivste Einheit ansetzt, schickt eine erschöpfte Mannschaft nach Hause, und die folgende Woche ist Erholung statt Training.',
     },
   ],
+  cta: {
+    title: 'Hat sich das Camp im ersten Spiel ausgezahlt?',
+    text: 'Mit Statix vergleichst du die Spiele vor und nach dem Trainingslager, Gegentore, Quoten und Fehler inklusive.',
+    buttonLabel: 'Kostenlos starten',
+  },
   relatedSlugs: [
     'handball-saisonvorbereitung',
     'handball-belastungssteuerung',
