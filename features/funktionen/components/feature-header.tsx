@@ -94,6 +94,17 @@ export default function FeatureHeader({ feature }: { feature: Feature }) {
             {feature.name}
           </h1>
 
+          {feature.definition ? (
+            <section className='mt-5 max-w-[58ch] relative rounded-xl border border-chalk/15 bg-court/90 px-4 py-3.5 backdrop-blur-sm'>
+              <h2 className='font-display text-base font-bold tracking-tight text-chalk'>
+                {feature.definition.title}
+              </h2>
+              <p className='mt-1 text-[15px] leading-7 text-chalk/80'>
+                {feature.definition.body}
+              </p>
+            </section>
+          ) : null}
+
           <p className='mt-5 max-w-[58ch] text-base leading-7 text-chalk/75 sm:text-lg sm:leading-8'>
             {feature.tagline}
           </p>

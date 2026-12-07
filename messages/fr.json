@@ -5505,6 +5505,14 @@
         ],
         "faq": [
           {
+            "question": "Qu'est-ce qu'une carte des tirs, en bref ?",
+            "answer": "En bref : une carte de tous les tirs. Sur le terrain, d'où le tir est parti ; dans le but, où le ballon est allé ; buts et tirs manqués séparés. On voit d'un coup d'œil depuis quelles zones une joueuse ou une équipe marque."
+          },
+          {
+            "question": "Existe-t-il un modèle de carte des tirs en PDF ?",
+            "answer": "Oui. Cette page propose un modèle gratuit et imprimable en PDF : demi-terrain avec 8 zones, but avec 9 zones, champs pour joueuse, match et date et un décompte par zone. Statix crée la carte automatiquement pendant la saisie en direct."
+          },
+          {
             "question": "Combien de temps prend la saisie avec la position de tir ?",
             "answer": "Une touche de plus par tir. Dans la pratique, beaucoup d'entraîneurs saisissent la position sur leurs propres attaques et la laissent de côté pour l'adversaire — cela donne aussi une carte exploitable."
           },
@@ -5520,7 +5528,20 @@
             "question": "Puis-je faire une carte de tirs sans l’application ?",
             "answer": "Oui, de façon grossière : notre modèle Excel gratuit de statistiques de handball contient une feuille « Wurfbild » qui compte tirs, buts et pourcentage par zone – aile, pivot, arrière, percée, contre-attaque et sept mètres, pour un match ou toute la saison. La position exacte sur le terrain, le côté gauche ou droit et la zone du but dépassent un tableur ; c’est ce que fait la carte de tirs de Statix."
           }
-        ]
+        ],
+        "filmTitle": "Comment créer une carte des tirs",
+        "faqTitle": "Questions fréquentes sur les cartes des tirs",
+        "definition": {
+          "title": "Qu'est-ce qu'une carte des tirs ?",
+          "body": "Une carte des tirs montre deux choses pour chaque tir : d'où il a été pris sur le terrain (position) et où le ballon est allé dans le but (zone). Buts et tirs manqués sont marqués séparément, pour voir depuis quelles zones et dans quels coins une joueuse ou une équipe marque."
+        },
+        "download": {
+          "title": "Modèle de carte des tirs en PDF (gratuit)",
+          "body": "Modèle vierge à imprimer : demi-terrain avec 8 zones de tir, but avec 9 zones, champs pour joueuse, match et date et un décompte par zone. Pour le bloc-notes, l'entraînement ou le scouting.",
+          "cta": "Télécharger le PDF",
+          "note": "Pas besoin de papier : Statix dessine la carte des tirs en direct et automatiquement pendant que vous saisissez le match d'un tap.",
+          "href": "/downloads/wurfbild-vorlage-handball.pdf"
+        }
       },
       {
         "slug": "ki-analyse",

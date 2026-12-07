@@ -5505,6 +5505,14 @@
         ],
         "faq": [
           {
+            "question": "Was ist ein Wurfbild kurz erklärt?",
+            "answer": "Kurz: Ein Wurfbild ist eine Karte aller Würfe. Auf dem Spielfeld steht, von wo geworfen wurde, im Tor, wo der Ball hinging – Tore und Fehlwürfe getrennt markiert. So erkennt man auf einen Blick, aus welchen Zonen eine Spielerin oder Mannschaft trifft und wo nicht."
+          },
+          {
+            "question": "Gibt es eine Wurfbild-Vorlage als PDF?",
+            "answer": "Ja. Auf dieser Seite gibt es eine kostenlose, druckbare Wurfbild-Vorlage als PDF: Spielfeldhälfte mit 8 Wurfzonen, Tor mit 9 Zonen, Felder für Spieler/in, Spiel und Datum und eine Auswertung je Zone. Wer nicht mehr auf Papier zählen will: Statix erstellt das Wurfbild beim Live-Erfassen automatisch."
+          },
+          {
             "question": "Wie lange dauert das Erfassen mit Wurfposition?",
             "answer": "Ein zusätzlicher Tipp pro Wurf. In der Praxis erfassen viele Trainer die Position bei den eigenen Angriffen und lassen sie beim Gegner weg — auch das ergibt eine brauchbare Karte."
           },
@@ -5520,7 +5528,20 @@
             "question": "Kann ich ein Wurfbild auch ohne App erstellen?",
             "answer": "Ja, in grober Form: Unsere kostenlose Handball-Statistik Excel-Vorlage hat ein Blatt „Wurfbild“, das Würfe, Tore und Quote je Zone zählt – Außen, Kreis, Rückraum, Durchbruch, Tempogegenstoß und Siebenmeter, für ein Spiel oder die ganze Saison. Die genaue Position auf dem Feld, linke und rechte Seite und die Torzone kann eine Tabelle nicht abbilden; das macht das Wurfbild in Statix."
           }
-        ]
+        ],
+        "filmTitle": "So erstellst du ein Wurfbild",
+        "faqTitle": "Häufige Fragen zu Wurfbildern",
+        "definition": {
+          "title": "Was ist ein Wurfbild?",
+          "body": "Ein Wurfbild zeigt für jeden Wurf zwei Dinge: von wo auf dem Feld geworfen wurde (Wurfposition) und wohin im Tor der Ball ging (Trefferzone). Tore und Fehlwürfe werden dabei getrennt eingezeichnet, damit man sieht, aus welchen Zonen und in welche Ecken eine Spielerin oder Mannschaft trifft."
+        },
+        "download": {
+          "title": "Wurfbild-Vorlage als PDF (kostenlos)",
+          "body": "Leere Vorlage zum Ausdrucken: Spielfeldhälfte mit 8 Wurfzonen, Tor mit 9 Zonen, Felder für Spieler/in, Spiel und Datum sowie eine Auswertung je Zone. Für Klemmbrett, Training oder Scouting.",
+          "cta": "PDF herunterladen",
+          "note": "Kein Zettel nötig: Statix zeichnet das Wurfbild live automatisch, während du das Spiel per Tap erfasst – je Spielerin, Spiel und Saison.",
+          "href": "/downloads/wurfbild-vorlage-handball.pdf"
+        }
       },
       {
         "slug": "ki-analyse",
