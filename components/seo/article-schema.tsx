@@ -1,18 +1,22 @@
 import JsonLdScript from './json-ld-script';
-import { absoluteUrl, SITE_URL } from '@/lib/seo';
+import { absoluteUrl } from '@/lib/seo';
+import {
+  breadcrumbListNode,
+  faqPageNode,
+  ORGANIZATION_ID,
+  ref,
+  WEBSITE_ID,
+  type BreadcrumbEntry,
+  type JsonLdNode,
+} from '@/lib/json-ld';
 import { ARTICLE_AUTHOR } from '@/features/ratgeber/data/author';
 import type { Article } from '@/features/ratgeber/types';
-
-type BreadcrumbItem = {
-  name: string;
-  path: string;
-};
 
 interface ArticleSchemaProps {
   article: Article;
   /** The article path, e.g. '/ratgeber/wurfquote-berechnen'. */
   path: string;
-  breadcrumbs: BreadcrumbItem[];
+  breadcrumbs: BreadcrumbEntry[];
 }
 
 /**
@@ -58,46 +62,22 @@ export default function ArticleSchema({
         ? { image: absoluteUrl(ARTICLE_AUTHOR.photoPath) }
         : {}),
     },
-    publisher: {
-      '@id': `${SITE_URL}/#organization`,
-    },
-    isPartOf: {
-      '@id': `${SITE_URL}/#website`,
-    },
+    publisher: ref(ORGANIZATION_ID),
+    isPartOf: ref(WEBSITE_ID),
   };
 
-  const breadcrumbList = {
-    '@type': 'BreadcrumbList',
-    '@id': `${url}#breadcrumb`,
-    itemListElement: breadcrumbs.map((item, index) => ({
-      '@type': 'ListItem',
-      position: index + 1,
-      name: item.name,
-      item: absoluteUrl(item.path),
-    })),
-  };
+  const breadcrumbList = breadcrumbListNode(url, breadcrumbs);
 
-  const graph: Record<string, unknown>[] = [blogPosting, breadcrumbList];
+  const graph: JsonLdNode[] = [blogPosting, breadcrumbList];
 
   if (article.faqs && article.faqs.length > 0) {
-    graph.push({
-      '@type': 'FAQPage',
-      '@id': `${url}#faq`,
-      mainEntity: article.faqs.map((faq) => ({
-        '@type': 'Question',
-        name: faq.question,
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: faq.answer,
-        },
-      })),
-    });
+    graph.push(faqPageNode(url, article.faqs));
   }
 
   return (
     <JsonLdScript
       id={`article-schema-${article.slug}`}
-      data={{ '@context': 'https://schema.org', '@graph': graph }}
+      data={graph}
     />
   );
 }

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import JugendtrainerPage from '@/features/zielgruppen/pages/jugendtrainer-page';
 import PageSchema from '@/components/seo/page-schema';
 import JsonLdScript from '@/components/seo/json-ld-script';
+import { faqPageNode } from '@/lib/json-ld';
 import { absoluteUrl, createPageMetadata, SITE_URL } from '@/lib/seo';
 import {
   JUGENDTRAINER_FAQS,
@@ -33,15 +34,6 @@ export const metadata: Metadata = createPageMetadata({
  */
 export default function Page() {
   const pageUrl = absoluteUrl(JUGENDTRAINER_PAGE_PATH);
-
-  const faqEntities = JUGENDTRAINER_FAQS.map((item) => ({
-    '@type': 'Question',
-    name: item.question,
-    acceptedAnswer: {
-      '@type': 'Answer',
-      text: item.answer,
-    },
-  }));
 
   return (
     <>
@@ -83,12 +75,7 @@ export default function Page() {
       />
       <JsonLdScript
         id='fuer-jugendtrainer-faq-schema'
-        data={{
-          '@context': 'https://schema.org',
-          '@type': 'FAQPage',
-          '@id': `${pageUrl}#faq`,
-          mainEntity: faqEntities,
-        }}
+        data={faqPageNode(pageUrl, JUGENDTRAINER_FAQS)}
       />
       <JugendtrainerPage />
     </>

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import ExcelVorlagePage from '@/features/excel-vorlage/pages/excel-vorlage-page';
 import PageSchema from '@/components/seo/page-schema';
 import JsonLdScript from '@/components/seo/json-ld-script';
+import { faqPageNode } from '@/lib/json-ld';
 import { absoluteUrl, createPageMetadata, SITE_URL } from '@/lib/seo';
 import {
   TEMPLATE_FAQS,
@@ -111,19 +112,7 @@ export default function Page() {
       />
       <JsonLdScript
         id='excel-vorlage-faq-schema'
-        data={{
-          '@context': 'https://schema.org',
-          '@type': 'FAQPage',
-          '@id': `${pageUrl}#faq`,
-          mainEntity: TEMPLATE_FAQS.map((faq) => ({
-            '@type': 'Question',
-            name: faq.question,
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: faq.answer,
-            },
-          })),
-        }}
+        data={faqPageNode(pageUrl, TEMPLATE_FAQS)}
       />
       <ExcelVorlagePage />
     </>

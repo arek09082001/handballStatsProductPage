@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import HandballStatistikenPage from '@/features/handball-statistiken/pages/handball-statistiken-page';
 import PageSchema from '@/components/seo/page-schema';
 import JsonLdScript from '@/components/seo/json-ld-script';
+import { faqPageNode } from '@/lib/json-ld';
 import { absoluteUrl, createPageMetadata } from '@/lib/seo';
 import {
   STAT_GROUPS,
@@ -104,19 +105,7 @@ export default function Page() {
       />
       <JsonLdScript
         id='handball-statistiken-faq-schema'
-        data={{
-          '@context': 'https://schema.org',
-          '@type': 'FAQPage',
-          '@id': `${pageUrl}#faq`,
-          mainEntity: STATS_FAQS.map((faq) => ({
-            '@type': 'Question',
-            name: faq.question,
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: faq.answer,
-            },
-          })),
-        }}
+        data={faqPageNode(pageUrl, STATS_FAQS)}
       />
       <HandballStatistikenPage />
     </>
