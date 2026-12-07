@@ -2,10 +2,10 @@ import type { Article } from '../../types';
 
 export const handballPositionenErklaert: Article = {
   slug: 'handball-positionen-erklaert',
-  title: 'Positionen und Anforderungsprofile: wen stellst du wohin?',
-  metaTitle: 'Handball-Positionen: Anforderungsprofile für Trainer',
+  title: 'Handball-Positionen und ihre Aufgaben',
+  metaTitle: 'Handball-Positionen erklärt: alle 7 Positionen & Aufgaben',
   metaDescription:
-    'Die sieben Handball-Positionen mit Anforderungsprofil: welche Aufgaben jede hat, worauf du bei der Besetzung achtest und ab wann du festlegst. Mit Diagramm.',
+    'Alle 7 Handball-Positionen und ihre Aufgaben in Angriff und Abwehr: Anforderungsprofil, typische Besetzungsfehler und ab wann du festlegst. Mit Tabelle.',
   keywords: [
     'handball positionen',
     'handball anforderungsprofil',

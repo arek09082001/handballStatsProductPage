@@ -72,6 +72,7 @@ export default function ArticleModuleBlock({ module }: { module: ArticleModule }
           caption={module.caption}
           feature={module.feature}
           featureLabel={module.featureLabel}
+          autoplay={module.autoplay}
         />
       );
     case 'embed':

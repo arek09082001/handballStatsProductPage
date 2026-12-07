@@ -138,6 +138,8 @@ export type ArticleModule = { after?: string } & (
       kind: 'film';
       film: string;
       caption: string;
+      /** Startet stumm, sobald der Film ins Bild kommt (Erklärfilme, keine Produktfilme mit Ton). */
+      autoplay?: boolean;
       feature?: string;
       featureLabel?: string;
     }

@@ -3,9 +3,9 @@ import type { Article } from '../../types';
 export const handballSpielfeldMasse: Article = {
   slug: 'handball-spielfeld-masse',
   title: 'Handballfeld: Maße, Linien und Markierungen einfach erklärt',
-  metaTitle: 'Handballfeld: Maße & Markierungen',
+  metaTitle: 'Handballfeld Größe: 40 x 20 m – alle Maße & Linien',
   metaDescription:
-    'Das Handballfeld im Detail: Maße von 40 mal 20 Metern, Torraumlinie, Freiwurflinie, Siebenmeterlinie, Torwart-Grenzlinie und Torgröße – alle Markierungen verständlich erklärt.',
+    'Ein Handballfeld ist 40 m lang und 20 m breit. Torraum 6 m, Freiwurflinie 9 m, 7-m-Linie, Tor 3 x 2 m. Alle Maße auf einen Blick, mit Video.',
   keywords: [
     'handballfeld maße',
     'handball spielfeld',
@@ -17,14 +17,14 @@ export const handballSpielfeldMasse: Article = {
   ],
   category: 'Grundlagen & Regeln',
   datePublished: '2026-07-18',
-  dateModified: '2026-08-06',
+  dateModified: '2026-12-07',
   readingTimeMinutes: 6,
   excerpt:
     '40 mal 20 Meter, ein 6-Meter-Kreis, die gestrichelte 9-Meter-Linie: Jede Linie auf dem Handballfeld hat eine Funktion. Hier ist das Spielfeld mit allen Maßen verständlich erklärt.',
   heroEyebrow: 'Grundlagen & Regeln',
   imagePath: '/heroImage.png',
   imageAlt: 'Handballfeld mit eingezeichneten Linien und Maßen',
-  body: `Wer Handball spielt oder trainiert, bewegt sich ständig zwischen Linien, die alle einen Zweck haben: der 6-Meter-Kreis, der den Torraum abgrenzt, die gestrichelte 9-Meter-Linie für Freiwürfe, der 7-Meter-Punkt für den Strafwurf. Wer diese Markierungen und die Maße des Feldes kennt, versteht die Regeln viel leichter – und weiß im Spiel jederzeit, wo er steht.
+  body: `Ein Handballfeld ist 40 Meter lang und 20 Meter breit. Wer Handball spielt oder trainiert, bewegt sich darauf ständig zwischen Linien, die alle einen Zweck haben: der 6-Meter-Kreis, der den Torraum abgrenzt, die gestrichelte 9-Meter-Linie für Freiwürfe, der 7-Meter-Punkt für den Strafwurf. Wer diese Markierungen und die Maße des Feldes kennt, versteht die Regeln viel leichter – und weiß im Spiel jederzeit, wo er steht.
 
 ## Die Grundmaße des Spielfelds
 
@@ -38,6 +38,7 @@ Ein Handballfeld ist ein Rechteck mit klaren Maßen:
 | Freiwurflinie (gestrichelt) | 9 Meter vom Tor |
 | Siebenmeterlinie | 7 Meter vor Tormitte |
 | Torwart-Grenzlinie | 4 Meter vom Tor |
+| Anwurfkreis | 4 Meter Durchmesser, in der Feldmitte |
 | Tor (Breite × Höhe) | 3 Meter × 2 Meter |
 
 Das Feld ist damit deutlich größer als ein Basketball-, aber kleiner als ein Fußballfeld. Rund um das Spielfeld gibt es eine Sicherheitszone, die frei bleiben muss.
@@ -62,7 +63,7 @@ Eine oft übersehene, kurze Markierung ist die **4-Meter-Linie** vor dem Tor. Si
 
 ## Die Mittellinie und der Anwurf
 
-Die **Mittellinie** teilt das Feld in zwei Hälften. Von ihrer Mitte wird der Anwurf zu Spielbeginn und nach jedem Tor ausgeführt. Beim Anwurf müssen sich beide Mannschaften zunächst in der eigenen Hälfte befinden – das ist die Grundlage für den schnellen Anwurf, mit dem Teams nach einem Gegentor Tempo erzeugen.
+Die **Mittellinie** teilt das Feld in zwei Hälften. Der Anwurf zu Spielbeginn und nach jedem Tor wird aus dem **Anwurfkreis** in ihrer Mitte ausgeführt: Er hat nach den IHF-Regeln seit 2022 einen Durchmesser von 4 Metern, und der Werfer darf den Anwurf darin aus der Bewegung ausführen. In vielen Amateurhallen ist statt des vollen Kreises nur eine kürzere Markierung aufgeklebt, die der Verband ebenfalls gelten lässt. Beim Anwurf müssen sich beide Mannschaften zunächst in der eigenen Hälfte befinden – das ist die Grundlage für den schnellen Anwurf, mit dem Teams nach einem Gegentor Tempo erzeugen.
 
 ## Das Tor
 
@@ -97,6 +98,14 @@ Weil das Feld überall gleich vermessen ist, lassen sich Wurfpositionen sauber v
       question: 'Wie unterscheiden sich Freiwurflinie und Siebenmeterlinie?',
       answer:
         'Die Freiwurflinie ist die gestrichelte Linie 9 Meter vor dem Tor, von der Freiwürfe nach Fouls ausgeführt werden. Die Siebenmeterlinie ist eine kurze Marke 7 Meter vor der Tormitte für den Strafwurf, den es gibt, wenn ein Foul eine klare Torchance verhindert.',
+    },
+  ],
+  modules: [
+    {
+      kind: 'film',
+      film: 'handballfeld-masse',
+      caption: 'Alle Linien und Maße in 20 Sekunden',
+      autoplay: true,
     },
   ],
   cta: {

@@ -2,14 +2,14 @@ import type { Article } from '../../types';
 
 export const handballPassivesSpiel: Article = {
   slug: 'handball-passives-spiel',
-  title: 'Passives Spiel: Vorwarnzeichen, sechs Pässe, und was du tust',
-  metaTitle: 'Passives Spiel im Handball: Vorwarnung und Sechs-Pass-Regel',
+  title: 'Passives Spiel: Vorwarnzeichen, vier Pässe, und was du tust',
+  metaTitle: 'Passives Spiel im Handball: Vorwarnung und Vier-Pass-Regel',
   metaDescription:
-    'Passives Spiel im Handball: wann das Vorwarnzeichen kommt, wie die Sechs-Pass-Regel funktioniert und was du deiner Mannschaft dafür beibringst. Mit Grenzfällen.',
+    'Passives Spiel im Handball: wann das Vorwarnzeichen kommt, wie die Vier-Pass-Regel funktioniert und was du deiner Mannschaft dafür beibringst. Mit Grenzfällen.',
   keywords: [
     'passives spiel handball',
     'vorwarnzeichen handball',
-    'sechs pässe handball',
+    'vier pässe handball',
     'handball passiv regel',
     'handball zeitspiel',
     'handball angriff abschluss regel',
@@ -18,7 +18,7 @@ export const handballPassivesSpiel: Article = {
   category: 'Regelwissen',
   archetype: 'referenz',
   datePublished: '2026-08-02',
-  dateModified: '2026-08-07',
+  dateModified: '2026-12-07',
   readingTimeMinutes: 6,
   excerpt:
     'Das Vorwarnzeichen ist keine Strafe, sondern eine Ankündigung – und die meisten Mannschaften reagieren darauf genau falsch. Wie die Regel funktioniert und was du deiner Mannschaft dafür beibringst.',
@@ -32,7 +32,7 @@ Der häufigste Fehler ist die Panikreaktion: Vorwarnzeichen, sofortiger Wurf aus
 
 Passives Spiel liegt vor, wenn eine Mannschaft erkennbar keinen Torerfolg anstrebt – also den Ball hält, ohne einen ernsthaften Angriffsversuch zu unternehmen. Die Schiedsrichter zeigen dann das **Vorwarnzeichen**: einen hochgehaltenen, angewinkelten Arm.
 
-Ab diesem Moment darf die angreifende Mannschaft noch eine begrenzte Zahl von Pässen spielen – nach der aktuellen Regelfassung sind es bis zu sechs. Kommt danach kein Torabschluss, gibt es Freiwurf für den Gegner.
+Ab diesem Moment darf die angreifende Mannschaft noch eine begrenzte Zahl von Pässen spielen – nach der aktuellen Regelfassung sind es bis zu vier. Kommt danach kein Torabschluss, gibt es Freiwurf für den Gegner.
 
 Wichtig für die Praxis: Das Vorwarnzeichen ist **keine Strafe**, sondern eine Ankündigung. Es bleibt bestehen, bis die Mannschaft abschließt oder den Ball verliert. Ein Torwurf, der geblockt wird oder an den Pfosten geht, beendet die Vorwarnung nicht automatisch – dazu unten mehr.
 
@@ -64,7 +64,7 @@ Das Vorwarnzeichen ist ein **hochgehaltener, angewinkelter Arm** auf der Seite d
 
 Zwei praktische Hinweise für die Bank:
 
-Der Arm ist von der Seitenlinie aus gut zu sehen, für die Spieler auf dem Feld aber nicht immer. **Es ist eine Trainer- oder Bankaufgabe, das Zeichen laut anzusagen** – in vielen Amateurspielen merkt die ballführende Mannschaft es erst beim vierten Pass.
+Der Arm ist von der Seitenlinie aus gut zu sehen, für die Spieler auf dem Feld aber nicht immer. **Es ist eine Trainer- oder Bankaufgabe, das Zeichen laut anzusagen** – in vielen Amateurspielen merkt die ballführende Mannschaft es erst beim dritten Pass, und dann bleibt nur noch einer.
 
 Wird das Zeichen von beiden Schiedsrichtern gezeigt, ist die Auslegung eindeutig. Zeigt nur einer, kann es sein, dass der andere noch einen Angriffsversuch erkennt.
 
@@ -76,7 +76,7 @@ Drei Dinge, die tatsächlich helfen:
 
 **Eine feste Reaktion auf das Vorwarnzeichen einüben.** Nicht "jetzt schnell werfen", sondern eine konkrete Aktion: etwa Kreuzen auf der ballstarken Seite mit anschließendem Kreisanspiel. Wenn alle wissen, was kommt, entsteht kein Chaos. Übe das in der Spielform, indem du selbst das Zeichen gibst.
 
-**Den Abschluss festlegen.** Bestimme vorher, wer im sechsten Pass abschließt und aus welcher Position. Ein Wurf aus neun Metern gegen den geschlossenen Block ist der schlechteste Abschluss im Handball – und genau der, der in dieser Situation reflexhaft kommt.
+**Den Abschluss festlegen.** Bestimme vorher, wer spätestens nach dem vierten Pass abschließt und aus welcher Position. Ein Wurf aus neun Metern gegen den geschlossenen Block ist der schlechteste Abschluss im Handball – und genau der, der in dieser Situation reflexhaft kommt.
 
 **Am eigentlichen Problem arbeiten.** Wenn ihr regelmäßig die Vorwarnung bekommt, fehlt euch ein Angriffsmittel gegen ein bestimmtes System. Die Antwort steht im [Angriffssystem](/ratgeber/handball-angriffssysteme-einsteiger) und in den Grundbewegungen [Kreuzen und Stoßen](/ratgeber/handball-kreuzen-stossen), nicht in der Regelkunde.
 
@@ -84,7 +84,7 @@ Und die Auswertung, die sich lohnt: Notiere, wie viele Angriffe pro Spiel mit de
   modules: [
     {
       kind: 'answerBox',
-      text: 'Passives Spiel liegt vor, wenn eine Mannschaft erkennbar keinen Torerfolg anstrebt. Die Schiedsrichter zeigen dann das Vorwarnzeichen – einen hochgehaltenen, angewinkelten Arm. Danach darf die angreifende Mannschaft noch bis zu sechs Pässe spielen; kommt kein Abschluss, gibt es Freiwurf für den Gegner.',
+      text: 'Passives Spiel liegt vor, wenn eine Mannschaft erkennbar keinen Torerfolg anstrebt. Die Schiedsrichter zeigen dann das Vorwarnzeichen – einen hochgehaltenen, angewinkelten Arm. Danach darf die angreifende Mannschaft noch bis zu vier Pässe spielen; kommt kein Abschluss, gibt es Freiwurf für den Gegner.',
     },
     {
       after: 'Die Regel auf einen Blick',
@@ -111,7 +111,7 @@ Und die Auswertung, die sich lohnt: Notiere, wie viele Angriffe pro Spiel mit de
     {
       question: 'Was bedeutet das Vorwarnzeichen beim passiven Spiel?',
       answer:
-        'Ein hochgehaltener, angewinkelter Arm auf der Seite der angreifenden Mannschaft. Es ist keine Strafe, sondern eine Ankündigung: Ab diesem Moment darf die Mannschaft noch bis zu sechs Pässe spielen. Kommt danach kein Torabschluss, gibt es Freiwurf für den Gegner.',
+        'Ein hochgehaltener, angewinkelter Arm auf der Seite der angreifenden Mannschaft. Es ist keine Strafe, sondern eine Ankündigung: Ab diesem Moment darf die Mannschaft noch bis zu vier Pässe spielen. Kommt danach kein Torabschluss, gibt es Freiwurf für den Gegner.',
     },
     {
       question: 'Zählt ein geblockter Wurf als Abschluss?',

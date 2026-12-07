@@ -60,7 +60,7 @@ Nur ein Vergehen, wenn es absichtlich geschieht. Ein Ball, der unbeabsichtigt ge
 Vorteil. Das Tor zählt, das Foul kann zusätzlich mit einer persönlichen Strafe geahndet werden, aber es gibt keinen Siebenmeter.
 
 **Passives Spiel – wann kommt die Vorwarnung?**
-Wenn die angreifende Mannschaft erkennbar keinen Torerfolg anstrebt. Nach dem Vorwarnzeichen dürfen noch bis zu sechs Pässe gespielt werden, danach folgt Freiwurf für den Gegner. Details dazu stehen im Artikel zum [passiven Spiel](/ratgeber/handball-passives-spiel).
+Wenn die angreifende Mannschaft erkennbar keinen Torerfolg anstrebt. Nach dem Vorwarnzeichen dürfen noch bis zu vier Pässe gespielt werden, danach folgt Freiwurf für den Gegner. Details dazu stehen im Artikel zum [passiven Spiel](/ratgeber/handball-passives-spiel).
 
 **Nach welcher Zeit gilt eine Zeitstrafe als abgelaufen?**
 Nach zwei Minuten reiner Spielzeit. Die Mannschaft spielt in dieser Zeit in Unterzahl. Die dritte Zeitstrafe desselben Spielers führt zur Disqualifikation. Mehr dazu unter [Zeitstrafen und progressive Bestrafung](/ratgeber/handball-zeitstrafe-regeln).
@@ -72,7 +72,7 @@ Du musst nicht alle Zeichen kennen, aber diese sechs solltest du vom Spielfeldra
 | Zeichen | Bedeutung | Was es für dich heißt |
 | --- | --- | --- |
 | Ausgestreckter Arm in Angriffsrichtung | Freiwurf für diese Mannschaft | Spiel läuft weiter, kein Pfiff nötig |
-| Hochgehaltener angewinkelter Arm | Vorwarnzeichen passives Spiel | Noch bis zu sechs Pässe, dann muss abgeschlossen werden |
+| Hochgehaltener angewinkelter Arm | Vorwarnzeichen passives Spiel | Noch bis zu vier Pässe, dann muss abgeschlossen werden |
 | Zeigen auf die Siebenmeterlinie | Siebenmeter | Schütze klären, Reihenfolge steht vorher fest |
 | Gekreuzte Arme über der Brust | Zeitstrafe, zwei Minuten | Ersatz benennen, Unterzahlordnung ansagen |
 | Beide Handflächen in T-Form | Team-Timeout | Dreißig Sekunden, eine Botschaft |
