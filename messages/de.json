@@ -3646,7 +3646,7 @@
         },
         {
           "question": "Gibt es eine Android-App?",
-          "answer": "Statix läuft direkt im Browser auf Android, iPhone, iPad und Laptop. Auf Android installierst du es über „App installieren“ in Chrome auf dem Startbildschirm: Dann startet es im Vollbild mit eigenem Symbol und funktioniert offline – eine Installation aus dem App Store ist nicht nötig."
+          "answer": "Statix läuft direkt im Browser auf Android, iPhone, iPad und Laptop. Auf Android installierst du es über „App installieren“ in Chrome auf dem Startbildschirm: Dann startet es im Vollbild mit eigenem Symbol und funktioniert offline. Eine App im Google Play Store ist in Vorbereitung – bis dahin brauchst du keinen Store-Download."
         },
         {
           "question": "Was ist xGoals?",

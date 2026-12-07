@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import VereinePage from '@/features/zielgruppen/pages/vereine-page';
 import PageSchema from '@/components/seo/page-schema';
 import JsonLdScript from '@/components/seo/json-ld-script';
+import { faqPageNode } from '@/lib/json-ld';
 import { CLUB_CONFIG } from '@/lib/club-config';
 import { absoluteUrl, createPageMetadata, SERVICE_AREAS, SITE_URL } from '@/lib/seo';
 import {
@@ -59,15 +60,6 @@ export const metadata: Metadata = createPageMetadata({
  */
 export default function Page() {
   const pageUrl = absoluteUrl(VEREINE_PAGE_PATH);
-
-  const faqEntities = VEREINE_FAQS.map((item) => ({
-    '@type': 'Question',
-    name: item.question,
-    acceptedAnswer: {
-      '@type': 'Answer',
-      text: item.answer,
-    },
-  }));
 
   return (
     <>
@@ -185,12 +177,7 @@ export default function Page() {
       />
       <JsonLdScript
         id='fuer-vereine-faq-schema'
-        data={{
-          '@context': 'https://schema.org',
-          '@type': 'FAQPage',
-          '@id': `${pageUrl}#faq`,
-          mainEntity: faqEntities,
-        }}
+        data={faqPageNode(pageUrl, VEREINE_FAQS)}
       />
       <VereinePage />
     </>

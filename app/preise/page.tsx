@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import PreisePage from '@/features/preise/pages/preise-page';
 import PageSchema from '@/components/seo/page-schema';
 import JsonLdScript from '@/components/seo/json-ld-script';
+import { APP_ID, faqPageNode } from '@/lib/json-ld';
 import { CLUB_CONFIG } from '@/lib/club-config';
 import {
   absoluteUrl,
@@ -80,7 +81,7 @@ export default async function Page() {
         data={{
           '@context': 'https://schema.org',
           '@type': 'SoftwareApplication',
-          '@id': `${pageUrl}#app`,
+          '@id': APP_ID,
           name: CLUB_CONFIG.name,
           alternateName: 'Statix Handball-Statistik-App',
           description:
@@ -165,19 +166,7 @@ export default async function Page() {
       />
       <JsonLdScript
         id='preise-faq-schema'
-        data={{
-          '@context': 'https://schema.org',
-          '@type': 'FAQPage',
-          '@id': `${pageUrl}#faq`,
-          mainEntity: PRICING_FAQS.map((faq) => ({
-            '@type': 'Question',
-            name: faq.question,
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: faq.answer,
-            },
-          })),
-        }}
+        data={faqPageNode(pageUrl, PRICING_FAQS)}
       />
       <PreisePage sheet={sheet} />
     </>

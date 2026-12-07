@@ -3646,7 +3646,7 @@
         },
         {
           "question": "¿Hay una app para Android?",
-          "answer": "Statix funciona directamente en el navegador en Android, iPhone, iPad y portátil. En Android la instalas con «Instalar aplicación» en Chrome: se abre a pantalla completa con su propio icono y funciona sin conexión, sin descargarla de una tienda."
+          "answer": "Statix funciona directamente en el navegador en Android, iPhone, iPad y portátil. En Android la instalas con «Instalar aplicación» en Chrome: se abre a pantalla completa con su propio icono y funciona sin conexión. Una app en Google Play Store está en preparación; hasta entonces no necesitas descargar nada de una tienda."
         },
         {
           "question": "¿Qué son los xGoals?",

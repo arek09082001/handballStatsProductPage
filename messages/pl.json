@@ -3646,7 +3646,7 @@
         },
         {
           "question": "Czy jest aplikacja na Androida?",
-          "answer": "Statix działa bezpośrednio w przeglądarce na Androidzie, iPhonie, iPadzie i laptopie. Na Androidzie zainstalujesz go przez „Zainstaluj aplikację” w Chrome: uruchamia się wtedy na pełnym ekranie z własną ikoną i działa offline – bez pobierania ze sklepu."
+          "answer": "Statix działa bezpośrednio w przeglądarce na Androidzie, iPhonie, iPadzie i laptopie. Na Androidzie zainstalujesz go przez „Zainstaluj aplikację” w Chrome: uruchamia się wtedy na pełnym ekranie z własną ikoną i działa offline. Aplikacja w Google Play Store jest w przygotowaniu – do tego czasu nie musisz niczego pobierać ze sklepu."
         },
         {
           "question": "Czym są xGoals?",

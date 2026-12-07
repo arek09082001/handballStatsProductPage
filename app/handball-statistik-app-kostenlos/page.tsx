@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import KostenlosPage from '@/features/kostenlos/pages/kostenlos-page';
 import PageSchema from '@/components/seo/page-schema';
 import JsonLdScript from '@/components/seo/json-ld-script';
+import { faqPageNode } from '@/lib/json-ld';
 import { SITE_URL, absoluteUrl, createPageMetadata } from '@/lib/seo';
 import {
   FREE_FAQS,
@@ -54,19 +55,7 @@ export default function Page() {
       />
       <JsonLdScript
         id='kostenlos-faq-schema'
-        data={{
-          '@context': 'https://schema.org',
-          '@type': 'FAQPage',
-          '@id': `${pageUrl}#faq`,
-          mainEntity: FREE_FAQS.map((faq) => ({
-            '@type': 'Question',
-            name: faq.question,
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: faq.answer,
-            },
-          })),
-        }}
+        data={faqPageNode(pageUrl, FREE_FAQS)}
       />
       <JsonLdScript
         id='kostenlos-app-schema'

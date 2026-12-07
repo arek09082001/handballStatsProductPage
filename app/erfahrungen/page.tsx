@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import ErfahrungenPage from '@/features/erfahrungen/pages/erfahrungen-page';
 import PageSchema from '@/components/seo/page-schema';
 import JsonLdScript from '@/components/seo/json-ld-script';
+import { faqPageNode } from '@/lib/json-ld';
 import { CLUB_CONFIG } from '@/lib/club-config';
 import { absoluteUrl, createPageMetadata, SITE_URL } from '@/lib/seo';
 import {
@@ -121,19 +122,7 @@ export default function Page() {
 
       <JsonLdScript
         id='erfahrungen-faq-schema'
-        data={{
-          '@context': 'https://schema.org',
-          '@type': 'FAQPage',
-          '@id': `${pageUrl}#faq`,
-          mainEntity: ERFAHRUNGEN_FAQS.map((faq) => ({
-            '@type': 'Question',
-            name: faq.question,
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: faq.answer,
-            },
-          })),
-        }}
+        data={faqPageNode(pageUrl, ERFAHRUNGEN_FAQS)}
       />
       <ErfahrungenPage />
     </>
