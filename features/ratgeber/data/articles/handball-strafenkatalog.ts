@@ -152,7 +152,7 @@ In der [Mannschaftskasse von Statix](/funktionen/mannschaftskasse) legst du den 
       caption: 'Typische Posten im Strafenkatalog (Erwachsene)',
       columns: ['Posten', 'Übliche Spanne', 'Hinweis'],
       rows: [
-        ['Zu spät zum Training', '1–5 €', 'oft gestaffelt, z. B. je angefangene 15 Minuten'],
+        ['Zu spät zum Training', '1–5 €', 'oft gestaffelt, z. B. je angefangene 5 Minuten'],
         ['Zu spät zum Treffpunkt beim Spiel', '5–10 €', 'Treffpunkt klar festlegen'],
         ['Unentschuldigt beim Training gefehlt', '5–10 €', 'Ausnahmen vorher definieren'],
         ['Unentschuldigt beim Spiel gefehlt', '10–25 €', 'der teuerste Verlässlichkeitsposten'],
