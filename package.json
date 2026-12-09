@@ -17,7 +17,8 @@
     "release:local": "semantic-release --no-ci",
     "screenshots": "node scripts/screenshots/capture.mjs",
     "check-images": "node scripts/screenshots/check-dimensions.mjs",
-    "check-messages": "node scripts/check-messages.js"
+    "check-messages": "node scripts/check-messages.js",
+    "test": "node --import tsx --test 'features/**/*.test.ts'"
   },
   "dependencies": {
     "@getbrevo/brevo": "^3.0.1",

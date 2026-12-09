@@ -325,6 +325,7 @@
       "forYouthCoaches": "Dla trenerów młodzieży",
       "shotQuotaCalculator": "Kalkulator skuteczności",
       "excelTemplate": "Szablon Excela",
+      "fineCatalog": "Taryfikator kar",
       "ratgeber": "Poradnik",
       "aboutStatix": "Czym jest Statix?",
       "experiences": "Opinie",
@@ -7378,6 +7379,10 @@
         "filmingGuide": {
           "title": "Jak nagrać mecz piłki ręcznej",
           "text": "Kamera, statyw, pozycja i dźwięk: czego potrzeba do użytecznego nagrania."
+        },
+        "fineCatalogGenerator": {
+          "title": "Generator taryfikatora kar",
+          "text": "Wybierz szablon, dopasuj pozycje i kwoty, pobierz PDF do szatni."
         }
       },
       "filmKicker": "W skrócie",
@@ -7485,6 +7490,11 @@
           "href": "/handball-statistik-excel-vorlage",
           "title": "Szablon Excela do statystyki piłki ręcznej",
           "description": "Gotowa tabela z najważniejszymi wskaźnikami, jeśli chcesz najpierw zacząć na papierze i w Excelu."
+        },
+        {
+          "href": "/strafenkatalog-generator",
+          "title": "Generator taryfikatora kar",
+          "description": "Dopasuj taryfikator kar z szablonu i pobierz go jako PDF gotowy do druku."
         }
       ]
     },
@@ -7765,6 +7775,231 @@
       "title": "Najpierw statystyka, potem każda akcja jednym kliknięciem",
       "description": "Statystyka na żywo jest już dziś bezpłatna dla wszystkich i to ona później odnajduje każdą akcję w wideo. Funkcje wideo włączamy teraz dla wybranych kont.",
       "linkLabel": "Poproś o dostęp do bety wideo"
+    }
+  },
+  "fineCatalogPage": {
+    "hero": {
+      "kicker": "Bezpłatny generator",
+      "titleLead": "Utwórz taryfikator kar",
+      "titleHighlight": "dla drużyny piłki ręcznej",
+      "lede": "Wybierz szablon, dopasuj pozycje i kwoty, pobierz jako PDF – gotowe do powieszenia w szatni albo wysłania na grupę drużyny. Bez rejestracji, a wszystko zostaje w twojej przeglądarce.",
+      "facts": [
+        "5 szablonów od młodzieży po zawodowców",
+        "Edytuj na arkuszu, sortuj przeciąganiem",
+        "PDF A4 w przeglądarce, bez rejestracji"
+      ]
+    },
+    "generator": {
+      "templateLegend": "Zacznij od szablonu",
+      "templates": {
+        "hobby": {
+          "label": "Amatorzy",
+          "description": "Drużyny rekreacyjne i mieszane: małe kwoty, skrzynka napojów liczy się bardziej niż kasa."
+        },
+        "youth": {
+          "label": "Młodzież",
+          "description": "Zadania zamiast pieniędzy – pompowanie piłek, ciasto – i najwyżej symboliczne kwoty."
+        },
+        "active": {
+          "label": "Seniorzy",
+          "description": "Seniorzy i seniorki w ligach okręgowych: typowe kwoty od 2 do 25 euro."
+        },
+        "elite": {
+          "label": "Wyczyn / zawodowcy",
+          "description": "Wyższe ligi: wyższe kwoty, do tego fizjo i analiza wideo."
+        },
+        "blank": {
+          "label": "Pusty",
+          "description": "Trzy puste kategorie – wszystko wpisujesz sam."
+        }
+      },
+      "sheetLabel": "Twój taryfikator kar – edytuj bezpośrednio na arkuszu",
+      "editHint": "Dotknij dowolnego tekstu, aby go zmienić. Przeciągnij uchwyt, aby przesunąć pozycję.",
+      "penaltyHint": "Kara: kwota (2,50), zadanie (napompować piłki) albo oba (0,50 albo ciasto).",
+      "teamNameLabel": "Drużyna",
+      "teamNamePlaceholder": "Nazwa twojej drużyny",
+      "seasonLabel": "Sezon",
+      "seasonPlaceholder": "2026/27",
+      "categoryNameLabel": "Nazwa kategorii",
+      "newCategoryName": "Nowa kategoria",
+      "moveCategory": "Przesuń kategorię „{name}”",
+      "removeCategory": "Usuń kategorię „{name}”",
+      "addCategory": "Dodaj kategorię",
+      "itemLabelAria": "Pozycja {position} w {category}",
+      "itemPlaceholder": "Nowa pozycja",
+      "penaltyAria": "Kara za „{name}”",
+      "penaltyPlaceholder": "Kwota albo zadanie",
+      "moveItem": "Przesuń pozycję „{name}”",
+      "removeItem": "Usuń pozycję „{name}”",
+      "unnamedItem": "bez nazwy",
+      "addItem": "Pozycja",
+      "addItemTo": "Dodaj pozycję do „{category}”",
+      "emptyCategory": "Pusto – dodaj pozycję albo przeciągnij ją tutaj.",
+      "notesDue": "Termin płatności",
+      "notesDuePlaceholder": "np. do końca miesiąca, gotówką lub PayPal",
+      "notesTreasurer": "Skarbnik/skarbniczka",
+      "notesTreasurerPlaceholder": "np. Lena (nr 7)",
+      "notesExtra": "Uwagi",
+      "notesExtraPlaceholder": "np. Pieniądze idą na wyjazd na koniec sezonu.",
+      "sheetFooter": "Utworzono w Statix – statix-app.de",
+      "overviewTitle": "Przegląd",
+      "statItems": "Pozycje",
+      "statCategories": "Kategorie",
+      "statRange": "Kwoty",
+      "statTasks": "Zadania",
+      "statNone": "–",
+      "outlineTitle": "Przejdź do",
+      "outlineCount": "{count}",
+      "suggestionsTitle": "Szybko dodaj",
+      "suggestionAdd": "Dodaj „{name}”",
+      "suggestionsEmpty": "Wszystkie klasyki już są.",
+      "summaryCount": "{count, plural, =0 {Brak pozycji} one {# pozycja} few {# pozycje} many {# pozycji} other {# pozycji}}",
+      "downloadCta": "Pobierz PDF",
+      "downloading": "Tworzenie PDF …",
+      "downloaded": "Gotowe – {file} został pobrany.",
+      "downloadError": "Nie udało się utworzyć PDF. Sprawdź połączenie i spróbuj ponownie.",
+      "emptyCatalog": "Dodaj co najmniej jedną pozycję, aby utworzyć PDF.",
+      "privacyNote": "Powstaje w twojej przeglądarce – nic nie trafia na serwer. Szkic zostaje na tym urządzeniu.",
+      "resetCta": "Zacznij od nowa",
+      "undo": "Cofnij",
+      "removedItem": "Usunięto „{name}”",
+      "removedCategory": "Usunięto kategorię „{name}”",
+      "templateApplied": "Wczytano szablon „{name}”",
+      "resetDone": "Zaczęto od nowa",
+      "addedSuggestion": "Dodano „{name}”",
+      "dragLift": "Podniesiono pozycję „{name}”. Przesuwaj strzałkami, upuść spacją, anuluj klawiszem Escape.",
+      "dragMove": "Pozycja {position}",
+      "dragDrop": "Upuszczono na pozycji {position}.",
+      "dragCancel": "Przesuwanie anulowane.",
+      "appHint": "Zamiast listy z kreskami: w aplikacji Statix karę wpisujesz dwoma dotknięciami.",
+      "appHintLink": "Jak działa kasa drużyny",
+      "dragInstructions": "Spacja, aby podnieść, strzałki, aby przesunąć, spacja, aby upuścić."
+    },
+    "categories": {
+      "training": "Trening",
+      "game": "Mecz",
+      "team": "Szatnia i drużyna"
+    },
+    "items": {
+      "lateTraining": "Spóźnienie na trening",
+      "missedTraining": "Nieobecność na treningu bez zgłoszenia",
+      "forgotKitTraining": "Zapomniany strój treningowy",
+      "lateCancellation": "Odwołanie w dniu treningu bez powodu",
+      "latePhysio": "Spóźnienie na fizjo / analizę wideo",
+      "lateGame": "Spóźnienie na zbiórkę (mecz)",
+      "missedGame": "Nieobecność na meczu bez zgłoszenia",
+      "forgotJersey": "Zapomniana koszulka",
+      "forgotShoes": "Zapomniane buty halowe",
+      "twoMinutesDissent": "2 minuty za dyskusje",
+      "redCard": "Czerwona kartka (niesportowe zachowanie)",
+      "blueCard": "Niebieska kartka (z raportem)",
+      "phoneInLockerRoom": "Telefon dzwoni w szatni",
+      "missedTeamEvent": "Opuszczony wieczór drużyny bez zgłoszenia",
+      "birthday": "Urodziny"
+    },
+    "tasks": {
+      "lateTraining": "Napompować piłki",
+      "missedTraining": "Sprzątnąć pachołki i piłki po treningu",
+      "forgotKitTraining": "Zebrać znaczniki po treningu",
+      "lateCancellation": "Napompować piłki",
+      "latePhysio": "Napompować piłki",
+      "lateGame": "Przynieść piłki na następny mecz",
+      "missedGame": "Pomóc w przygotowaniu następnego meczu u siebie",
+      "forgotJersey": "Raz wyprać komplet koszulek",
+      "forgotShoes": "Przynieść napoje na następny trening",
+      "twoMinutesDissent": "Pozamiatać szatnię po treningu",
+      "redCard": "Przynieść ciasto na następny mecz u siebie",
+      "blueCard": "Przynieść ciasto na następny mecz u siebie",
+      "phoneInLockerRoom": "Posprzątać szatnię po meczu",
+      "missedTeamEvent": "Przynieść ciasto na następny trening",
+      "birthday": "Skrzynka napojów albo ciasto dla wszystkich"
+    },
+    "pdf": {
+      "kicker": "Taryfikator kar",
+      "untitledTeam": "Nasza drużyna",
+      "seasonLine": "Sezon {season}",
+      "or": "albo",
+      "dueLabel": "Termin płatności",
+      "treasurerLabel": "Skarbnik/skarbniczka",
+      "notesLabel": "Uwagi",
+      "footerCredit": "Utworzono w Statix – statix-app.de",
+      "footerApp": "Kasę drużyny można też prowadzić w aplikacji Statix: kary wpisywane dwoma dotknięciami, każda zawodniczka widzi swoje konto.",
+      "page": "Strona {page} z {total}",
+      "fileBase": "taryfikator-kar"
+    },
+    "tips": {
+      "kicker": "Zanim go powiesisz",
+      "title": "Co sprawia, że taryfikator kar jest dobry",
+      "description": "Taryfikator ma budować zobowiązanie, a nie kłótnie. Decydują o tym cztery rzeczy.",
+      "items": [
+        {
+          "title": "Ustalcie go razem",
+          "text": "Przedstaw szkic drużynie na początku sezonu i zagłosujcie. Taryfikator, który wszyscy poparli, jest płacony – ten narzucony przez trenera jest dyskutowany."
+        },
+        {
+          "title": "Formułuj jasno",
+          "text": "Co znaczy „spóźnienie”? Pięć minut po rozpoczęciu treningu, na zbiórce? Im dokładniejsza pozycja, tym mniej sporów w dniu rozliczenia."
+        },
+        {
+          "title": "Dopasuj kwoty do ligi",
+          "text": "W ligach amatorskich wystarczy od jednego do pięciu euro; kto zarabia, płaci więcej. Kara ma być odczuwalna, ale nikogo nie może zniechęcać do treningów."
+        },
+        {
+          "title": "Powiedz, na co idą pieniądze",
+          "text": "Impreza na koniec sezonu, wyjazd drużyny, nowe piłki: gdy wiadomo, na co się zbiera, kara staje się składką. U młodzieży zadania całkowicie zastępują pieniądze."
+        }
+      ]
+    },
+    "app": {
+      "kicker": "Gdy już wisi",
+      "title": "Kasę prowadzisz w aplikacji",
+      "description": "Taryfikator wisi, brakuje jeszcze listy z kreskami. W Statix taryfikator jest cennikiem, a każdą karę wpisujesz dwoma dotknięciami.",
+      "bullets": [
+        "Kary wpisywane dwoma dotknięciami – wybierz zawodniczkę, wybierz powód, gotowe.",
+        "Każda zawodniczka widzi swoje konto: co jest do zapłaty, co zapłacone.",
+        "Kwoty do zapłaty i zapłacone dla całej drużyny w jednym miejscu.",
+        "Kasę może prowadzić zawodniczka bez uprawnień trenera."
+      ],
+      "featureLink": "Zobacz kasę drużyny",
+      "screenshotAlt": "Taryfikator kar w aplikacji Statix: powody takie jak „Spóźnienie na trening” albo „Zapomniana koszulka” z kwotą i liczbą nałożonych kar.",
+      "screenshotLabel": "Taryfikator w Statix"
+    },
+    "faq": {
+      "kicker": "Częste pytania",
+      "title": "Pytania o taryfikator kar",
+      "description": "Co powinno się w nim znaleźć, jakie kwoty są rozsądne i co dzieje się z twoimi danymi.",
+      "items": [
+        {
+          "question": "Co powinno się znaleźć w taryfikatorze kar drużyny piłki ręcznej?",
+          "answer": "Klasyka to spóźnienia na trening i mecz, nieobecność bez zgłoszenia, zapomniana koszulka lub buty halowe, niepotrzebne kary za dyskusje, czerwone kartki za niesportowe zachowanie i telefon w szatni. Do tego zasady drużyny, jak skrzynka napojów na urodziny. Prawie żadna drużyna nie potrzebuje więcej niż 15–20 pozycji."
+        },
+        {
+          "question": "Jak wysokie powinny być kary?",
+          "answer": "W drużynach amatorskich i niższych ligach typowe jest 1–5 euro za drobiazgi i 10–25 euro za nieobecność na meczu bez zgłoszenia. W wyższych ligach kwoty są wyraźnie wyższe. Najważniejsze, żeby drużyna ustaliła je wspólnie i żeby nikogo nie zniechęcały do przychodzenia."
+        },
+        {
+          "question": "Czy kary pieniężne mają sens u młodzieży?",
+          "answer": "Zwykle nie – na koniec płacą rodzice. Lepiej działają zadania dla drużyny: pompowanie piłek, sprzątanie pachołków, ciasto na mecz u siebie. Dlatego szablon młodzieżowy stawia na zadania i najwyżej symboliczne kwoty."
+        },
+        {
+          "question": "Czy taryfikator kar jest wiążący?",
+          "answer": "Taryfikator kar to dobrowolna umowa w drużynie, a nie statut klubu. Działa, gdy drużyna wspólnie przyjmie go na początku sezonu. Wydrukowanie go i podpisanie przez wszystkich oszczędza późniejszych dyskusji."
+        },
+        {
+          "question": "Czy moje dane są zapisywane lub wysyłane?",
+          "answer": "Nie. PDF powstaje w całości w twojej przeglądarce, nic nie trafia na serwer. Żebyś mógł pracować dalej, przeglądarka pamięta szkic na tym urządzeniu; „Zacznij od nowa” go usuwa."
+        },
+        {
+          "question": "Jak prowadzić kasę drużyny potem?",
+          "answer": "Na papierze z listą dla każdej zawodniczki albo w aplikacji Statix: tam taryfikator jest cennikiem, karę wpisujesz dwoma dotknięciami, a każda zawodniczka widzi swoje konto z kwotami do zapłaty i zapłaconymi."
+        }
+      ]
+    },
+    "cta": {
+      "kicker": "Kasa, kadra, statystyka",
+      "title": "Jedna aplikacja do wszystkiego poza boiskiem",
+      "description": "Kary, terminy i odpowiedzi, koszulki i statystyki każdego meczu – w jednym miejscu w Statix, bezpłatnie na start.",
+      "linkLabel": "Kasa drużyny w Statix"
     }
   }
 }

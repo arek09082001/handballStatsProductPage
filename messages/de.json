@@ -325,6 +325,7 @@
       "forYouthCoaches": "Für Jugendtrainer",
       "shotQuotaCalculator": "Wurfquoten-Rechner",
       "excelTemplate": "Excel-Vorlage",
+      "fineCatalog": "Strafenkatalog",
       "ratgeber": "Ratgeber",
       "aboutStatix": "Was ist Statix?",
       "experiences": "Erfahrungen",
@@ -7378,6 +7379,10 @@
         "filmingGuide": {
           "title": "Ein Handballspiel richtig filmen",
           "text": "Kamera, Stativ, Position und Ton – was für eine brauchbare Aufnahme reicht."
+        },
+        "fineCatalogGenerator": {
+          "title": "Strafenkatalog-Generator",
+          "text": "Vorlage wählen, Posten und Beträge anpassen, als PDF für die Kabine herunterladen."
         }
       },
       "filmKicker": "Kurz gezeigt",
@@ -7485,6 +7490,11 @@
           "href": "/handball-statistik-excel-vorlage",
           "title": "Excel-Vorlage für die Handball-Statistik",
           "description": "Fertige Tabelle mit den wichtigsten Kennzahlen, wenn du erst einmal auf Papier und Excel starten willst."
+        },
+        {
+          "href": "/strafenkatalog-generator",
+          "title": "Strafenkatalog-Generator",
+          "description": "Strafenkatalog aus einer Vorlage anpassen und als druckfertiges PDF für die Kabine herunterladen."
         }
       ]
     },
@@ -7765,6 +7775,231 @@
       "title": "Erst die Statistik, dann jede Szene auf Knopfdruck",
       "description": "Die Live-Statistik ist heute für alle kostenlos – und sie ist das, was später jede Szene im Video findet. Die Video-Funktionen schalten wir gerade für ausgewählte Konten frei.",
       "linkLabel": "Zugang zur Video-Beta anfragen"
+    }
+  },
+  "fineCatalogPage": {
+    "hero": {
+      "kicker": "Kostenloser Generator",
+      "titleLead": "Strafenkatalog für Handball",
+      "titleHighlight": "erstellen",
+      "lede": "Vorlage wählen, Posten und Beträge anpassen, als PDF herunterladen – fertig für den Aushang in der Kabine oder die Mannschaftsgruppe. Ohne Anmeldung, und alles bleibt in deinem Browser.",
+      "facts": [
+        "5 Vorlagen von Jugend bis Profi",
+        "Direkt im Blatt bearbeiten, per Drag & Drop sortieren",
+        "A4-PDF im Browser, ohne Anmeldung"
+      ]
+    },
+    "generator": {
+      "templateLegend": "Start mit Vorlage",
+      "templates": {
+        "hobby": {
+          "label": "Hobby",
+          "description": "Freizeit- und Mixedteams: kleine Beträge, die Kiste zählt mehr als die Kasse."
+        },
+        "youth": {
+          "label": "Jugend",
+          "description": "Aufgaben statt Geld – Bälle aufpumpen, Kuchen backen – und höchstens symbolische Beträge."
+        },
+        "active": {
+          "label": "Aktive",
+          "description": "Herren und Damen in Kreis- und Bezirksliga: übliche Beträge zwischen 2 und 25 Euro."
+        },
+        "elite": {
+          "label": "Leistung / Profi",
+          "description": "Ober- bis Bundesliga: höhere Beträge, dazu Physio und Videoanalyse."
+        },
+        "blank": {
+          "label": "Leer",
+          "description": "Drei leere Kategorien – du trägst alles selbst ein."
+        }
+      },
+      "sheetLabel": "Dein Strafenkatalog – direkt im Blatt bearbeiten",
+      "editHint": "Jeden Text antippen und ändern. Am Griff ziehen, um Posten zu verschieben.",
+      "penaltyHint": "Strafe: Betrag (2,50), Aufgabe (Bälle aufpumpen) oder beides (0,50 oder Kuchen).",
+      "teamNameLabel": "Mannschaft",
+      "teamNamePlaceholder": "Name deiner Mannschaft",
+      "seasonLabel": "Saison",
+      "seasonPlaceholder": "2026/27",
+      "categoryNameLabel": "Name der Kategorie",
+      "newCategoryName": "Neue Kategorie",
+      "moveCategory": "Kategorie „{name}“ verschieben",
+      "removeCategory": "Kategorie „{name}“ löschen",
+      "addCategory": "Kategorie hinzufügen",
+      "itemLabelAria": "Posten {position} in {category}",
+      "itemPlaceholder": "Neuer Posten",
+      "penaltyAria": "Strafe für „{name}“",
+      "penaltyPlaceholder": "Betrag oder Aufgabe",
+      "moveItem": "Posten „{name}“ verschieben",
+      "removeItem": "Posten „{name}“ löschen",
+      "unnamedItem": "ohne Namen",
+      "addItem": "Posten",
+      "addItemTo": "Posten zu „{category}“ hinzufügen",
+      "emptyCategory": "Noch leer – füg einen Posten hinzu oder zieh einen hierher.",
+      "notesDue": "Fälligkeit",
+      "notesDuePlaceholder": "z. B. bis Monatsende, bar oder PayPal",
+      "notesTreasurer": "Kassenwart/in",
+      "notesTreasurerPlaceholder": "z. B. Lena (Nr. 7)",
+      "notesExtra": "Hinweise",
+      "notesExtraPlaceholder": "z. B. Das Geld geht in die Abschlussfahrt.",
+      "sheetFooter": "Erstellt mit Statix – statix-app.de",
+      "overviewTitle": "Überblick",
+      "statItems": "Posten",
+      "statCategories": "Kategorien",
+      "statRange": "Beträge",
+      "statTasks": "Aufgaben",
+      "statNone": "–",
+      "outlineTitle": "Springen zu",
+      "outlineCount": "{count}",
+      "suggestionsTitle": "Schnell hinzufügen",
+      "suggestionAdd": "„{name}“ hinzufügen",
+      "suggestionsEmpty": "Alle Klassiker sind schon drin.",
+      "summaryCount": "{count, plural, =0 {Noch keine Posten} one {# Posten} other {# Posten}}",
+      "downloadCta": "PDF herunterladen",
+      "downloading": "PDF wird erstellt …",
+      "downloaded": "Fertig – {file} ist heruntergeladen.",
+      "downloadError": "Das PDF ließ sich nicht erstellen. Bitte prüf deine Verbindung und versuch es noch einmal.",
+      "emptyCatalog": "Trag mindestens einen Posten ein, dann lässt sich das PDF erstellen.",
+      "privacyNote": "Entsteht in deinem Browser – nichts geht an einen Server. Dein Entwurf bleibt auf diesem Gerät.",
+      "resetCta": "Neu beginnen",
+      "undo": "Rückgängig",
+      "removedItem": "„{name}“ gelöscht",
+      "removedCategory": "Kategorie „{name}“ gelöscht",
+      "templateApplied": "Vorlage „{name}“ geladen",
+      "resetDone": "Neu begonnen",
+      "addedSuggestion": "„{name}“ hinzugefügt",
+      "dragLift": "Posten „{name}“ aufgenommen. Mit den Pfeiltasten verschieben, Leertaste zum Ablegen, Escape zum Abbrechen.",
+      "dragMove": "Position {position}",
+      "dragDrop": "Abgelegt an Position {position}.",
+      "dragCancel": "Verschieben abgebrochen.",
+      "appHint": "Statt Strichliste: In der Statix-App trägst du Strafen mit zwei Tipps ein.",
+      "appHintLink": "So funktioniert die Mannschaftskasse",
+      "dragInstructions": "Mit Leertaste aufnehmen, mit den Pfeiltasten verschieben, mit Leertaste ablegen."
+    },
+    "categories": {
+      "training": "Training",
+      "game": "Spiel",
+      "team": "Kabine & Mannschaft"
+    },
+    "items": {
+      "lateTraining": "Zuspätkommen Training",
+      "missedTraining": "Fehlen beim Training ohne Absage",
+      "forgotKitTraining": "Trainingssachen vergessen",
+      "lateCancellation": "Absage am Trainingstag ohne Grund",
+      "latePhysio": "Zuspätkommen Physio / Videoanalyse",
+      "lateGame": "Zuspätkommen zum Treffpunkt (Spiel)",
+      "missedGame": "Fehlen beim Spiel ohne Absage",
+      "forgotJersey": "Trikot vergessen",
+      "forgotShoes": "Hallenschuhe vergessen",
+      "twoMinutesDissent": "2 Minuten wegen Meckern",
+      "redCard": "Rote Karte (unsportlich)",
+      "blueCard": "Blaue Karte (mit Bericht)",
+      "phoneInLockerRoom": "Handy klingelt in der Kabine",
+      "missedTeamEvent": "Mannschaftsabend ohne Absage verpasst",
+      "birthday": "Geburtstag"
+    },
+    "tasks": {
+      "lateTraining": "Bälle aufpumpen",
+      "missedTraining": "Hütchen und Bälle nach dem Training wegräumen",
+      "forgotKitTraining": "Leibchen nach dem Training einsammeln",
+      "lateCancellation": "Bälle aufpumpen",
+      "latePhysio": "Bälle aufpumpen",
+      "lateGame": "Bälle zum nächsten Spiel mitbringen",
+      "missedGame": "Beim nächsten Heimspiel beim Aufbau helfen",
+      "forgotJersey": "Den Trikotsatz einmal waschen",
+      "forgotShoes": "Getränke fürs nächste Training mitbringen",
+      "twoMinutesDissent": "Nach dem Training die Kabine fegen",
+      "redCard": "Kuchen fürs nächste Heimspiel mitbringen",
+      "blueCard": "Kuchen fürs nächste Heimspiel mitbringen",
+      "phoneInLockerRoom": "Kabine nach dem Spiel aufräumen",
+      "missedTeamEvent": "Kuchen fürs nächste Training mitbringen",
+      "birthday": "Kiste Getränke oder Kuchen für alle"
+    },
+    "pdf": {
+      "kicker": "Strafenkatalog",
+      "untitledTeam": "Unsere Mannschaft",
+      "seasonLine": "Saison {season}",
+      "or": "oder",
+      "dueLabel": "Fälligkeit",
+      "treasurerLabel": "Kassenwart/in",
+      "notesLabel": "Hinweise",
+      "footerCredit": "Erstellt mit Statix – statix-app.de",
+      "footerApp": "Die Kasse lässt sich auch in der Statix-App führen: Strafen mit zwei Tipps eintragen, jede Spielerin sieht ihr Konto.",
+      "page": "Seite {page} von {total}",
+      "fileBase": "strafenkatalog"
+    },
+    "tips": {
+      "kicker": "Bevor du ihn aufhängst",
+      "title": "Was einen guten Strafenkatalog ausmacht",
+      "description": "Ein Strafenkatalog soll Verbindlichkeit schaffen, nicht Streit. Vier Dinge entscheiden darüber.",
+      "items": [
+        {
+          "title": "Gemeinsam beschließen",
+          "text": "Stellt den Entwurf zu Saisonbeginn in der Mannschaft vor und stimmt ab. Ein Katalog, den alle mitgetragen haben, wird bezahlt – einer, der vom Trainer kommt, wird diskutiert."
+        },
+        {
+          "title": "Klar formulieren",
+          "text": "„Zuspätkommen“ heißt was? Ab fünf Minuten nach Trainingsbeginn, ab dem Treffpunkt? Je genauer der Posten, desto weniger Debatte am Kassentag."
+        },
+        {
+          "title": "Beträge an die Liga anpassen",
+          "text": "In der Kreisliga reichen ein bis fünf Euro, wer Geld verdient, zahlt mehr. Die Strafe soll merklich sein, aber niemanden vom Training fernhalten."
+        },
+        {
+          "title": "Sagen, wohin das Geld geht",
+          "text": "Saisonabschluss, Mannschaftsfahrt, neue Bälle: Wenn feststeht, wofür gesammelt wird, wird aus der Strafe ein Beitrag. In der Jugend ersetzen Aufgaben das Geld ganz."
+        }
+      ]
+    },
+    "app": {
+      "kicker": "Nach dem Aushang",
+      "title": "Die Kasse führst du in der App",
+      "description": "Der Katalog hängt, jetzt fehlt die Strichliste. In Statix ist der Katalog die Preisliste, und jede Strafe ist in zwei Tipps eingetragen.",
+      "bullets": [
+        "Strafen mit zwei Tipps eintragen – Spielerin wählen, Grund wählen, fertig.",
+        "Jede Spielerin sieht ihr eigenes Konto: was offen ist, was bezahlt ist.",
+        "Offene und bezahlte Beträge für die ganze Mannschaft auf einen Blick.",
+        "Die Kasse kann eine Spielerin führen, ohne Trainerrechte zu bekommen."
+      ],
+      "featureLink": "Mannschaftskasse ansehen",
+      "screenshotAlt": "Der Strafenkatalog in der Statix-App: Gründe wie „Zu spät zum Training“ oder „Trikot vergessen“ mit Betrag und wie oft sie verhängt wurden.",
+      "screenshotLabel": "Der Katalog in Statix"
+    },
+    "faq": {
+      "kicker": "Häufige Fragen",
+      "title": "Fragen zum Strafenkatalog",
+      "description": "Was in den Katalog gehört, wie hoch Strafen sein sollten und was mit deinen Daten passiert.",
+      "items": [
+        {
+          "question": "Was gehört in einen Strafenkatalog für eine Handballmannschaft?",
+          "answer": "Die Klassiker sind Zuspätkommen zu Training und Spiel, Fehlen ohne Absage, vergessenes Trikot oder vergessene Hallenschuhe, unnötige Zeitstrafen wegen Meckern, Rote Karten aus Unsportlichkeit und das Handy in der Kabine. Dazu kommen Teamregeln wie die Kiste zum Geburtstag. Mehr als 15 bis 20 Posten braucht kaum eine Mannschaft."
+        },
+        {
+          "question": "Wie hoch sollten die Strafen sein?",
+          "answer": "In Hobby- und Kreisligamannschaften sind 1 bis 5 Euro für Kleinigkeiten und 10 bis 25 Euro für ein unentschuldigtes Fehlen beim Spiel üblich. In höheren Ligen liegen die Beträge deutlich darüber. Entscheidend ist, dass die Mannschaft die Beträge gemeinsam festlegt und sie niemanden vom Kommen abhalten."
+        },
+        {
+          "question": "Sind Geldstrafen in der Jugend sinnvoll?",
+          "answer": "Meist nicht – das Geld zahlen am Ende die Eltern. Besser wirken Aufgaben für die Mannschaft: Bälle aufpumpen, Hütchen wegräumen, Kuchen fürs Heimspiel. Die Vorlage Jugendmannschaft setzt deshalb auf Aufgaben und höchstens symbolische Beträge."
+        },
+        {
+          "question": "Ist ein Strafenkatalog verbindlich?",
+          "answer": "Ein Strafenkatalog ist eine freiwillige Absprache innerhalb der Mannschaft, keine Vereinssatzung. Er trägt, wenn die Mannschaft ihn zu Saisonbeginn gemeinsam beschließt. Wer ihn ausdruckt und von allen abzeichnen lässt, erspart sich spätere Diskussionen."
+        },
+        {
+          "question": "Werden meine Eingaben gespeichert oder verschickt?",
+          "answer": "Nein. Das PDF entsteht vollständig in deinem Browser, nichts davon wird an einen Server übertragen. Damit du weiterarbeiten kannst, merkt sich der Browser deinen Entwurf auf diesem Gerät; mit „Neu beginnen“ ist er gelöscht."
+        },
+        {
+          "question": "Wie führe ich die Mannschaftskasse nach dem Aushang?",
+          "answer": "Auf Papier mit einer Strichliste je Spielerin oder in der Statix-App: Dort ist der Katalog die Preisliste, eine Strafe ist in zwei Tipps eingetragen, und jede Spielerin sieht ihr eigenes Konto mit offenen und bezahlten Beträgen."
+        }
+      ]
+    },
+    "cta": {
+      "kicker": "Kasse, Kader, Statistik",
+      "title": "Eine App für alles neben dem Spielfeld",
+      "description": "Strafen, Termine und Zusagen, Trikots und die Statistik jedes Spiels – in Statix an einem Ort, kostenlos zum Start.",
+      "linkLabel": "Die Mannschaftskasse in Statix"
     }
   }
 }

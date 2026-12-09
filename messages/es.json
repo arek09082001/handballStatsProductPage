@@ -325,6 +325,7 @@
       "forYouthCoaches": "Para entrenadores de base",
       "shotQuotaCalculator": "Calculadora de acierto",
       "excelTemplate": "Plantilla de Excel",
+      "fineCatalog": "Reglamento de multas",
       "ratgeber": "Guía",
       "aboutStatix": "¿Qué es Statix?",
       "experiences": "Experiencias",
@@ -7378,6 +7379,10 @@
         "filmingGuide": {
           "title": "Cómo grabar un partido de balonmano",
           "text": "Cámara, trípode, posición y sonido: lo que necesita una grabación útil."
+        },
+        "fineCatalogGenerator": {
+          "title": "Generador de reglamento de multas",
+          "text": "Elige una plantilla, ajusta conceptos e importes y descarga un PDF para el vestuario."
         }
       },
       "filmKicker": "En corto",
@@ -7485,6 +7490,11 @@
           "href": "/handball-statistik-excel-vorlage",
           "title": "Plantilla de Excel para la estadística de balonmano",
           "description": "Una hoja lista con los indicadores más importantes, por si prefieres empezar con papel y Excel."
+        },
+        {
+          "href": "/strafenkatalog-generator",
+          "title": "Generador de reglamento de multas",
+          "description": "Adapta un reglamento de multas a partir de una plantilla y descárgalo como PDF listo para imprimir."
         }
       ]
     },
@@ -7765,6 +7775,231 @@
       "title": "Primero la estadística, después cada jugada con un clic",
       "description": "La estadística en directo es hoy gratuita para todos, y es lo que después encuentra cada jugada en el vídeo. Estamos activando las funciones de vídeo para cuentas seleccionadas.",
       "linkLabel": "Solicitar acceso a la beta de vídeo"
+    }
+  },
+  "fineCatalogPage": {
+    "hero": {
+      "kicker": "Generador gratuito",
+      "titleLead": "Crea el reglamento de multas",
+      "titleHighlight": "de tu equipo de balonmano",
+      "lede": "Elige una plantilla, ajusta conceptos e importes y descárgalo en PDF: listo para colgar en el vestuario o enviar al grupo del equipo. Sin registro, y todo se queda en tu navegador.",
+      "facts": [
+        "5 plantillas, de cantera a profesional",
+        "Edita en la hoja, ordena arrastrando",
+        "PDF A4 en el navegador, sin registro"
+      ]
+    },
+    "generator": {
+      "templateLegend": "Empezar con plantilla",
+      "templates": {
+        "hobby": {
+          "label": "Aficionado",
+          "description": "Equipos de ocio y mixtos: importes pequeños, la caja de bebidas cuenta más que la hucha."
+        },
+        "youth": {
+          "label": "Cantera",
+          "description": "Tareas en lugar de dinero – inflar balones, traer un bizcocho – y como mucho importes simbólicos."
+        },
+        "active": {
+          "label": "Sénior",
+          "description": "Ligas regionales masculinas y femeninas: importes habituales entre 2 y 25 euros."
+        },
+        "elite": {
+          "label": "Alto nivel / pro",
+          "description": "Ligas superiores: importes más altos, además de fisio y vídeo."
+        },
+        "blank": {
+          "label": "Vacío",
+          "description": "Tres categorías vacías: lo rellenas todo tú."
+        }
+      },
+      "sheetLabel": "Tu reglamento de multas: edítalo directamente en la hoja",
+      "editHint": "Toca cualquier texto para cambiarlo. Arrastra el asa para mover un concepto.",
+      "penaltyHint": "Multa: importe (2,50), tarea (inflar balones) o ambos (0,50 o bizcocho).",
+      "teamNameLabel": "Equipo",
+      "teamNamePlaceholder": "Nombre de tu equipo",
+      "seasonLabel": "Temporada",
+      "seasonPlaceholder": "2026/27",
+      "categoryNameLabel": "Nombre de la categoría",
+      "newCategoryName": "Nueva categoría",
+      "moveCategory": "Mover la categoría «{name}»",
+      "removeCategory": "Eliminar la categoría «{name}»",
+      "addCategory": "Añadir categoría",
+      "itemLabelAria": "Concepto {position} en {category}",
+      "itemPlaceholder": "Nuevo concepto",
+      "penaltyAria": "Multa por «{name}»",
+      "penaltyPlaceholder": "Importe o tarea",
+      "moveItem": "Mover el concepto «{name}»",
+      "removeItem": "Eliminar el concepto «{name}»",
+      "unnamedItem": "sin nombre",
+      "addItem": "Concepto",
+      "addItemTo": "Añadir concepto a «{category}»",
+      "emptyCategory": "Vacía: añade un concepto o arrastra uno aquí.",
+      "notesDue": "Plazo de pago",
+      "notesDuePlaceholder": "p. ej. a final de mes, efectivo o PayPal",
+      "notesTreasurer": "Tesorero/a",
+      "notesTreasurerPlaceholder": "p. ej. Lena (n.º 7)",
+      "notesExtra": "Observaciones",
+      "notesExtraPlaceholder": "p. ej. El dinero es para el viaje de fin de temporada.",
+      "sheetFooter": "Creado con Statix – statix-app.de",
+      "overviewTitle": "Resumen",
+      "statItems": "Conceptos",
+      "statCategories": "Categorías",
+      "statRange": "Importes",
+      "statTasks": "Tareas",
+      "statNone": "–",
+      "outlineTitle": "Ir a",
+      "outlineCount": "{count}",
+      "suggestionsTitle": "Añadir rápido",
+      "suggestionAdd": "Añadir «{name}»",
+      "suggestionsEmpty": "Ya están todos los clásicos.",
+      "summaryCount": "{count, plural, =0 {Aún no hay conceptos} one {# concepto} other {# conceptos}}",
+      "downloadCta": "Descargar PDF",
+      "downloading": "Creando el PDF …",
+      "downloaded": "Listo: {file} se ha descargado.",
+      "downloadError": "No se pudo crear el PDF. Comprueba tu conexión e inténtalo de nuevo.",
+      "emptyCatalog": "Añade al menos un concepto para poder crear el PDF.",
+      "privacyNote": "Se crea en tu navegador: nada va a un servidor. Tu borrador se queda en este dispositivo.",
+      "resetCta": "Empezar de nuevo",
+      "undo": "Deshacer",
+      "removedItem": "«{name}» eliminado",
+      "removedCategory": "Categoría «{name}» eliminada",
+      "templateApplied": "Plantilla «{name}» cargada",
+      "resetDone": "Empezado de nuevo",
+      "addedSuggestion": "«{name}» añadido",
+      "dragLift": "Concepto «{name}» seleccionado. Muévelo con las flechas, suéltalo con la barra espaciadora, cancela con Escape.",
+      "dragMove": "Posición {position}",
+      "dragDrop": "Soltado en la posición {position}.",
+      "dragCancel": "Movimiento cancelado.",
+      "appHint": "En lugar de una lista de palotes: en la app Statix anotas multas con dos toques.",
+      "appHintLink": "Así funciona la caja del equipo",
+      "dragInstructions": "Pulsa espacio para coger, usa las flechas para mover y espacio para soltar."
+    },
+    "categories": {
+      "training": "Entrenamiento",
+      "game": "Partido",
+      "team": "Vestuario y equipo"
+    },
+    "items": {
+      "lateTraining": "Llegar tarde al entrenamiento",
+      "missedTraining": "Faltar al entrenamiento sin avisar",
+      "forgotKitTraining": "Olvidar la ropa de entrenamiento",
+      "lateCancellation": "Cancelar el mismo día sin motivo",
+      "latePhysio": "Llegar tarde a fisio / vídeo",
+      "lateGame": "Llegar tarde a la cita (partido)",
+      "missedGame": "Faltar a un partido sin avisar",
+      "forgotJersey": "Olvidar la camiseta",
+      "forgotShoes": "Olvidar las zapatillas",
+      "twoMinutesDissent": "2 minutos por protestar",
+      "redCard": "Tarjeta roja (antideportiva)",
+      "blueCard": "Tarjeta azul (con informe)",
+      "phoneInLockerRoom": "Suena el móvil en el vestuario",
+      "missedTeamEvent": "Faltar a la cena del equipo sin avisar",
+      "birthday": "Cumpleaños"
+    },
+    "tasks": {
+      "lateTraining": "Inflar los balones",
+      "missedTraining": "Recoger conos y balones tras el entrenamiento",
+      "forgotKitTraining": "Recoger los petos tras el entrenamiento",
+      "lateCancellation": "Inflar los balones",
+      "latePhysio": "Inflar los balones",
+      "lateGame": "Llevar los balones al próximo partido",
+      "missedGame": "Ayudar a montar en el próximo partido en casa",
+      "forgotJersey": "Lavar una vez el juego de camisetas",
+      "forgotShoes": "Traer bebidas al próximo entrenamiento",
+      "twoMinutesDissent": "Barrer el vestuario tras el entrenamiento",
+      "redCard": "Traer un bizcocho al próximo partido en casa",
+      "blueCard": "Traer un bizcocho al próximo partido en casa",
+      "phoneInLockerRoom": "Ordenar el vestuario tras el partido",
+      "missedTeamEvent": "Traer un bizcocho al próximo entrenamiento",
+      "birthday": "Una caja de bebidas o un bizcocho para todos"
+    },
+    "pdf": {
+      "kicker": "Reglamento de multas",
+      "untitledTeam": "Nuestro equipo",
+      "seasonLine": "Temporada {season}",
+      "or": "o",
+      "dueLabel": "Plazo de pago",
+      "treasurerLabel": "Tesorero/a",
+      "notesLabel": "Observaciones",
+      "footerCredit": "Creado con Statix – statix-app.de",
+      "footerApp": "La caja del equipo también se puede llevar en la app Statix: multas con dos toques, cada jugadora ve su propia cuenta.",
+      "page": "Página {page} de {total}",
+      "fileBase": "reglamento-de-multas"
+    },
+    "tips": {
+      "kicker": "Antes de colgarlo",
+      "title": "Qué hace bueno un reglamento de multas",
+      "description": "Un reglamento de multas debe crear compromiso, no discusiones. Cuatro cosas lo deciden.",
+      "items": [
+        {
+          "title": "Decidirlo juntos",
+          "text": "Presenta el borrador al equipo al inicio de la temporada y votadlo. Un reglamento que todos han apoyado se paga; uno impuesto por el entrenador se discute."
+        },
+        {
+          "title": "Redactarlo con claridad",
+          "text": "¿Qué significa «llegar tarde»? ¿Cinco minutos después del inicio, en el punto de encuentro? Cuanto más preciso el concepto, menos debate el día de pago."
+        },
+        {
+          "title": "Ajustar los importes a la liga",
+          "text": "En ligas amateurs bastan de uno a cinco euros; quien cobra paga más. La multa debe notarse, pero nunca alejar a nadie del entrenamiento."
+        },
+        {
+          "title": "Decir adónde va el dinero",
+          "text": "Fiesta de fin de temporada, viaje del equipo, balones nuevos: cuando está claro para qué se recauda, la multa se convierte en una aportación. En cantera, las tareas sustituyen al dinero."
+        }
+      ]
+    },
+    "app": {
+      "kicker": "Después de colgarlo",
+      "title": "La caja la llevas en la app",
+      "description": "El reglamento está colgado; ahora falta la lista de palotes. En Statix el reglamento es la lista de precios y cada multa se anota con dos toques.",
+      "bullets": [
+        "Anotar multas con dos toques: elegir jugadora, elegir motivo, listo.",
+        "Cada jugadora ve su propia cuenta: lo pendiente y lo pagado.",
+        "Importes pendientes y pagados de todo el equipo de un vistazo.",
+        "Una jugadora puede llevar la caja sin tener derechos de entrenador."
+      ],
+      "featureLink": "Ver la caja del equipo",
+      "screenshotAlt": "El reglamento de multas en la app Statix: motivos como «Llegar tarde al entrenamiento» u «Olvidar la camiseta» con su importe y cuántas veces se han puesto.",
+      "screenshotLabel": "El reglamento en Statix"
+    },
+    "faq": {
+      "kicker": "Preguntas frecuentes",
+      "title": "Preguntas sobre el reglamento de multas",
+      "description": "Qué incluir, qué importes poner y qué pasa con tus datos.",
+      "items": [
+        {
+          "question": "¿Qué debe incluir el reglamento de multas de un equipo de balonmano?",
+          "answer": "Los clásicos son llegar tarde a entrenamientos y partidos, faltar sin avisar, olvidar la camiseta o las zapatillas, exclusiones innecesarias por protestar, rojas por conducta antideportiva y el móvil en el vestuario. A eso se suman reglas del equipo como la caja de bebidas por el cumpleaños. Casi ningún equipo necesita más de 15 a 20 conceptos."
+        },
+        {
+          "question": "¿Qué importes son razonables?",
+          "answer": "En equipos aficionados y de ligas regionales son habituales de 1 a 5 euros por pequeñeces y de 10 a 25 euros por faltar a un partido sin avisar. En ligas superiores los importes son bastante más altos. Lo importante es que el equipo los fije en conjunto y que nunca impidan a nadie venir."
+        },
+        {
+          "question": "¿Tienen sentido las multas de dinero en cantera?",
+          "answer": "Normalmente no: al final pagan los padres. Funcionan mejor las tareas para el equipo: inflar balones, recoger conos, un bizcocho para el partido en casa. Por eso la plantilla de cantera apuesta por tareas y como mucho importes simbólicos."
+        },
+        {
+          "question": "¿Es vinculante un reglamento de multas?",
+          "answer": "Un reglamento de multas es un acuerdo voluntario dentro del equipo, no un estatuto del club. Funciona cuando el equipo lo aprueba en conjunto al inicio de la temporada. Imprimirlo y que todas lo firmen evita discusiones después."
+        },
+        {
+          "question": "¿Se guardan o envían mis datos?",
+          "answer": "No. El PDF se crea por completo en tu navegador y no se transmite nada a ningún servidor. Para que puedas seguir trabajando, el navegador recuerda tu borrador en este dispositivo; «Empezar de nuevo» lo borra."
+        },
+        {
+          "question": "¿Cómo llevo la caja del equipo después?",
+          "answer": "En papel con una lista por jugadora o en la app Statix: allí el reglamento es la lista de precios, una multa se anota con dos toques y cada jugadora ve su propia cuenta con lo pendiente y lo pagado."
+        }
+      ]
+    },
+    "cta": {
+      "kicker": "Caja, plantilla, estadística",
+      "title": "Una app para todo lo que pasa fuera de la pista",
+      "description": "Multas, citas y confirmaciones, camisetas y la estadística de cada partido: todo en Statix, gratis para empezar.",
+      "linkLabel": "La caja del equipo en Statix"
     }
   }
 }

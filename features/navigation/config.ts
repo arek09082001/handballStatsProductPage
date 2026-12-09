@@ -96,6 +96,7 @@ const toolsGroup: NavigationGroup = {
       href: '/handball-statistik-excel-vorlage',
       labelKey: 'excelTemplate',
     },
+    { ident: 32, href: '/strafenkatalog-generator', labelKey: 'fineCatalog' },
   ],
 };
 

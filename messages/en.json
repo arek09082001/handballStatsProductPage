@@ -325,6 +325,7 @@
       "forYouthCoaches": "For youth coaches",
       "shotQuotaCalculator": "Shot quota calculator",
       "excelTemplate": "Excel template",
+      "fineCatalog": "Fine catalogue",
       "ratgeber": "Guide",
       "aboutStatix": "What is Statix?",
       "experiences": "Experiences",
@@ -7378,6 +7379,10 @@
         "filmingGuide": {
           "title": "How to film a handball match",
           "text": "Camera, tripod, position and sound – what a usable recording takes."
+        },
+        "fineCatalogGenerator": {
+          "title": "Fine catalogue generator",
+          "text": "Pick a template, adjust items and amounts, download a PDF for the locker room."
         }
       },
       "filmKicker": "The short version",
@@ -7485,6 +7490,11 @@
           "href": "/handball-statistik-excel-vorlage",
           "title": "Excel template for handball statistics",
           "description": "A finished spreadsheet with the key figures, for when you want to start on paper and in Excel first."
+        },
+        {
+          "href": "/strafenkatalog-generator",
+          "title": "Fine catalogue generator",
+          "description": "Adapt a fine catalogue from a template and download it as a print-ready PDF for the locker room."
         }
       ]
     },
@@ -7765,6 +7775,231 @@
       "title": "Statistics first, then every scene at the push of a button",
       "description": "Live statistics are free for everyone today – and they are what later finds every scene in the video. We are currently enabling the video features for selected accounts.",
       "linkLabel": "Request access to the video beta"
+    }
+  },
+  "fineCatalogPage": {
+    "hero": {
+      "kicker": "Free generator",
+      "titleLead": "Create a handball",
+      "titleHighlight": "fine catalogue",
+      "lede": "Pick a template, adjust the items and amounts, download it as a PDF – ready to hang in the locker room or post in the team chat. No sign-up, and everything stays in your browser.",
+      "facts": [
+        "5 templates from youth to pro",
+        "Edit right on the sheet, sort by drag and drop",
+        "A4 PDF in your browser, no sign-up"
+      ]
+    },
+    "generator": {
+      "templateLegend": "Start from a template",
+      "templates": {
+        "hobby": {
+          "label": "Recreational",
+          "description": "Leisure and mixed teams: small amounts, the drinks crate matters more than the kitty."
+        },
+        "youth": {
+          "label": "Youth",
+          "description": "Tasks instead of money – pumping up balls, baking a cake – and at most symbolic amounts."
+        },
+        "active": {
+          "label": "Seniors",
+          "description": "Men's and women's amateur leagues: typical amounts between 2 and 25 euros."
+        },
+        "elite": {
+          "label": "Elite / pro",
+          "description": "Upper leagues: higher amounts, plus physio and video sessions."
+        },
+        "blank": {
+          "label": "Blank",
+          "description": "Three empty categories – you fill in everything yourself."
+        }
+      },
+      "sheetLabel": "Your fine catalogue – edit it right on the sheet",
+      "editHint": "Tap any text to change it. Drag the handle to move an item.",
+      "penaltyHint": "Fine: amount (2.50), task (pump up the balls) or both (0.50 or cake).",
+      "teamNameLabel": "Team",
+      "teamNamePlaceholder": "Your team's name",
+      "seasonLabel": "Season",
+      "seasonPlaceholder": "2026/27",
+      "categoryNameLabel": "Category name",
+      "newCategoryName": "New category",
+      "moveCategory": "Move category “{name}”",
+      "removeCategory": "Delete category “{name}”",
+      "addCategory": "Add category",
+      "itemLabelAria": "Item {position} in {category}",
+      "itemPlaceholder": "New item",
+      "penaltyAria": "Fine for “{name}”",
+      "penaltyPlaceholder": "Amount or task",
+      "moveItem": "Move item “{name}”",
+      "removeItem": "Delete item “{name}”",
+      "unnamedItem": "unnamed",
+      "addItem": "Item",
+      "addItemTo": "Add item to “{category}”",
+      "emptyCategory": "Empty – add an item or drag one here.",
+      "notesDue": "Due",
+      "notesDuePlaceholder": "e.g. by month end, cash or PayPal",
+      "notesTreasurer": "Treasurer",
+      "notesTreasurerPlaceholder": "e.g. Lena (no. 7)",
+      "notesExtra": "Notes",
+      "notesExtraPlaceholder": "e.g. The money goes towards the season trip.",
+      "sheetFooter": "Created with Statix – statix-app.de",
+      "overviewTitle": "Overview",
+      "statItems": "Items",
+      "statCategories": "Categories",
+      "statRange": "Amounts",
+      "statTasks": "Tasks",
+      "statNone": "–",
+      "outlineTitle": "Jump to",
+      "outlineCount": "{count}",
+      "suggestionsTitle": "Quick add",
+      "suggestionAdd": "Add “{name}”",
+      "suggestionsEmpty": "All the classics are already in.",
+      "summaryCount": "{count, plural, =0 {No items yet} one {# item} other {# items}}",
+      "downloadCta": "Download PDF",
+      "downloading": "Creating PDF …",
+      "downloaded": "Done – {file} has been downloaded.",
+      "downloadError": "The PDF could not be created. Please check your connection and try again.",
+      "emptyCatalog": "Add at least one item, then the PDF can be created.",
+      "privacyNote": "Created in your browser – nothing goes to a server. Your draft stays on this device.",
+      "resetCta": "Start over",
+      "undo": "Undo",
+      "removedItem": "“{name}” deleted",
+      "removedCategory": "Category “{name}” deleted",
+      "templateApplied": "Template “{name}” loaded",
+      "resetDone": "Started over",
+      "addedSuggestion": "“{name}” added",
+      "dragLift": "Picked up item “{name}”. Use the arrow keys to move, space to drop, escape to cancel.",
+      "dragMove": "Position {position}",
+      "dragDrop": "Dropped at position {position}.",
+      "dragCancel": "Move cancelled.",
+      "appHint": "Instead of a tally sheet: in the Statix app you record fines with two taps.",
+      "appHintLink": "How the team kitty works",
+      "dragInstructions": "Press space to pick up, use the arrow keys to move, press space to drop."
+    },
+    "categories": {
+      "training": "Training",
+      "game": "Match",
+      "team": "Locker room & team"
+    },
+    "items": {
+      "lateTraining": "Late for training",
+      "missedTraining": "Missed training without notice",
+      "forgotKitTraining": "Forgot training kit",
+      "lateCancellation": "Cancelled on the training day without reason",
+      "latePhysio": "Late for physio / video session",
+      "lateGame": "Late at the meeting point (match)",
+      "missedGame": "Missed a match without notice",
+      "forgotJersey": "Forgot jersey",
+      "forgotShoes": "Forgot indoor shoes",
+      "twoMinutesDissent": "2 minutes for dissent",
+      "redCard": "Red card (unsporting)",
+      "blueCard": "Blue card (with report)",
+      "phoneInLockerRoom": "Phone rings in the locker room",
+      "missedTeamEvent": "Missed team night without notice",
+      "birthday": "Birthday"
+    },
+    "tasks": {
+      "lateTraining": "Pump up the balls",
+      "missedTraining": "Put away cones and balls after training",
+      "forgotKitTraining": "Collect the bibs after training",
+      "lateCancellation": "Pump up the balls",
+      "latePhysio": "Pump up the balls",
+      "lateGame": "Bring the balls to the next match",
+      "missedGame": "Help set up at the next home game",
+      "forgotJersey": "Wash the jersey set once",
+      "forgotShoes": "Bring drinks to the next training",
+      "twoMinutesDissent": "Sweep the locker room after training",
+      "redCard": "Bring a cake to the next home game",
+      "blueCard": "Bring a cake to the next home game",
+      "phoneInLockerRoom": "Tidy the locker room after the match",
+      "missedTeamEvent": "Bring a cake to the next training",
+      "birthday": "A crate of drinks or a cake for everyone"
+    },
+    "pdf": {
+      "kicker": "Fine catalogue",
+      "untitledTeam": "Our team",
+      "seasonLine": "Season {season}",
+      "or": "or",
+      "dueLabel": "Due",
+      "treasurerLabel": "Treasurer",
+      "notesLabel": "Notes",
+      "footerCredit": "Created with Statix – statix-app.de",
+      "footerApp": "The team kitty can also be kept in the Statix app: record fines with two taps, every player sees her own account.",
+      "page": "Page {page} of {total}",
+      "fileBase": "fine-catalogue"
+    },
+    "tips": {
+      "kicker": "Before you hang it up",
+      "title": "What makes a good fine catalogue",
+      "description": "A fine catalogue should create commitment, not arguments. Four things decide that.",
+      "items": [
+        {
+          "title": "Decide together",
+          "text": "Present the draft to the team at the start of the season and vote on it. A catalogue everyone agreed to gets paid – one handed down by the coach gets debated."
+        },
+        {
+          "title": "Word it clearly",
+          "text": "What does “late” mean? Five minutes after training starts, at the meeting point? The more precise the item, the less debate on payday."
+        },
+        {
+          "title": "Match the amounts to the league",
+          "text": "In amateur leagues one to five euros is enough; players who earn money pay more. A fine should be noticeable, but never keep anyone away from training."
+        },
+        {
+          "title": "Say where the money goes",
+          "text": "End-of-season party, team trip, new balls: once it is clear what the money is for, a fine becomes a contribution. In youth teams, tasks replace money altogether."
+        }
+      ]
+    },
+    "app": {
+      "kicker": "After it is on the wall",
+      "title": "Keep the kitty in the app",
+      "description": "The catalogue is up, now the tally sheet is missing. In Statix the catalogue is the price list, and every fine takes two taps.",
+      "bullets": [
+        "Record fines with two taps – pick the player, pick the reason, done.",
+        "Every player sees her own account: what is open, what is paid.",
+        "Open and paid amounts for the whole team at a glance.",
+        "A player can run the kitty without getting coach rights."
+      ],
+      "featureLink": "See the team kitty",
+      "screenshotAlt": "The fine catalogue in the Statix app: reasons such as “Late for training” or “Forgot jersey” with their amount and how often they were given.",
+      "screenshotLabel": "The catalogue in Statix"
+    },
+    "faq": {
+      "kicker": "FAQ",
+      "title": "Questions about the fine catalogue",
+      "description": "What belongs in the catalogue, how high fines should be and what happens to your data.",
+      "items": [
+        {
+          "question": "What belongs in a fine catalogue for a handball team?",
+          "answer": "The classics are being late for training and matches, missing without notice, a forgotten jersey or indoor shoes, needless suspensions for dissent, red cards for unsporting behaviour and the phone in the locker room. Add team rules such as the drinks crate on your birthday. Hardly any team needs more than 15 to 20 items."
+        },
+        {
+          "question": "How high should the fines be?",
+          "answer": "In recreational and lower amateur teams, 1 to 5 euros for small things and 10 to 25 euros for missing a match without notice are common. Higher leagues charge considerably more. What matters is that the team sets the amounts together and that they never keep anyone from showing up."
+        },
+        {
+          "question": "Do money fines make sense in youth teams?",
+          "answer": "Usually not – in the end the parents pay. Tasks for the team work better: pumping up balls, putting away cones, a cake for the home game. That is why the youth template relies on tasks and at most symbolic amounts."
+        },
+        {
+          "question": "Is a fine catalogue binding?",
+          "answer": "A fine catalogue is a voluntary agreement within the team, not club statutes. It holds when the team decides on it together at the start of the season. Print it and have everyone sign it, and you avoid discussions later."
+        },
+        {
+          "question": "Are my entries stored or sent anywhere?",
+          "answer": "No. The PDF is created entirely in your browser; nothing is transmitted to a server. So you can keep working, the browser remembers your draft on this device; “Start over” deletes it."
+        },
+        {
+          "question": "How do I keep the team kitty after it is up?",
+          "answer": "On paper with a tally per player, or in the Statix app: there the catalogue is the price list, a fine takes two taps, and every player sees her own account with open and paid amounts."
+        }
+      ]
+    },
+    "cta": {
+      "kicker": "Kitty, squad, statistics",
+      "title": "One app for everything off the court",
+      "description": "Fines, appointments and replies, jerseys and the statistics of every match – in one place in Statix, free to start.",
+      "linkLabel": "The team kitty in Statix"
     }
   }
 }

@@ -74,3 +74,12 @@ export function trackCheckoutClick(selection: {
 export function trackPreferredSourceClick() {
   track('preferred_source_click');
 }
+
+/**
+ * A fine catalogue left the generator as a PDF. Only the starting template is
+ * sent — never the team name or any line of the catalogue, which stay in the
+ * browser.
+ */
+export function trackFineCatalogDownload(template: string) {
+  track('fine_catalog_pdf', { template });
+}
