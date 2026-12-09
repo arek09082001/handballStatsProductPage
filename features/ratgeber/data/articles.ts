@@ -56,6 +56,7 @@ import { handballStatistikVereinEinfuehren } from './articles/handball-statistik
 import { handballspieleLivestreamen } from './articles/handballspiele-livestreamen';
 import { handballspielFilmen } from './articles/handballspiel-filmen';
 import { handballVideobesprechung } from './articles/handball-videobesprechung';
+import { handballStrafenkatalog } from './articles/handball-strafenkatalog';
 
 /** URL segment for the Ratgeber section. Change here to rename the section. */
 export const RATGEBER_BASE_PATH = '/ratgeber';
@@ -132,6 +133,7 @@ export const ARTICLES: Article[] = [
   handballspieleLivestreamen,
   handballspielFilmen,
   handballVideobesprechung,
+  handballStrafenkatalog,
 ];
 
 /** Articles sorted newest-first by publication date. */
