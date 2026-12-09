@@ -2,6 +2,7 @@
 
 import { useTranslations } from 'next-intl';
 import BoardCta from '@/components/custom-ui/board-cta';
+import TestimonialQuote from '@/features/erfahrungen/components/testimonial-quote';
 import BoardFaq from '@/components/custom-ui/board-faq';
 import FreeHeader from '../components/free-header';
 import FreeScope from '../components/free-scope';
@@ -29,6 +30,7 @@ export default function KostenlosPage() {
       <FreeDemo />
       <FreeWhy />
       <FreeAlternatives />
+      <TestimonialQuote index={1} />
       <BoardFaq
         id='faq'
         kicker={t('faq.kicker')}
