@@ -20,6 +20,7 @@ export const RATGEBER_TOOL_PATHS = [
   '/wurfquote-rechner',
   '/handball-taktikboard',
   '/handball-statistik-excel-vorlage',
+  '/strafenkatalog-generator',
 ] as const;
 
 /** The German wording, for anything rendered on the server. */

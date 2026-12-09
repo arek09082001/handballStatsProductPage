@@ -160,6 +160,7 @@ ${ratgeber}
 - Für Jugendtrainer (Erfassen von der Bank, Entwicklung zeigen, Live-Ticker für Eltern): ${absoluteUrl('/fuer-jugendtrainer')}
 - Erfahrungen (wie Statix entsteht und wie Feedback aus der Halle einfließt; bisher ohne veröffentlichte Trainer-Zitate): ${absoluteUrl('/erfahrungen')}
 - Handball-Statistik Excel-Vorlage (kostenloser XLSX-Download ohne Anmeldung, sechs Blätter mit fertigen Formeln für Wurfquote, Siebenmeter-Quote und Paradenquote und einem Wurfbild je Wurfzone; taugt als Vorlage für Statistik und Spielanalyse): ${absoluteUrl('/handball-statistik-excel-vorlage')}
+- Strafenkatalog-Generator (kostenloses Tool ohne Anmeldung: Strafenkatalog für eine Handballmannschaft aus Vorlagen für Hobby, Jugend, Aktive und Leistungsklasse anpassen – Betrag oder Aufgabe je Posten – und als A4-PDF im Browser erzeugen; keine Daten an den Server): ${absoluteUrl('/strafenkatalog-generator')}
 - Alle Funktionen (Index mit einer eigenen Seite je Funktion, inklusive Screenshots, Ablauf und ausdrücklichen Grenzen): ${absoluteUrl(FEATURES_PAGE_PATH)}
 - Was ist Statix (Marken- und Produktüberblick): ${absoluteUrl('/was-ist-statix')}
 - Ratgeber: ${absoluteUrl(RATGEBER_BASE_PATH)}

@@ -325,6 +325,7 @@
       "forYouthCoaches": "Pour les entraîneurs de jeunes",
       "shotQuotaCalculator": "Calculateur de réussite au tir",
       "excelTemplate": "Modèle Excel",
+      "fineCatalog": "Barème d’amendes",
       "ratgeber": "Guide",
       "aboutStatix": "Qu’est-ce que Statix ?",
       "experiences": "Témoignages",
@@ -7378,6 +7379,10 @@
         "filmingGuide": {
           "title": "Bien filmer un match de handball",
           "text": "Caméra, trépied, position et son : ce qu'il faut pour un enregistrement exploitable."
+        },
+        "fineCatalogGenerator": {
+          "title": "Générateur de barème d’amendes",
+          "text": "Choisir un modèle, ajuster postes et montants, télécharger un PDF pour le vestiaire."
         }
       },
       "filmKicker": "En bref",
@@ -7485,6 +7490,11 @@
           "href": "/handball-statistik-excel-vorlage",
           "title": "Modèle Excel pour la statistique handball",
           "description": "Un tableau prêt à l'emploi avec les indicateurs essentiels, si vous voulez d'abord démarrer sur papier et dans Excel."
+        },
+        {
+          "href": "/strafenkatalog-generator",
+          "title": "Générateur de barème d’amendes",
+          "description": "Adapter un barème d’amendes à partir d’un modèle et le télécharger en PDF prêt à imprimer."
         }
       ]
     },
@@ -7765,6 +7775,231 @@
       "title": "D'abord les statistiques, puis chaque action en un clic",
       "description": "Les statistiques en direct sont gratuites pour tous dès aujourd'hui, et ce sont elles qui retrouvent ensuite chaque action dans la vidéo. Nous activons actuellement les fonctions vidéo pour des comptes sélectionnés.",
       "linkLabel": "Demander l'accès à la bêta vidéo"
+    }
+  },
+  "fineCatalogPage": {
+    "hero": {
+      "kicker": "Générateur gratuit",
+      "titleLead": "Créer le barème d’amendes",
+      "titleHighlight": "de ton équipe de handball",
+      "lede": "Choisis un modèle, ajuste les postes et les montants, télécharge-le en PDF – prêt à afficher au vestiaire ou à partager dans le groupe de l’équipe. Sans inscription, et tout reste dans ton navigateur.",
+      "facts": [
+        "5 modèles, des jeunes aux pros",
+        "Modifier sur la feuille, trier par glisser-déposer",
+        "PDF A4 dans le navigateur, sans inscription"
+      ]
+    },
+    "generator": {
+      "templateLegend": "Partir d’un modèle",
+      "templates": {
+        "hobby": {
+          "label": "Loisir",
+          "description": "Équipes loisir et mixtes : petits montants, le pack de boissons compte plus que la caisse."
+        },
+        "youth": {
+          "label": "Jeunes",
+          "description": "Des tâches plutôt que de l’argent – gonfler les ballons, apporter un gâteau – et au plus des montants symboliques."
+        },
+        "active": {
+          "label": "Seniors",
+          "description": "Hommes et femmes, niveau départemental et régional : montants habituels entre 2 et 25 euros."
+        },
+        "elite": {
+          "label": "Haut niveau / pro",
+          "description": "Divisions supérieures : montants plus élevés, plus kiné et vidéo."
+        },
+        "blank": {
+          "label": "Vide",
+          "description": "Trois catégories vides – tu remplis tout toi-même."
+        }
+      },
+      "sheetLabel": "Ton barème d’amendes – à modifier directement sur la feuille",
+      "editHint": "Touche n’importe quel texte pour le modifier. Fais glisser la poignée pour déplacer un poste.",
+      "penaltyHint": "Sanction : montant (2,50), tâche (gonfler les ballons) ou les deux (0,50 ou gâteau).",
+      "teamNameLabel": "Équipe",
+      "teamNamePlaceholder": "Nom de ton équipe",
+      "seasonLabel": "Saison",
+      "seasonPlaceholder": "2026/27",
+      "categoryNameLabel": "Nom de la catégorie",
+      "newCategoryName": "Nouvelle catégorie",
+      "moveCategory": "Déplacer la catégorie « {name} »",
+      "removeCategory": "Supprimer la catégorie « {name} »",
+      "addCategory": "Ajouter une catégorie",
+      "itemLabelAria": "Poste {position} dans {category}",
+      "itemPlaceholder": "Nouveau poste",
+      "penaltyAria": "Sanction pour « {name} »",
+      "penaltyPlaceholder": "Montant ou tâche",
+      "moveItem": "Déplacer le poste « {name} »",
+      "removeItem": "Supprimer le poste « {name} »",
+      "unnamedItem": "sans nom",
+      "addItem": "Poste",
+      "addItemTo": "Ajouter un poste à « {category} »",
+      "emptyCategory": "Vide – ajoute un poste ou fais-en glisser un ici.",
+      "notesDue": "Échéance",
+      "notesDuePlaceholder": "p. ex. fin du mois, espèces ou PayPal",
+      "notesTreasurer": "Trésorier/ère",
+      "notesTreasurerPlaceholder": "p. ex. Lena (n° 7)",
+      "notesExtra": "Remarques",
+      "notesExtraPlaceholder": "p. ex. L’argent finance la sortie de fin de saison.",
+      "sheetFooter": "Créé avec Statix – statix-app.de",
+      "overviewTitle": "Vue d’ensemble",
+      "statItems": "Postes",
+      "statCategories": "Catégories",
+      "statRange": "Montants",
+      "statTasks": "Tâches",
+      "statNone": "–",
+      "outlineTitle": "Aller à",
+      "outlineCount": "{count}",
+      "suggestionsTitle": "Ajout rapide",
+      "suggestionAdd": "Ajouter « {name} »",
+      "suggestionsEmpty": "Tous les classiques y sont déjà.",
+      "summaryCount": "{count, plural, =0 {Pas encore de poste} one {# poste} other {# postes}}",
+      "downloadCta": "Télécharger le PDF",
+      "downloading": "Création du PDF …",
+      "downloaded": "C’est fait – {file} a été téléchargé.",
+      "downloadError": "Le PDF n’a pas pu être créé. Vérifie ta connexion et réessaie.",
+      "emptyCatalog": "Ajoute au moins un poste pour pouvoir créer le PDF.",
+      "privacyNote": "Créé dans ton navigateur – rien ne part vers un serveur. Ton brouillon reste sur cet appareil.",
+      "resetCta": "Recommencer",
+      "undo": "Annuler",
+      "removedItem": "« {name} » supprimé",
+      "removedCategory": "Catégorie « {name} » supprimée",
+      "templateApplied": "Modèle « {name} » chargé",
+      "resetDone": "Nouveau départ",
+      "addedSuggestion": "« {name} » ajouté",
+      "dragLift": "Poste « {name} » saisi. Déplace-le avec les flèches, dépose-le avec Espace, annule avec Échap.",
+      "dragMove": "Position {position}",
+      "dragDrop": "Déposé à la position {position}.",
+      "dragCancel": "Déplacement annulé.",
+      "appHint": "Au lieu d’une liste à bâtons : dans l’app Statix, une amende se saisit en deux touches.",
+      "appHintLink": "Comment fonctionne la caisse d’équipe",
+      "dragInstructions": "Espace pour saisir, flèches pour déplacer, Espace pour déposer."
+    },
+    "categories": {
+      "training": "Entraînement",
+      "game": "Match",
+      "team": "Vestiaire & équipe"
+    },
+    "items": {
+      "lateTraining": "Retard à l’entraînement",
+      "missedTraining": "Absence à l’entraînement sans prévenir",
+      "forgotKitTraining": "Affaires d’entraînement oubliées",
+      "lateCancellation": "Désistement le jour même sans raison",
+      "latePhysio": "Retard au kiné / à la vidéo",
+      "lateGame": "Retard au rendez-vous (match)",
+      "missedGame": "Absence au match sans prévenir",
+      "forgotJersey": "Maillot oublié",
+      "forgotShoes": "Chaussures de salle oubliées",
+      "twoMinutesDissent": "2 minutes pour contestation",
+      "redCard": "Carton rouge (antisportif)",
+      "blueCard": "Carton bleu (avec rapport)",
+      "phoneInLockerRoom": "Téléphone qui sonne au vestiaire",
+      "missedTeamEvent": "Soirée d’équipe manquée sans prévenir",
+      "birthday": "Anniversaire"
+    },
+    "tasks": {
+      "lateTraining": "Gonfler les ballons",
+      "missedTraining": "Ranger plots et ballons après l’entraînement",
+      "forgotKitTraining": "Ramasser les chasubles après l’entraînement",
+      "lateCancellation": "Gonfler les ballons",
+      "latePhysio": "Gonfler les ballons",
+      "lateGame": "Apporter les ballons au prochain match",
+      "missedGame": "Aider à l’installation au prochain match à domicile",
+      "forgotJersey": "Laver le jeu de maillots une fois",
+      "forgotShoes": "Apporter les boissons au prochain entraînement",
+      "twoMinutesDissent": "Balayer le vestiaire après l’entraînement",
+      "redCard": "Apporter un gâteau au prochain match à domicile",
+      "blueCard": "Apporter un gâteau au prochain match à domicile",
+      "phoneInLockerRoom": "Ranger le vestiaire après le match",
+      "missedTeamEvent": "Apporter un gâteau au prochain entraînement",
+      "birthday": "Un pack de boissons ou un gâteau pour tout le monde"
+    },
+    "pdf": {
+      "kicker": "Barème d’amendes",
+      "untitledTeam": "Notre équipe",
+      "seasonLine": "Saison {season}",
+      "or": "ou",
+      "dueLabel": "Échéance",
+      "treasurerLabel": "Trésorier/ère",
+      "notesLabel": "Remarques",
+      "footerCredit": "Créé avec Statix – statix-app.de",
+      "footerApp": "La caisse peut aussi être tenue dans l’app Statix : amendes saisies en deux touches, chaque joueuse voit son propre compte.",
+      "page": "Page {page} sur {total}",
+      "fileBase": "bareme-amendes"
+    },
+    "tips": {
+      "kicker": "Avant de l’afficher",
+      "title": "Ce qui fait un bon barème d’amendes",
+      "description": "Un barème doit créer de l’engagement, pas des disputes. Quatre points le décident.",
+      "items": [
+        {
+          "title": "Le décider ensemble",
+          "text": "Présente le brouillon à l’équipe en début de saison et votez. Un barème que tout le monde a approuvé est payé ; un barème imposé par l’entraîneur est discuté."
+        },
+        {
+          "title": "Le formuler clairement",
+          "text": "Que veut dire « retard » ? Cinq minutes après le début, au point de rendez-vous ? Plus le poste est précis, moins il y a de débat le jour de la caisse."
+        },
+        {
+          "title": "Adapter les montants au niveau",
+          "text": "En amateur, un à cinq euros suffisent ; qui est payé paie davantage. L’amende doit se sentir, mais ne jamais éloigner quelqu’un de l’entraînement."
+        },
+        {
+          "title": "Dire où va l’argent",
+          "text": "Fête de fin de saison, voyage d’équipe, nouveaux ballons : quand on sait à quoi sert la collecte, l’amende devient une contribution. Chez les jeunes, les tâches remplacent entièrement l’argent."
+        }
+      ]
+    },
+    "app": {
+      "kicker": "Une fois affiché",
+      "title": "La caisse se tient dans l’app",
+      "description": "Le barème est affiché, il manque la liste à bâtons. Dans Statix, le barème est la liste de prix et chaque amende se saisit en deux touches.",
+      "bullets": [
+        "Saisir les amendes en deux touches : choisir la joueuse, choisir le motif, terminé.",
+        "Chaque joueuse voit son propre compte : ce qui est dû, ce qui est payé.",
+        "Montants dus et payés de toute l’équipe d’un coup d’œil.",
+        "Une joueuse peut tenir la caisse sans avoir les droits d’entraîneur."
+      ],
+      "featureLink": "Voir la caisse d’équipe",
+      "screenshotAlt": "Le barème d’amendes dans l’app Statix : des motifs comme « Retard à l’entraînement » ou « Maillot oublié » avec leur montant et le nombre de fois où ils ont été appliqués.",
+      "screenshotLabel": "Le barème dans Statix"
+    },
+    "faq": {
+      "kicker": "Questions fréquentes",
+      "title": "Questions sur le barème d’amendes",
+      "description": "Ce qu’il faut y mettre, quels montants choisir et ce que deviennent tes données.",
+      "items": [
+        {
+          "question": "Que doit contenir le barème d’amendes d’une équipe de handball ?",
+          "answer": "Les classiques sont les retards à l’entraînement et au match, les absences sans prévenir, le maillot ou les chaussures oubliés, les exclusions inutiles pour contestation, les cartons rouges pour comportement antisportif et le téléphone au vestiaire. S’y ajoutent des règles d’équipe comme le pack de boissons pour l’anniversaire. Presque aucune équipe n’a besoin de plus de 15 à 20 postes."
+        },
+        {
+          "question": "Quels montants sont raisonnables ?",
+          "answer": "Dans les équipes loisir et de niveau départemental, 1 à 5 euros pour les petites choses et 10 à 25 euros pour une absence au match sans prévenir sont courants. Les divisions supérieures appliquent nettement plus. L’essentiel est que l’équipe fixe les montants ensemble et qu’ils n’empêchent jamais personne de venir."
+        },
+        {
+          "question": "Les amendes en argent ont-elles un sens chez les jeunes ?",
+          "answer": "Généralement non – ce sont les parents qui paient. Les tâches pour l’équipe fonctionnent mieux : gonfler les ballons, ranger les plots, un gâteau pour le match à domicile. C’est pourquoi le modèle Jeunes mise sur des tâches et au plus des montants symboliques."
+        },
+        {
+          "question": "Un barème d’amendes est-il contraignant ?",
+          "answer": "Un barème d’amendes est un accord volontaire au sein de l’équipe, pas un statut du club. Il tient quand l’équipe le décide ensemble en début de saison. L’imprimer et le faire signer par tout le monde évite les discussions plus tard."
+        },
+        {
+          "question": "Mes saisies sont-elles enregistrées ou envoyées ?",
+          "answer": "Non. Le PDF est créé entièrement dans ton navigateur, rien n’est transmis à un serveur. Pour que tu puisses continuer, le navigateur garde ton brouillon sur cet appareil ; « Recommencer » le supprime."
+        },
+        {
+          "question": "Comment tenir la caisse d’équipe ensuite ?",
+          "answer": "Sur papier avec une liste par joueuse, ou dans l’app Statix : le barème y est la liste de prix, une amende se saisit en deux touches et chaque joueuse voit son propre compte avec les montants dus et payés."
+        }
+      ]
+    },
+    "cta": {
+      "kicker": "Caisse, effectif, statistiques",
+      "title": "Une app pour tout ce qui se passe hors du terrain",
+      "description": "Amendes, rendez-vous et réponses, maillots et statistiques de chaque match – au même endroit dans Statix, gratuit pour commencer.",
+      "linkLabel": "La caisse d’équipe dans Statix"
     }
   }
 }

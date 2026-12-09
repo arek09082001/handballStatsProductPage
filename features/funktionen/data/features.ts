@@ -72,6 +72,7 @@ export const FEATURE_RESOURCES = {
   recordingComparison: '/ratgeber/handball-statistik-zettel-excel-app',
   videoGuide: '/handball-videoanalyse',
   filmingGuide: '/ratgeber/handballspiel-filmen',
+  fineCatalogGenerator: '/strafenkatalog-generator',
 } as const;
 
 export type FeatureResourceId = keyof typeof FEATURE_RESOURCES;
@@ -731,6 +732,7 @@ export const FEATURE_RECORDS: FeatureRecord[] = [
       { src: '/strafen-katalog.png', width: 2560, height: 1600 },
     ],
     related: ['spieler-zugang', 'team-management', 'termine-und-teilnahme'],
+    resources: ['fineCatalogGenerator'],
     ogImage: '/strafen-kasse.png',
     meta: {
       title: 'Handball Mannschaftskasse & Strafenkatalog in der App',
