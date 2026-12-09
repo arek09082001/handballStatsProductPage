@@ -12,14 +12,38 @@ import {
 import {
   BEST_RATING,
   getAggregateRating,
+  getTestimonialClubNames,
+  joinGermanList,
   TESTIMONIALS,
   WORST_RATING,
 } from '@/features/erfahrungen/data/testimonials';
 
+/**
+ * Who is speaking on the page, derived from TESTIMONIALS so the copy cannot
+ * fall behind the data again. Up to two clubs are named; beyond that only
+ * the count, to keep the description under ~155 characters. Without
+ * testimonials it falls back to the "so entsteht Statix" wording. No ratings are mentioned:
+ * none have been given (see the rules in testimonials.ts).
+ */
+const clubNames = getTestimonialClubNames();
+const speakers =
+  clubNames.length > 2
+    ? `Trainer aus ${clubNames.length} Vereinen`
+    : `Trainer von ${joinGermanList(clubNames)}`;
+
+const META_DESCRIPTION =
+  clubNames.length > 0
+    ? `Echte Erfahrungen mit Statix: ${speakers} über ihre Arbeit mit der Handball-Statistik-App – und wie ihr Feedback einfließt.`
+    : 'Erfahrungen mit Statix: wer die Handball-Statistik-App entwickelt und wie Feedback aus der Halle in neue Funktionen einfließt.';
+
+const SCHEMA_DESCRIPTION =
+  clubNames.length > 0
+    ? `Echte Trainer-Stimmen zu Statix – ${speakers} – und wie die Handball-Statistik-App entsteht: der Weg von Feedback aus der Halle zur Funktion.`
+    : 'Wie Statix entsteht und wie Trainer damit arbeiten: die Geschichte hinter der Handball-Statistik-App und der Weg von Feedback aus der Halle zur Funktion.';
+
 export const metadata: Metadata = createPageMetadata({
   title: 'Statix Erfahrungen: So arbeiten Trainer mit der App',
-  description:
-    'Erfahrungen mit Statix: wer die Handball-Statistik-App entwickelt, wie Feedback aus der Halle einfließt – und warum hier keine erfundenen Bewertungen stehen.',
+  description: META_DESCRIPTION,
   path: ERFAHRUNGEN_PAGE_PATH,
   // Title already contains the brand – suppress the "| Statix" template suffix.
   absoluteTitle: true,
@@ -81,7 +105,7 @@ export default function Page() {
       <PageSchema
         id='erfahrungen'
         name='Statix Erfahrungen: So arbeiten Trainer mit der App'
-        description='Wie Statix entsteht und wie Trainer damit arbeiten: die Geschichte hinter der Handball-Statistik-App, der Weg von Feedback aus der Halle zur Funktion – und Trainer-Stimmen, sobald sie freigegeben sind.'
+        description={SCHEMA_DESCRIPTION}
         path={ERFAHRUNGEN_PAGE_PATH}
         imagePath='/heroImage.png'
         breadcrumbs={[
