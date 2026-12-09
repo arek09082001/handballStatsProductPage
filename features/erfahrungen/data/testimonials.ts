@@ -66,6 +66,33 @@ export function hasTestimonials(): boolean {
   return TESTIMONIALS.length > 0;
 }
 
+/**
+ * Club names of the published testimonials, de-duplicated in data order and
+ * without the legal-form suffix ("e. V."), for meta copy that should name who
+ * is speaking without going stale when a new voice is added.
+ * @returns Short club names, e.g. ['HC Fraureuth', 'TV Anrath'].
+ */
+export function getTestimonialClubNames(): string[] {
+  const names = TESTIMONIALS.map((testimonial) =>
+    testimonial.club.replace(/\s+e\.\s?V\.$/u, '').trim(),
+  );
+
+  return [...new Set(names)];
+}
+
+/**
+ * Joins names German-style: "A", "A und B", "A, B und C".
+ * @param names The names to join.
+ * @returns The joined list.
+ */
+export function joinGermanList(names: string[]): string {
+  if (names.length <= 1) {
+    return names.join('');
+  }
+
+  return `${names.slice(0, -1).join(', ')} und ${names[names.length - 1]}`;
+}
+
 export interface AggregateRating {
   ratingValue: number;
   reviewCount: number;

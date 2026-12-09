@@ -14,12 +14,16 @@ import {
 export const metadata: Metadata = createPageMetadata({
   // Search Console (Oct 2026): ~1,000 impressions at position 5–6 and a 2 %
   // click rate; "handballstatistiken" alone brought 542 of them at 0.9 %.
-  // The old title promised three verbs and no content. This one names what
-  // the page actually holds — the figures, their formulas and benchmarks —
-  // and the description the two free tools, which are what a click buys.
-  title: 'Handball-Statistiken: Formeln, Richtwerte & gratis Vorlage',
+  // Search Console (Dez. 2026): the closed form "handballstatistiken" grew to
+  // 1,350 impressions but still only 1.9 % CTR – the snippet never showed the
+  // word the way it was typed. Title and description now lead with it, name
+  // the doing ("selbst erfassen") for the buying intent and keep the free
+  // template as the reason to click. Absolute, because with the "| Statix"
+  // suffix the title would run past what a result shows.
+  title: 'Handballstatistiken selbst erfassen: Formeln, Vorlage & App',
+  absoluteTitle: true,
   description:
-    'Kostenlose Excel-Vorlage für Handballstatistiken: Wurfquote, Paradenquote und Angriffseffektivität mit Formeln und Richtwerten verständlich erklärt.',
+    'Handballstatistiken selbst erfassen: Wurfquote, Paradenquote & Co. mit Formeln und Richtwerten – plus gratis Excel-Vorlage und App fürs Live-Tracking.',
   path: STATS_PAGE_PATH,
   keywords: [
     'handball statistiken',
@@ -33,6 +37,9 @@ export const metadata: Metadata = createPageMetadata({
     'handball statistik formeln',
     'handball statistik richtwerte',
     'handballstatistiken',
+    'handballstatistiken erfassen',
+    'handballstatistiken vorlage',
+    'handballstatistiken app',
   ],
   imagePath: '/statsTableInGame.png',
 });
@@ -54,7 +61,7 @@ export default function Page() {
     <>
       <PageSchema
         id='handball-statistiken'
-        name='Handball-Statistiken: erfassen, berechnen, auswerten'
+        name='Handballstatistiken selbst erfassen: Formeln, Vorlage & App'
         description='Welche Handball-Statistiken es gibt, wie sie berechnet werden, welche Richtwerte im Amateurbereich gelten und wie Trainer sie live am Spielfeldrand erfassen.'
         path={STATS_PAGE_PATH}
         imagePath='/statsTableInGame.png'
