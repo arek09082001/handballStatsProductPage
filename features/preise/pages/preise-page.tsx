@@ -2,6 +2,7 @@
 
 import { useTranslations } from 'next-intl';
 import BoardCta from '@/components/custom-ui/board-cta';
+import TestimonialQuote from '@/features/erfahrungen/components/testimonial-quote';
 import BoardFaq, { type BoardFaqItem } from '@/components/custom-ui/board-faq';
 import PricingHeader from '../components/pricing-header';
 import PricingWhy from '../components/pricing-why';
@@ -52,6 +53,7 @@ export default function PreisePage({ sheet }: { sheet: PriceSheet }) {
       <PricingCompare sheet={sheet} />
       <PricingClub />
       <PricingAlternative />
+      <TestimonialQuote index={0} />
       <BoardFaq
         id='faq'
         kicker={t('faq.kicker')}
