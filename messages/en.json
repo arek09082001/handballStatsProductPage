@@ -944,6 +944,45 @@
             ]
           },
           {
+            "anchor": "app-analyse",
+            "title": "Session recording in the app (PostHog) – coaches and staff only",
+            "paragraphs": [
+              "Users with a coach or staff role are asked once in the app whether we may record how they use it. Only if they agree do we use PostHog for this. Players – including accounts signed in as a player in the currently selected team – are neither asked nor recorded.",
+              "What is recorded is the flow of use: pages opened, where users tap or click, scrolling, and where errors or drop-offs occur, plus technical details (browser, device type, screen size). Content is masked on the device before transmission: all text, inputs, images, photos and videos. Names, statistics, absence reasons or other information about players therefore never reach PostHog. Pages whose address contains an access link (shared reports, clips, invitations, surveys, livestream camera) are never recorded; access keys in addresses are removed before sending. Console output and network data are not captured.",
+              "The recording is linked to your account's internal ID, not to your name or email address. Data is sent to PostHog via our own domain and processed in the EU (Frankfurt am Main); it is not linked to visits to this website."
+            ],
+            "items": [
+              {
+                "label": "Purpose:",
+                "value": "Detecting usability problems, errors and drop-offs; improving the app's usability."
+              },
+              {
+                "label": "Data subjects:",
+                "value": "Adult users with a coach or staff role who have consented."
+              },
+              {
+                "label": "Legal basis:",
+                "value": "Consent (Art. 6(1)(a) GDPR; Section 25(1) TDDDG)."
+              },
+              {
+                "label": "Withdrawal:",
+                "value": "At any time with effect for the future in the app under Settings → App → “Help improve the app”. Recording stops immediately and the PostHog identifier on the device is deleted. Consent applies per device."
+              },
+              {
+                "label": "Retention:",
+                "value": "Session recordings are deleted automatically after 30 days."
+              },
+              {
+                "label": "Provider:",
+                "value": "PostHog Inc., 2261 Market St., #4008, San Francisco, CA 94114, USA; processing in the EU cloud (Frankfurt am Main); data processing agreement under Art. 28 GDPR, standard contractual clauses for any access from the USA."
+              },
+              {
+                "label": "Privacy policy:",
+                "url": "https://posthog.com/privacy"
+              }
+            ]
+          },
+          {
             "title": "Database and file storage (Supabase)",
             "paragraphs": [
               "All app data is stored in a PostgreSQL database of the service provider Supabase; club and sponsor logos are stored in the same provider's object storage. Hosting takes place in the EU (Frankfurt am Main region, Germany). Access to the database takes place exclusively server-side; there is no connection to the database from the browser. All tables are additionally locked by “row level security” with no permitting rule. Portrait photos and still images used for video calibration are kept in non-public areas of the same object storage and are only delivered after an authorisation check.",
