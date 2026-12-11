@@ -77,6 +77,8 @@ export default function DatenschutzContent() {
     title: string;
     paragraphs: string[];
     items?: Array<{ label: string; value?: string; url?: string }>;
+    /** Sprungmarke, auf die die App verlinkt (z. B. `app-analyse`). */
+    anchor?: string;
   }>;
   const childrenItems = childrenT.raw('items') as Array<{
     title: string;
@@ -341,7 +343,10 @@ export default function DatenschutzContent() {
         <Section title={appSectionsT('title')}>
           <p className={bodyText}>{appSectionsT('intro')}</p>
           {appSections.map((section, index) => (
-            <div key={section.title} className={index === 0 ? 'mt-6' : subBlock}>
+            <div
+              key={section.title}
+              id={section.anchor}
+              className={`${index === 0 ? 'mt-6' : subBlock} ${section.anchor ? 'scroll-mt-28' : ''}`}>
               <h3 className='font-display text-lg font-bold tracking-tight text-ink'>
                 {section.title}
               </h3>

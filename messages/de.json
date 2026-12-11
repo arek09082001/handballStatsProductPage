@@ -944,6 +944,45 @@
             ]
           },
           {
+            "anchor": "app-analyse",
+            "title": "Sitzungsaufzeichnung in der App (PostHog) – nur für Trainer und Betreuer",
+            "paragraphs": [
+              "Nutzer mit Trainer- oder Betreuerrolle werden in der App einmalig gefragt, ob wir aufzeichnen dürfen, wie sie die App bedienen. Nur bei Zustimmung setzen wir dafür PostHog ein. Spielerinnen und Spieler – auch Konten, die in der gerade gewählten Mannschaft als Spieler angemeldet sind – werden weder gefragt noch aufgezeichnet.",
+              "Aufgezeichnet wird der Ablauf der Bedienung: welche Seiten aufgerufen werden, wohin getippt oder geklickt wird, wie gescrollt wird und wo Fehler oder Abbrüche auftreten, dazu technische Angaben (Browser, Gerätetyp, Bildschirmgröße). Inhalte werden vor der Übertragung auf dem Gerät unkenntlich gemacht: sämtliche Texte, Eingaben, Bilder, Fotos und Videos. Namen, Statistiken, Abwesenheitsgründe oder sonstige Angaben zu Spielerinnen und Spielern gelangen dadurch nicht zu PostHog. Seiten, deren Adresse einen Zugangslink enthält (geteilte Berichte, Clips, Einladungen, Umfragen, Livestream-Kamera), werden nie aufgezeichnet; Zugangsschlüssel in Adressen werden vor dem Versand entfernt. Konsolenausgaben und Netzwerkdaten werden nicht erfasst.",
+              "Die Aufzeichnung wird mit der internen Kennung Ihres Kontos verknüpft, nicht mit Name oder E-Mail-Adresse. Die Daten werden über unsere eigene Domain an PostHog übermittelt und in der EU (Frankfurt am Main) verarbeitet; sie werden nicht mit Besuchen auf dieser Website verknüpft."
+            ],
+            "items": [
+              {
+                "label": "Zweck der Verarbeitung:",
+                "value": "Erkennen von Bedienproblemen, Fehlern und Abbruchstellen, Verbesserung der Nutzerfreundlichkeit der App."
+              },
+              {
+                "label": "Betroffene Personen:",
+                "value": "Volljährige Nutzer mit Trainer- oder Betreuerrolle, die eingewilligt haben."
+              },
+              {
+                "label": "Rechtsgrundlagen:",
+                "value": "Einwilligung (Art. 6 Abs. 1 S. 1 lit. a) DSGVO; § 25 Abs. 1 TDDDG)."
+              },
+              {
+                "label": "Widerruf:",
+                "value": "Jederzeit mit Wirkung für die Zukunft in der App unter Einstellungen → App → „Bedienung aufzeichnen“. Die Aufzeichnung endet sofort, die PostHog-Kennung auf dem Gerät wird gelöscht. Die Einwilligung gilt je Gerät."
+              },
+              {
+                "label": "Speicherdauer:",
+                "value": "Sitzungsaufzeichnungen werden nach 30 Tagen automatisch gelöscht."
+              },
+              {
+                "label": "Dienstanbieter:",
+                "value": "PostHog Inc., 2261 Market St., #4008, San Francisco, CA 94114, USA; Datenverarbeitung in der EU-Cloud (Frankfurt am Main); Auftragsverarbeitungsvertrag nach Art. 28 DSGVO, Standardvertragsklauseln für etwaige Zugriffe aus den USA."
+              },
+              {
+                "label": "Datenschutzerklärung:",
+                "url": "https://posthog.com/privacy"
+              }
+            ]
+          },
+          {
             "title": "Datenbank und Dateispeicher (Supabase)",
             "paragraphs": [
               "Sämtliche App-Daten werden in einer PostgreSQL-Datenbank des Dienstleisters Supabase gespeichert; Vereins- und Sponsorenlogos werden im Objektspeicher desselben Dienstleisters abgelegt. Das Hosting erfolgt in der EU (Region Frankfurt am Main, Deutschland). Der Zugriff auf die Datenbank erfolgt ausschließlich serverseitig; aus dem Browser besteht keine Verbindung zur Datenbank. Alle Tabellen sind zusätzlich durch „Row Level Security“ ohne freigebende Regel gesperrt. Porträtfotos und Standbilder zur Videokalibrierung liegen in nicht öffentlichen Bereichen desselben Objektspeichers und werden nur nach Prüfung der Berechtigung ausgeliefert.",
