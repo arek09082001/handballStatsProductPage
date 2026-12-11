@@ -971,7 +971,7 @@
               },
               {
                 "label": "Withdrawal:",
-                "value": "At any time with effect for the future in the app under Settings → App → “Record usage”. Recording stops immediately and the PostHog identifier on the device is deleted. Consent applies per device."
+                "value": "At any time with effect for the future in the app under Settings → App → “Help improve the app”. Recording stops immediately and the PostHog identifier on the device is deleted. Consent applies per device."
               },
               {
                 "label": "Retention:",

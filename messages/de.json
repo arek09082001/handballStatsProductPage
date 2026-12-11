@@ -966,7 +966,7 @@
               },
               {
                 "label": "Widerruf:",
-                "value": "Jederzeit mit Wirkung für die Zukunft in der App unter Einstellungen → App → „Bedienung aufzeichnen“. Die Aufzeichnung endet sofort, die PostHog-Kennung auf dem Gerät wird gelöscht. Die Einwilligung gilt je Gerät."
+                "value": "Jederzeit mit Wirkung für die Zukunft in der App unter Einstellungen → App → „Bei der Verbesserung helfen“. Die Aufzeichnung endet sofort, die PostHog-Kennung auf dem Gerät wird gelöscht. Die Einwilligung gilt je Gerät."
               },
               {
                 "label": "Speicherdauer:",
