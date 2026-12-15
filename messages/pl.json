@@ -341,7 +341,10 @@
       "videoBriefing": "Odprawa wideo",
       "holdSwipe": "Przytrzymaj i przesuń",
       "livestream": "Transmisja",
-      "videoAnalysis": "Analiza wideo"
+      "videoAnalysis": "Analiza wideo",
+      "sportWaitlist": "Inne dyscypliny",
+      "footballStats": "Statystyki piłki nożnej",
+      "volleyballStats": "Statystyki siatkówki"
     },
     "spotlight": {
       "badge": "Nowość",
@@ -2133,6 +2136,63 @@
       },
       "taggingLink": "Co dziś potrafi tagowanie wideo",
       "livestreamLink": "Co dziś potrafi transmisja na żywo"
+    }
+  },
+  "sportWaitlistPage": {
+    "metaTitle": "Inne dyscypliny",
+    "kicker": "Lista oczekujących",
+    "title": "Statix dla piłki nożnej, siatkówki i nie tylko",
+    "description": "Dziś Statix działa dla piłki ręcznej. Kolejne dyscypliny są w planach – to Ty decydujesz, która będzie pierwsza: zapisz się, a odezwiemy się, gdy będzie co testować.",
+    "sportsLabel": "Dla jakiej dyscypliny?",
+    "sports": {
+      "fussball": "Piłka nożna",
+      "volleyball": "Siatkówka",
+      "floorball": "Floorball",
+      "hockey": "Hokej",
+      "basketball": "Koszykówka",
+      "andere": "Inna"
+    },
+    "contactLabel": "Kto się zapisuje?",
+    "namePlaceholder": "Twoje imię i nazwisko",
+    "emailPlaceholder": "Twój adres e-mail",
+    "roleLabel": "Jesteś …",
+    "roles": {
+      "trainer": "Trener/ka drużyny",
+      "verein": "Klub / sekcja"
+    },
+    "teamLabel": "Drużyna i klub",
+    "teamPlaceholder": "np. Seniorzy 1, KS Przykład",
+    "messageLabel": "Co chcesz rejestrować?",
+    "messagePlaceholder": "Jakich statystyk dziś brakuje? Ile macie drużyn?",
+    "optional": "(opcjonalnie)",
+    "testLabel": "Przetestował(a)bym wczesną wersję z moją drużyną.",
+    "button": "Zapisz mnie",
+    "pending": "Wysyłanie…",
+    "privacyPrefix": "Akceptuję",
+    "privacyLink": "politykę prywatności",
+    "privacySuffix": "i zgadzam się na przetwarzanie moich danych.",
+    "note": "Bez zakupu i zobowiązań. Piszemy tylko w sprawie tej dyscypliny.",
+    "successTitle": "Jesteś na liście!",
+    "successDescription": "Dziękujemy – potwierdzenie jest w drodze. Odezwiemy się, gdy będzie co testować.",
+    "errorTitle": "Wysyłanie nie powiodło się",
+    "invalidEmail": "Podaj prawidłowy adres e-mail.",
+    "next": {
+      "kicker": "A potem",
+      "title": "Co dzieje się z Twoim zgłoszeniem",
+      "steps": {
+        "count": {
+          "title": "Liczymy",
+          "body": "Najpierw budujemy dyscyplinę z największą liczbą zgłoszeń."
+        },
+        "test": {
+          "title": "Testujecie",
+          "body": "Pierwsze drużyny bezpłatnie testują wczesną wersję i mówią nam, czego brakuje."
+        },
+        "launch": {
+          "title": "Otwieramy",
+          "body": "Potem dyscyplina jest dostępna dla wszystkich – najpierw istniejące konta i kluby."
+        }
+      }
     }
   },
   "privacyPage": {

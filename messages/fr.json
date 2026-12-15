@@ -341,7 +341,10 @@
       "videoBriefing": "Causerie vidéo",
       "holdSwipe": "Maintenir et glisser",
       "livestream": "Livestream",
-      "videoAnalysis": "Analyse vidéo handball"
+      "videoAnalysis": "Analyse vidéo handball",
+      "sportWaitlist": "Autres sports",
+      "footballStats": "Statistiques football",
+      "volleyballStats": "Statistiques volley-ball"
     },
     "spotlight": {
       "badge": "Nouveau",
@@ -2133,6 +2136,63 @@
       },
       "taggingLink": "Ce que le tagging vidéo sait faire aujourd’hui",
       "livestreamLink": "Ce que le livestream sait faire aujourd’hui"
+    }
+  },
+  "sportWaitlistPage": {
+    "metaTitle": "Autres sports",
+    "kicker": "Liste d’attente",
+    "title": "Statix pour le football, le volley & plus",
+    "description": "Statix existe aujourd’hui pour le handball. D’autres sports sont prévus – c’est vous qui décidez lequel arrive en premier : inscrivez-vous et nous vous écrirons dès qu’il y aura quelque chose à tester.",
+    "sportsLabel": "Pour quel sport ?",
+    "sports": {
+      "fussball": "Football",
+      "volleyball": "Volley-ball",
+      "floorball": "Floorball",
+      "hockey": "Hockey",
+      "basketball": "Basket-ball",
+      "andere": "Autre"
+    },
+    "contactLabel": "Qui s’inscrit ?",
+    "namePlaceholder": "Votre nom",
+    "emailPlaceholder": "Votre adresse e-mail",
+    "roleLabel": "Vous êtes …",
+    "roles": {
+      "trainer": "Entraîneur·e d’une équipe",
+      "verein": "Club / section"
+    },
+    "teamLabel": "Équipe et club",
+    "teamPlaceholder": "p. ex. Seniors 1, AS Exemple",
+    "messageLabel": "Que souhaitez-vous suivre ?",
+    "messagePlaceholder": "Quelles statistiques vous manquent aujourd’hui ? Combien d’équipes avez-vous ?",
+    "optional": "(facultatif)",
+    "testLabel": "Je testerais une première version avec mon équipe.",
+    "button": "Rejoindre la liste",
+    "pending": "Envoi…",
+    "privacyPrefix": "J’accepte la",
+    "privacyLink": "politique de confidentialité",
+    "privacySuffix": "et le traitement de mes données.",
+    "note": "Aucun achat, aucun engagement. Nous ne vous écrivons qu’à propos de ce sport.",
+    "successTitle": "Vous êtes sur la liste !",
+    "successDescription": "Merci – une confirmation est en route. Nous vous écrirons dès qu’il y aura quelque chose à tester.",
+    "errorTitle": "Échec de l’envoi",
+    "invalidEmail": "Veuillez saisir une adresse e-mail valide.",
+    "next": {
+      "kicker": "Ensuite",
+      "title": "Ce qu’il advient de votre inscription",
+      "steps": {
+        "count": {
+          "title": "Nous comptons",
+          "body": "Nous développons d’abord le sport qui a le plus d’inscriptions."
+        },
+        "test": {
+          "title": "Vous testez",
+          "body": "Les premières équipes testent gratuitement une version précoce et nous disent ce qui manque."
+        },
+        "launch": {
+          "title": "Nous ouvrons",
+          "body": "Ensuite le sport est ouvert à tous – comptes existants et clubs d’abord."
+        }
+      }
     }
   },
   "privacyPage": {

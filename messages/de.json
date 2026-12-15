@@ -341,7 +341,10 @@
       "videoBriefing": "Video-Besprechung",
       "holdSwipe": "Halten & Wischen",
       "livestream": "Livestream",
-      "videoAnalysis": "Handball-Videoanalyse"
+      "videoAnalysis": "Handball-Videoanalyse",
+      "sportWaitlist": "Weitere Sportarten",
+      "footballStats": "Fußball-Statistik",
+      "volleyballStats": "Volleyball-Statistik"
     },
     "spotlight": {
       "badge": "Neu",
@@ -2133,6 +2136,63 @@
       },
       "taggingLink": "Was Video-Tagging heute kann",
       "livestreamLink": "Was der Livestream heute kann"
+    }
+  },
+  "sportWaitlistPage": {
+    "metaTitle": "Weitere Sportarten",
+    "kicker": "Warteliste",
+    "title": "Statix für Fußball, Volleyball & mehr",
+    "description": "Statix gibt es heute für Handball. Weitere Sportarten sind in Planung – welche zuerst kommt, entscheidet ihr: Trag dich ein, und wir melden uns, sobald es etwas zum Testen gibt.",
+    "sportsLabel": "Für welche Sportart?",
+    "sports": {
+      "fussball": "Fußball",
+      "volleyball": "Volleyball",
+      "floorball": "Floorball / Unihockey",
+      "hockey": "Hockey",
+      "basketball": "Basketball",
+      "andere": "Andere"
+    },
+    "contactLabel": "Wer trägt sich ein?",
+    "namePlaceholder": "Dein Name",
+    "emailPlaceholder": "Deine E-Mail-Adresse",
+    "roleLabel": "Du bist …",
+    "roles": {
+      "trainer": "Trainer/in einer Mannschaft",
+      "verein": "Verein / Abteilung"
+    },
+    "teamLabel": "Mannschaft und Verein",
+    "teamPlaceholder": "z. B. Herren 1, SV Musterstadt",
+    "messageLabel": "Was möchtest du erfassen?",
+    "messagePlaceholder": "Welche Statistiken fehlen dir heute? Wie viele Mannschaften habt ihr?",
+    "optional": "(optional)",
+    "testLabel": "Ich würde eine frühe Version mit meiner Mannschaft testen.",
+    "button": "Auf die Warteliste",
+    "pending": "Wird gesendet…",
+    "privacyPrefix": "Ich akzeptiere die",
+    "privacyLink": "Datenschutzhinweise",
+    "privacySuffix": "und bin mit der Verarbeitung meiner Daten einverstanden.",
+    "note": "Kein Kauf, keine Verpflichtung. Wir schreiben dir nur zu dieser Sportart.",
+    "successTitle": "Du stehst auf der Liste!",
+    "successDescription": "Danke – eine Bestätigung ist unterwegs. Wir melden uns, sobald es etwas zum Testen gibt.",
+    "errorTitle": "Senden fehlgeschlagen",
+    "invalidEmail": "Bitte gib eine gültige E-Mail-Adresse ein.",
+    "next": {
+      "kicker": "Und dann",
+      "title": "Was mit deinem Eintrag passiert",
+      "steps": {
+        "count": {
+          "title": "Wir zählen",
+          "body": "Die Sportart mit den meisten Einträgen bauen wir zuerst."
+        },
+        "test": {
+          "title": "Ihr testet",
+          "body": "Die ersten Mannschaften testen eine frühe Version kostenlos und sagen uns, was fehlt."
+        },
+        "launch": {
+          "title": "Wir öffnen",
+          "body": "Danach steht die Sportart allen offen – Bestandskonten und Vereine zuerst."
+        }
+      }
     }
   },
   "privacyPage": {
