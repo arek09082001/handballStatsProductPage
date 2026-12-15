@@ -8,6 +8,7 @@ import {
   PlayerMagnet,
   SectionHeading,
 } from '@/features/landing-page/components/tactic';
+import FootballMockups from '../components/football-mockups';
 import {
   FOOTBALL_FAQS,
   FOOTBALL_STAT_GROUPS,
@@ -61,6 +62,8 @@ export default function FussballStatistikPage() {
           </Link>
         </div>
       </header>
+
+      <FootballMockups />
 
       <section id='kennzahlen' className='relative w-full overflow-hidden py-16 md:py-24'>
         <Grain tone='paper' />
