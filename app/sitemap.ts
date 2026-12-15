@@ -10,6 +10,8 @@ import {
   FEATURES_PAGE_PATH,
   featurePath,
 } from '@/features/funktionen/data/features';
+import { SPORT_WAITLIST_PAGE_PATH } from '@/features/sport-warteliste/data/sport-waitlist-content';
+import { FOOTBALL_PAGE_PATH } from '@/features/fussball-statistik/data/football-content';
 import { VIDEO_REQUEST_PAGE_PATH } from '@/features/video-anfrage/data/video-request-content';
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -111,6 +113,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: now,
       changeFrequency: 'yearly',
       priority: 0.4,
+    },
+    {
+      url: absoluteUrl(SPORT_WAITLIST_PAGE_PATH),
+      lastModified: now,
+      changeFrequency: 'monthly',
+      priority: 0.5,
+    },
+    {
+      url: absoluteUrl(FOOTBALL_PAGE_PATH),
+      lastModified: now,
+      changeFrequency: 'monthly',
+      priority: 0.6,
     },
     {
       url: absoluteUrl(VIDEO_REQUEST_PAGE_PATH),

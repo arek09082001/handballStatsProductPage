@@ -341,7 +341,9 @@
       "videoBriefing": "Video briefing",
       "holdSwipe": "Hold & swipe",
       "livestream": "Livestream",
-      "videoAnalysis": "Handball video analysis"
+      "videoAnalysis": "Handball video analysis",
+      "sportWaitlist": "More sports",
+      "footballStats": "Football statistics"
     },
     "spotlight": {
       "badge": "New",
@@ -2133,6 +2135,63 @@
       },
       "taggingLink": "What video tagging can do today",
       "livestreamLink": "What the livestream can do today"
+    }
+  },
+  "sportWaitlistPage": {
+    "metaTitle": "More sports",
+    "kicker": "Waiting list",
+    "title": "Statix for football, volleyball & more",
+    "description": "Statix is available for handball today. More sports are planned – you decide which comes first: sign up and we will get in touch as soon as there is something to test.",
+    "sportsLabel": "Which sport?",
+    "sports": {
+      "fussball": "Football",
+      "volleyball": "Volleyball",
+      "floorball": "Floorball",
+      "hockey": "Hockey",
+      "basketball": "Basketball",
+      "andere": "Other"
+    },
+    "contactLabel": "Who is signing up?",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "Your e-mail address",
+    "roleLabel": "You are …",
+    "roles": {
+      "trainer": "Coach of a team",
+      "verein": "Club / department"
+    },
+    "teamLabel": "Team and club",
+    "teamPlaceholder": "e.g. Men 1, SV Example",
+    "messageLabel": "What would you like to track?",
+    "messagePlaceholder": "Which statistics are you missing today? How many teams do you have?",
+    "optional": "(optional)",
+    "testLabel": "I would test an early version with my team.",
+    "button": "Join the waiting list",
+    "pending": "Sending…",
+    "privacyPrefix": "I accept the",
+    "privacyLink": "privacy policy",
+    "privacySuffix": "and agree to the processing of my data.",
+    "note": "No purchase, no commitment. We only write to you about this sport.",
+    "successTitle": "You are on the list!",
+    "successDescription": "Thanks – a confirmation is on its way. We will be in touch as soon as there is something to test.",
+    "errorTitle": "Sending failed",
+    "invalidEmail": "Please enter a valid e-mail address.",
+    "next": {
+      "kicker": "And then",
+      "title": "What happens with your entry",
+      "steps": {
+        "count": {
+          "title": "We count",
+          "body": "We build the sport with the most entries first."
+        },
+        "test": {
+          "title": "You test",
+          "body": "The first teams test an early version for free and tell us what is missing."
+        },
+        "launch": {
+          "title": "We open up",
+          "body": "Then the sport is open to everyone – existing accounts and clubs first."
+        }
+      }
     }
   },
   "privacyPage": {

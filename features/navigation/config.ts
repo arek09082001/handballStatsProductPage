@@ -6,6 +6,8 @@ import {
   FEATURES_PAGE_PATH,
   featurePath,
 } from '@/features/funktionen/data/features';
+import { SPORT_WAITLIST_PAGE_PATH } from '@/features/sport-warteliste/data/sport-waitlist-content';
+import { FOOTBALL_PAGE_PATH } from '@/features/fussball-statistik/data/football-content';
 import { VIDEO_REQUEST_PAGE_PATH } from '@/features/video-anfrage/data/video-request-content';
 import {
   NavigationGroup,
@@ -119,6 +121,8 @@ const resourcesGroup: NavigationGroup = {
     { ident: 22, href: '/kontakt', labelKey: 'contact' },
     { ident: 23, href: '/feedback', labelKey: 'feedback' },
     { ident: 29, href: VIDEO_REQUEST_PAGE_PATH, labelKey: 'videoRequest' },
+    { ident: 33, href: SPORT_WAITLIST_PAGE_PATH, labelKey: 'sportWaitlist' },
+    { ident: 34, href: FOOTBALL_PAGE_PATH, labelKey: 'footballStats' },
     { ident: 3, href: '/#faq', labelKey: 'faq', sectionId: 'faq' },
     { ident: 21, href: '/#newsletter', labelKey: 'newsletter' },
   ],

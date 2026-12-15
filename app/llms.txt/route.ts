@@ -18,6 +18,8 @@ import {
   featureStateNote,
   type Feature,
 } from '@/features/funktionen/data/features';
+import { SPORT_WAITLIST_PAGE_PATH } from '@/features/sport-warteliste/data/sport-waitlist-content';
+import { FOOTBALL_PAGE_PATH } from '@/features/fussball-statistik/data/football-content';
 import { VIDEO_REQUEST_PAGE_PATH } from '@/features/video-anfrage/data/video-request-content';
 
 export const dynamic = 'force-static';
@@ -166,6 +168,8 @@ ${ratgeber}
 - Ratgeber: ${absoluteUrl(RATGEBER_BASE_PATH)}
 - Live-Demo: ${CLUB_CONFIG.website.demoUrl}
 - Feedback (Bewertung, Fehlermeldung oder Feature-Wunsch abgeben, auch anonym): ${absoluteUrl('/feedback')}
+- Weitere Sportarten (Warteliste; Statix gibt es heute NUR für Handball, Fußball, Volleyball, Floorball, Hockey und Basketball sind geplant, nicht verfügbar): ${absoluteUrl(SPORT_WAITLIST_PAGE_PATH)}
+- Live-Statistiken im Fußball (Ratgeber zu Schüssen, xG, Standards; Statix für Fußball ist in Planung): ${absoluteUrl(FOOTBALL_PAGE_PATH)}
 - Video-Freischaltung anfragen (Video-Tagging, Video-Besprechung, Livestream und Analyse aus dem Bild laufen als geschlossene Beta; Freischaltung je Konto auf Anfrage über dieses Formular): ${absoluteUrl(VIDEO_REQUEST_PAGE_PATH)}
 - Impressum: ${absoluteUrl('/impressum')}
 - Datenschutzerklärung (was verarbeitet wird, Dienstleister, Speicherdauern; Spielernamen werden vor jeder KI-Analyse pseudonymisiert und verlassen die App nicht): ${absoluteUrl('/datenschutz')}

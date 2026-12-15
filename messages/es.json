@@ -341,7 +341,9 @@
       "videoBriefing": "Charla con vídeo",
       "holdSwipe": "Mantener y deslizar",
       "livestream": "Directo",
-      "videoAnalysis": "Análisis de vídeo"
+      "videoAnalysis": "Análisis de vídeo",
+      "sportWaitlist": "Más deportes",
+      "footballStats": "Estadísticas de fútbol"
     },
     "spotlight": {
       "badge": "Nuevo",
@@ -2133,6 +2135,63 @@
       },
       "taggingLink": "Qué puede hacer hoy el etiquetado de vídeo",
       "livestreamLink": "Qué puede hacer hoy la retransmisión en directo"
+    }
+  },
+  "sportWaitlistPage": {
+    "metaTitle": "Más deportes",
+    "kicker": "Lista de espera",
+    "title": "Statix para fútbol, voleibol y más",
+    "description": "Hoy Statix está disponible para balonmano. Hay más deportes previstos y tú decides cuál llega primero: apúntate y te escribiremos cuando haya algo que probar.",
+    "sportsLabel": "¿Para qué deporte?",
+    "sports": {
+      "fussball": "Fútbol",
+      "volleyball": "Voleibol",
+      "floorball": "Floorball",
+      "hockey": "Hockey",
+      "basketball": "Baloncesto",
+      "andere": "Otro"
+    },
+    "contactLabel": "¿Quién se apunta?",
+    "namePlaceholder": "Tu nombre",
+    "emailPlaceholder": "Tu correo electrónico",
+    "roleLabel": "Eres …",
+    "roles": {
+      "trainer": "Entrenador/a de un equipo",
+      "verein": "Club / sección"
+    },
+    "teamLabel": "Equipo y club",
+    "teamPlaceholder": "p. ej. Sénior A, CD Ejemplo",
+    "messageLabel": "¿Qué te gustaría registrar?",
+    "messagePlaceholder": "¿Qué estadísticas echas de menos hoy? ¿Cuántos equipos tenéis?",
+    "optional": "(opcional)",
+    "testLabel": "Probaría una versión temprana con mi equipo.",
+    "button": "Apuntarme",
+    "pending": "Enviando…",
+    "privacyPrefix": "Acepto la",
+    "privacyLink": "política de privacidad",
+    "privacySuffix": "y el tratamiento de mis datos.",
+    "note": "Sin compra ni compromiso. Solo te escribimos sobre este deporte.",
+    "successTitle": "¡Estás en la lista!",
+    "successDescription": "Gracias – te hemos enviado una confirmación. Te escribiremos cuando haya algo que probar.",
+    "errorTitle": "Error al enviar",
+    "invalidEmail": "Introduce un correo electrónico válido.",
+    "next": {
+      "kicker": "Y después",
+      "title": "Qué pasa con tu inscripción",
+      "steps": {
+        "count": {
+          "title": "Contamos",
+          "body": "Construimos primero el deporte con más inscripciones."
+        },
+        "test": {
+          "title": "Probáis",
+          "body": "Los primeros equipos prueban gratis una versión temprana y nos dicen qué falta."
+        },
+        "launch": {
+          "title": "Abrimos",
+          "body": "Después el deporte se abre a todos – primero cuentas existentes y clubes."
+        }
+      }
     }
   },
   "privacyPage": {

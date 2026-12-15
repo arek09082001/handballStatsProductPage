@@ -57,6 +57,24 @@ interface VideoRequestConfirmationData {
   tierLabel: string;
 }
 
+interface SportWaitlistNotificationData {
+  name: string;
+  email: string;
+  /** Empty when the visitor left the field blank. */
+  team: string;
+  /** German labels of the chosen sports, in list order. */
+  sportLabels: string[];
+  roleLabel: string;
+  wantsToTest: boolean;
+  /** Empty when the visitor left the field blank. */
+  message: string;
+}
+
+interface SportWaitlistConfirmationData {
+  name: string;
+  sportLabels: string[];
+}
+
 interface RentalConfirmationData {
   name: string;
   eventType: string;
@@ -403,6 +421,76 @@ export function generateVideoRequestConfirmationEmail(
       <strong style="color:#374151;">Hinweis:</strong> Diese E-Mail wurde automatisch erstellt. Bitte antworte nicht direkt auf diese Nachricht.
       Du erreichst uns unter
       <a href="mailto:${CLUB_CONFIG.email.info}" style="color:${ACCENT};text-decoration:none;font-weight:600;">${CLUB_CONFIG.email.info}</a>.
+    </p>
+  `;
+
+  return {
+    subject,
+    htmlContent: generateStatixEmailShell({ content, preheader: subject }),
+  };
+}
+
+/**
+ * Generate the notification for a waiting-list entry for a further sport.
+ * Says which sports, who is asking and whether they would test early — the
+ * three facts that decide which sport gets built first.
+ */
+export function generateSportWaitlistNotificationEmail(
+  data: SportWaitlistNotificationData
+): { subject: string; htmlContent: string } {
+  const safeName = escapeHtml(data.name);
+  const safeEmail = escapeHtml(data.email);
+  const safeTeam = escapeHtml(data.team.trim());
+  const safeSports = escapeHtml(data.sportLabels.join(', '));
+  const safeRole = escapeHtml(data.roleLabel);
+  const safeMessage = escapeHtml(data.message.trim()).replace(/\n/g, '<br />');
+  const subject = `Warteliste Sportarten: ${data.sportLabels.join(', ')} – ${data.name}`;
+
+  const content = `
+    ${eyebrow('Warteliste weitere Sportarten')}
+    ${heading(`${safeName} möchte Statix für ${safeSports}`)}
+    ${infoCard(
+      `<p style="margin:4px 0;font-size:14px;color:#374151;"><strong>Name:</strong> ${safeName}</p>
+       <p style="margin:4px 0;font-size:14px;color:#374151;"><strong>E-Mail:</strong> <a href="mailto:${safeEmail}" style="color:${ACCENT};text-decoration:none;">${safeEmail}</a></p>
+       <p style="margin:4px 0;font-size:14px;color:#374151;"><strong>Sportarten:</strong> ${safeSports}</p>
+       <p style="margin:4px 0;font-size:14px;color:#374151;"><strong>Wer:</strong> ${safeRole}</p>
+       <p style="margin:4px 0;font-size:14px;color:#374151;"><strong>Mannschaft / Verein:</strong> ${safeTeam || '<span style="color:#9ca3af;">keine Angabe</span>'}</p>
+       <p style="margin:4px 0;font-size:14px;color:#374151;"><strong>Würde früh testen:</strong> ${data.wantsToTest ? 'Ja' : 'Nein'}</p>`
+    )}
+    <div style="border:1px solid #e2e8f0;border-radius:10px;padding:16px 18px;margin:0 0 20px;">
+      <h3 style="margin:0 0 10px;font-size:15px;color:#1e293b;">Was sie erfassen möchten</h3>
+      <p style="margin:0;font-size:15px;color:#374151;line-height:1.65;">${
+        safeMessage || '<span style="color:#9ca3af;">Keine Nachricht hinterlassen.</span>'
+      }</p>
+    </div>
+  `;
+
+  return {
+    subject,
+    htmlContent: generateStatixEmailShell({ content, preheader: subject }),
+  };
+}
+
+/**
+ * Generate the receipt for a waiting-list entry. It says plainly that the
+ * sport does not exist yet and that nothing is sold — only that we write
+ * once there is something to test.
+ */
+export function generateSportWaitlistConfirmationEmail(
+  data: SportWaitlistConfirmationData
+): { subject: string; htmlContent: string } {
+  const safeName = escapeHtml(data.name);
+  const safeSports = escapeHtml(data.sportLabels.join(', '));
+  const subject = `Du stehst auf der Warteliste – ${CLUB_CONFIG.name}`;
+
+  const content = `
+    ${eyebrow('Warteliste weitere Sportarten')}
+    ${heading(`Danke, ${safeName}!`)}
+    ${paragraph(`Du stehst auf unserer Warteliste für <strong>${safeSports}</strong>.`, 12)}
+    ${paragraph('Statix gibt es heute nur für Handball. Welche Sportart wir als Nächstes bauen, entscheiden wir danach, wie viele Mannschaften sich eintragen. Wir schreiben dir, sobald es etwas zum Testen gibt – vorher nicht, und du gehst damit keine Verpflichtung ein.')}
+    <p style="margin:0;font-size:13px;color:#9ca3af;line-height:1.6;">
+      Du möchtest von der Liste? Eine kurze Mail an
+      <a href="mailto:${CLUB_CONFIG.email.info}" style="color:${ACCENT};text-decoration:none;font-weight:600;">${CLUB_CONFIG.email.info}</a> genügt.
     </p>
   `;
 
