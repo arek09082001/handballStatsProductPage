@@ -11,6 +11,7 @@ import {
   featurePath,
 } from '@/features/funktionen/data/features';
 import { SPORT_WAITLIST_PAGE_PATH } from '@/features/sport-warteliste/data/sport-waitlist-content';
+import { VOLLEYBALL_PAGE_PATH } from '@/features/volleyball-statistik/data/volleyball-content';
 import { FOOTBALL_PAGE_PATH } from '@/features/fussball-statistik/data/football-content';
 import { VIDEO_REQUEST_PAGE_PATH } from '@/features/video-anfrage/data/video-request-content';
 
@@ -119,6 +120,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: now,
       changeFrequency: 'monthly',
       priority: 0.5,
+    },
+    {
+      url: absoluteUrl(VOLLEYBALL_PAGE_PATH),
+      lastModified: now,
+      changeFrequency: 'monthly',
+      priority: 0.6,
     },
     {
       url: absoluteUrl(FOOTBALL_PAGE_PATH),

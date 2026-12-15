@@ -27,12 +27,12 @@ import {
  * and labelled "Entwurf" so no visitor takes them for the product.
  */
 
-const APP_BG = 'bg-[#0d1220]';
-const PANEL = 'bg-[#151c2e]';
-const CARD = 'bg-[#121a2b] border border-white/5';
-const NUM = 'bg-[#ec5b5b] text-[#1a0d0d]';
-const KEEPER = 'bg-[#fbbf24] text-[#2a1a00]';
-const ORANGE = 'bg-gradient-to-b from-[#fb923c] to-[#f97316]';
+export const APP_BG = 'bg-[#0d1220]';
+export const PANEL = 'bg-[#151c2e]';
+export const CARD = 'bg-[#121a2b] border border-white/5';
+export const NUM = 'bg-[#ec5b5b] text-[#1a0d0d]';
+export const KEEPER = 'bg-[#fbbf24] text-[#2a1a00]';
+export const ORANGE = 'bg-gradient-to-b from-[#fb923c] to-[#f97316]';
 
 type Player = { n: number; name: string; x: number; y: number };
 
@@ -95,7 +95,7 @@ const PLUS_MINUS: [number, string, number][] = [
   [2, 'Jan Huber', -3],
 ];
 
-function Draft({ className = 'right-3 top-3' }: { className?: string }) {
+export function Draft({ className = 'right-3 top-3' }: { className?: string }) {
   return (
     <span
       className={`absolute ${className} z-20 rounded-full bg-primary px-2.5 py-1 text-[11px] font-bold uppercase text-white shadow`}>
@@ -104,7 +104,7 @@ function Draft({ className = 'right-3 top-3' }: { className?: string }) {
   );
 }
 
-function Toolbar() {
+export function Toolbar() {
   const icon = 'size-4';
   return (
     <div className='flex items-center gap-3 px-1 text-white/80'>
@@ -448,7 +448,7 @@ export default function FootballMockups() {
           Was davon wirklich kommt, entscheiden die Rückmeldungen der
           Testmannschaften.
         </p>
-        <div className='mt-12 grid items-start gap-10 lg:grid-cols-[340px_minmax(0,1fr)]'>
+        <div className='mt-12 grid grid-cols-[minmax(0,1fr)] items-start gap-10 lg:grid-cols-[340px_minmax(0,1fr)]'>
           <CaptureMock />
           <StatsMock />
         </div>
