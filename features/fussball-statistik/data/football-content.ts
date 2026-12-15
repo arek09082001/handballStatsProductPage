@@ -46,6 +46,11 @@ export const FOOTBALL_STAT_GROUPS: FootballStatGroup[] = [
           'Wie wahrscheinlich ein Schuss von dieser Stelle ein Tor ist. Aus dem Schussort geschätzt, zeigt xG, ob ein Spiel verdient verloren wurde oder nur unglücklich.',
       },
       {
+        term: 'Torschussvorlagen',
+        definition:
+          'Der letzte Pass vor einem Schuss. Zeigt, wer Chancen erzeugt – auch wenn andere sie vergeben. Für Mittelfeldspieler oft aussagekräftiger als Tore.',
+      },
+      {
         term: 'Schusskarte',
         definition:
           'Woher die Schüsse kamen und wo sie das Tor trafen – Strafraum, Rückraum, Distanz, linke oder rechte Ecke.',
@@ -102,6 +107,41 @@ export const FOOTBALL_STAT_GROUPS: FootballStatGroup[] = [
       },
     ],
   },
+  {
+    title: 'Für die Trainerentscheidung',
+    stats: [
+      {
+        term: 'Plus/Minus je Spieler',
+        definition:
+          'Tordifferenz, während ein Spieler auf dem Platz stand. Zeigt Wirkung, die in keiner Torliste steht – besonders bei Verteidigern und Sechsern.',
+      },
+      {
+        term: 'Tore und Gegentore je 15 Minuten',
+        definition:
+          'Wann eine Mannschaft trifft und wann sie einbricht. Häufen sich Gegentore nach der 75. Minute, ist das eine Frage der Fitness oder der Wechsel.',
+      },
+      {
+        term: 'Wie Gegentore entstehen',
+        definition:
+          'Nach Standard, Konter, Ballverlust im Aufbau oder Angriff über die Flügel. Die Antwort sagt, was im nächsten Training drankommt.',
+      },
+      {
+        term: 'Ballverluste in der eigenen Hälfte',
+        definition:
+          'Der gefährlichste Fehler im Amateurfußball. Gezählt je Spieler und Zone, zeigt er, ob der Spielaufbau zum Kader passt.',
+      },
+      {
+        term: 'Wirkung der Einwechslungen',
+        definition:
+          'Torschüsse, Tore und Plus/Minus nach jedem Wechsel. Belegt, welcher Joker wirklich etwas bewegt.',
+      },
+      {
+        term: 'Konter und Umschalten',
+        definition:
+          'Schüsse innerhalb von zehn Sekunden nach einem Ballgewinn – für uns und gegen uns. Misst, ob das Umschalten funktioniert.',
+      },
+    ],
+  },
 ];
 
 export const FOOTBALL_FAQS: { question: string; answer: string }[] = [
@@ -119,6 +159,11 @@ export const FOOTBALL_FAQS: { question: string; answer: string }[] = [
     question: 'Kann eine Person allein Fußball-Statistiken live erfassen?',
     answer:
       'Ja, wenn die Erfassung auf wenige Tipps je Aktion beschränkt ist: Spieler antippen, Aktion wählen, fertig. Pässe und Ballbesitz live zu zählen überfordert eine Person – dafür braucht es Video.',
+  },
+  {
+    question: 'Welche Statistiken helfen einem Trainer am meisten?',
+    answer:
+      'Neben Schüssen und Standards vor allem Plus/Minus je Spieler, Tore und Gegentore je 15 Minuten und wie Gegentore entstehen. Diese drei beantworten Aufstellungs-, Wechsel- und Trainingsfragen direkt.',
   },
   {
     question: 'Was ist xG und braucht man das in der Kreisliga?',
