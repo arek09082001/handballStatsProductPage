@@ -621,7 +621,7 @@
           },
           {
             "label": "Withdrawal:",
-            "value": "You can withdraw your consent at any time with effect for the future by clicking “Cookie settings” in the footer and choosing “Decline”. Recording stops immediately and the PostHog identifier on your device is deleted."
+            "value": "You can withdraw your consent at any time with effect for the future by clicking “Cookie settings” in the footer and unticking “Statistics” or choosing “Reject all”. Recording stops immediately and the PostHog identifier on your device is deleted."
           },
           {
             "label": "Storage period:",
@@ -639,11 +639,47 @@
             "label": "Basis for third-country transfers:",
             "value": "The data is stored in the EU. Where the US provider accesses it in individual cases (e.g. for support), this is based on standard contractual clauses under Article 46(2)(c) GDPR."
           }
+        ],
+        "googleAdsTitle": "Google Tag Manager and Google Ads (conversion tracking)",
+        "googleAdsDescription": "Only if you consent to the “Marketing” category in the consent banner do we load Google Tag Manager and the Google Ads tag. They let us measure whether a click on one of our Google ads leads to a sign-up in the Statix app (conversion). Google stores cookies (e.g. “_gcl_au”, “_gcl_aw”) with a click or device identifier on your device and receives technical data such as IP address, browser, page visited, time and the fact that a sign-up was completed. The tag runs on statix-app.de and on the app's sign-up page (app.statix-app.de/signup), nowhere else in the app. We use Google Consent Mode: no Google script loads before your consent. We do not use personalised advertising (remarketing) and never send names, email addresses or app content to Google.",
+        "googleAdsItems": [
+          {
+            "label": "Provider:",
+            "value": "Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland; parent company Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA."
+          },
+          {
+            "label": "Purpose:",
+            "value": "Measuring the success of our Google ads (conversion tracking for sign-ups)."
+          },
+          {
+            "label": "Legal basis:",
+            "value": "Consent (Art. 6(1)(a) GDPR; Section 25(1) TDDDG)."
+          },
+          {
+            "label": "Withdrawal:",
+            "value": "You can withdraw your consent at any time with effect for the future by clicking “Cookie settings” in the footer (or on the app's sign-up page) and unticking “Marketing” or choosing “Reject all”. The Google cookies are then deleted. Processing carried out before withdrawal remains lawful."
+          },
+          {
+            "label": "Storage period:",
+            "value": "The Google Ads cookies expire after at most 90 days. We store your banner choice for 12 months."
+          },
+          {
+            "label": "Privacy policy:",
+            "url": "https://policies.google.com/privacy"
+          },
+          {
+            "label": "How Google uses data from sites:",
+            "url": "https://policies.google.com/technologies/partner-sites"
+          },
+          {
+            "label": "Third-country transfers:",
+            "value": "Transfers to the USA are possible. Google LLC is certified under the EU-US Data Privacy Framework (adequacy decision, Art. 45 GDPR); standard contractual clauses (Art. 46(2)(c) GDPR) apply in addition."
+          }
         ]
       },
       "cookies": {
         "title": "Cookies and storage on your device",
-        "description": "The term cookies refers to functions that store information on users' devices and read information from them. Without your consent we use exclusively cookies and storage techniques that are strictly necessary for the operation of the service you have expressly requested or that record a setting you have chosen yourself (section 25(2) no. 2 TDDDG). Advertising cookies are not used. Only if you agree in the consent banner do we additionally use the analytics and session recording tool PostHog (section 25(1) TDDDG, see the section “PostHog”). You can withdraw your consent at any time via the “Cookie settings” link in the footer.",
+        "description": "Cookies are functions that store information on users' devices and read it from them. Without your consent we only use cookies and storage that are strictly necessary for the service you explicitly requested or that record a setting you made yourself (Section 25(2) no. 2 TDDDG). Only if you agree in the consent banner do we additionally use PostHog in the “Statistics” category (see “PostHog”) and Google Tag Manager with Google Ads conversion tracking in the “Marketing” category (see “Google Tag Manager and Google Ads”), based on Section 25(1) TDDDG and Art. 6(1)(a) GDPR. You can tick or untick each category separately and withdraw your consent at any time via “Cookie settings” in the footer.",
         "tableTitle": "What is stored in concrete terms",
         "tableItems": [
           {
@@ -664,15 +700,19 @@
           },
           {
             "title": "Your choice in the consent banner",
-            "description": "Records in local storage whether you accepted or declined analytics with PostHog, so that we do not ask again on every page. Remains on your device until you clear your browser data or change your choice."
+            "description": "Cookie “statix-consent” on statix-app.de and its subdomains, so the same choice also applies on the app's sign-up page and we do not ask again on every visit. Only records which categories you agreed to. Lifetime 12 months."
           },
           {
             "title": "PostHog (only with your consent)",
             "description": "A cookie and a local storage entry (each starting with “ph_”) holding a randomly generated identifier, so that page views and the session recording can be attributed to one visit. Cookie lifetime 1 year. Deleted when you withdraw consent."
           },
           {
-            "title": "No third-party cookies",
-            "description": "Vercel's reach measurement, map links and embedded content work without cookies; we set the PostHog cookie ourselves on our own domain. Only once you follow an external link (e.g. to Instagram or into a maps app) do the provisions of the provider there apply."
+            "title": "Google Ads (only with your “Marketing” consent)",
+            "description": "Google cookies (e.g. “_gcl_au”, “_gcl_aw”) with a click or device identifier so a sign-up can be attributed to the earlier ad click. Lifetime up to 90 days. Deleted when you withdraw."
+          },
+          {
+            "title": "Third-party cookies",
+            "description": "Apart from Google Ads (only with consent), no third party sets cookies. Vercel's audience measurement, map links and embedded content work without cookies; we set the PostHog cookie ourselves on our domain. If you follow an external link (e.g. to Instagram or a maps app), that provider's terms apply."
           }
         ],
         "storageDurationLabel": "Storage period:",
@@ -7708,13 +7748,21 @@
     }
   },
   "consentBanner": {
-    "title": "Analytics cookies",
-    "description": "We use analytics cookies to improve this site. Only with your consent.",
-    "detailsToggle": "Details",
-    "details": "We use PostHog with servers in the EU and see, for example, which pages are visited and where people click and scroll. Form entries are not captured. You can change your choice at any time in the footer.",
+    "title": "Cookies and consent",
+    "description": "Choose what we may use in addition to the necessary functions. Without your consent, everything else stays off.",
     "privacyLink": "Privacy policy",
-    "reject": "Decline",
-    "accept": "Accept"
+    "categoriesLegend": "Categories",
+    "necessaryTitle": "Necessary (always on)",
+    "necessaryText": "Sign-in, language and your choice here. The site does not work without them.",
+    "statisticsTitle": "Statistics",
+    "statisticsText": "PostHog (EU servers): which pages are visited and where people click, including session recording without form input.",
+    "marketingTitle": "Marketing",
+    "marketingText": "Google Tag Manager and Google Ads: measure whether a click on our ad leads to a sign-up. No personalised advertising.",
+    "more": "More",
+    "withdrawHint": "You can change or withdraw your choice at any time under “Cookie settings” in the footer.",
+    "reject": "Reject all",
+    "save": "Save selection",
+    "accept": "Accept all"
   },
   "videoAnalysisPage": {
     "hero": {

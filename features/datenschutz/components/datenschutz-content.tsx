@@ -61,6 +61,10 @@ export default function DatenschutzContent() {
     label: string;
     value?: string;
   }>;
+  const googleAdsItems = webHostingT.raw('googleAdsItems') as Array<{
+    label: string;
+    value?: string;
+  }>;
   const cookieTableItems = cookiesT.raw('tableItems') as Array<{
     title: string;
     description: string;
@@ -301,10 +305,23 @@ export default function DatenschutzContent() {
               linkClass={linkClass}
             />
           </div>
+
+          {/* Google Tag Manager / Google Ads — „Mehr“ im Banner springt hierher. */}
+          <div id='google-ads' className={`${subBlock} scroll-mt-28`}>
+            <h3 className='font-display text-lg font-bold tracking-tight text-ink'>
+              {webHostingT('googleAdsTitle')}
+            </h3>
+            <p className={`mt-4 ${bodyText}`}>{webHostingT('googleAdsDescription')}</p>
+            <LabelledList
+              items={googleAdsItems}
+              bodyText={bodyText}
+              linkClass={linkClass}
+            />
+          </div>
         </Section>
 
         {/* Cookies und Speicherung auf dem Endgerät */}
-        <Section title={cookiesT('title')}>
+        <Section id='cookies' title={cookiesT('title')}>
           <p className={bodyText}>{cookiesT('description')}</p>
           <h3 className={h3Class}>{cookiesT('tableTitle')}</h3>
           <ul className={listClass}>
@@ -514,13 +531,18 @@ function Section({
   title,
   children,
   first = false,
+  id,
 }: {
   title: string;
   children: React.ReactNode;
   first?: boolean;
+  /** Sprungmarke, z. B. für den Link im Einwilligungsbanner. */
+  id?: string;
 }) {
   return (
-    <section className={first ? 'mt-10' : 'mt-12 border-t border-ink/10 pt-10'}>
+    <section
+      id={id}
+      className={`scroll-mt-28 ${first ? 'mt-10' : 'mt-12 border-t border-ink/10 pt-10'}`}>
       <h2 className='font-display text-[1.5rem] font-extrabold leading-[1.2] tracking-[-0.02em] text-ink sm:text-[1.7rem]'>
         {title}
       </h2>
