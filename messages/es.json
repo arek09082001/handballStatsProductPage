@@ -5055,9 +5055,9 @@
           }
         ],
         "limits": [
-          "Statix registra tu equipo. Las acciones del rival solo se anotan en la medida en que describen vuestro partido: goles encajados, exclusiones del rival, recuperaciones.",
+          "El rival no es solo ruido: durante el registro en directo y al hacer scouting, Statix registra los lanzamientos rivales con dorsal, posición de lanzamiento y esquina de la portería, con mapas de lanzamiento por jugadora rival. Si solo quieres tu equipo, simplemente lo omites.",
           "Un partido lo registra una persona. Dos dispositivos a la vez en el mismo partido no están previstos, porque dos registros acaban divergiendo.",
-          "No hay reconocimiento automático a partir del vídeo. Cada acción viene de una persona que la ha visto."
+          "El registro en directo lo hace una persona que vio la acción. El análisis a partir del vídeo (recorridos, balón, beta) solo sugiere y nunca crea por sí mismo una entrada estadística."
         ],
         "faq": [
           {
@@ -5872,9 +5872,8 @@
           }
         ],
         "limits": [
-          "El balance solo conoce vuestros propios partidos. Cómo juega el rival contra otros, Statix no lo sabe.",
-          "No hay importación de datos de liga ni de clasificaciones de portales federativos.",
-          "Las notas de scouting son texto. Los clips de vídeo del rival van a la videoteca, no aquí."
+          "De los clubes que nunca habéis visto solo hay notas. En cuanto hacéis scouting de un partido suyo – en directo en el pabellón o desde el vídeo –, sus estadísticas aparecen al lado.",
+          "No hay importación de datos de liga ni clasificaciones de portales federativos."
         ],
         "faq": [
           {

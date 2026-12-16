@@ -5055,9 +5055,9 @@
           }
         ],
         "limits": [
-          "Statix rejestruje twoją drużynę. Akcje rywala zapisywane są tylko na tyle, na ile opisują wasz mecz – bramki stracone, kary rywala, przechwyty.",
+          "Rywal to nie tylko tło: podczas rejestracji na żywo i scoutingu Statix zapisuje rzuty rywala z numerem na koszulce, pozycją rzutu i rogiem bramki – z mapami rzutów dla każdej zawodniczki rywala. Jeśli chcesz śledzić tylko swoją drużynę, po prostu to pomijasz.",
           "Jeden mecz rejestruje jedna osoba. Dwa urządzenia jednocześnie przy tym samym meczu nie są przewidziane, bo dwie rejestracje nieuchronnie się rozjadą.",
-          "Nie ma automatycznego rozpoznawania z obrazu wideo. Każda akcja pochodzi od człowieka, który ją widział."
+          "Rejestrację na żywo prowadzi osoba, która widziała akcję. Analiza z obrazu wideo (ścieżki biegu, piłka, beta) tylko podpowiada i nigdy sama nie tworzy wpisu statystycznego."
         ],
         "faq": [
           {
@@ -5872,9 +5872,8 @@
           }
         ],
         "limits": [
-          "Bilans zna tylko wasze własne mecze. Tego, jak rywal gra z innymi, Statix nie wie.",
-          "Nie ma importu danych ligowych ani tabel z portali związkowych.",
-          "Notatki skautingowe to tekst. Klipy wideo o rywalu należą do biblioteki wideo, a nie tutaj."
+          "O klubach, których nigdy nie oglądaliście, są tylko notatki. Gdy tylko zescoutujecie ich mecz – na żywo w hali lub z wideo – ich statystyki pojawiają się obok.",
+          "Nie ma importu danych ligowych ani tabel z portali związkowych."
         ],
         "faq": [
           {

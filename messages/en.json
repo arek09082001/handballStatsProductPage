@@ -5055,9 +5055,9 @@
           }
         ],
         "limits": [
-          "Statix records your team. The opposition's actions are only written down as far as they describe your match — goals conceded, opposition suspensions, balls won.",
+          "The opponent is more than noise: during live recording and while scouting, Statix records opposing shots with jersey number, shot position and goal corner – giving you shot charts per opposing player. If you only want your own team, simply skip it.",
           "One match is recorded by one person. Two devices on the same match at once are not provided for, because two recordings inevitably drift apart.",
-          "There is no automatic detection from video. Every action comes from a person who saw it."
+          "Live recording comes from a person who saw the action. Analysis from the video picture (running paths, ball, beta) only suggests and never creates a stat entry on its own."
         ],
         "faq": [
           {
@@ -5872,9 +5872,8 @@
           }
         ],
         "limits": [
-          "The record knows only your own matches. How the opponent plays against others is something Statix does not know.",
-          "There is no import of league data or tables from federation portals.",
-          "Scouting notes are text. Video clips about an opponent belong in the video library, not here."
+          "For clubs you have never watched there are only notes. As soon as you scout one of their games – live in the hall or from video – their statistics sit right next to them.",
+          "There is no import of league data or tables from federation portals."
         ],
         "faq": [
           {

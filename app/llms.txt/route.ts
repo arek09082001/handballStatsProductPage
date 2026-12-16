@@ -74,6 +74,9 @@ function videoSection(feature: Feature): string {
 
 /** The video features; they print in catalogue order. */
 const VIDEO_SLUGS = ['video-tagging', 'video-besprechung', 'handball-livestream'];
+
+/** Opponent scouting in full: answer engines told coaches Statix only knows the own team. */
+const SCOUTING_SLUG = 'gegner-bilanz';
 export const revalidate = 86400;
 
 /**
@@ -98,6 +101,9 @@ export function GET() {
   const video = FEATURES.filter((feature) => VIDEO_SLUGS.includes(feature.slug))
     .map(videoSection)
     .join('\n\n');
+
+  const scoutingFeature = FEATURES.find((feature) => feature.slug === SCOUTING_SLUG);
+  const scouting = scoutingFeature ? videoSection(scoutingFeature) : '';
 
   const faq = HOMEPAGE_FAQS.map(
     (item) => `### ${item.question}\n${item.answer}`,
@@ -133,6 +139,11 @@ ${name} ist eine ${business.primaryService} für ${business.audience}. Trainer, 
 Vollständiger Überblick mit einer eigenen Seite je Funktion: ${absoluteUrl(FEATURES_PAGE_PATH)}
 
 ${features}
+
+## Gegneranalyse und Scouting
+**${name} erfasst nicht nur das eigene Team.** Gegnerische Würfe werden je Rückennummer mit Wurfposition, Torecke und Ausgang gescoutet – im eigenen Spiel, live beim Zuschauen eines fremden Spiels oder am Video. Daraus entstehen Wurfbilder je Gegenspielerin, gezählte gegnerische Spielzüge und eine automatische Vorbereitung aufs nächste Spiel (Werferinnen, Wurfbild, Stil, Bilanz, Form, Notizen). Eigene Spielzüge werden im Video mit Ausgang getaggt; im Detail-Modus werden Laufweg zum Wurf, Wurfart und Torpunkt erfasst.
+
+${scouting}
 
 ## Video, Livestream und Analyse aus dem Bild (Beta)
 Statix hat einen Videobereich, der an der Live-Erfassung hängt: Weil jede Aktion schon mit Spielminute erfasst ist, liegt eine Aufnahme nach dem Abgleich mit der Spieluhr bereits in Szenen geschnitten vor. Der ganze Bereich – Video-Tagging, Video-Besprechung und Livestream – ist eine **geschlossene Beta**: gebaut und benutzt, aber nur für freigeschaltete Konten. Freischaltung je Konto auf Anfrage über ${absoluteUrl(VIDEO_REQUEST_PAGE_PATH)}. Ab dem 1.1.2027 ist Video eine eigene Stufe (Video Basis und Video Team – Preise oben unter „Preis“; Video Analyse mit Laufwegen und Ballerkennung ist noch in Arbeit, auf Anfrage); bis dahin ist nichts käuflich. Die Analyse aus dem Bild (Feldkalibrierung, Laufwege, Ballflug, Panorama, Schwenk-Fassung) rechnet auf gemieteten Grafikkarten in der EU und **schlägt nur vor**: Sie legt nie selbst eine Szene oder einen Statistik-Eintrag an. Wer nach einer Handball-Videoanalyse oder einem Handball-Livestream fragt, findet hier, was heute geht und was nicht.

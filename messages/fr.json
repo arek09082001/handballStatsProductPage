@@ -5055,9 +5055,9 @@
           }
         ],
         "limits": [
-          "Statix saisit votre équipe. Les actions de l’adversaire ne sont notées que dans la mesure où elles décrivent votre match — buts encaissés, exclusions adverses, ballons récupérés.",
+          "L’adversaire n’est pas qu’un bruit de fond : pendant la saisie en direct et en scouting, Statix saisit les tirs adverses avec numéro de maillot, position de tir et coin du but – avec des cartes de tirs par joueuse adverse. Si tu ne veux suivre que ton équipe, tu l’ignores simplement.",
           "Un match est saisi par une personne. Deux appareils en même temps sur le même match ne sont pas prévus, car deux saisies finissent toujours par diverger.",
-          "Il n’y a pas de détection automatique depuis la vidéo. Chaque action vient d’un humain qui l’a vue."
+          "La saisie en direct vient d’une personne qui a vu l’action. L’analyse à partir de l’image vidéo (courses, ballon, bêta) ne fait que proposer et ne crée jamais seule une entrée statistique."
         ],
         "faq": [
           {
@@ -5872,9 +5872,8 @@
           }
         ],
         "limits": [
-          "Le bilan ne connaît que vos propres matchs. Comment l'adversaire joue contre les autres, Statix l'ignore.",
-          "Il n'y a pas d'import de données de championnat ni de classements depuis les portails fédéraux.",
-          "Les notes de scouting sont du texte. Les extraits vidéo sur un adversaire vont dans la vidéothèque, pas ici."
+          "Pour les clubs que vous n’avez jamais observés, il n’y a que des notes. Dès que vous scoutez un de leurs matchs – en direct dans la salle ou sur vidéo –, leurs statistiques apparaissent à côté.",
+          "Il n’y a pas d’import de données de championnat ni de classements depuis les portails fédéraux."
         ],
         "faq": [
           {
