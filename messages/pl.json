@@ -4998,7 +4998,7 @@
         "intro": [
           "Rejestrowanie na żywo to rdzeń Statix. Na ekranie twoja kadra stoi na boisku, jak na tablicy taktycznej. Dotykasz zawodniczki, która właśnie rzuciła, i wybierasz akcję – bramka, obroniony, obok, zablokowany, słupek, siedem metrów, błąd techniczny, kara. To była cała procedura.",
           "Całą resztę liczy aplikacja: skuteczność rzutów, efektywność ataku, skuteczność obron, udział w grze, różnicę bramek, przebieg. Widzisz je w tej samej sekundzie, w której ich potrzebujesz – a nie w niedzielny wieczór, gdy kartka zniknęła już w torbie sportowej.",
-          "Ponieważ mecz jest szybszy niż jakikolwiek formularz, jest tryb szybki dla wszystkiego, co trzeba dotknąć bez patrzenia, i tryb prowadzony dla asystentów rejestrujących po raz pierwszy. Pozycja rzutu i strefa bramki to dwa dodatkowe dotknięcia na grafice boiska – nieobowiązkowe, ale warunek powstania mapy rzutów."
+          "Ponieważ mecz jest szybszy niż każdy formularz, są trzy poziomy. Tryb szybki do wszystkiego, co trzeba stuknąć bez patrzenia, tryb prowadzony dla asystentów zapisujących pierwszy raz – i tryb szczegółowy dla pełnej głębi: dobieg do rzutu gestem przesunięcia, rodzaj rzutu (z wyskoku, z boku, z padem, kempa; bezpośredni, kozłem, lob, z rotacją), punkt piłki w bramce, 1 na 1, wywalczone rzuty karne i kary, posiadanie piłki i system obrony, kary dla ławki. Z tego Statix liczy znacznie więcej niż skuteczność: składy i trójki rozegrania z ich bramkami, statystyki według pozycji, atak i obronę osobno, zakończenia na atak, przewagę i osłabienie, expected goals."
         ],
         "facts": [
           {
@@ -5008,6 +5008,10 @@
           {
             "term": "Głębokość rejestracji",
             "value": "Szybka, normalna albo szczegółowa"
+          },
+          {
+            "term": "Tryb szczegółowy",
+            "value": "Dobieg, rodzaj rzutu, punkt w bramce, posiadanie, system obrony"
           },
           {
             "term": "Działa na",
@@ -5055,9 +5059,9 @@
           }
         ],
         "limits": [
-          "Statix rejestruje twoją drużynę. Akcje rywala zapisywane są tylko na tyle, na ile opisują wasz mecz – bramki stracone, kary rywala, przechwyty.",
+          "Statix zapisuje rywala rzut po rzucie – numer rzucającej, pozycję rzutu, róg bramki, a przy waszych rzutach bramkarkę rywala – ale bez jego własnego składu i zmian. Co z tego wynika, pokazuje skauting rywali z mapą rzutów każdej zawodniczki przeciwnika.",
           "Jeden mecz rejestruje jedna osoba. Dwa urządzenia jednocześnie przy tym samym meczu nie są przewidziane, bo dwie rejestracje nieuchronnie się rozjadą.",
-          "Nie ma automatycznego rozpoznawania z obrazu wideo. Każda akcja pochodzi od człowieka, który ją widział."
+          "Statix nie rozpoznaje sam goli i rzutów z wideo: każda akcja pochodzi od człowieka, który ją widział. Trasy biegu, mapy ciepła i tory lotu piłki wylicza z obrazu analiza wideo – jako propozycję, nigdy jako wpis w statystyce."
         ],
         "faq": [
           {
@@ -5744,12 +5748,12 @@
         "name": "Analiza AI",
         "short": "Analiza AI",
         "headline": "Drugie spojrzenie na wasze liczby",
-        "summary": "Analizy AI pojedynczych meczów, całej drużyny, poszczególnych zawodników i całych turniejów – z pseudonimizowanymi nazwiskami zawodników.",
-        "tagline": "Liczby i tak tam są. AI zapisuje, co w nich stoi — i gdzie sobie przeczą.",
+        "summary": "Pogłębione analizy AI pojedynczych meczów, całej drużyny, zawodniczek i całych turniejów – z każdej zapisanej akcji, z pseudonimizowanymi nazwiskami.",
+        "tagline": "AI czyta nie tylko bramki i skuteczność, ale każdą zapisaną akcję – i pisze, gdzie wasza gra się przechyla i dlaczego.",
         "intro": [
-          "Statix przepuszcza zapisane dane meczowe przez analizę w czterech ujęciach: pojedynczy mecz, cała drużyna przez sezon, pojedyncza zawodniczka jako profil skautingowy i cały turniej. Wychodzi z tego nie ciągły tekst, tylko raport z bloków: punkty zwrotne, rozkład błędów, skuteczność stref rzutowych, występy zawodniczek, konkretne punkty zaczepienia.",
-          "Przed analizą nazwiska są zastępowane. Model widzi role i liczby — „lewe rozegranie, 14 rzutów, 5 bramek” — a nie osoby. Nazwiska wracają dopiero przy wyświetleniu, na twoim urządzeniu.",
-          "Raport powstaje w tle i zostaje zapisany, dopóki go nie usuniesz. Historia jest zamierzona: ciekawe porównanie to dzisiejszy raport obok tego sprzed trzech miesięcy."
+          "Statix przepuszcza zapisane dane przez analizę w czterech ujęciach: pojedynczy mecz, cała drużyna w sezonie, pojedyncza zawodniczka jako profil skautingowy i cały turniej. AI dostaje nie tylko bramki i skuteczność, ale wszystko, co zapisano: każdy rodzaj akcji, rodzaj rzutu, strefę bramki i dobieg, posiadanie i zakończenia na atak, przewagę i osłabienie, składy i trójki rozegrania, statystyki według pozycji i otagowane sceny wideo.",
+          "Wynikiem nie jest ciągły tekst, lecz uporządkowany raport: przebieg bramka po bramce, punkty zwrotne, bramkarki, rozegranie, wyróżniające się, rozkład błędów, skuteczność stref i konkretne wskazówki do treningu. Obok Statix sam – nie model – liczy twarde fakty: trzy filary meczu, obraz bramek, „co by było, gdyby” i jakość danych. Pasujące sceny można od razu obejrzeć w wideo i wysłać zawodniczkom jako klip.",
+          "Przed analizą nazwiska są zastępowane. Model widzi role i liczby — „lewe rozegranie, 14 rzutów, 5 bramek” — a nie osoby. Nazwiska wracają dopiero przy wyświetlaniu, na twoim urządzeniu. Każdy raport zostaje zapisany, dopóki go nie usuniesz: ciekawe porównanie to raport z dziś obok tego sprzed trzech miesięcy."
         ],
         "facts": [
           {
@@ -5757,16 +5761,24 @@
             "value": "Mecz, drużyna, zawodniczka, turniej"
           },
           {
+            "term": "Podstawa danych",
+            "value": "Każda zapisana akcja, rodzaj rzutu, dobieg, składy, posiadanie"
+          },
+          {
+            "term": "Raport",
+            "value": "Przebieg, bramkarki, rozegranie, wskazówki, „co by było, gdyby”"
+          },
+          {
             "term": "Nazwiska",
             "value": "Pseudonimizowane przed analizą"
           },
           {
             "term": "Czas",
-            "value": "Jedna do dwóch minut, w tle"
+            "value": "Minuta do dwóch, w tle"
           },
           {
-            "term": "Przechowywanie",
-            "value": "Zostaje w historii, w każdej chwili do usunięcia"
+            "term": "Planowane",
+            "value": "Asystent AI, którego zapytasz o wszystko w drużynie"
           }
         ],
         "steps": [
@@ -5802,11 +5814,15 @@
           }
         ],
         "limits": [
-          "AI czyta tylko to, co zostało zapisane. Mecz bez pozycji rzutów nie dostanie analizy stref rzutowych.",
-          "Raport to odczytanie, a nie wyrok. Nie zna ani kontuzji z 20. minuty, ani sędziego.",
-          "Analizy wideo przez AI nie ma. Model widzi liczby, nie obrazy."
+          "AI czyta tylko to, co zapisano. Im głębiej zapisujecie, tym głębsza analiza – mecz bez pozycji rzutów nie dostaje analizy stref.",
+          "Raport to interpretacja, nie wyrok. Nie zna kontuzji z 20. minuty ani sędziego.",
+          "Model widzi liczby i otagowane sceny, nie obrazy. Asystenta AI, którego można dowolnie pytać, jeszcze nie ma – jest planowany."
         ],
         "faq": [
+          {
+            "question": "Czy mogę zadawać AI własne pytania o moją drużynę?",
+            "answer": "Jeszcze nie. Planowany jest asystent AI, którego zapytasz o wszystko w drużynie – „Kto najlepiej trafia przeciw obronie 5:1?”, „Jak radziliśmy sobie w osłabieniu w ostatnich pięciu meczach?” – i który odpowie na podstawie tych samych zapisanych danych co raporty. Do tego czasu te pytania obejmują cztery rodzaje raportów."
+          },
           {
             "question": "Jakie dane opuszczają przy tym Statix?",
             "answer": "Zagregowane dane meczowe z zastąpionymi nazwiskami: pozycje, akcje, czasy, liczby. Prawdziwych nazwisk, adresów e-mail ani danych konta wśród nich nie ma. Przypisanie następuje ponownie dopiero przy wyświetleniu."
@@ -5823,46 +5839,58 @@
       },
       {
         "slug": "gegner-bilanz",
-        "name": "Bilans rywali i skauting",
+        "name": "Skauting rywali i przygotowanie do meczu",
         "short": "Rywale",
-        "headline": "Co wiecie o każdym rywalu",
-        "summary": "Automatyczny bilans bezpośrednich spotkań z każdym rywalem – zwycięstwa, remisy, porażki i bramki.",
-        "tagline": "Każdy klub, z którym kiedykolwiek graliście, z bilansem, formą i notatkami, które sam zrobiłeś.",
+        "headline": "Co wiecie o każdym rywalu – aż do numeru na koszulce",
+        "summary": "Skauting rywali według numerów: mapa rzutów każdej zawodniczki przeciwnika, słabe strefy bramkarki, zagrywki rywala na tablicy taktycznej i gotowe przygotowanie do meczu.",
+        "tagline": "Gdzie rzuca ich numer 9? Gdzie słabnie ich bramkarka? Jakie zagrywki grają? Statix zbiera odpowiedź z każdego meczu – także z tych, których sami nie gracie.",
         "intro": [
-          "Gdy tylko zapiszesz mecz z jakimś klubem, Statix zakłada go i prowadzi bilans: zwycięstwa, remisy, porażki, bramki zdobyte i stracone, do tego forma z ostatnich spotkań. Niczego przy tym nie uzupełniasz — lista powstaje z meczów, które i tak są.",
-          "Obok jest miejsce na to, co nie jest liczbą: notatki skautingowe przy każdym klubie. Jaką grają obronę, kto obsługuje obrotowego, gdzie ich bramkarka jest słaba. Notatki można założyć też, zanim zagracie ze sobą po raz pierwszy.",
-          "W dniu meczu to jest ta strona, którą otwierasz dwie godziny wcześniej: bilans, ostatnie wyniki i własne notatki w jednym miejscu, a nie w trzech rozmowach na czacie."
+          "Statix skautuje rywala aż do pojedynczej zawodniczki. W zapisie na żywo przy straconej bramce lub obronie dopisujesz numer rzucającej, pozycję rzutu i róg bramki; przy waszych rzutach – numer bramkarki rywala. Jeśli chcesz, wcześniej zakładasz kadrę rywala z protokołu meczowego – wtedy „nr 9” od razu staje się „9 Schmidt”.",
+          "Na mecze, których sami nie gracie, jest tryb skauta: siedzisz na trybunach u następnego rywala albo wasza bramkarka notuje z ławki. Wystarczą dwa dotknięcia na rzut – skąd, gol czy obrona – róg i numer dochodzą, gdy jest czas. Obraz rośnie już w trakcie meczu: ulubione rogi każdej rzucającej, skuteczność obron bramkarki w każdej strefie, krótki i długi róg. Działa też offline.",
+          "Na stronie rywala wszystko się łączy: widok hali z mapą rzutów według numerów („Ich atak”) i waszymi rzutami na ich bramkarkę („Na ich bramkę”), zagrywki rywala z hasłem i animowaną tablicą taktyczną, notatki skautingowe, bilans i forma. Zakładka „Przygotowanie” podsumowuje to przed kolejnym meczem – każde stwierdzenie z liczbą prób, żeby nikt nie wyczytał słabości z dwóch rzutów."
         ],
         "facts": [
           {
-            "term": "Zakładanie",
-            "value": "Automatyczne, z zapisanych meczów"
+            "term": "Mapa rzutów każdej rywalki",
+            "value": "Numer, pozycja rzutu, róg bramki, skuteczność"
+          },
+          {
+            "term": "Bramkarka rywala",
+            "value": "Skuteczność obron w strefach bramki, krótki i długi róg"
+          },
+          {
+            "term": "Zagrywki rywala",
+            "value": "Nazwa, hasło, tablica taktyczna z odtwarzanymi trasami"
+          },
+          {
+            "term": "Skauting cudzych meczów",
+            "value": "Tryb skauta, także offline"
+          },
+          {
+            "term": "Przygotowanie do meczu",
+            "value": "Gotowe dossier na kolejny mecz"
           },
           {
             "term": "Bilans",
-            "value": "Z · R · P, bramki, różnica, forma"
-          },
-          {
-            "term": "Notatki",
-            "value": "Dowolne, przy klubie, także przed pierwszym meczem"
-          },
-          {
-            "term": "Sortowanie",
-            "value": "Ostatnio grane, nazwa albo najlepszy bilans"
+            "value": "Z · R · P, bramki, forma – automatycznie"
           }
         ],
         "steps": [
           {
-            "title": "Zagraj",
-            "body": "Zapisany mecz zakłada klub. Od drugiego meczu stoi już bilans."
+            "title": "Załóż kadrę rywala",
+            "body": "Wpisz numery i nazwiska z protokołu – opcjonalnie. Każdy numer, który pojawi się w meczu, liczy się także bez listy."
           },
           {
-            "title": "Zbieraj notatki",
-            "body": "Po meczu zapisz trzy zdania, póki jest świeżo. Przed rewanżem to jest warte więcej niż jakakolwiek statystyka."
+            "title": "Notuj ich rzuty",
+            "body": "We własnym meczu przy okazji zapisu na żywo, w cudzych meczach w trybie skauta. Notatki i „zagrywka widziana” jednym dotknięciem."
           },
           {
-            "title": "Zajrzyj przed meczem",
-            "body": "Bilans, ostatnie spotkania i notatki stoją razem — także na telefonie w szatni."
+            "title": "Rysuj ich zagrywki",
+            "body": "Na tablicy taktycznej: sześć atakujących i piłka, w razie potrzeby obrona (6:0, 5:1, 3:2:1), trasy i podania w krokach, które można odtworzyć."
+          },
+          {
+            "title": "Przed meczem otwórz przygotowanie",
+            "body": "Kto gdzie rzuca, gdzie słabnie bramkarka, jakie zagrywki nadchodzą, bilans i ostatnie spotkania – na jednej stronie, także na telefonie w szatni."
           }
         ],
         "shots": [
@@ -5872,18 +5900,26 @@
           }
         ],
         "limits": [
-          "Bilans zna tylko wasze własne mecze. Tego, jak rywal gra z innymi, Statix nie wie.",
-          "Nie ma importu danych ligowych ani tabel z portali związkowych.",
-          "Notatki skautingowe to tekst. Klipy wideo o rywalu należą do biblioteki wideo, a nie tutaj."
+          "Skautowane mecze nigdy nie wliczają się do waszego bilansu, tabeli ani statystyk sezonu – należą tylko do rywala.",
+          "Strefa nazywa się „słabą” dopiero od czterech rzutów. Poniżej widzisz liczbę prób, ale bez oceny.",
+          "Nie ma importu protokołów z portali związkowych: kadrę i rzuty rywala zapisujecie sami."
         ],
         "faq": [
           {
-            "question": "Czy mogę założyć klub, z którym jeszcze nigdy nie graliśmy?",
-            "answer": "Tak. Dokładnie po to jest zakładanie ręczne — żeby notatki skautingowe już stały, gdy przyjdzie dzień meczu."
+            "question": "Czy mogę skautować pojedyncze zawodniczki rywala?",
+            "answer": "Tak. Każdy rzut rywala może mieć numer – w zapisie na żywo przy straconych bramkach i obronach, w trybie skauta przy każdym rzucie. Powstaje mapa rzutów każdej rzucającej: skąd rzuca, w który róg i jak skutecznie."
           },
           {
-            "question": "Czy inni trenerzy widzą moje notatki?",
-            "answer": "Tylko twój własny sztab. Notatki nie są częścią udostępnienia meczu."
+            "question": "Czy mogę skautować rywala, z którym jeszcze nie graliśmy?",
+            "answer": "Tak. Załóż klub, otwórz tryb skauta i notuj jego mecz z innym klubem. Rzuty trafiają do jego mapy rzutów, nie do waszych statystyk."
+          },
+          {
+            "question": "Czy mogę zapisać zagrywki rywala?",
+            "answer": "Tak – z nazwą, hasłem, opisem i tablicą taktyczną, na której trasy i podania odtwarzają się krok po kroku. W trybie skauta jednym dotknięciem zaznaczasz, kiedy zagrywka została zagrana."
+          },
+          {
+            "question": "Czy inni trenerzy widzą moje dane skautingowe?",
+            "answer": "Tylko twój własny sztab. Skauting nigdy nie jest częścią udostępnionego meczu."
           }
         ]
       },

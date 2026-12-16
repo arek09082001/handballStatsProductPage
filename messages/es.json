@@ -4998,7 +4998,7 @@
         "intro": [
           "El registro en directo es el núcleo de Statix. En la pantalla tu plantilla está sobre la pista, como en una pizarra táctica. Tocas a la jugadora que acaba de lanzar y eliges la acción: gol, parada, fuera, blocado, palo, siete metros, error técnico, exclusión. Ese es todo el procedimiento.",
           "Todo lo demás lo calcula la app: efectividad de tiro, eficacia ofensiva, porcentaje de paradas, participación, diferencia de goles, evolución del partido. Lo ves en el mismo segundo en que lo necesitas, y no el domingo por la noche, cuando la hoja ya ha desaparecido en la bolsa de deporte.",
-          "Como un partido va más rápido que cualquier formulario, hay un modo rápido para todo lo que hay que tocar sin mirar y un modo guiado para segundos entrenadores que registran por primera vez. La posición de tiro y la zona de portería son dos toques adicionales sobre un gráfico de la pista: no son obligatorios, pero son la condición para el mapa de tiro."
+          "Como un partido es más rápido que cualquier formulario, hay tres niveles. El modo rápido para todo lo que hay que tocar sin mirar, un modo guiado para segundos entrenadores que registran por primera vez – y el modo detallado para la máxima profundidad: el recorrido hasta el tiro con un gesto, el tipo de lanzamiento (en suspensión, lateral, en caída, kempa; directo, con bote, vaselina, rosca), el punto del balón en la portería, 1 contra 1, siete metros y exclusiones provocados, posesión y sistema defensivo, sanciones al banquillo. Con ello Statix calcula mucho más que porcentajes: alineaciones y tríos de primera línea con sus goles, estadística por puesto, ataque y defensa por separado, finalizaciones por ataque, superioridad e inferioridad, goles esperados."
         ],
         "facts": [
           {
@@ -5008,6 +5008,10 @@
           {
             "term": "Nivel de detalle",
             "value": "Rápido, normal o detallado"
+          },
+          {
+            "term": "Modo detallado",
+            "value": "Recorrido, tipo de lanzamiento, punto en la portería, posesión, sistema defensivo"
           },
           {
             "term": "Funciona en",
@@ -5055,9 +5059,9 @@
           }
         ],
         "limits": [
-          "Statix registra tu equipo. Las acciones del rival solo se anotan en la medida en que describen vuestro partido: goles encajados, exclusiones del rival, recuperaciones.",
+          "Statix registra al rival tiro a tiro – el dorsal de la lanzadora, la posición del lanzamiento, la esquina de la portería y la portera rival en vuestros tiros –, pero no con alineación ni cambios propios. Lo que sale de ahí lo muestra el scouting de rivales, con un mapa de tiro por cada jugadora rival.",
           "Un partido lo registra una persona. Dos dispositivos a la vez en el mismo partido no están previstos, porque dos registros acaban divergiendo.",
-          "No hay reconocimiento automático a partir del vídeo. Cada acción viene de una persona que la ha visto."
+          "Statix no detecta goles ni tiros por sí solo a partir del vídeo: cada acción viene de una persona que la vio. Los recorridos, mapas de calor y trayectorias del balón los calcula el análisis de vídeo a partir de la imagen – como propuesta, nunca como dato estadístico."
         ],
         "faq": [
           {
@@ -5744,17 +5748,25 @@
         "name": "Análisis con IA",
         "short": "Análisis IA",
         "headline": "Una segunda mirada a vuestras cifras",
-        "summary": "Análisis con IA de partidos sueltos, del equipo entero, de jugadores concretos y de torneos completos, con los nombres seudonimizados.",
-        "tagline": "Las cifras están ahí de todos modos. La IA escribe lo que dicen y dónde se contradicen.",
+        "summary": "Análisis de IA en profundidad de partidos, del equipo, de jugadoras y de torneos completos – a partir de cada acción registrada, con nombres seudonimizados.",
+        "tagline": "La IA no lee solo goles y porcentajes, sino cada acción registrada – y explica dónde se tuerce vuestro juego y por qué.",
         "intro": [
-          "Statix pasa los datos registrados por un análisis en cuatro cortes: un partido concreto, el equipo entero a lo largo de la temporada, una jugadora como perfil de scouting y un torneo completo. Lo que sale no es un texto corrido, sino un informe hecho de bloques: puntos de inflexión, reparto de errores, eficiencia por zonas de lanzamiento, rendimiento de las jugadoras y puntos concretos por donde empezar.",
-          "Antes del análisis se sustituyen los nombres. Lo que ve el modelo son roles y cifras («lateral izquierdo, 14 lanzamientos, 5 goles»), no personas. Los nombres vuelven a aparecer al mostrar el informe, en tu dispositivo.",
-          "El informe se genera en segundo plano y se guarda hasta que lo borras. El historial es intencionado: la comparación interesante es el informe de hoy junto al de hace tres meses."
+          "Statix analiza los datos registrados en cuatro formatos: un partido, el equipo durante la temporada, una jugadora como perfil de scouting y un torneo completo. La IA no recibe solo goles y porcentajes, sino todo lo registrado: cada tipo de acción, tipo de lanzamiento, zona de portería y recorrido, posesión y finalizaciones por ataque, superioridad e inferioridad, alineaciones y tríos de primera línea, estadística por puesto y escenas de vídeo etiquetadas.",
+          "El resultado no es un texto corrido, sino un informe estructurado: el desarrollo gol a gol, momentos clave, porteras, primera línea, destacadas, reparto de errores, eficacia por zonas y puntos concretos para el entrenamiento. Además, Statix calcula por sí mismo – no el modelo – los datos duros: tres pilares del partido, el mapa de goles, «qué pasaría si» y la calidad de los datos. Las escenas correspondientes se ven directamente en el vídeo y se envían como clip a las jugadoras.",
+          "Antes del análisis se sustituyen los nombres. El modelo ve roles y números — «lateral izquierda, 14 tiros, 5 goles» —, no personas. Los nombres vuelven solo al mostrarlo, en tu dispositivo. Cada informe queda guardado hasta que lo borres: la comparación interesante es el informe de hoy junto al de hace tres meses."
         ],
         "facts": [
           {
-            "term": "Cuatro cortes",
+            "term": "Cuatro formatos",
             "value": "Partido, equipo, jugadora, torneo"
+          },
+          {
+            "term": "Base de datos",
+            "value": "Cada acción registrada, tipo de tiro, recorrido, alineaciones, posesión"
+          },
+          {
+            "term": "Informe",
+            "value": "Desarrollo, porteras, primera línea, puntos de mejora, «qué pasaría si»"
           },
           {
             "term": "Nombres",
@@ -5765,8 +5777,8 @@
             "value": "Uno o dos minutos, en segundo plano"
           },
           {
-            "term": "Conservación",
-            "value": "Se queda en el historial, se borra cuando quieras"
+            "term": "Previsto",
+            "value": "Asistente de IA al que preguntar todo sobre tu equipo"
           }
         ],
         "steps": [
@@ -5802,11 +5814,15 @@
           }
         ],
         "limits": [
-          "La IA solo lee lo que se ha registrado. Un partido sin posiciones de lanzamiento no obtiene análisis por zonas.",
-          "Un informe es una lectura, no un veredicto. No conoce ni la lesión del minuto 20 ni al árbitro.",
-          "No hay análisis de vídeo por IA. El modelo ve cifras, no imágenes."
+          "La IA solo lee lo que se registró. Cuanto más a fondo registréis, más profundo el análisis – un partido sin posiciones de tiro no tiene análisis por zonas.",
+          "Un informe es una lectura, no un veredicto. No sabe de la lesión del minuto 20 ni del árbitro.",
+          "El modelo ve números y escenas etiquetadas, no imágenes. Un asistente de IA al que preguntar libremente aún no existe – está previsto."
         ],
         "faq": [
+          {
+            "question": "¿Puedo hacer mis propias preguntas a la IA sobre mi equipo?",
+            "answer": "Todavía no. Está previsto un asistente de IA al que puedas preguntar todo sobre tu equipo – «¿Quién marca mejor contra una defensa 5:1?», «¿Cómo nos fue en inferioridad en los últimos cinco partidos?» – y que responda con los mismos datos registrados que los informes. Hasta entonces, los cuatro tipos de informe cubren esas preguntas."
+          },
           {
             "question": "¿Qué datos salen de Statix para esto?",
             "answer": "Datos de partido agregados con los nombres sustituidos: posiciones, acciones, tiempos, cifras. No van nombres reales, ni direcciones de correo, ni datos de cuenta. La asignación vuelve a producirse solo al mostrar el informe."
@@ -5823,46 +5839,58 @@
       },
       {
         "slug": "gegner-bilanz",
-        "name": "Balance de rivales y scouting",
+        "name": "Scouting de rivales y preparación del partido",
         "short": "Rivales",
-        "headline": "Lo que sabéis de cada rival",
-        "summary": "Balance automático cara a cara contra cada rival: victorias, empates, derrotas y goles.",
-        "tagline": "Cada club contra el que habéis jugado alguna vez, con su balance, su forma y las notas que te has tomado.",
+        "headline": "Lo que sabéis de cada rival – hasta el dorsal",
+        "summary": "Scouting de rivales por dorsal: mapa de tiro de cada jugadora rival, zonas débiles de la portera, jugadas del rival en la pizarra táctica y una preparación del partido lista.",
+        "tagline": "¿A dónde tira su número 9? ¿Dónde es débil su portera? ¿Qué jugadas hacen? Statix reúne la respuesta de cada partido – también de los que no jugáis vosotros.",
         "intro": [
-          "En cuanto registras un partido contra un club, Statix lo crea y lleva el balance: victorias, empates, derrotas, goles a favor y en contra, y además la forma de los últimos enfrentamientos. Para eso no mantienes nada: la lista nace de los partidos que ya están ahí.",
-          "Al lado hay sitio para lo que no es una cifra: notas de scouting por club. Qué defensa juegan, quién juega con el pivote, dónde flojea su portera. Las notas también se pueden escribir antes de jugar por primera vez.",
-          "El día de partido esta es la página que abres dos horas antes: balance, últimos resultados y notas propias en un solo sitio en vez de en tres conversaciones de chat."
+          "Statix analiza al rival hasta la jugadora individual. En el registro en directo añades el dorsal de la lanzadora a un gol encajado o una parada, junto con la posición y la esquina de la portería; en vuestros tiros, el dorsal de la portera rival. Si quieres, creas antes la plantilla del rival a partir del acta – y «n.º 9» pasa a ser «9 Schmidt».",
+          "Para los partidos que no jugáis vosotros está el modo scout: estás en la grada viendo al próximo rival, o vuestra portera apunta desde el banquillo. Bastan dos toques por tiro – desde dónde, gol o parada –; la esquina y el dorsal se añaden si hay tiempo. La imagen crece durante el partido: esquinas favoritas de cada lanzadora, porcentaje de paradas de la portera por zona, palo corto y largo. También sin conexión.",
+          "En la página del rival se junta todo: la vista de pista con el mapa de tiro por dorsal («Su ataque») y vuestros tiros contra su portera («A su portería»), las jugadas del rival con señal y pizarra táctica animada, notas de scouting, balance y forma. La pestaña «Preparación» lo resume para el próximo partido – cada afirmación con su número de casos, para que nadie vea una debilidad en dos tiros."
         ],
         "facts": [
           {
-            "term": "Creación",
-            "value": "Automática, a partir de los partidos registrados"
+            "term": "Mapa de tiro por jugadora rival",
+            "value": "Dorsal, posición, esquina, porcentaje"
+          },
+          {
+            "term": "Portera rival",
+            "value": "Paradas por zona de portería, palo corto y largo"
+          },
+          {
+            "term": "Jugadas del rival",
+            "value": "Nombre, señal, pizarra táctica con recorridos reproducibles"
+          },
+          {
+            "term": "Scouting de otros partidos",
+            "value": "Modo scout, también sin conexión"
+          },
+          {
+            "term": "Preparación del partido",
+            "value": "Dosier listo para el próximo partido"
           },
           {
             "term": "Balance",
-            "value": "V · E · D, goles, diferencia, forma"
-          },
-          {
-            "term": "Notas",
-            "value": "Libres, por club, también antes del primer partido"
-          },
-          {
-            "term": "Orden",
-            "value": "Último jugado, nombre o mejor balance"
+            "value": "G · E · P, goles, forma – automático"
           }
         ],
         "steps": [
           {
-            "title": "Jugar",
-            "body": "Un partido registrado crea el club. A partir del segundo ya hay balance."
+            "title": "Crear la plantilla del rival",
+            "body": "Introduce dorsales y nombres del acta – opcional. Cualquier dorsal que aparezca en el partido cuenta aunque no esté en la lista."
           },
           {
-            "title": "Recoger notas",
-            "body": "Escribe tres frases después del partido, mientras está fresco. Para la vuelta eso vale más que cualquier estadística."
+            "title": "Apuntar sus tiros",
+            "body": "En vuestro partido, junto al registro en directo; en otros partidos, con el modo scout. Notas y «jugada vista» con un toque."
           },
           {
-            "title": "Consultar antes del partido",
-            "body": "Balance, últimos enfrentamientos y notas están juntos, también en el móvil en el vestuario."
+            "title": "Dibujar sus jugadas",
+            "body": "En la pizarra táctica: seis atacantes y el balón, si quieres la defensa (6:0, 5:1, 3:2:1), recorridos y pases en pasos que se pueden reproducir."
+          },
+          {
+            "title": "Abrir la preparación antes del partido",
+            "body": "Quién tira a dónde, dónde es débil la portera, qué jugadas vienen, balance y últimos enfrentamientos – en una página, también en el móvil en el vestuario."
           }
         ],
         "shots": [
@@ -5872,18 +5900,26 @@
           }
         ],
         "limits": [
-          "El balance solo conoce vuestros propios partidos. Cómo juega el rival contra otros, Statix no lo sabe.",
-          "No hay importación de datos de liga ni de clasificaciones de portales federativos.",
-          "Las notas de scouting son texto. Los clips de vídeo del rival van a la videoteca, no aquí."
+          "Los partidos observados nunca cuentan en vuestro balance, clasificación ni estadística de temporada – pertenecen solo al rival.",
+          "Una zona solo se llama «débil» a partir de cuatro tiros. Por debajo ves el número de casos, pero ningún juicio.",
+          "No hay importación de actas desde portales federativos: la plantilla y los tiros del rival los registráis vosotros."
         ],
         "faq": [
           {
-            "question": "¿Puedo crear un club contra el que nunca hemos jugado?",
-            "answer": "Sí. Precisamente para eso existe la creación manual: para que las notas de scouting ya estén cuando llegue el día del partido."
+            "question": "¿Puedo analizar jugadoras rivales concretas?",
+            "answer": "Sí. Cada tiro del rival puede llevar un dorsal – en el registro en directo en goles encajados y paradas, en el modo scout en cada tiro. Así sale un mapa de tiro por lanzadora: desde dónde tira, a qué esquina y con qué acierto."
           },
           {
-            "question": "¿Ven otros entrenadores mis notas?",
-            "answer": "Solo tu propio cuerpo técnico. Las notas no forman parte de la publicación de un partido."
+            "question": "¿Puedo analizar a un rival contra el que aún no hemos jugado?",
+            "answer": "Sí. Crea el club, abre el modo scout y apunta su partido contra otro club. Los tiros van a su mapa de tiro, no a vuestra estadística."
+          },
+          {
+            "question": "¿Puedo guardar las jugadas del rival?",
+            "answer": "Sí – con nombre, señal, descripción y una pizarra táctica en la que recorridos y pases se reproducen paso a paso. En el modo scout marcas con un toque cuándo se jugó una jugada."
+          },
+          {
+            "question": "¿Ven otros entrenadores mis datos de scouting?",
+            "answer": "Solo tu propio cuerpo técnico. El scouting nunca forma parte de un partido compartido."
           }
         ]
       },

@@ -4998,7 +4998,7 @@
         "intro": [
           "Live recording is the core of Statix. On screen your squad stands on the court, as on a tactics board. You tap the player who has just shot and pick the action — goal, saved, wide, blocked, post, seven metres, turnover, suspension. That was the whole procedure.",
           "The app works out everything else: shooting percentage, attacking efficiency, save percentage, playing shares, goal difference, the flow of the match. You see them in the same second you need them — not on Sunday evening, when the sheet of paper has already vanished into the sports bag.",
-          "Because a match is faster than any input form, there is a quick mode for everything you have to tap without looking, and a guided mode for assistant coaches recording for the first time. Shot position and goal zone are two extra taps on a court graphic — not compulsory, but the precondition for the shot map."
+          "Because a match is faster than any input form, there are three depths. Quick mode for everything you have to tap without looking, a guided mode for assistant coaches recording for the first time – and detail mode for full depth: the run-up to the shot as a swipe, shot type (jump, sidearm, falling shot, kempa; direct, bounce, lob, spin), the ball's point in the goal, 1-on-1s, drawn seven-metres and suspensions, possession and defensive system, penalties against the bench. From this Statix calculates far more than rates: line-ups and back-court trios with their goals, stats per playing position, attack and defence separately, finishes per attack, power play and short-handed, expected goals."
         ],
         "facts": [
           {
@@ -5008,6 +5008,10 @@
           {
             "term": "Recording depth",
             "value": "Quick, normal or detailed"
+          },
+          {
+            "term": "Detail mode",
+            "value": "Run-up, shot type, ball point in goal, possession, defensive system"
           },
           {
             "term": "Runs on",
@@ -5055,9 +5059,9 @@
           }
         ],
         "limits": [
-          "Statix records your team. The opposition's actions are only written down as far as they describe your match — goals conceded, opposition suspensions, balls won.",
+          "Statix records the opponent shot by shot – the shooter's jersey number, shot position, goal corner, and the opposing goalkeeper on your own shots – but not with their own line-up and substitutions. What comes of it is shown by opponent scouting, with a shot chart for every opposing player.",
           "One match is recorded by one person. Two devices on the same match at once are not provided for, because two recordings inevitably drift apart.",
-          "There is no automatic detection from video. Every action comes from a person who saw it."
+          "Statix does not detect goals and shots from the video by itself: every action comes from a person who saw it. Running paths, heatmaps and ball flights are computed from the footage by the video analysis – as suggestions, never as a stats entry."
         ],
         "faq": [
           {
@@ -5744,17 +5748,25 @@
         "name": "AI analysis",
         "short": "AI analysis",
         "headline": "A second look at your numbers",
-        "summary": "AI analyses for single matches, the whole team, individual players and complete tournaments – with pseudonymised player names.",
-        "tagline": "The numbers are there anyway. The AI writes down what stands in them — and where they contradict each other.",
+        "summary": "In-depth AI analyses of single matches, the whole team, individual players and complete tournaments – from every recorded action, with pseudonymised names.",
+        "tagline": "The AI reads not just goals and rates but every recorded action – and writes down where your game tips and why.",
         "intro": [
-          "Statix sends the recorded match data through an analysis in four cuts: a single match, the whole team across the season, one player as a scouting profile, and a complete tournament. What comes out is not flowing prose but a report made of blocks — turning points, distribution of errors, shooting-zone efficiency, player performance, concrete starting points.",
-          "Before the analysis the names are replaced. What the model sees are roles and numbers — \"left back, 14 shots, 5 goals\" — not people. The names are only added back when the report is displayed, on your device.",
-          "A report is created in the background and stays saved until you delete it. The history is deliberate: the interesting comparison is today's report next to the one from three months ago."
+          "Statix runs the recorded match data through an analysis in four cuts: a single match, the whole team across the season, a single player as a scouting profile and a complete tournament. The AI gets not only goals and rates but everything that was recorded: every action type, shot type, goal zone and run-up, possession and finishes per attack, power play and short-handed, line-ups and back-court trios, stats per playing position and tagged video scenes.",
+          "The result is not running text but a structured report: match flow goal by goal, turning points, goalkeepers, back court, standouts, error distribution, shot-zone efficiency and concrete starting points for training. Alongside, Statix itself – not the model – calculates the hard facts: three pillars of the match, the goal picture, “what if” and data coverage. Matching scenes can be watched straight in the video and sent to players as a clip.",
+          "Names are replaced before the analysis. What the model sees are roles and numbers — “left back, 14 shots, 5 goals” — not people. The names are only added back on display, on your device. Every report stays saved until you delete it: the interesting comparison is today's report next to the one from three months ago."
         ],
         "facts": [
           {
             "term": "Four cuts",
             "value": "Match, team, player, tournament"
+          },
+          {
+            "term": "Data basis",
+            "value": "Every recorded action, shot type, run-up, line-ups, possession"
+          },
+          {
+            "term": "Report",
+            "value": "Match flow, goalkeepers, back court, starting points, “what if”"
           },
           {
             "term": "Names",
@@ -5765,8 +5777,8 @@
             "value": "One to two minutes, in the background"
           },
           {
-            "term": "Retention",
-            "value": "Stays in the history, deletable at any time"
+            "term": "Planned",
+            "value": "AI assistant you can ask anything about your team"
           }
         ],
         "steps": [
@@ -5802,11 +5814,15 @@
           }
         ],
         "limits": [
-          "The AI reads only what was recorded. A match without shooting positions gets no shooting-zone analysis.",
+          "The AI only reads what was recorded. The deeper you record, the deeper the analysis – a match without shot positions gets no shot-zone analysis.",
           "A report is a reading, not a verdict. It knows neither the injury in the 20th minute nor the referee.",
-          "There is no video analysis by the AI. The model sees numbers, not pictures."
+          "The model sees numbers and tagged scenes, not images. A freely askable AI assistant does not exist yet – it is planned."
         ],
         "faq": [
+          {
+            "question": "Can I ask the AI my own questions about my team?",
+            "answer": "Not yet. An AI assistant is planned that you can ask anything about your team – “Who scores best against a 5:1 defence?”, “How did we do short-handed in the last five matches?” – answering from the same recorded data as the reports. Until then, the four report types cover these questions."
+          },
           {
             "question": "Which data leaves Statix for this?",
             "answer": "Aggregated match data with replaced names: positions, actions, times, numbers. Real names, e-mail addresses and account details are not part of it. The assignment happens again only when the report is displayed."
@@ -5823,46 +5839,58 @@
       },
       {
         "slug": "gegner-bilanz",
-        "name": "Opponent record & scouting",
+        "name": "Opponent scouting & match preparation",
         "short": "Opponents",
-        "headline": "What you know about every opponent",
-        "summary": "An automatic head-to-head record against every opponent – wins, draws, defeats and goals.",
-        "tagline": "Every club you have ever played against, with the record, the recent form and the notes you made yourself.",
+        "headline": "What you know about every opponent – down to the jersey number",
+        "summary": "Opponent scouting by jersey number: a shot chart for every opposing player, the goalkeeper's weak zones, the opponent's set plays on the tactics board and a ready-made match preparation.",
+        "tagline": "Where does their number 9 shoot? Where is their goalkeeper weak? Which plays do they run? Statix collects the answer from every match – including the ones you don't play yourself.",
         "intro": [
-          "As soon as you record a match against a club, Statix creates it and keeps the record: wins, draws, defeats, goals for and against, plus the form of the recent meetings. You maintain nothing for it — the list comes out of the matches that are there anyway.",
-          "Next to it stands room for what is not a number: scouting notes per club. Which defence they play, who feeds the pivot, where their keeper is weak. Notes can also be written before you play each other for the first time.",
-          "On match day this is the page you open two hours beforehand — record, recent results and your own notes in one place instead of in three chat threads."
+          "Statix scouts the opponent down to the individual player. In live recording you add the shooter's jersey number to a goal conceded or a save, plus shot position and goal corner; on your own shots, the number of the opposing goalkeeper. If you like, you set up the opponent's squad in advance from the match sheet – then “No. 9” becomes “9 Schmidt”.",
+          "For matches you don't play yourself there is scout mode: you sit in the stands at your next opponent's game, or your goalkeeper records from the bench. Two taps per shot are enough – where from, goal or saved – with goal corner and number added when there is time. The picture grows during the match: favourite corners per shooter, the goalkeeper's save rate per zone, near and far corner. Works offline too.",
+          "Everything comes together on the opponent page: the hall view with the shot chart per jersey number (“Their attack”) and your shots against their goalkeeper (“On their goal”), the opponent's set plays with call signs and an animated tactics board, scouting notes, record and form. The “Preparation” tab sums it up for the next match – every statement with its sample size, so nobody reads a weakness into two shots."
         ],
         "facts": [
           {
-            "term": "Creation",
-            "value": "Automatic, out of recorded matches"
+            "term": "Shot chart per opposing player",
+            "value": "Jersey number, shot position, goal corner, rate"
+          },
+          {
+            "term": "Opposing goalkeeper",
+            "value": "Save rate per goal zone, near and far corner"
+          },
+          {
+            "term": "Opponent's set plays",
+            "value": "Name, call sign, tactics board with playable running paths"
+          },
+          {
+            "term": "Scout other matches",
+            "value": "Scout mode, offline too"
+          },
+          {
+            "term": "Match preparation",
+            "value": "Ready-made dossier for the next match"
           },
           {
             "term": "Record",
-            "value": "W · D · L, goals, goal difference, form"
-          },
-          {
-            "term": "Notes",
-            "value": "Free text, per club, even before the first match"
-          },
-          {
-            "term": "Sorting",
-            "value": "Last played, name or best record"
+            "value": "W · D · L, goals, form – automatic"
           }
         ],
         "steps": [
           {
-            "title": "Play",
-            "body": "A recorded match creates the club. From the second one on there is a record."
+            "title": "Set up the opponent's squad",
+            "body": "Enter numbers and names from the match sheet – optional. Any number that shows up in the match counts even without the list."
           },
           {
-            "title": "Collect notes",
-            "body": "Write three sentences after the match, while it is fresh. For the return fixture that is worth more than any statistic."
+            "title": "Record their shots",
+            "body": "In your own match alongside live recording, in other matches with scout mode. Notes and “play seen” are one tap away."
           },
           {
-            "title": "Look it up before match day",
-            "body": "Record, recent meetings and notes stand together — on the phone in the changing room too."
+            "title": "Draw their plays",
+            "body": "On the tactics board: six attackers and the ball, optionally the defence (6:0, 5:1, 3:2:1), running paths and passes in steps you can play back."
+          },
+          {
+            "title": "Open the preparation before match day",
+            "body": "Who shoots where, where the goalkeeper is weak, which plays are coming, record and recent meetings – on one page, on your phone in the changing room too."
           }
         ],
         "shots": [
@@ -5872,18 +5900,26 @@
           }
         ],
         "limits": [
-          "The record knows only your own matches. How the opponent plays against others is something Statix does not know.",
-          "There is no import of league data or tables from federation portals.",
-          "Scouting notes are text. Video clips about an opponent belong in the video library, not here."
+          "Scouted matches never count towards your record, table or season stats – they belong to the opponent only.",
+          "A zone is only called “weak” from four shots upwards. Below that you see the sample size, but no verdict.",
+          "There is no import of match reports from federation portals: you record the opponent's squad and shots yourselves."
         ],
         "faq": [
           {
-            "question": "Can I create a club we have never played against?",
-            "answer": "Yes. That is exactly what creating one by hand is for — so the scouting notes are already there when match day comes."
+            "question": "Can I scout individual opposing players?",
+            "answer": "Yes. Every opponent shot can carry a jersey number – in live recording on goals conceded and saves, in scout mode on every shot. That gives a shot chart per shooter: where she shoots from, which corner and how often she scores."
           },
           {
-            "question": "Do other coaches see my notes?",
-            "answer": "Only your own coaching team. Notes are not part of a match release."
+            "question": "Can I scout an opponent we haven't played yet?",
+            "answer": "Yes. Add the club, open scout mode and record their match against another club. The shots go into their shot chart, not into your stats."
+          },
+          {
+            "question": "Can I record the opponent's set plays?",
+            "answer": "Yes – with name, call sign, description and a tactics board on which running paths and passes play out step by step. In scout mode one tap marks when a play was run."
+          },
+          {
+            "question": "Can other coaches see my scouting data?",
+            "answer": "Only your own coaching staff. Scouting is never part of a shared match report."
           }
         ]
       },

@@ -4998,7 +4998,7 @@
         "intro": [
           "La saisie en direct est le cœur de Statix. À l’écran, votre effectif se tient sur le terrain, comme sur un tableau tactique. Vous touchez la joueuse qui vient de tirer et choisissez l’action — but, arrêt, à côté, contré, poteau, sept mètres, perte de balle, exclusion. C’était toute la manœuvre.",
           "L’application calcule tout le reste : pourcentage de tir, efficacité offensive, pourcentage d’arrêts, temps de jeu, différence de buts, déroulé. Vous les voyez à la seconde où vous en avez besoin — pas le dimanche soir, quand la feuille a déjà disparu dans le sac de sport.",
-          "Parce qu’un match va plus vite que n’importe quel formulaire, il existe un mode rapide pour tout ce qu’il faut saisir sans regarder, et un mode guidé pour les adjoints qui saisissent pour la première fois. La position de tir et la zone de but sont deux gestes supplémentaires sur un schéma de terrain — pas obligatoires, mais la condition de la carte de tirs."
+          "Parce qu’un match va plus vite que n’importe quel formulaire, il y a trois niveaux. Le mode rapide pour tout ce qu’il faut toucher sans regarder, un mode guidé pour les adjoints qui saisissent pour la première fois – et le mode détaillé pour la profondeur complète : la course jusqu’au tir d’un glissement, le type de tir (en suspension, bras cassé, en chute, kempa ; direct, rebond, lob, effet), le point du ballon dans le but, 1 contre 1, jets de 7 m et exclusions provoqués, possession et système défensif, sanctions contre le banc. Statix en tire bien plus que des pourcentages : compositions et trios de base arrière avec leurs buts, statistiques par poste, attaque et défense séparées, finitions par attaque, supériorité et infériorité numériques, expected goals."
         ],
         "facts": [
           {
@@ -5008,6 +5008,10 @@
           {
             "term": "Niveau de saisie",
             "value": "Rapide, normal ou détaillé"
+          },
+          {
+            "term": "Mode détaillé",
+            "value": "Course, type de tir, point dans le but, possession, système défensif"
           },
           {
             "term": "Fonctionne sur",
@@ -5055,9 +5059,9 @@
           }
         ],
         "limits": [
-          "Statix saisit votre équipe. Les actions de l’adversaire ne sont notées que dans la mesure où elles décrivent votre match — buts encaissés, exclusions adverses, ballons récupérés.",
+          "Statix enregistre l’adversaire tir par tir – numéro de la tireuse, position de tir, coin du but, ainsi que la gardienne adverse sur vos tirs –, mais pas avec sa propre composition ni ses changements. Ce qui en ressort, c’est le scouting adverse, avec une carte des tirs pour chaque joueuse adverse.",
           "Un match est saisi par une personne. Deux appareils en même temps sur le même match ne sont pas prévus, car deux saisies finissent toujours par diverger.",
-          "Il n’y a pas de détection automatique depuis la vidéo. Chaque action vient d’un humain qui l’a vue."
+          "Statix ne détecte pas seul les buts et les tirs à partir de la vidéo : chaque action vient d’une personne qui l’a vue. Les courses, cartes de chaleur et trajectoires du ballon sont calculées à partir de l’image par l’analyse vidéo – comme suggestion, jamais comme entrée statistique."
         ],
         "faq": [
           {
@@ -5744,29 +5748,37 @@
         "name": "Analyse par IA",
         "short": "Analyse IA",
         "headline": "Un second regard sur vos chiffres",
-        "summary": "Analyses par IA de matchs isolés, de toute l'équipe, de joueurs individuels et de tournois complets – avec des noms de joueurs pseudonymisés.",
-        "tagline": "Les chiffres sont là de toute façon. L'IA écrit ce qu'ils disent — et où ils se contredisent.",
+        "summary": "Analyses IA approfondies de matchs, de l’équipe, de joueuses et de tournois complets – à partir de chaque action saisie, avec des noms pseudonymisés.",
+        "tagline": "L’IA ne lit pas seulement les buts et les pourcentages, mais chaque action saisie – et écrit où votre jeu bascule et pourquoi.",
         "intro": [
-          "Statix fait passer les données saisies dans une analyse selon quatre découpes : un match isolé, toute l'équipe sur la saison, une joueuse sous forme de profil de scouting, et un tournoi complet. Il n'en sort pas un texte suivi, mais un rapport fait de blocs : tournants, répartition des erreurs, efficacité par zone de tir, performance des joueuses, pistes concrètes.",
-          "Avant l'analyse, les noms sont remplacés. Ce que voit le modèle, ce sont des rôles et des chiffres — « arrière gauche, 14 tirs, 5 buts » —, pas des personnes. Les noms ne reviennent qu'à l'affichage, sur votre appareil.",
-          "Un rapport est créé en arrière-plan et reste enregistré jusqu'à ce que vous le supprimiez. L'historique est voulu : la comparaison intéressante, c'est le rapport d'aujourd'hui à côté de celui d'il y a trois mois."
+          "Statix analyse les données saisies sous quatre angles : un match, l’équipe sur la saison, une joueuse en profil de scouting et un tournoi complet. L’IA reçoit non seulement les buts et les pourcentages, mais tout ce qui a été saisi : chaque type d’action, type de tir, zone du but et course, possession et finitions par attaque, supériorité et infériorité, compositions et trios de base arrière, statistiques par poste et scènes vidéo taguées.",
+          "Le résultat n’est pas un texte continu mais un rapport structuré : le déroulé but par but, les tournants, les gardiennes, la base arrière, les joueuses marquantes, la répartition des erreurs, l’efficacité par zone et des pistes concrètes pour l’entraînement. À côté, Statix calcule lui-même – pas le modèle – les faits bruts : trois piliers du match, la carte des buts, « et si » et la qualité des données. Les scènes correspondantes se regardent directement dans la vidéo et s’envoient en clip aux joueuses.",
+          "Avant l’analyse, les noms sont remplacés. Le modèle voit des rôles et des chiffres — « arrière gauche, 14 tirs, 5 buts » —, pas des personnes. Les noms ne reviennent qu’à l’affichage, sur ton appareil. Chaque rapport reste enregistré jusqu’à ce que tu le supprimes : la comparaison intéressante, c’est le rapport d’aujourd’hui à côté de celui d’il y a trois mois."
         ],
         "facts": [
           {
-            "term": "Quatre découpes",
+            "term": "Quatre angles",
             "value": "Match, équipe, joueuse, tournoi"
           },
           {
+            "term": "Base de données",
+            "value": "Chaque action saisie, type de tir, course, compositions, possession"
+          },
+          {
+            "term": "Rapport",
+            "value": "Déroulé, gardiennes, base arrière, pistes, « et si »"
+          },
+          {
             "term": "Noms",
-            "value": "Pseudonymisés avant l'analyse"
+            "value": "Pseudonymisés avant l’analyse"
           },
           {
             "term": "Durée",
             "value": "Une à deux minutes, en arrière-plan"
           },
           {
-            "term": "Conservation",
-            "value": "Reste dans l'historique, supprimable à tout moment"
+            "term": "Prévu",
+            "value": "Assistant IA à qui poser toutes les questions sur ton équipe"
           }
         ],
         "steps": [
@@ -5802,11 +5814,15 @@
           }
         ],
         "limits": [
-          "L'IA ne lit que ce qui a été saisi. Un match sans positions de tir n'obtient pas d'analyse par zone de tir.",
-          "Un rapport est une lecture, pas un verdict. Il ne connaît ni la blessure de la 20e minute, ni l'arbitre.",
-          "Il n'y a pas d'analyse vidéo par l'IA. Le modèle voit des chiffres, pas des images."
+          "L’IA ne lit que ce qui a été saisi. Plus vous saisissez en profondeur, plus l’analyse est profonde – un match sans positions de tir n’a pas d’analyse par zone.",
+          "Un rapport est une lecture, pas un verdict. Il ne connaît ni la blessure de la 20e minute ni l’arbitre.",
+          "Le modèle voit des chiffres et des scènes taguées, pas d’images. Un assistant IA à interroger librement n’existe pas encore – il est prévu."
         ],
         "faq": [
+          {
+            "question": "Puis-je poser mes propres questions à l’IA sur mon équipe ?",
+            "answer": "Pas encore. Un assistant IA est prévu, à qui tu pourras tout demander sur ton équipe – « Qui marque le mieux contre une défense 5:1 ? », « Comment avons-nous fait en infériorité sur les cinq derniers matchs ? » – et qui répondra à partir des mêmes données que les rapports. D’ici là, les quatre types de rapport couvrent ces questions."
+          },
           {
             "question": "Quelles données quittent Statix pour cela ?",
             "answer": "Des données de match agrégées avec des noms remplacés : positions, actions, temps, chiffres. Ni noms réels, ni adresses e-mail, ni données de compte. L'attribution ne se refait qu'à l'affichage."
@@ -5823,46 +5839,58 @@
       },
       {
         "slug": "gegner-bilanz",
-        "name": "Bilan adversaires & scouting",
+        "name": "Scouting adverse & préparation du match",
         "short": "Adversaires",
-        "headline": "Ce que vous savez de chaque adversaire",
-        "summary": "Bilan automatique face à face contre chaque adversaire – victoires, nuls, défaites et buts.",
-        "tagline": "Chaque club que vous avez déjà rencontré, avec son bilan, sa forme et les notes que vous avez prises.",
+        "headline": "Ce que vous savez de chaque adversaire – jusqu’au numéro de maillot",
+        "summary": "Scouting adverse par numéro : carte des tirs de chaque joueuse adverse, zones faibles de la gardienne, combinaisons de l’adversaire sur le tableau tactique et une préparation de match prête.",
+        "tagline": "Où tire leur numéro 9 ? Où leur gardienne est-elle faible ? Quelles combinaisons jouent-elles ? Statix rassemble la réponse à chaque match – y compris ceux que vous ne jouez pas.",
         "intro": [
-          "Dès que vous saisissez un match contre un club, Statix le crée et tient le bilan : victoires, nuls, défaites, buts marqués et encaissés, ainsi que la forme des dernières rencontres. Vous n'avez rien à entretenir — la liste naît des matchs qui sont là de toute façon.",
-          "À côté, il y a la place pour ce qui n'est pas un chiffre : des notes de scouting par club. Quelle défense ils jouent, qui sert le pivot, où leur gardienne est faible. Les notes peuvent aussi être écrites avant la première confrontation.",
-          "Le jour du match, c'est la page que vous ouvrez deux heures avant : bilan, derniers résultats et notes personnelles au même endroit plutôt que dans trois fils de discussion."
+          "Statix observe l’adversaire jusqu’à la joueuse. En saisie en direct, tu ajoutes le numéro de la tireuse à un but encaissé ou à un arrêt, avec position de tir et coin du but ; sur vos propres tirs, le numéro de la gardienne adverse. Si tu veux, tu crées l’effectif adverse à l’avance à partir de la feuille de match – « n° 9 » devient alors « 9 Schmidt ».",
+          "Pour les matchs que vous ne jouez pas, il y a le mode scout : tu es en tribune chez le prochain adversaire, ou votre gardienne note depuis le banc. Deux touches par tir suffisent – d’où, but ou arrêt –, le coin et le numéro s’ajoutent quand il y a le temps. L’image grandit pendant le match : coins préférés de chaque tireuse, taux d’arrêts de la gardienne par zone, premier et second poteau. Fonctionne aussi hors ligne.",
+          "Tout se rejoint sur la page de l’adversaire : la vue de la salle avec la carte des tirs par numéro (« Leur attaque ») et vos tirs contre leur gardienne (« Sur leur but »), les combinaisons adverses avec leur annonce et un tableau tactique animé, les notes de scouting, le bilan et la forme. L’onglet « Préparation » résume le tout pour le prochain match – chaque affirmation avec son nombre de cas, pour que personne ne voie une faiblesse dans deux tirs."
         ],
         "facts": [
           {
-            "term": "Création",
-            "value": "Automatique, à partir des matchs saisis"
+            "term": "Carte des tirs par joueuse adverse",
+            "value": "Numéro, position de tir, coin, réussite"
+          },
+          {
+            "term": "Gardienne adverse",
+            "value": "Taux d’arrêts par zone du but, premier et second poteau"
+          },
+          {
+            "term": "Combinaisons adverses",
+            "value": "Nom, annonce, tableau tactique avec courses à rejouer"
+          },
+          {
+            "term": "Observer d’autres matchs",
+            "value": "Mode scout, aussi hors ligne"
+          },
+          {
+            "term": "Préparation du match",
+            "value": "Dossier prêt pour le prochain match"
           },
           {
             "term": "Bilan",
-            "value": "V · N · D, buts, différence, forme"
-          },
-          {
-            "term": "Notes",
-            "value": "Libres, par club, même avant le premier match"
-          },
-          {
-            "term": "Tri",
-            "value": "Dernier match joué, nom ou meilleur bilan"
+            "value": "V · N · D, buts, forme – automatique"
           }
         ],
         "steps": [
           {
-            "title": "Jouer",
-            "body": "Un match saisi crée le club. À partir du deuxième, il y a un bilan."
+            "title": "Créer l’effectif adverse",
+            "body": "Saisir numéros et noms depuis la feuille de match – facultatif. Tout numéro qui apparaît en match compte aussi sans liste."
           },
           {
-            "title": "Rassembler des notes",
-            "body": "Écrivez trois phrases après le match, tant que c'est frais. Au match retour, cela vaut plus que n'importe quelle statistique."
+            "title": "Noter leurs tirs",
+            "body": "Pendant votre match, en même temps que la saisie en direct ; pour les autres matchs, en mode scout. Notes et « combinaison vue » en une touche."
           },
           {
-            "title": "Consulter avant le match",
-            "body": "Bilan, dernières rencontres et notes sont réunis — sur le téléphone dans le vestiaire aussi."
+            "title": "Dessiner leurs combinaisons",
+            "body": "Sur le tableau tactique : six attaquantes et le ballon, la défense si besoin (6:0, 5:1, 3:2:1), courses et passes en étapes qu’on peut rejouer."
+          },
+          {
+            "title": "Ouvrir la préparation avant le match",
+            "body": "Qui tire où, où la gardienne est faible, quelles combinaisons arrivent, bilan et dernières rencontres – sur une page, aussi sur le téléphone au vestiaire."
           }
         ],
         "shots": [
@@ -5872,18 +5900,26 @@
           }
         ],
         "limits": [
-          "Le bilan ne connaît que vos propres matchs. Comment l'adversaire joue contre les autres, Statix l'ignore.",
-          "Il n'y a pas d'import de données de championnat ni de classements depuis les portails fédéraux.",
-          "Les notes de scouting sont du texte. Les extraits vidéo sur un adversaire vont dans la vidéothèque, pas ici."
+          "Les matchs observés ne comptent jamais dans votre bilan, classement ou statistiques de saison – ils appartiennent seulement à l’adversaire.",
+          "Une zone n’est dite « faible » qu’à partir de quatre tirs. En dessous, tu vois le nombre de cas, mais aucun jugement.",
+          "Il n’y a pas d’import de feuilles de match depuis les portails fédéraux : l’effectif et les tirs adverses, vous les saisissez vous-mêmes."
         ],
         "faq": [
           {
-            "question": "Puis-je créer un club que nous n'avons jamais rencontré ?",
-            "answer": "Oui. C'est exactement à cela que sert la création manuelle — pour que les notes de scouting soient déjà là quand le jour du match arrive."
+            "question": "Puis-je observer des joueuses adverses précises ?",
+            "answer": "Oui. Chaque tir adverse peut porter un numéro – en saisie en direct sur les buts encaissés et les arrêts, en mode scout sur chaque tir. On obtient une carte des tirs par tireuse : d’où elle tire, dans quel coin et avec quelle réussite."
           },
           {
-            "question": "D'autres entraîneurs voient-ils mes notes ?",
-            "answer": "Seulement votre propre staff. Les notes ne font pas partie d'une publication de match."
+            "question": "Puis-je observer un adversaire que nous n’avons pas encore affronté ?",
+            "answer": "Oui. Crée le club, ouvre le mode scout et note son match contre un autre club. Les tirs vont dans sa carte des tirs, pas dans vos statistiques."
+          },
+          {
+            "question": "Puis-je enregistrer les combinaisons de l’adversaire ?",
+            "answer": "Oui – avec nom, annonce, description et un tableau tactique où courses et passes se déroulent étape par étape. En mode scout, une touche marque quand une combinaison a été jouée."
+          },
+          {
+            "question": "D’autres entraîneurs voient-ils mes données de scouting ?",
+            "answer": "Seulement ton propre staff. Le scouting ne fait jamais partie d’un match partagé."
           }
         ]
       },

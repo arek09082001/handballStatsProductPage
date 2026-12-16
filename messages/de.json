@@ -4998,7 +4998,7 @@
         "intro": [
           "Die Live-Erfassung ist der Kern von Statix. Auf dem Bildschirm steht dein Kader auf dem Feld, wie auf der Taktiktafel. Du tippst die Spielerin an, die gerade geworfen hat, und wählst die Aktion — Tor, gehalten, vorbei, geblockt, Pfosten, Siebenmeter, technischer Fehler, Zeitstrafe. Das war der ganze Vorgang.",
           "Alles Weitere rechnet die App: Wurfquote, Angriffseffektivität, Paradenquote, Spielanteile, Tordifferenz, Verlauf. Du siehst sie in derselben Sekunde, in der du sie brauchst — nicht am Sonntagabend, wenn der Zettel schon in der Sporttasche verschwunden ist.",
-          "Weil ein Spiel schneller ist als jede Eingabemaske, gibt es einen Schnellmodus für alles, was man ohne Hinsehen tippen muss, und einen geführten Modus für Co-Trainer, die zum ersten Mal erfassen. Wurfposition und Torzone sind zwei zusätzliche Tipps auf ein Feldbild — nicht Pflicht, aber die Voraussetzung fürs Wurfbild."
+          "Weil ein Spiel schneller ist als jede Eingabemaske, gibt es drei Tiefen. Der Schnellmodus für alles, was man ohne Hinsehen tippen muss, ein geführter Modus für Co-Trainer, die zum ersten Mal erfassen – und der Detail-Modus für die volle Tiefe: Laufweg zum Wurf per Wischgeste, Wurfart (Sprung-, Schlag-, Fallwurf, Kempa; direkt, Aufsetzer, Heber, Dreher), Ballpunkt im Tor, 1 gegen 1, herausgeholte Siebenmeter und Zeitstrafen, Ballbesitz und Abwehrformation, Strafen gegen die Bank. Daraus rechnet Statix weit mehr als Quoten: Aufstellungen und Rückraum-Trios mit Toren, Statistik je Einsatzposition, Angriff und Abwehr getrennt, Abschlüsse je Angriff, Über- und Unterzahl, Expected Goals."
         ],
         "facts": [
           {
@@ -5008,6 +5008,10 @@
           {
             "term": "Erfassungstiefe",
             "value": "Schnell, Normal oder Detailliert"
+          },
+          {
+            "term": "Detail-Modus",
+            "value": "Laufweg, Wurfart, Ballpunkt im Tor, Ballbesitz, Abwehrformation"
           },
           {
             "term": "Läuft auf",
@@ -5055,9 +5059,9 @@
           }
         ],
         "limits": [
-          "Statix erfasst dein Team. Die Aktionen des Gegners werden nur so weit mitgeschrieben, wie sie euer Spiel beschreiben — Gegentore, gegnerische Strafen, Ballgewinne.",
+          "Den Gegner erfasst Statix je Wurf – Rückennummer der Werferin, Wurfposition, Torecke, dazu die gegnerische Torhüterin an euren Würfen –, aber nicht mit eigener Aufstellung und Wechseln. Was daraus wird, zeigt das Gegner-Scouting mit Wurfbild je Gegenspielerin.",
           "Ein Spiel erfasst eine Person. Zwei Geräte gleichzeitig am selben Spiel sind nicht vorgesehen, weil zwei Erfassungen zwangsläufig auseinanderlaufen.",
-          "Automatische Erkennung aus dem Videobild gibt es nicht. Jede Aktion kommt von einem Menschen, der sie gesehen hat."
+          "Tore und Würfe erkennt Statix nicht selbst aus dem Video: jede Aktion kommt von einem Menschen, der sie gesehen hat. Laufwege, Heatmaps und Ballflüge rechnet die Videoanalyse aus dem Bild – als Vorschlag, nie als Statistik-Eintrag."
         ],
         "faq": [
           {
@@ -5744,17 +5748,25 @@
         "name": "KI-Analyse",
         "short": "KI-Analyse",
         "headline": "Ein zweiter Blick auf eure Zahlen",
-        "summary": "KI-Auswertungen für einzelne Spiele, das ganze Team, einzelne Spieler und komplette Turniere – mit pseudonymisierten Spielernamen.",
-        "tagline": "Die Zahlen stehen ohnehin da. Die KI schreibt auf, was in ihnen steht — und wo sie sich widersprechen.",
+        "summary": "Tiefe KI-Analysen für einzelne Spiele, die ganze Mannschaft, einzelne Spielerinnen und komplette Turniere – aus jeder erfassten Aktion, mit pseudonymisierten Namen.",
+        "tagline": "Die KI liest nicht nur Tore und Quoten, sondern jede erfasste Aktion – und schreibt auf, wo euer Spiel kippt und warum.",
         "intro": [
-          "Statix schickt die erfassten Spieldaten in vier Zuschnitten durch eine Analyse: ein einzelnes Spiel, die ganze Mannschaft über die Saison, eine einzelne Spielerin als Scouting-Profil, und ein komplettes Turnier. Heraus kommt kein Fließtext, sondern ein Bericht aus Blöcken — Wendepunkte, Fehlerverteilung, Wurfzonen-Effizienz, Spielerleistung, konkrete Ansatzpunkte.",
-          "Vor der Analyse werden die Namen ersetzt. Was das Modell sieht, sind Rollen und Zahlen — „Rückraum links, 14 Würfe, 5 Tore“ —, keine Personen. Die Namen kommen erst beim Anzeigen wieder dazu, auf deinem Gerät.",
-          "Ein Bericht wird im Hintergrund erstellt und bleibt gespeichert, bis du ihn löschst. Der Verlauf ist Absicht: der interessante Vergleich ist der Bericht von heute neben dem von vor drei Monaten."
+          "Statix schickt die erfassten Spieldaten in vier Zuschnitten durch eine Analyse: ein einzelnes Spiel, die ganze Mannschaft über die Saison, eine einzelne Spielerin als Scouting-Profil und ein komplettes Turnier. Die KI bekommt dabei nicht nur Tore und Quoten, sondern alles, was erfasst wurde: jede Aktionsart, Wurfart, Torzone und Laufweg, Ballbesitz und Abschlüsse je Angriff, Über- und Unterzahl, die Aufstellungen und Rückraum-Trios, die Statistik je Einsatzposition und getaggte Videoszenen.",
+          "Heraus kommt kein Fließtext, sondern ein gegliederter Bericht: Spielfluss Tor für Tor, Wendepunkte, Torhüterinnen, Rückraum, Auffällige, Fehlerverteilung, Wurfzonen-Effizienz und konkrete Ansatzpunkte fürs Training. Daneben rechnet Statix selbst – nicht das Modell – die harten Fakten: drei Säulen des Spiels, das Torbild, „Was wäre wenn“ und die Datenlage. Passende Szenen lassen sich direkt im Video ansehen und als Clip an Spielerinnen schicken.",
+          "Vor der Analyse werden die Namen ersetzt. Was das Modell sieht, sind Rollen und Zahlen — „Rückraum links, 14 Würfe, 5 Tore“ —, keine Personen. Die Namen kommen erst beim Anzeigen wieder dazu, auf deinem Gerät. Jeder Bericht bleibt gespeichert, bis du ihn löschst: der interessante Vergleich ist der Bericht von heute neben dem von vor drei Monaten."
         ],
         "facts": [
           {
             "term": "Vier Zuschnitte",
             "value": "Spiel, Mannschaft, Spielerin, Turnier"
+          },
+          {
+            "term": "Datengrundlage",
+            "value": "Jede erfasste Aktion, Wurfart, Laufweg, Aufstellungen, Ballbesitz"
+          },
+          {
+            "term": "Bericht",
+            "value": "Spielfluss, Torhüterinnen, Rückraum, Ansatzpunkte, „Was wäre wenn“"
           },
           {
             "term": "Namen",
@@ -5765,8 +5777,8 @@
             "value": "Ein bis zwei Minuten, im Hintergrund"
           },
           {
-            "term": "Aufbewahrung",
-            "value": "Bleibt im Verlauf, jederzeit löschbar"
+            "term": "Geplant",
+            "value": "KI-Assistent, den man alles zum eigenen Team fragen kann"
           }
         ],
         "steps": [
@@ -5802,11 +5814,15 @@
           }
         ],
         "limits": [
-          "Die KI liest nur, was erfasst wurde. Ein Spiel ohne Wurfpositionen bekommt keine Wurfzonen-Analyse.",
+          "Die KI liest nur, was erfasst wurde. Je tiefer ihr erfasst, desto tiefer die Analyse – ein Spiel ohne Wurfpositionen bekommt keine Wurfzonen-Analyse.",
           "Ein Bericht ist eine Lesart, kein Urteil. Er kennt weder die Verletzung in der 20. Minute noch den Schiedsrichter.",
-          "Videoanalyse durch die KI gibt es nicht. Das Modell sieht Zahlen, keine Bilder."
+          "Das Modell sieht Zahlen und getaggte Szenen, keine Bilder. Einen frei befragbaren KI-Assistenten gibt es noch nicht – er ist geplant."
         ],
         "faq": [
+          {
+            "question": "Kann ich der KI eigene Fragen zu meinem Team stellen?",
+            "answer": "Noch nicht. Geplant ist ein KI-Assistent, dem du alles zu deinem Team stellen kannst – „Wer trifft gegen eine 5:1-Abwehr am besten?“, „Wie war unsere Unterzahl in den letzten fünf Spielen?“ – und der aus denselben erfassten Daten antwortet wie die Berichte. Bis dahin decken die vier Berichtsarten diese Fragen ab."
+          },
           {
             "question": "Welche Daten verlassen dabei Statix?",
             "answer": "Aggregierte Spieldaten mit ersetzten Namen: Positionen, Aktionen, Zeiten, Zahlen. Klarnamen, E-Mail-Adressen und Kontodaten sind nicht dabei. Die Zuordnung passiert erst wieder bei der Anzeige."
@@ -5823,46 +5839,58 @@
       },
       {
         "slug": "gegner-bilanz",
-        "name": "Gegner-Bilanz & Scouting",
+        "name": "Gegner-Scouting & Spielvorbereitung",
         "short": "Gegner",
-        "headline": "Was ihr über jeden Gegner wisst",
-        "summary": "Automatische Head-to-Head-Bilanz gegen jeden Gegner – Siege, Unentschieden, Niederlagen und Tore.",
-        "tagline": "Jeder Verein, gegen den ihr je gespielt habt, mit Bilanz, Form und den Notizen, die du dir gemacht hast.",
+        "headline": "Was ihr über jeden Gegner wisst – bis zur Rückennummer",
+        "summary": "Gegner-Scouting je Rückennummer: Wurfbild jeder Gegenspielerin, schwache Zonen der Torhüterin, Spielzüge des Gegners auf der Taktiktafel und eine fertige Spielvorbereitung.",
+        "tagline": "Wohin wirft ihre Nummer 9? Wo ist ihre Torhüterin schwach? Welche Züge spielen sie? Statix sammelt die Antwort aus jedem Spiel – auch aus denen, die ihr nicht selbst spielt.",
         "intro": [
-          "Sobald du ein Spiel gegen einen Verein erfasst, legt Statix ihn an und führt die Bilanz mit: Siege, Unentschieden, Niederlagen, Tore und Gegentore, dazu die Form der letzten Begegnungen. Du pflegst dafür nichts — die Liste entsteht aus den Spielen, die ohnehin da sind.",
-          "Daneben steht Platz für das, was keine Zahl ist: Scouting-Notizen je Verein. Welche Abwehr sie spielen, wer den Kreis anspielt, wo ihre Torhüterin schwach ist. Notizen lassen sich auch anlegen, bevor ihr das erste Mal gegeneinander spielt.",
-          "Am Spieltag ist das die Seite, die du zwei Stunden vorher öffnest — Bilanz, letzte Ergebnisse, eigene Notizen an einer Stelle statt in drei Chatverläufen."
+          "Statix scoutet den Gegner bis zur einzelnen Spielerin. In der Live-Erfassung tippst du bei einem Gegentor oder einer Parade die Rückennummer der Werferin mit, dazu Wurfposition und Torecke; bei euren eigenen Würfen die Nummer der gegnerischen Torhüterin. Den Kader des Gegners legst du auf Wunsch vorab aus dem Spielberichtsbogen an – dann wird aus „Nr. 9“ gleich „9 Schmidt“.",
+          "Für Spiele, die ihr nicht selbst spielt, gibt es den Scout-Modus: Du sitzt beim nächsten Gegner auf der Tribüne, oder eure Torhüterin schreibt auf der Bank mit. Je Wurf reichen zwei Tipps – woher, Tor oder gehalten –, Torecke und Nummer kommen dazu, wenn Zeit ist. Schon während des Spiels wächst das Bild: Lieblingsecken je Werferin, Paradenquote der Torhüterin je Zone, kurze und lange Ecke. Auch ohne Netz.",
+          "Auf der Gegnerseite läuft alles zusammen: das Hallenbild mit dem Wurfbild je Rückennummer („Ihr Angriff“) und euren Würfen gegen ihre Torhüterin („Auf ihr Tor“), die Spielzüge des Gegners mit Ansagezeichen und animierter Taktiktafel, Scouting-Notizen, Bilanz und Form. Der Reiter „Vorbereitung“ fasst das fürs nächste Spiel zusammen – jede Aussage mit Fallzahl, damit niemand aus zwei Würfen eine Schwäche liest."
         ],
         "facts": [
           {
-            "term": "Anlegen",
-            "value": "Automatisch aus erfassten Spielen"
+            "term": "Wurfbild je Gegenspielerin",
+            "value": "Rückennummer, Wurfposition, Torecke, Quote"
+          },
+          {
+            "term": "Gegnerische Torhüterin",
+            "value": "Paradenquote je Torzone, kurze und lange Ecke"
+          },
+          {
+            "term": "Spielzüge des Gegners",
+            "value": "Name, Ansagezeichen, Taktiktafel mit Laufwegen zum Abspielen"
+          },
+          {
+            "term": "Fremde Spiele scouten",
+            "value": "Scout-Modus, auch offline"
+          },
+          {
+            "term": "Spielvorbereitung",
+            "value": "Fertiges Dossier fürs nächste Spiel"
           },
           {
             "term": "Bilanz",
-            "value": "S · U · N, Tore, Tordifferenz, Form"
-          },
-          {
-            "term": "Notizen",
-            "value": "Frei, je Verein, auch vor dem ersten Spiel"
-          },
-          {
-            "term": "Sortierung",
-            "value": "Zuletzt gespielt, Name oder beste Bilanz"
+            "value": "S · U · N, Tore, Form – automatisch"
           }
         ],
         "steps": [
           {
-            "title": "Spielen",
-            "body": "Ein erfasstes Spiel legt den Verein an. Ab dem zweiten steht eine Bilanz da."
+            "title": "Kader des Gegners anlegen",
+            "body": "Nummern und Namen aus dem Spielberichtsbogen eintragen – freiwillig. Jede Nummer, die im Spiel auftaucht, zählt auch ohne Liste."
           },
           {
-            "title": "Notizen sammeln",
-            "body": "Nach dem Spiel drei Sätze aufschreiben, solange es frisch ist. Beim Rückspiel ist das mehr wert als jede Statistik."
+            "title": "Würfe mitschreiben",
+            "body": "Im eigenen Spiel nebenbei in der Live-Erfassung, bei fremden Spielen im Scout-Modus. Notizen und „Zug gesehen“ gehen mit einem Tipp dazu."
           },
           {
-            "title": "Vor dem Spieltag nachschlagen",
-            "body": "Bilanz, letzte Begegnungen und Notizen stehen zusammen — auch auf dem Handy in der Umkleide."
+            "title": "Spielzüge zeichnen",
+            "body": "Auf der Taktiktafel: sechs Angreiferinnen und Ball, auf Wunsch die Abwehr (6:0, 5:1, 3:2:1), Laufwege und Pässe in Schritten, die sich abspielen lassen."
+          },
+          {
+            "title": "Vor dem Spieltag die Vorbereitung öffnen",
+            "body": "Wer wohin wirft, wo die Torhüterin schwach ist, welche Züge kommen, Bilanz und letzte Begegnungen – auf einer Seite, auch auf dem Handy in der Umkleide."
           }
         ],
         "shots": [
@@ -5872,18 +5900,26 @@
           }
         ],
         "limits": [
-          "Die Bilanz kennt nur eure eigenen Spiele. Wie der Gegner gegen andere spielt, weiß Statix nicht.",
-          "Es gibt keinen Import von Ligadaten oder Tabellen aus Verbandsportalen.",
-          "Scouting-Notizen sind Text. Videoclips zum Gegner gehören in die Videobibliothek, nicht hierher."
+          "Gescoutete Spiele zählen nie in eure Bilanz, Tabelle oder Saisonstatistik – sie gehören nur zum Gegner.",
+          "Eine Zone heißt erst ab vier Würfen „schwach“. Darunter steht die Fallzahl da, aber kein Urteil.",
+          "Es gibt keinen Import von Spielberichten aus Verbandsportalen: Kader und Würfe des Gegners erfasst ihr selbst."
         ],
         "faq": [
           {
-            "question": "Kann ich einen Verein anlegen, gegen den wir noch nie gespielt haben?",
-            "answer": "Ja. Genau dafür gibt es das Anlegen von Hand — damit die Scouting-Notizen schon stehen, wenn der Spieltag kommt."
+            "question": "Kann ich einzelne Gegenspielerinnen scouten?",
+            "answer": "Ja. Jeder Wurf des Gegners kann eine Rückennummer tragen – in der Live-Erfassung bei Gegentor und Parade, im Scout-Modus bei jedem Wurf. Daraus entsteht ein Wurfbild je Werferin: von wo sie wirft, in welche Ecke und wie oft sie trifft."
           },
           {
-            "question": "Sehen andere Trainer meine Notizen?",
-            "answer": "Nur dein eigenes Trainerteam. Notizen sind nicht Teil einer Spielfreigabe."
+            "question": "Kann ich einen Gegner scouten, gegen den wir noch nicht gespielt haben?",
+            "answer": "Ja. Verein anlegen, Scout-Modus öffnen und sein Spiel gegen einen anderen Verein mitschreiben. Die Würfe landen in seinem Wurfbild, nicht in eurer Statistik."
+          },
+          {
+            "question": "Kann ich die Spielzüge des Gegners festhalten?",
+            "answer": "Ja – mit Name, Ansagezeichen, Beschreibung und einer Taktiktafel, auf der Laufwege und Pässe Schritt für Schritt ablaufen. Im Scout-Modus markierst du mit einem Tipp, wann ein Zug gespielt wurde."
+          },
+          {
+            "question": "Sehen andere Trainer meine Scouting-Daten?",
+            "answer": "Nur dein eigenes Trainerteam. Scouting ist nie Teil einer Spielfreigabe."
           }
         ]
       },

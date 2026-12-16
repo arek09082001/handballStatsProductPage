@@ -489,14 +489,17 @@ export const FEATURE_RECORDS: FeatureRecord[] = [
     shots: [{ src: '/gegner-uebersicht.png', width: 2560, height: 1600 }],
     related: ['spielerstatistiken', 'termine-und-teilnahme', 'ki-analyse'],
     meta: {
-      title: 'Handball Gegner-Bilanz & Scouting-Notizen je Verein',
+      title: 'Handball Gegner-Scouting: Wurfbild je Rückennummer, Torhüterin, Spielzüge',
       description:
-        'Automatische Head-to-Head-Bilanz gegen jeden Gegner: Siege, Unentschieden, Niederlagen, Tore und Form — dazu eigene Scouting-Notizen je Verein, auch vor dem ersten Spiel.',
+        'Gegner-Scouting bis zur einzelnen Spielerin: Wurfbild je Rückennummer, schwache Zonen der gegnerischen Torhüterin, Spielzüge auf der Taktiktafel, Scout-Modus für fremde Spiele und eine fertige Spielvorbereitung — dazu die Bilanz gegen jeden Gegner.',
       keywords: [
         'handball gegner bilanz app',
         'handball scouting app',
         'handball gegneranalyse',
         'handball head to head',
+        'handball gegner wurfbild',
+        'handball torhüterin analyse gegner',
+        'handball spielzüge gegner',
       ],
     },
   },
