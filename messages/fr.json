@@ -5867,8 +5867,24 @@
         ],
         "shots": [
           {
-            "alt": "Vue d'ensemble des adversaires dans Statix, avec bilan et forme par club",
-            "label": "Chaque club avec bilan, forme et indication de notes"
+            "alt": "Préparation du prochain match : danger, opportunité, déroulé et qui marque chez eux",
+            "label": "La préparation : qui marque, quand ça bascule"
+          },
+          {
+            "alt": "Carte de tirs adverse avec zones et positions",
+            "label": "Leur carte de tirs – matchs et scouting"
+          },
+          {
+            "alt": "Mode scouting : numéro, combinaison et position de tir",
+            "label": "Scouting : numéro, combinaison, position – quelques touches"
+          },
+          {
+            "alt": "Combinaisons adverses avec signal, fréquence et réussite",
+            "label": "Leurs combinaisons : combien de fois, avec quel succès"
+          },
+          {
+            "alt": "Vue des adversaires avec bilan et forme par club",
+            "label": "Chaque adversaire avec bilan et forme"
           }
         ],
         "limits": [

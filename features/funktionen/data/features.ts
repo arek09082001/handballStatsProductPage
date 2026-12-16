@@ -486,7 +486,13 @@ export const FEATURE_RECORDS: FeatureRecord[] = [
     slug: 'gegner-bilanz',
     group: 'auswerten',
     status: 'live',
-    shots: [{ src: '/gegner-uebersicht.png', width: 2560, height: 1600 }],
+    shots: [
+      { src: '/gegner-vorbereitung.png', width: 2560, height: 1600 },
+      { src: '/gegner-wurfbild.png', width: 2560, height: 1600 },
+      { src: '/gegner-scouten.png', width: 2560, height: 1600 },
+      { src: '/gegner-spielzuege.png', width: 2560, height: 1600 },
+      { src: '/gegner-uebersicht.png', width: 2560, height: 1600 },
+    ],
     related: ['spielerstatistiken', 'termine-und-teilnahme', 'ki-analyse'],
     meta: {
       title: 'Handball Gegneranalyse & Scouting je Rückennummer',

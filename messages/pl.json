@@ -5867,8 +5867,24 @@
         ],
         "shots": [
           {
-            "alt": "Przegląd rywali w Statix z bilansem i formą przy każdym klubie",
-            "label": "Każdy klub z bilansem, formą i znakiem notatki"
+            "alt": "Przygotowanie do meczu: zagrożenie, szansa, przebieg i kto u nich rzuca",
+            "label": "Przygotowanie: kto rzuca, kiedy mecz się odwraca"
+          },
+          {
+            "alt": "Mapa rzutów rywala ze strefami i pozycjami",
+            "label": "Ich mapa rzutów – z meczów i scoutingu"
+          },
+          {
+            "alt": "Tryb scoutingu: numer, zagrywka i pozycja rzutu",
+            "label": "Scouting: numer, zagrywka, pozycja – kilka dotknięć"
+          },
+          {
+            "alt": "Zagrywki rywala z sygnałem, liczbą i skutecznością",
+            "label": "Ich zagrywki: jak często i z jakim skutkiem"
+          },
+          {
+            "alt": "Przegląd rywali z bilansem i formą",
+            "label": "Każdy rywal z bilansem i formą"
           }
         ],
         "limits": [

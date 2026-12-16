@@ -5867,8 +5867,24 @@
         ],
         "shots": [
           {
-            "alt": "Vista general de rivales en Statix con balance y forma por club",
-            "label": "Cada club con balance, forma y aviso de notas"
+            "alt": "Preparación del próximo partido: peligro, oportunidad, desarrollo y quién marca",
+            "label": "La preparación: quién marca, cuándo cambia"
+          },
+          {
+            "alt": "Mapa de lanzamientos del rival con zonas y posiciones",
+            "label": "Su mapa de lanzamientos – partidos y scouting"
+          },
+          {
+            "alt": "Modo scouting: dorsal, jugada y posición de lanzamiento",
+            "label": "Scouting: dorsal, jugada, posición – pocos toques"
+          },
+          {
+            "alt": "Jugadas del rival con señal, veces vistas y acierto",
+            "label": "Sus jugadas: cuántas veces y con qué éxito"
+          },
+          {
+            "alt": "Vista de rivales con balance y forma por club",
+            "label": "Cada rival con balance y forma"
           }
         ],
         "limits": [

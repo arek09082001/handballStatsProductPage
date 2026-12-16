@@ -5867,8 +5867,24 @@
         ],
         "shots": [
           {
-            "alt": "Opponent overview in Statix with the record and form per club",
-            "label": "Every club with record, form and a note marker"
+            "alt": "Preparation for the next game: danger, opportunity, game flow and who scores for them",
+            "label": "Preparation: who scores, when it turns"
+          },
+          {
+            "alt": "Opponent shot chart with goal zones and positions from games and scouting",
+            "label": "Their shot chart – from your games and scouting"
+          },
+          {
+            "alt": "Scouting mode: tap jersey number, play and shot position",
+            "label": "Scouting: number, play, position – a few taps"
+          },
+          {
+            "alt": "Opponent plays with signal, times seen and goal rate",
+            "label": "Their plays: how often and how well"
+          },
+          {
+            "alt": "Opponent overview with record and form per club",
+            "label": "Every opponent with record and form"
           }
         ],
         "limits": [

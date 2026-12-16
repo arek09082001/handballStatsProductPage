@@ -5867,8 +5867,24 @@
         ],
         "shots": [
           {
+            "alt": "Vorbereitung auf das nächste Spiel: Gefahr, Chance, Spielverlauf und wer bei ihnen trifft",
+            "label": "Die Vorbereitung: wer trifft, wann es kippt"
+          },
+          {
+            "alt": "Wurfbild des Gegners mit Torzonen und Wurfpositionen aus Spielen und Scouting",
+            "label": "Ihr Wurfbild – aus eigenen Spielen und Scouting"
+          },
+          {
+            "alt": "Scouting-Modus: Rückennummer, Spielzug und Wurfposition antippen",
+            "label": "Scouten: Nummer, Zug, Wurfort – ein paar Tipps"
+          },
+          {
+            "alt": "Gegnerische Spielzüge mit Zeichen, wie oft gesehen und mit welcher Torquote",
+            "label": "Ihre Spielzüge: wie oft und mit welchem Erfolg"
+          },
+          {
             "alt": "Gegnerübersicht in Statix mit Bilanz und Form je Verein",
-            "label": "Jeder Gegner mit Bilanz, Form und Scouting"
+            "label": "Jeder Gegner mit Bilanz und Form"
           }
         ],
         "limits": [
