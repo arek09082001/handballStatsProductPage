@@ -621,7 +621,7 @@
           },
           {
             "label": "Widerruf:",
-            "value": "Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen, indem Sie im Footer auf „Cookie-Einstellungen“ klicken und „Ablehnen“ wählen. Die Aufzeichnung endet sofort, die PostHog-Kennung auf Ihrem Gerät wird gelöscht."
+            "value": "Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen, indem Sie im Footer auf „Cookie-Einstellungen“ klicken und das Häkchen bei „Statistik“ entfernen oder „Alle ablehnen“ wählen. Die Aufzeichnung endet sofort, die PostHog-Kennung auf Ihrem Gerät wird gelöscht."
           },
           {
             "label": "Speicherdauer:",
@@ -639,11 +639,47 @@
             "label": "Grundlage Drittlandtransfers:",
             "value": "Die Daten werden in der EU gespeichert. Soweit der US-Anbieter im Einzelfall darauf zugreift (z. B. für Support), erfolgt dies auf Grundlage von Standardvertragsklauseln nach Art. 46 Abs. 2 lit. c) DSGVO."
           }
+        ],
+        "googleAdsTitle": "Google Tag Manager und Google Ads (Conversion-Messung)",
+        "googleAdsDescription": "Nur wenn Sie im Einwilligungsbanner der Kategorie „Marketing“ zustimmen, laden wir den Google Tag Manager und das Google-Ads-Tag. Damit messen wir, ob ein Klick auf eine unserer Anzeigen bei Google zu einer Registrierung in der Statix App führt (Conversion), und können den Erfolg unserer Werbung bewerten. Dazu speichert Google Cookies (z. B. „_gcl_au“, „_gcl_aw“) mit einer Klick- bzw. Gerätekennung auf Ihrem Gerät und erhält technische Angaben wie IP-Adresse, Browser, aufgerufene Seite, Zeitpunkt und die Information, dass eine Registrierung abgeschlossen wurde. Das Tag ist auf statix-app.de und auf der Registrierungsseite der App (app.statix-app.de/signup) eingebunden, sonst nirgends in der App. Wir verwenden den Consent Mode von Google: vor Ihrer Zustimmung wird kein Google-Skript geladen. Personalisierte Werbung (Remarketing) nutzen wir nicht. Namen, E-Mail-Adressen oder Inhalte aus der App übermitteln wir nicht an Google.",
+        "googleAdsItems": [
+          {
+            "label": "Dienstanbieter:",
+            "value": "Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland; Mutterunternehmen Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA."
+          },
+          {
+            "label": "Zweck der Verarbeitung:",
+            "value": "Messung des Erfolgs unserer Google-Anzeigen (Conversion-Tracking für Registrierungen)."
+          },
+          {
+            "label": "Rechtsgrundlagen:",
+            "value": "Einwilligung (Art. 6 Abs. 1 S. 1 lit. a) DSGVO; § 25 Abs. 1 TDDDG)."
+          },
+          {
+            "label": "Widerruf:",
+            "value": "Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen, indem Sie im Footer (bzw. auf der Registrierungsseite der App) auf „Cookie-Einstellungen“ klicken und das Häkchen bei „Marketing“ entfernen oder „Alle ablehnen“ wählen. Die Google-Cookies werden dabei gelöscht. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Verarbeitung bleibt unberührt."
+          },
+          {
+            "label": "Speicherdauer:",
+            "value": "Die Google-Ads-Cookies laufen nach höchstens 90 Tagen ab. Ihre Auswahl im Banner speichern wir 12 Monate."
+          },
+          {
+            "label": "Datenschutzerklärung:",
+            "url": "https://policies.google.com/privacy"
+          },
+          {
+            "label": "Wie Google Daten von Websites nutzt:",
+            "url": "https://policies.google.com/technologies/partner-sites"
+          },
+          {
+            "label": "Grundlage Drittlandtransfers:",
+            "value": "Eine Übermittlung in die USA ist möglich. Google LLC ist unter dem EU-US Data Privacy Framework zertifiziert (Angemessenheitsbeschluss der EU-Kommission, Art. 45 DSGVO); ergänzend gelten Standardvertragsklauseln (Art. 46 Abs. 2 lit. c) DSGVO)."
+          }
         ]
       },
       "cookies": {
         "title": "Cookies und Speicherung auf dem Endgerät",
-        "description": "Unter dem Begriff Cookies werden Funktionen verstanden, die Informationen auf Endgeräten der Nutzer speichern und aus ihnen auslesen. Ohne Ihre Einwilligung setzen wir ausschließlich Cookies und Speichertechniken ein, die für den Betrieb des von Ihnen ausdrücklich gewünschten Dienstes unbedingt erforderlich sind oder eine von Ihnen selbst getroffene Einstellung festhalten (§ 25 Abs. 2 Nr. 2 TDDDG). Werbe-Cookies kommen nicht zum Einsatz. Nur wenn Sie im Einwilligungsbanner zustimmen, setzen wir zusätzlich das Analyse- und Sitzungsaufzeichnungswerkzeug PostHog ein (§ 25 Abs. 1 TDDDG, siehe Abschnitt „PostHog“). Ihre Einwilligung können Sie jederzeit über den Link „Cookie-Einstellungen“ im Footer widerrufen.",
+        "description": "Unter dem Begriff Cookies werden Funktionen verstanden, die Informationen auf Endgeräten der Nutzer speichern und aus ihnen auslesen. Ohne Ihre Einwilligung setzen wir ausschließlich Cookies und Speichertechniken ein, die für den Betrieb des von Ihnen ausdrücklich gewünschten Dienstes unbedingt erforderlich sind oder eine von Ihnen selbst getroffene Einstellung festhalten (§ 25 Abs. 2 Nr. 2 TDDDG). Nur wenn Sie im Einwilligungsbanner zustimmen, setzen wir zusätzlich ein: in der Kategorie „Statistik“ das Analysewerkzeug PostHog (siehe Abschnitt „PostHog“) und in der Kategorie „Marketing“ den Google Tag Manager mit Google Ads zur Conversion-Messung (siehe Abschnitt „Google Tag Manager und Google Ads“), jeweils auf Grundlage von § 25 Abs. 1 TDDDG und Art. 6 Abs. 1 S. 1 lit. a) DSGVO. Sie können jede Kategorie einzeln an- oder abwählen und Ihre Einwilligung jederzeit über „Cookie-Einstellungen“ im Footer widerrufen.",
         "tableTitle": "Was konkret gespeichert wird",
         "tableItems": [
           {
@@ -664,15 +700,19 @@
           },
           {
             "title": "Ihre Entscheidung im Einwilligungsbanner",
-            "description": "Merkt sich im lokalen Speicher, ob Sie der Analyse mit PostHog zugestimmt oder sie abgelehnt haben, damit wir nicht bei jedem Seitenaufruf erneut fragen. Verbleibt auf Ihrem Gerät, bis Sie die Browserdaten löschen oder die Entscheidung ändern."
+            "description": "Cookie „statix-consent“ auf statix-app.de und ihren Subdomains, damit dieselbe Auswahl auch auf der Registrierungsseite der App gilt und wir nicht bei jedem Aufruf erneut fragen. Enthält nur, welchen Kategorien Sie zugestimmt haben. Laufzeit 12 Monate."
           },
           {
             "title": "PostHog (nur mit Ihrer Einwilligung)",
             "description": "Ein Cookie und ein Eintrag im lokalen Speicher (jeweils beginnend mit „ph_“) mit einer zufällig erzeugten Kennung, damit Seitenaufrufe und die Sitzungsaufzeichnung einem Besuch zugeordnet werden können. Laufzeit des Cookies 1 Jahr. Wird beim Widerruf gelöscht."
           },
           {
-            "title": "Kein Einsatz von Drittanbieter-Cookies",
-            "description": "Die Reichweitenmessung von Vercel, Kartenlinks und eingebettete Inhalte kommen ohne Cookies aus; das PostHog-Cookie setzen wir selbst auf unserer Domain. Erst wenn Sie einem externen Link folgen (z. B. zu Instagram oder in eine Karten-App), gelten die Bestimmungen des dortigen Anbieters."
+            "title": "Google Ads (nur mit Ihrer Einwilligung in „Marketing“)",
+            "description": "Cookies von Google (z. B. „_gcl_au“, „_gcl_aw“) mit einer Klick- bzw. Gerätekennung, damit eine Registrierung dem vorherigen Anzeigenklick zugeordnet werden kann. Laufzeit bis zu 90 Tage. Werden beim Widerruf gelöscht."
+          },
+          {
+            "title": "Drittanbieter-Cookies",
+            "description": "Außer Google Ads (nur mit Einwilligung) setzen keine Drittanbieter Cookies. Die Reichweitenmessung von Vercel, Kartenlinks und eingebettete Inhalte kommen ohne Cookies aus; das PostHog-Cookie setzen wir selbst auf unserer Domain. Folgen Sie einem externen Link (z. B. zu Instagram oder in eine Karten-App), gelten die Bestimmungen des dortigen Anbieters."
           }
         ],
         "storageDurationLabel": "Speicherdauer:",
@@ -7708,13 +7748,21 @@
     }
   },
   "consentBanner": {
-    "title": "Analyse-Cookies",
-    "description": "Wir nutzen Analyse-Cookies, um die Seite zu verbessern. Nur mit deiner Zustimmung.",
-    "detailsToggle": "Details",
-    "details": "Wir nutzen dafür PostHog mit Servern in der EU und sehen z. B., welche Seiten besucht und wo geklickt und gescrollt wird. Formulareingaben werden nicht erfasst. Deine Wahl kannst du jederzeit im Footer ändern.",
+    "title": "Cookies und Einwilligung",
+    "description": "Wähle aus, was wir zusätzlich zu den notwendigen Funktionen nutzen dürfen. Ohne deine Zustimmung bleibt alles Weitere aus.",
     "privacyLink": "Datenschutzerklärung",
-    "reject": "Ablehnen",
-    "accept": "Zustimmen"
+    "categoriesLegend": "Kategorien",
+    "necessaryTitle": "Notwendig (immer aktiv)",
+    "necessaryText": "Anmeldung, Sprache und deine Auswahl hier. Ohne sie funktioniert die Seite nicht.",
+    "statisticsTitle": "Statistik",
+    "statisticsText": "PostHog (EU-Server): welche Seiten besucht und wo geklickt wird, inklusive Sitzungsaufzeichnung ohne Formulareingaben.",
+    "marketingTitle": "Marketing",
+    "marketingText": "Google Tag Manager und Google Ads: messen, ob ein Klick auf unsere Anzeige zu einer Registrierung führt. Keine personalisierte Werbung.",
+    "more": "Mehr",
+    "withdrawHint": "Du kannst deine Auswahl jederzeit unter „Cookie-Einstellungen“ im Footer ändern oder widerrufen.",
+    "reject": "Alle ablehnen",
+    "save": "Auswahl speichern",
+    "accept": "Alle akzeptieren"
   },
   "videoAnalysisPage": {
     "hero": {

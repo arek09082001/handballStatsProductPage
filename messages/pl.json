@@ -644,6 +644,42 @@
             "label": "Podstawa przekazywania do państw trzecich:",
             "value": "Dane są przechowywane w UE. Jeśli amerykański dostawca w pojedynczych przypadkach uzyskuje do nich dostęp (np. w ramach wsparcia), odbywa się to na podstawie standardowych klauzul umownych zgodnie z art. 46 ust. 2 lit. c RODO."
           }
+        ],
+        "googleAdsTitle": "Google Tag Manager and Google Ads (conversion tracking)",
+        "googleAdsDescription": "Only if you consent to the “Marketing” category in the consent banner do we load Google Tag Manager and the Google Ads tag. They let us measure whether a click on one of our Google ads leads to a sign-up in the Statix app (conversion). Google stores cookies (e.g. “_gcl_au”, “_gcl_aw”) with a click or device identifier on your device and receives technical data such as IP address, browser, page visited, time and the fact that a sign-up was completed. The tag runs on statix-app.de and on the app's sign-up page (app.statix-app.de/signup), nowhere else in the app. We use Google Consent Mode: no Google script loads before your consent. We do not use personalised advertising (remarketing) and never send names, email addresses or app content to Google.",
+        "googleAdsItems": [
+          {
+            "label": "Provider:",
+            "value": "Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland; parent company Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA."
+          },
+          {
+            "label": "Purpose:",
+            "value": "Measuring the success of our Google ads (conversion tracking for sign-ups)."
+          },
+          {
+            "label": "Legal basis:",
+            "value": "Consent (Art. 6(1)(a) GDPR; Section 25(1) TDDDG)."
+          },
+          {
+            "label": "Withdrawal:",
+            "value": "You can withdraw your consent at any time with effect for the future by clicking “Cookie settings” in the footer (or on the app's sign-up page) and unticking “Marketing” or choosing “Reject all”. The Google cookies are then deleted. Processing carried out before withdrawal remains lawful."
+          },
+          {
+            "label": "Storage period:",
+            "value": "The Google Ads cookies expire after at most 90 days. We store your banner choice for 12 months."
+          },
+          {
+            "label": "Privacy policy:",
+            "url": "https://policies.google.com/privacy"
+          },
+          {
+            "label": "How Google uses data from sites:",
+            "url": "https://policies.google.com/technologies/partner-sites"
+          },
+          {
+            "label": "Third-country transfers:",
+            "value": "Transfers to the USA are possible. Google LLC is certified under the EU-US Data Privacy Framework (adequacy decision, Art. 45 GDPR); standard contractual clauses (Art. 46(2)(c) GDPR) apply in addition."
+          }
         ]
       },
       "cookies": {
@@ -674,6 +710,10 @@
           {
             "title": "PostHog (tylko za Państwa zgodą)",
             "description": "Plik cookie i wpis w pamięci lokalnej (zaczynające się od „ph_”) z losowo wygenerowanym identyfikatorem, aby odsłony i nagranie sesji można było przypisać do jednej wizyty. Okres ważności pliku cookie: 1 rok. Usuwany po wycofaniu zgody."
+          },
+          {
+            "title": "Google Ads (only with your “Marketing” consent)",
+            "description": "Google cookies (e.g. “_gcl_au”, “_gcl_aw”) with a click or device identifier so a sign-up can be attributed to the earlier ad click. Lifetime up to 90 days. Deleted when you withdraw."
           },
           {
             "title": "Brak plików cookie podmiotów trzecich",
@@ -7708,13 +7748,21 @@
     }
   },
   "consentBanner": {
-    "title": "Analityczne pliki cookie",
-    "description": "Używamy analitycznych plików cookie, aby ulepszać stronę. Tylko za Twoją zgodą.",
-    "detailsToggle": "Szczegóły",
-    "details": "Korzystamy z PostHog z serwerami w UE i widzimy np., które strony są odwiedzane oraz gdzie się klika i przewija. Wpisy w formularzach nie są zbierane. Wybór możesz w każdej chwili zmienić w stopce.",
+    "title": "Pliki cookie i zgoda",
+    "description": "Wybierz, z czego możemy korzystać poza niezbędnymi funkcjami. Bez Twojej zgody wszystko inne pozostaje wyłączone.",
     "privacyLink": "Polityka prywatności",
-    "reject": "Odrzuć",
-    "accept": "Zgadzam się"
+    "categoriesLegend": "Kategorie",
+    "necessaryTitle": "Niezbędne (zawsze aktywne)",
+    "necessaryText": "Logowanie, język i Twój wybór tutaj. Bez nich strona nie działa.",
+    "statisticsTitle": "Statystyka",
+    "statisticsText": "PostHog (serwery w UE): które strony są odwiedzane i gdzie klikasz, z nagrywaniem sesji bez danych z formularzy.",
+    "marketingTitle": "Marketing",
+    "marketingText": "Google Tag Manager i Google Ads: pomiar, czy kliknięcie naszej reklamy prowadzi do rejestracji. Bez reklam spersonalizowanych.",
+    "more": "Więcej",
+    "withdrawHint": "Swój wybór możesz w każdej chwili zmienić lub wycofać w „Ustawienia cookie” w stopce.",
+    "reject": "Odrzuć wszystko",
+    "save": "Zapisz wybór",
+    "accept": "Akceptuj wszystko"
   },
   "videoAnalysisPage": {
     "hero": {
