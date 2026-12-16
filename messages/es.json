@@ -626,7 +626,7 @@
           },
           {
             "label": "Revocación:",
-            "value": "Puede revocar su consentimiento en cualquier momento con efecto para el futuro haciendo clic en «Configuración de cookies» en el pie de página y eligiendo «Rechazar». La grabación se detiene de inmediato y se elimina el identificador de PostHog de su dispositivo."
+            "value": "Puede revocar su consentimiento en cualquier momento con efecto para el futuro haciendo clic en «Configuración de cookies» en el pie de página y desmarcando «Estadística» o eligiendo «Rechazar todo». La grabación se detiene de inmediato y se elimina el identificador de PostHog de su dispositivo."
           },
           {
             "label": "Plazo de conservación:",
@@ -645,46 +645,46 @@
             "value": "Los datos se almacenan en la UE. Cuando el proveedor estadounidense accede a ellos en casos concretos (p. ej., para soporte), lo hace sobre la base de cláusulas contractuales tipo conforme al art. 46, apdo. 2, letra c) RGPD."
           }
         ],
-        "googleAdsTitle": "Google Tag Manager and Google Ads (conversion tracking)",
-        "googleAdsDescription": "Only if you consent to the “Marketing” category in the consent banner do we load Google Tag Manager and the Google Ads tag. They let us measure whether a click on one of our Google ads leads to a sign-up in the Statix app (conversion). Google stores cookies (e.g. “_gcl_au”, “_gcl_aw”) with a click or device identifier on your device and receives technical data such as IP address, browser, page visited, time and the fact that a sign-up was completed. The tag runs on statix-app.de and on the app's sign-up page (app.statix-app.de/signup), nowhere else in the app. We use Google Consent Mode: no Google script loads before your consent. We do not use personalised advertising (remarketing) and never send names, email addresses or app content to Google.",
+        "googleAdsTitle": "Google Tag Manager y Google Ads (medición de conversiones)",
+        "googleAdsDescription": "Solo si usted da su consentimiento a la categoría «Marketing» en el banner de consentimiento cargamos Google Tag Manager y la etiqueta de Google Ads. Con ellos medimos si un clic en uno de nuestros anuncios de Google conduce a un registro en la aplicación Statix (conversión) y podemos evaluar el éxito de nuestra publicidad. Para ello, Google almacena cookies (p. ej., «_gcl_au», «_gcl_aw») con un identificador de clic o de dispositivo en su dispositivo y recibe datos técnicos como la dirección IP, el navegador, la página visitada, la hora y la información de que se ha completado un registro. La etiqueta está integrada en statix-app.de y en la página de registro de la aplicación (app.statix-app.de/signup), y en ningún otro lugar de la aplicación. Utilizamos el modo de consentimiento de Google: antes de su consentimiento no se carga ningún script de Google. No utilizamos publicidad personalizada (remarketing). No transmitimos a Google nombres, direcciones de correo electrónico ni contenidos de la aplicación.",
         "googleAdsItems": [
           {
-            "label": "Provider:",
-            "value": "Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland; parent company Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA."
+            "label": "Proveedor:",
+            "value": "Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlanda; empresa matriz Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, EE. UU."
           },
           {
-            "label": "Purpose:",
-            "value": "Measuring the success of our Google ads (conversion tracking for sign-ups)."
+            "label": "Finalidad del tratamiento:",
+            "value": "Medición del éxito de nuestros anuncios de Google (seguimiento de conversiones de registros)."
           },
           {
-            "label": "Legal basis:",
-            "value": "Consent (Art. 6(1)(a) GDPR; Section 25(1) TDDDG)."
+            "label": "Base jurídica:",
+            "value": "Consentimiento (art. 6, apdo. 1, frase 1, letra a) RGPD; § 25, apdo. 1 TDDDG)."
           },
           {
-            "label": "Withdrawal:",
-            "value": "You can withdraw your consent at any time with effect for the future by clicking “Cookie settings” in the footer (or on the app's sign-up page) and unticking “Marketing” or choosing “Reject all”. The Google cookies are then deleted. Processing carried out before withdrawal remains lawful."
+            "label": "Revocación:",
+            "value": "Puede revocar su consentimiento en cualquier momento con efecto para el futuro haciendo clic en «Configuración de cookies» en el pie de página (o en la página de registro de la aplicación) y desmarcando «Marketing» o eligiendo «Rechazar todo». Las cookies de Google se eliminan. La licitud del tratamiento realizado hasta la revocación no se ve afectada."
           },
           {
-            "label": "Storage period:",
-            "value": "The Google Ads cookies expire after at most 90 days. We store your banner choice for 12 months."
+            "label": "Plazo de conservación:",
+            "value": "Las cookies de Google Ads caducan como máximo a los 90 días. Guardamos su elección en el banner durante 12 meses."
           },
           {
-            "label": "Privacy policy:",
+            "label": "Política de privacidad:",
             "url": "https://policies.google.com/privacy"
           },
           {
-            "label": "How Google uses data from sites:",
+            "label": "Cómo utiliza Google los datos de los sitios web:",
             "url": "https://policies.google.com/technologies/partner-sites"
           },
           {
-            "label": "Third-country transfers:",
-            "value": "Transfers to the USA are possible. Google LLC is certified under the EU-US Data Privacy Framework (adequacy decision, Art. 45 GDPR); standard contractual clauses (Art. 46(2)(c) GDPR) apply in addition."
+            "label": "Base para transferencias a terceros países:",
+            "value": "Es posible una transferencia a EE. UU. Google LLC está certificada conforme al Marco de Privacidad de Datos UE-EE. UU. (decisión de adecuación, art. 45 RGPD); además se aplican cláusulas contractuales tipo (art. 46, apdo. 2, letra c) RGPD)."
           }
         ]
       },
       "cookies": {
         "title": "Cookies y almacenamiento en su dispositivo",
-        "description": "Por cookies se entienden las funciones que almacenan información en los dispositivos de los usuarios y la leen de ellos. Sin su consentimiento utilizamos exclusivamente cookies y técnicas de almacenamiento estrictamente necesarias para el funcionamiento del servicio que usted ha solicitado expresamente o que guardan un ajuste elegido por usted (§ 25, apdo. 2, n.º 2 TDDDG). No se utilizan cookies publicitarias. Solo si usted lo acepta en el banner de consentimiento utilizamos además la herramienta de análisis y grabación de sesiones PostHog (§ 25, apdo. 1 TDDDG; véase el apartado «PostHog»). Puede revocar su consentimiento en cualquier momento mediante el enlace «Configuración de cookies» del pie de página.",
+        "description": "Por cookies se entienden funciones que almacenan información en los dispositivos de los usuarios y la leen de ellos. Sin su consentimiento solo utilizamos cookies y técnicas de almacenamiento estrictamente necesarias para el servicio que usted ha solicitado expresamente o que registran un ajuste que usted mismo ha realizado (§ 25, apdo. 2, n.º 2 TDDDG). Solo si da su consentimiento en el banner utilizamos además, en la categoría «Estadística», la herramienta de análisis PostHog (véase «PostHog») y, en la categoría «Marketing», Google Tag Manager con Google Ads para medir conversiones (véase «Google Tag Manager y Google Ads»), en ambos casos sobre la base del § 25, apdo. 1 TDDDG y del art. 6, apdo. 1, frase 1, letra a) RGPD. Puede activar o desactivar cada categoría por separado y revocar su consentimiento en cualquier momento mediante «Configuración de cookies» en el pie de página.",
         "tableTitle": "Qué se almacena concretamente",
         "tableItems": [
           {
@@ -705,19 +705,19 @@
           },
           {
             "title": "Su decisión en el banner de consentimiento",
-            "description": "Guarda en el almacenamiento local si ha aceptado o rechazado el análisis con PostHog, para no volver a preguntarle en cada página. Permanece en su dispositivo hasta que borre los datos del navegador o cambie su decisión."
+            "description": "Cookie «statix-consent» en statix-app.de y sus subdominios, para que la misma elección se aplique también en la página de registro de la aplicación y no tengamos que preguntar de nuevo en cada visita. Solo contiene a qué categorías ha dado su consentimiento. Duración: 12 meses."
           },
           {
             "title": "PostHog (solo con su consentimiento)",
             "description": "Una cookie y una entrada en el almacenamiento local (que empiezan por «ph_») con un identificador generado aleatoriamente, para poder asignar las páginas vistas y la grabación de sesión a una misma visita. Duración de la cookie: 1 año. Se elimina al revocar el consentimiento."
           },
           {
-            "title": "Google Ads (only with your “Marketing” consent)",
-            "description": "Google cookies (e.g. “_gcl_au”, “_gcl_aw”) with a click or device identifier so a sign-up can be attributed to the earlier ad click. Lifetime up to 90 days. Deleted when you withdraw."
+            "title": "Google Ads (solo con su consentimiento a «Marketing»)",
+            "description": "Cookies de Google (p. ej., «_gcl_au», «_gcl_aw») con un identificador de clic o de dispositivo, para poder asignar un registro al clic previo en el anuncio. Duración: hasta 90 días. Se eliminan al revocar el consentimiento."
           },
           {
-            "title": "Sin cookies de terceros",
-            "description": "La medición de audiencia de Vercel, los enlaces a mapas y los contenidos incrustados funcionan sin cookies; la cookie de PostHog la establecemos nosotros en nuestro propio dominio. Solo cuando usted sigue un enlace externo (p. ej., a Instagram o a una aplicación de mapas) se aplican las condiciones del proveedor correspondiente."
+            "title": "Cookies de terceros",
+            "description": "Aparte de Google Ads (solo con consentimiento), ningún tercero establece cookies. La medición de audiencia de Vercel, los enlaces a mapas y los contenidos integrados funcionan sin cookies; la cookie de PostHog la establecemos nosotros mismos en nuestro dominio. Si sigue un enlace externo (p. ej., a Instagram o a una aplicación de mapas), se aplican las condiciones de ese proveedor."
           }
         ],
         "storageDurationLabel": "Plazo de conservación:",
