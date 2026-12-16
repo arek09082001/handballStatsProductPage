@@ -5055,9 +5055,9 @@
           }
         ],
         "limits": [
-          "Statix registra tu equipo. Las acciones del rival solo se anotan en la medida en que describen vuestro partido: goles encajados, exclusiones del rival, recuperaciones.",
+          "El rival no es solo ruido: durante el registro en directo y al hacer scouting, Statix registra los lanzamientos rivales con dorsal, posición de lanzamiento y esquina de la portería, con mapas de lanzamiento por jugadora rival. Si solo quieres tu equipo, simplemente lo omites.",
           "Un partido lo registra una persona. Dos dispositivos a la vez en el mismo partido no están previstos, porque dos registros acaban divergiendo.",
-          "No hay reconocimiento automático a partir del vídeo. Cada acción viene de una persona que la ha visto."
+          "El registro en directo lo hace una persona que vio la acción. El análisis a partir del vídeo (recorridos, balón, beta) solo sugiere y nunca crea por sí mismo una entrada estadística."
         ],
         "faq": [
           {
@@ -5853,28 +5853,47 @@
         ],
         "steps": [
           {
-            "title": "Jugar",
-            "body": "Un partido registrado crea el club. A partir del segundo ya hay balance."
+            "title": "Scoutear",
+            "body": "En el partido o desde la grada: toca el dorsal, la jugada, la posición de lanzamiento, la esquina y el resultado."
           },
           {
-            "title": "Recoger notas",
-            "body": "Escribe tres frases después del partido, mientras está fresco. Para la vuelta eso vale más que cualquier estadística."
+            "title": "Leer el mapa de tiros",
+            "body": "Cada jugadora rival tiene su propio mapa de tiros: desde dónde lanza, dónde marca y con qué frecuencia."
           },
           {
-            "title": "Consultar antes del partido",
-            "body": "Balance, últimos enfrentamientos y notas están juntos, también en el móvil en el vestuario."
+            "title": "Contar sus jugadas",
+            "body": "Cada jugada rival con frecuencia y resultado: qué juegan y qué termina en gol."
+          },
+          {
+            "title": "Preparar",
+            "body": "Abre la preparación antes del partido, también en el móvil en el vestuario o con la portera."
           }
         ],
         "shots": [
           {
-            "alt": "Vista general de rivales en Statix con balance y forma por club",
-            "label": "Cada club con balance, forma y aviso de notas"
+            "alt": "Preparación del próximo partido: peligro, oportunidad, desarrollo y quién marca",
+            "label": "La preparación: quién marca, cuándo cambia"
+          },
+          {
+            "alt": "Mapa de lanzamientos del rival con zonas y posiciones",
+            "label": "Su mapa de lanzamientos – partidos y scouting"
+          },
+          {
+            "alt": "Modo scouting: dorsal, jugada y posición de lanzamiento",
+            "label": "Scouting: dorsal, jugada, posición – pocos toques"
+          },
+          {
+            "alt": "Jugadas del rival con señal, veces vistas y acierto",
+            "label": "Sus jugadas: cuántas veces y con qué éxito"
+          },
+          {
+            "alt": "Vista de rivales con balance y forma por club",
+            "label": "Cada rival con balance y forma"
           }
         ],
         "limits": [
-          "El balance solo conoce vuestros propios partidos. Cómo juega el rival contra otros, Statix no lo sabe.",
-          "No hay importación de datos de liga ni de clasificaciones de portales federativos.",
-          "Las notas de scouting son texto. Los clips de vídeo del rival van a la videoteca, no aquí."
+          "De los clubes que nunca habéis visto solo hay notas. En cuanto hacéis scouting de un partido suyo – en directo en el pabellón o desde el vídeo –, sus estadísticas aparecen al lado.",
+          "No hay importación de datos de liga ni clasificaciones de portales federativos."
         ],
         "faq": [
           {

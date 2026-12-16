@@ -5055,9 +5055,9 @@
           }
         ],
         "limits": [
-          "Statix erfasst dein Team. Die Aktionen des Gegners werden nur so weit mitgeschrieben, wie sie euer Spiel beschreiben — Gegentore, gegnerische Strafen, Ballgewinne.",
+          "Die Gegnerin ist nicht nur Statistik-Rauschen: Bei der Live-Erfassung und beim Scouting erfasst Statix gegnerische Würfe mit Rückennummer, Wurfposition und Torecke – daraus entstehen Wurfbilder je Gegenspielerin. Wer nur das eigene Team erfassen will, lässt das einfach weg.",
           "Ein Spiel erfasst eine Person. Zwei Geräte gleichzeitig am selben Spiel sind nicht vorgesehen, weil zwei Erfassungen zwangsläufig auseinanderlaufen.",
-          "Automatische Erkennung aus dem Videobild gibt es nicht. Jede Aktion kommt von einem Menschen, der sie gesehen hat."
+          "Die Live-Erfassung kommt von einem Menschen, der die Aktion gesehen hat. Die Analyse aus dem Videobild (Laufwege, Ball, Beta) schlägt nur vor und legt nie selbst einen Statistikeintrag an."
         ],
         "faq": [
           {
@@ -5823,58 +5823,77 @@
       },
       {
         "slug": "gegner-bilanz",
-        "name": "Gegner-Bilanz & Scouting",
+        "name": "Gegneranalyse & Scouting",
         "short": "Gegner",
-        "headline": "Was ihr über jeden Gegner wisst",
-        "summary": "Automatische Head-to-Head-Bilanz gegen jeden Gegner – Siege, Unentschieden, Niederlagen und Tore.",
-        "tagline": "Jeder Verein, gegen den ihr je gespielt habt, mit Bilanz, Form und den Notizen, die du dir gemacht hast.",
+        "headline": "Den Gegner kennen, bevor angepfiffen wird",
+        "summary": "Gegneranalyse mit Scouting je Rückennummer: Wurfbilder der einzelnen Gegenspielerin, gegnerische Spielzüge, Head-to-Head-Bilanz und eine fertige Vorbereitung aufs nächste Spiel.",
+        "tagline": "Wer wirft bei ihnen, von wo und in welche Ecke? Welche Spielzüge laufen sie? Statix scoutet den Gegner je Rückennummer – im eigenen Spiel, live bei seinen anderen Spielen oder am Video – und baut daraus die Vorbereitung aufs nächste Spiel.",
         "intro": [
-          "Sobald du ein Spiel gegen einen Verein erfasst, legt Statix ihn an und führt die Bilanz mit: Siege, Unentschieden, Niederlagen, Tore und Gegentore, dazu die Form der letzten Begegnungen. Du pflegst dafür nichts — die Liste entsteht aus den Spielen, die ohnehin da sind.",
-          "Daneben steht Platz für das, was keine Zahl ist: Scouting-Notizen je Verein. Welche Abwehr sie spielen, wer den Kreis anspielt, wo ihre Torhüterin schwach ist. Notizen lassen sich auch anlegen, bevor ihr das erste Mal gegeneinander spielt.",
-          "Am Spieltag ist das die Seite, die du zwei Stunden vorher öffnest — Bilanz, letzte Ergebnisse, eigene Notizen an einer Stelle statt in drei Chatverläufen."
+          "Scouting je Rückennummer: Jeder Wurf des Gegners wird mit Nummer, Wurfposition, Torecke und Ausgang erfasst – in eurem eigenen Spiel oder beim Zuschauen, wenn der Gegner gegen andere spielt („Live scouten“). Daraus entstehen Wurfbilder je Gegenspielerin: wer bei ihnen die Tore wirft, von wo und wohin – genau das, was deine Torhüterin vor dem Spiel wissen will.",
+          "Gegnerische Spielzüge lassen sich beim Scouten mit einem Tipp benennen und mitzählen; der Wurf danach hängt am Zug. So siehst du, welche Auslösehandlung sie wie oft laufen und was dabei herauskommt. Eigene Spielzüge taggst du im Video mit Ausgang, und im Detail-Modus der Erfassung zeichnest du den Laufweg zum Wurf, die Wurfart und den genauen Torpunkt ein.",
+          "Aus allem baut Statix die Vorbereitung: Bilanz und Form, ihre Werferinnen, wo sie werfen, wie sie spielen, der Verlauf eurer Begegnungen – jede Aussage mit Schwelle und Quelle. Dazu Scouting-Notizen je Verein, auch vor dem ersten Spiel. Am Spieltag ist das die Seite, die du zwei Stunden vorher öffnest."
         ],
         "facts": [
           {
-            "term": "Anlegen",
-            "value": "Automatisch aus erfassten Spielen"
+            "term": "Scouting",
+            "value": "Würfe je Rückennummer: Position, Torecke, Ausgang"
           },
           {
-            "term": "Bilanz",
-            "value": "S · U · N, Tore, Tordifferenz, Form"
+            "term": "Wo",
+            "value": "Im eigenen Spiel, live bei fremden Spielen oder am Video"
           },
           {
-            "term": "Notizen",
-            "value": "Frei, je Verein, auch vor dem ersten Spiel"
+            "term": "Spielzüge",
+            "value": "Gegnerische Züge benennen und mitzählen, eigene im Video taggen"
           },
           {
-            "term": "Sortierung",
-            "value": "Zuletzt gespielt, Name oder beste Bilanz"
+            "term": "Vorbereitung",
+            "value": "Werferinnen, Wurfbild, Stil, Bilanz, Form, Notizen"
           }
         ],
         "steps": [
           {
-            "title": "Spielen",
-            "body": "Ein erfasstes Spiel legt den Verein an. Ab dem zweiten steht eine Bilanz da."
+            "title": "Scouten",
+            "body": "Im Spiel oder auf der Tribüne: Nummer antippen, Spielzug, Wurfposition, Ecke, Ausgang."
           },
           {
-            "title": "Notizen sammeln",
-            "body": "Nach dem Spiel drei Sätze aufschreiben, solange es frisch ist. Beim Rückspiel ist das mehr wert als jede Statistik."
+            "title": "Wurfbild lesen",
+            "body": "Für jede Gegenspielerin ein eigenes Wurfbild: woher sie wirft, wohin sie trifft, wie oft."
           },
           {
-            "title": "Vor dem Spieltag nachschlagen",
-            "body": "Bilanz, letzte Begegnungen und Notizen stehen zusammen — auch auf dem Handy in der Umkleide."
+            "title": "Spielzüge zählen",
+            "body": "Jeder gegnerische Spielzug mit Häufigkeit und Ausgang – was sie spielen und was davon trifft."
+          },
+          {
+            "title": "Vorbereiten",
+            "body": "Vor dem Spieltag die Vorbereitung öffnen – auch auf dem Handy in der Umkleide oder mit der Torhüterin."
           }
         ],
         "shots": [
           {
+            "alt": "Vorbereitung auf das nächste Spiel: Gefahr, Chance, Spielverlauf und wer bei ihnen trifft",
+            "label": "Die Vorbereitung: wer trifft, wann es kippt"
+          },
+          {
+            "alt": "Wurfbild des Gegners mit Torzonen und Wurfpositionen aus Spielen und Scouting",
+            "label": "Ihr Wurfbild – aus eigenen Spielen und Scouting"
+          },
+          {
+            "alt": "Scouting-Modus: Rückennummer, Spielzug und Wurfposition antippen",
+            "label": "Scouten: Nummer, Zug, Wurfort – ein paar Tipps"
+          },
+          {
+            "alt": "Gegnerische Spielzüge mit Zeichen, wie oft gesehen und mit welcher Torquote",
+            "label": "Ihre Spielzüge: wie oft und mit welchem Erfolg"
+          },
+          {
             "alt": "Gegnerübersicht in Statix mit Bilanz und Form je Verein",
-            "label": "Jeder Verein mit Bilanz, Form und Notiz-Hinweis"
+            "label": "Jeder Gegner mit Bilanz und Form"
           }
         ],
         "limits": [
-          "Die Bilanz kennt nur eure eigenen Spiele. Wie der Gegner gegen andere spielt, weiß Statix nicht.",
-          "Es gibt keinen Import von Ligadaten oder Tabellen aus Verbandsportalen.",
-          "Scouting-Notizen sind Text. Videoclips zum Gegner gehören in die Videobibliothek, nicht hierher."
+          "Gegen Vereine, die ihr nie gesehen habt, gibt es nur Notizen. Sobald ihr ein Spiel des Gegners scoutet – live in der Halle oder am Video –, steht seine Statistik daneben.",
+          "Es gibt keinen Import von Ligadaten oder Tabellen aus Verbandsportalen."
         ],
         "faq": [
           {

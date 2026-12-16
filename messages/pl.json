@@ -5055,9 +5055,9 @@
           }
         ],
         "limits": [
-          "Statix rejestruje twoją drużynę. Akcje rywala zapisywane są tylko na tyle, na ile opisują wasz mecz – bramki stracone, kary rywala, przechwyty.",
+          "Rywal to nie tylko tło: podczas rejestracji na żywo i scoutingu Statix zapisuje rzuty rywala z numerem na koszulce, pozycją rzutu i rogiem bramki – z mapami rzutów dla każdej zawodniczki rywala. Jeśli chcesz śledzić tylko swoją drużynę, po prostu to pomijasz.",
           "Jeden mecz rejestruje jedna osoba. Dwa urządzenia jednocześnie przy tym samym meczu nie są przewidziane, bo dwie rejestracje nieuchronnie się rozjadą.",
-          "Nie ma automatycznego rozpoznawania z obrazu wideo. Każda akcja pochodzi od człowieka, który ją widział."
+          "Rejestrację na żywo prowadzi osoba, która widziała akcję. Analiza z obrazu wideo (ścieżki biegu, piłka, beta) tylko podpowiada i nigdy sama nie tworzy wpisu statystycznego."
         ],
         "faq": [
           {
@@ -5853,28 +5853,47 @@
         ],
         "steps": [
           {
-            "title": "Zagraj",
-            "body": "Zapisany mecz zakłada klub. Od drugiego meczu stoi już bilans."
+            "title": "Skautuj",
+            "body": "W meczu albo z trybun: stuknij numer, zagrywkę, pozycję rzutu, róg i wynik."
           },
           {
-            "title": "Zbieraj notatki",
-            "body": "Po meczu zapisz trzy zdania, póki jest świeżo. Przed rewanżem to jest warte więcej niż jakakolwiek statystyka."
+            "title": "Czytaj mapę rzutów",
+            "body": "Każda zawodniczka rywala ma własną mapę rzutów: skąd rzuca, gdzie trafia i jak często."
           },
           {
-            "title": "Zajrzyj przed meczem",
-            "body": "Bilans, ostatnie spotkania i notatki stoją razem — także na telefonie w szatni."
+            "title": "Licz ich zagrywki",
+            "body": "Każda zagrywka rywala z częstotliwością i wynikiem – co grają i co z tego wpada."
+          },
+          {
+            "title": "Przygotuj się",
+            "body": "Przed meczem otwórz przygotowanie – także na telefonie w szatni albo z bramkarką."
           }
         ],
         "shots": [
           {
-            "alt": "Przegląd rywali w Statix z bilansem i formą przy każdym klubie",
-            "label": "Każdy klub z bilansem, formą i znakiem notatki"
+            "alt": "Przygotowanie do meczu: zagrożenie, szansa, przebieg i kto u nich rzuca",
+            "label": "Przygotowanie: kto rzuca, kiedy mecz się odwraca"
+          },
+          {
+            "alt": "Mapa rzutów rywala ze strefami i pozycjami",
+            "label": "Ich mapa rzutów – z meczów i scoutingu"
+          },
+          {
+            "alt": "Tryb scoutingu: numer, zagrywka i pozycja rzutu",
+            "label": "Scouting: numer, zagrywka, pozycja – kilka dotknięć"
+          },
+          {
+            "alt": "Zagrywki rywala z sygnałem, liczbą i skutecznością",
+            "label": "Ich zagrywki: jak często i z jakim skutkiem"
+          },
+          {
+            "alt": "Przegląd rywali z bilansem i formą",
+            "label": "Każdy rywal z bilansem i formą"
           }
         ],
         "limits": [
-          "Bilans zna tylko wasze własne mecze. Tego, jak rywal gra z innymi, Statix nie wie.",
-          "Nie ma importu danych ligowych ani tabel z portali związkowych.",
-          "Notatki skautingowe to tekst. Klipy wideo o rywalu należą do biblioteki wideo, a nie tutaj."
+          "O klubach, których nigdy nie oglądaliście, są tylko notatki. Gdy tylko zescoutujecie ich mecz – na żywo w hali lub z wideo – ich statystyki pojawiają się obok.",
+          "Nie ma importu danych ligowych ani tabel z portali związkowych."
         ],
         "faq": [
           {

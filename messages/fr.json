@@ -5055,9 +5055,9 @@
           }
         ],
         "limits": [
-          "Statix saisit votre équipe. Les actions de l’adversaire ne sont notées que dans la mesure où elles décrivent votre match — buts encaissés, exclusions adverses, ballons récupérés.",
+          "L’adversaire n’est pas qu’un bruit de fond : pendant la saisie en direct et en scouting, Statix saisit les tirs adverses avec numéro de maillot, position de tir et coin du but – avec des cartes de tirs par joueuse adverse. Si tu ne veux suivre que ton équipe, tu l’ignores simplement.",
           "Un match est saisi par une personne. Deux appareils en même temps sur le même match ne sont pas prévus, car deux saisies finissent toujours par diverger.",
-          "Il n’y a pas de détection automatique depuis la vidéo. Chaque action vient d’un humain qui l’a vue."
+          "La saisie en direct vient d’une personne qui a vu l’action. L’analyse à partir de l’image vidéo (courses, ballon, bêta) ne fait que proposer et ne crée jamais seule une entrée statistique."
         ],
         "faq": [
           {
@@ -5853,28 +5853,47 @@
         ],
         "steps": [
           {
-            "title": "Jouer",
-            "body": "Un match saisi crée le club. À partir du deuxième, il y a un bilan."
+            "title": "Scouter",
+            "body": "Pendant le match ou depuis la tribune : touchez le numéro, la combinaison, la position de tir, le coin, l'issue."
           },
           {
-            "title": "Rassembler des notes",
-            "body": "Écrivez trois phrases après le match, tant que c'est frais. Au match retour, cela vaut plus que n'importe quelle statistique."
+            "title": "Lire la carte des tirs",
+            "body": "Chaque joueuse adverse a sa propre carte des tirs : d'où elle tire, où elle marque, combien de fois."
           },
           {
-            "title": "Consulter avant le match",
-            "body": "Bilan, dernières rencontres et notes sont réunis — sur le téléphone dans le vestiaire aussi."
+            "title": "Compter leurs combinaisons",
+            "body": "Chaque combinaison adverse avec fréquence et issue – ce qu'elles jouent et ce qui marque."
+          },
+          {
+            "title": "Préparer",
+            "body": "Ouvrez la préparation avant le match – sur le téléphone au vestiaire ou avec la gardienne."
           }
         ],
         "shots": [
           {
-            "alt": "Vue d'ensemble des adversaires dans Statix, avec bilan et forme par club",
-            "label": "Chaque club avec bilan, forme et indication de notes"
+            "alt": "Préparation du prochain match : danger, opportunité, déroulé et qui marque chez eux",
+            "label": "La préparation : qui marque, quand ça bascule"
+          },
+          {
+            "alt": "Carte de tirs adverse avec zones et positions",
+            "label": "Leur carte de tirs – matchs et scouting"
+          },
+          {
+            "alt": "Mode scouting : numéro, combinaison et position de tir",
+            "label": "Scouting : numéro, combinaison, position – quelques touches"
+          },
+          {
+            "alt": "Combinaisons adverses avec signal, fréquence et réussite",
+            "label": "Leurs combinaisons : combien de fois, avec quel succès"
+          },
+          {
+            "alt": "Vue des adversaires avec bilan et forme par club",
+            "label": "Chaque adversaire avec bilan et forme"
           }
         ],
         "limits": [
-          "Le bilan ne connaît que vos propres matchs. Comment l'adversaire joue contre les autres, Statix l'ignore.",
-          "Il n'y a pas d'import de données de championnat ni de classements depuis les portails fédéraux.",
-          "Les notes de scouting sont du texte. Les extraits vidéo sur un adversaire vont dans la vidéothèque, pas ici."
+          "Pour les clubs que vous n’avez jamais observés, il n’y a que des notes. Dès que vous scoutez un de leurs matchs – en direct dans la salle ou sur vidéo –, leurs statistiques apparaissent à côté.",
+          "Il n’y a pas d’import de données de championnat ni de classements depuis les portails fédéraux."
         ],
         "faq": [
           {

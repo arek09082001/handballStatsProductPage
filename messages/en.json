@@ -5055,9 +5055,9 @@
           }
         ],
         "limits": [
-          "Statix records your team. The opposition's actions are only written down as far as they describe your match — goals conceded, opposition suspensions, balls won.",
+          "The opponent is more than noise: during live recording and while scouting, Statix records opposing shots with jersey number, shot position and goal corner – giving you shot charts per opposing player. If you only want your own team, simply skip it.",
           "One match is recorded by one person. Two devices on the same match at once are not provided for, because two recordings inevitably drift apart.",
-          "There is no automatic detection from video. Every action comes from a person who saw it."
+          "Live recording comes from a person who saw the action. Analysis from the video picture (running paths, ball, beta) only suggests and never creates a stat entry on its own."
         ],
         "faq": [
           {
@@ -5853,28 +5853,47 @@
         ],
         "steps": [
           {
-            "title": "Play",
-            "body": "A recorded match creates the club. From the second one on there is a record."
+            "title": "Scout",
+            "body": "During the match or from the stands: tap the number, the play, the shooting position, the corner, the outcome."
           },
           {
-            "title": "Collect notes",
-            "body": "Write three sentences after the match, while it is fresh. For the return fixture that is worth more than any statistic."
+            "title": "Read the shot chart",
+            "body": "Every opposing player gets her own shot chart: where she shoots from, where she scores, how often."
           },
           {
-            "title": "Look it up before match day",
-            "body": "Record, recent meetings and notes stand together — on the phone in the changing room too."
+            "title": "Count their plays",
+            "body": "Every opposing play with frequency and outcome – what they run and what of it scores."
+          },
+          {
+            "title": "Prepare",
+            "body": "Open the preparation before match day – on the phone in the changing room or with the goalkeeper."
           }
         ],
         "shots": [
           {
-            "alt": "Opponent overview in Statix with the record and form per club",
-            "label": "Every club with record, form and a note marker"
+            "alt": "Preparation for the next game: danger, opportunity, game flow and who scores for them",
+            "label": "Preparation: who scores, when it turns"
+          },
+          {
+            "alt": "Opponent shot chart with goal zones and positions from games and scouting",
+            "label": "Their shot chart – from your games and scouting"
+          },
+          {
+            "alt": "Scouting mode: tap jersey number, play and shot position",
+            "label": "Scouting: number, play, position – a few taps"
+          },
+          {
+            "alt": "Opponent plays with signal, times seen and goal rate",
+            "label": "Their plays: how often and how well"
+          },
+          {
+            "alt": "Opponent overview with record and form per club",
+            "label": "Every opponent with record and form"
           }
         ],
         "limits": [
-          "The record knows only your own matches. How the opponent plays against others is something Statix does not know.",
-          "There is no import of league data or tables from federation portals.",
-          "Scouting notes are text. Video clips about an opponent belong in the video library, not here."
+          "For clubs you have never watched there are only notes. As soon as you scout one of their games – live in the hall or from video – their statistics sit right next to them.",
+          "There is no import of league data or tables from federation portals."
         ],
         "faq": [
           {
