@@ -5854,11 +5854,15 @@
         "steps": [
           {
             "title": "Scouten",
-            "body": "Im Spiel oder auf der Tribüne: Nummer antippen, Wurfposition, Ecke, Ausgang. Ein Spielzug ist ein Tipp."
+            "body": "Im Spiel oder auf der Tribüne: Nummer antippen, Spielzug, Wurfposition, Ecke, Ausgang."
           },
           {
-            "title": "Auswerten",
-            "body": "Wurfbild je Gegenspielerin, ihre Spielzüge und eure Bilanz rechnen sich von selbst."
+            "title": "Wurfbild lesen",
+            "body": "Für jede Gegenspielerin ein eigenes Wurfbild: woher sie wirft, wohin sie trifft, wie oft."
+          },
+          {
+            "title": "Spielzüge zählen",
+            "body": "Jeder gegnerische Spielzug mit Häufigkeit und Ausgang – was sie spielen und was davon trifft."
           },
           {
             "title": "Vorbereiten",

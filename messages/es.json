@@ -5853,16 +5853,20 @@
         ],
         "steps": [
           {
-            "title": "Jugar",
-            "body": "Un partido registrado crea el club. A partir del segundo ya hay balance."
+            "title": "Scoutear",
+            "body": "En el partido o desde la grada: toca el dorsal, la jugada, la posición de lanzamiento, la esquina y el resultado."
           },
           {
-            "title": "Recoger notas",
-            "body": "Escribe tres frases después del partido, mientras está fresco. Para la vuelta eso vale más que cualquier estadística."
+            "title": "Leer el mapa de tiros",
+            "body": "Cada jugadora rival tiene su propio mapa de tiros: desde dónde lanza, dónde marca y con qué frecuencia."
           },
           {
-            "title": "Consultar antes del partido",
-            "body": "Balance, últimos enfrentamientos y notas están juntos, también en el móvil en el vestuario."
+            "title": "Contar sus jugadas",
+            "body": "Cada jugada rival con frecuencia y resultado: qué juegan y qué termina en gol."
+          },
+          {
+            "title": "Preparar",
+            "body": "Abre la preparación antes del partido, también en el móvil en el vestuario o con la portera."
           }
         ],
         "shots": [

@@ -5853,16 +5853,20 @@
         ],
         "steps": [
           {
-            "title": "Jouer",
-            "body": "Un match saisi crée le club. À partir du deuxième, il y a un bilan."
+            "title": "Scouter",
+            "body": "Pendant le match ou depuis la tribune : touchez le numéro, la combinaison, la position de tir, le coin, l'issue."
           },
           {
-            "title": "Rassembler des notes",
-            "body": "Écrivez trois phrases après le match, tant que c'est frais. Au match retour, cela vaut plus que n'importe quelle statistique."
+            "title": "Lire la carte des tirs",
+            "body": "Chaque joueuse adverse a sa propre carte des tirs : d'où elle tire, où elle marque, combien de fois."
           },
           {
-            "title": "Consulter avant le match",
-            "body": "Bilan, dernières rencontres et notes sont réunis — sur le téléphone dans le vestiaire aussi."
+            "title": "Compter leurs combinaisons",
+            "body": "Chaque combinaison adverse avec fréquence et issue – ce qu'elles jouent et ce qui marque."
+          },
+          {
+            "title": "Préparer",
+            "body": "Ouvrez la préparation avant le match – sur le téléphone au vestiaire ou avec la gardienne."
           }
         ],
         "shots": [

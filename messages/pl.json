@@ -5853,16 +5853,20 @@
         ],
         "steps": [
           {
-            "title": "Zagraj",
-            "body": "Zapisany mecz zakłada klub. Od drugiego meczu stoi już bilans."
+            "title": "Skautuj",
+            "body": "W meczu albo z trybun: stuknij numer, zagrywkę, pozycję rzutu, róg i wynik."
           },
           {
-            "title": "Zbieraj notatki",
-            "body": "Po meczu zapisz trzy zdania, póki jest świeżo. Przed rewanżem to jest warte więcej niż jakakolwiek statystyka."
+            "title": "Czytaj mapę rzutów",
+            "body": "Każda zawodniczka rywala ma własną mapę rzutów: skąd rzuca, gdzie trafia i jak często."
           },
           {
-            "title": "Zajrzyj przed meczem",
-            "body": "Bilans, ostatnie spotkania i notatki stoją razem — także na telefonie w szatni."
+            "title": "Licz ich zagrywki",
+            "body": "Każda zagrywka rywala z częstotliwością i wynikiem – co grają i co z tego wpada."
+          },
+          {
+            "title": "Przygotuj się",
+            "body": "Przed meczem otwórz przygotowanie – także na telefonie w szatni albo z bramkarką."
           }
         ],
         "shots": [

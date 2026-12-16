@@ -5853,16 +5853,20 @@
         ],
         "steps": [
           {
-            "title": "Play",
-            "body": "A recorded match creates the club. From the second one on there is a record."
+            "title": "Scout",
+            "body": "During the match or from the stands: tap the number, the play, the shooting position, the corner, the outcome."
           },
           {
-            "title": "Collect notes",
-            "body": "Write three sentences after the match, while it is fresh. For the return fixture that is worth more than any statistic."
+            "title": "Read the shot chart",
+            "body": "Every opposing player gets her own shot chart: where she shoots from, where she scores, how often."
           },
           {
-            "title": "Look it up before match day",
-            "body": "Record, recent meetings and notes stand together — on the phone in the changing room too."
+            "title": "Count their plays",
+            "body": "Every opposing play with frequency and outcome – what they run and what of it scores."
+          },
+          {
+            "title": "Prepare",
+            "body": "Open the preparation before match day – on the phone in the changing room or with the goalkeeper."
           }
         ],
         "shots": [
