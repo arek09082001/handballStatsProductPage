@@ -37,6 +37,8 @@ export default function ConsentBanner() {
   );
   const consent = raw === undefined ? undefined : parseConsent(raw);
   const [reopened, setReopened] = useState(false);
+  // Klein starten: Häkchen erst, wenn jemand die Einstellungen öffnet.
+  const [expanded, setExpanded] = useState(false);
   // null = unberührt: die Häkchen zeigen dann die gespeicherte Wahl.
   const [edited, setDraft] = useState<ConsentChoice | null>(null);
   const draft: ConsentChoice = edited ??
@@ -53,6 +55,8 @@ export default function ConsentBanner() {
   useEffect(() => {
     const reopen = () => {
       setDraft(null);
+      // Wer über den Footer kommt, will etwas ändern: gleich aufgeklappt.
+      setExpanded(true);
       setReopened(true);
     };
     window.addEventListener(OPEN_CONSENT_EVENT, reopen);
@@ -64,13 +68,14 @@ export default function ConsentBanner() {
     if (!choice.statistics) stopPostHog();
     if (!choice.marketing) stopGoogleTags();
     setDraft(null);
+    setExpanded(false);
     setReopened(false);
   }
 
   if (consent === undefined || (consent !== null && !reopened)) return null;
 
   const buttonClass =
-    'inline-flex min-h-10 flex-1 items-center justify-center rounded-md bg-ink px-4 text-sm font-semibold text-paper transition-colors hover:bg-ink/85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-paper sm:flex-none';
+    'inline-flex min-h-10 flex-1 items-center justify-center rounded-md bg-ink px-3 text-sm font-semibold text-paper transition-colors hover:bg-ink/85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-paper sm:flex-none';
   const rowClass = 'flex items-start gap-3 rounded-md border border-ink/10 p-3';
   const boxClass = 'mt-0.5 size-5 shrink-0 accent-[hsl(var(--ink))]';
 
@@ -79,14 +84,14 @@ export default function ConsentBanner() {
       role='dialog'
       aria-modal='false'
       aria-labelledby='consent-banner-title'
-      className='fixed inset-x-4 bottom-4 z-[60] mx-auto max-h-[calc(100dvh-2rem)] max-w-xl overflow-y-auto rounded-lg border border-ink/10 bg-paper p-4 text-ink shadow-[0_18px_44px_-20px_hsl(var(--ink)/0.45)] sm:p-5'>
+      className={`fixed inset-x-4 bottom-4 z-[60] mx-auto max-h-[calc(100dvh-2rem)] overflow-y-auto ${expanded ? 'max-w-xl' : 'max-w-lg'} rounded-lg border border-ink/10 bg-paper p-4 text-ink shadow-[0_18px_44px_-20px_hsl(var(--ink)/0.45)] sm:p-5`}>
       <h2
         id='consent-banner-title'
         className='font-display text-base font-bold tracking-tight'>
         {t('title')}
       </h2>
       <p className='mt-1.5 text-sm leading-relaxed text-ink/75'>
-        {t('description')}{' '}
+        {expanded ? t('description') : t('shortDescription')}{' '}
         <Link
           href='/datenschutz#cookies'
           className='font-semibold text-ink underline underline-offset-4'>
@@ -94,63 +99,89 @@ export default function ConsentBanner() {
         </Link>
       </p>
 
-      <fieldset className='mt-3 space-y-2 text-sm'>
-        <legend className='sr-only'>{t('categoriesLegend')}</legend>
-        <label className={rowClass}>
-          <input type='checkbox' checked disabled className={boxClass} />
-          <span>
-            <span className='font-semibold'>{t('necessaryTitle')}</span>
-            <span className='block text-ink/70'>{t('necessaryText')}</span>
-          </span>
-        </label>
-        <label className={rowClass}>
-          <input
-            type='checkbox'
-            className={boxClass}
-            checked={draft.statistics}
-            onChange={(e) => setDraft({ ...draft, statistics: e.target.checked })}
-          />
-          <span>
-            <span className='font-semibold'>{t('statisticsTitle')}</span>
-            <span className='block text-ink/70'>
-              {t('statisticsText')}{' '}
-              <Link href='/datenschutz#posthog' className='underline underline-offset-4'>
-                {t('more')}
-              </Link>
+      {expanded && (
+        <fieldset className='mt-3 space-y-2 text-sm'>
+          <legend className='sr-only'>{t('categoriesLegend')}</legend>
+          <label className={rowClass}>
+            <input type='checkbox' checked disabled className={boxClass} />
+            <span>
+              <span className='font-semibold'>{t('necessaryTitle')}</span>
+              <span className='block text-ink/70'>{t('necessaryText')}</span>
             </span>
-          </span>
-        </label>
-        <label className={rowClass}>
-          <input
-            type='checkbox'
-            className={boxClass}
-            checked={draft.marketing}
-            onChange={(e) => setDraft({ ...draft, marketing: e.target.checked })}
-          />
-          <span>
-            <span className='font-semibold'>{t('marketingTitle')}</span>
-            <span className='block text-ink/70'>
-              {t('marketingText')}{' '}
-              <Link href='/datenschutz#google-ads' className='underline underline-offset-4'>
-                {t('more')}
-              </Link>
+          </label>
+          <label className={rowClass}>
+            <input
+              type='checkbox'
+              className={boxClass}
+              checked={draft.statistics}
+              onChange={(e) =>
+                setDraft({ ...draft, statistics: e.target.checked })
+              }
+            />
+            <span>
+              <span className='font-semibold'>{t('statisticsTitle')}</span>
+              <span className='block text-ink/70'>
+                {t('statisticsText')}{' '}
+                <Link
+                  href='/datenschutz#posthog'
+                  className='underline underline-offset-4'>
+                  {t('more')}
+                </Link>
+              </span>
             </span>
-          </span>
-        </label>
-      </fieldset>
+          </label>
+          <label className={rowClass}>
+            <input
+              type='checkbox'
+              className={boxClass}
+              checked={draft.marketing}
+              onChange={(e) =>
+                setDraft({ ...draft, marketing: e.target.checked })
+              }
+            />
+            <span>
+              <span className='font-semibold'>{t('marketingTitle')}</span>
+              <span className='block text-ink/70'>
+                {t('marketingText')}{' '}
+                <Link
+                  href='/datenschutz#google-ads'
+                  className='underline underline-offset-4'>
+                  {t('more')}
+                </Link>
+              </span>
+            </span>
+          </label>
+        </fieldset>
+      )}
 
-      <p className='mt-2 text-xs text-ink/60'>{t('withdrawHint')}</p>
+      {expanded && (
+        <p className='mt-2 text-xs text-ink/60'>{t('withdrawHint')}</p>
+      )}
 
-      <div className='mt-3 flex flex-wrap gap-3'>
+      {/* Gleiche Form für alle Knöpfe: Ablehnen darf nicht schwerer sein. */}
+      <div className='mt-3 flex flex-wrap gap-2 sm:gap-3'>
         <button
           type='button'
           className={buttonClass}
           onClick={() => choose({ statistics: false, marketing: false })}>
           {t('reject')}
         </button>
-        <button type='button' className={buttonClass} onClick={() => choose(draft)}>
-          {t('save')}
-        </button>
+        {expanded ? (
+          <button
+            type='button'
+            className={buttonClass}
+            onClick={() => choose(draft)}>
+            {t('save')}
+          </button>
+        ) : (
+          <button
+            type='button'
+            className={buttonClass}
+            aria-expanded={false}
+            onClick={() => setExpanded(true)}>
+            {t('customize')}
+          </button>
+        )}
         <button
           type='button'
           className={buttonClass}

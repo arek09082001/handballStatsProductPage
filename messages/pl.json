@@ -7760,9 +7760,11 @@
     "marketingText": "Google Tag Manager i Google Ads: pomiar, czy kliknięcie naszej reklamy prowadzi do rejestracji. Bez reklam spersonalizowanych.",
     "more": "Więcej",
     "withdrawHint": "Swój wybór możesz w każdej chwili zmienić lub wycofać w „Ustawienia cookie” w stopce.",
-    "reject": "Odrzuć wszystko",
+    "reject": "Tylko niezbędne",
     "save": "Zapisz wybór",
-    "accept": "Akceptuj wszystko"
+    "accept": "Akceptuj wszystko",
+    "shortDescription": "Używamy plików cookie do statystyk i pomiaru naszych reklam – tylko za Twoją zgodą.",
+    "customize": "Ustawienia"
   },
   "videoAnalysisPage": {
     "hero": {
