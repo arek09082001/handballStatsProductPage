@@ -7760,9 +7760,11 @@
     "marketingText": "Google Tag Manager and Google Ads: measure whether a click on our ad leads to a sign-up. No personalised advertising.",
     "more": "More",
     "withdrawHint": "You can change or withdraw your choice at any time under “Cookie settings” in the footer.",
-    "reject": "Reject all",
+    "reject": "Necessary only",
     "save": "Save selection",
-    "accept": "Accept all"
+    "accept": "Accept all",
+    "shortDescription": "We use cookies for statistics and to measure our ads – only with your consent.",
+    "customize": "Settings"
   },
   "videoAnalysisPage": {
     "hero": {
