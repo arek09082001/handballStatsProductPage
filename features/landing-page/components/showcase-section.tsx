@@ -138,7 +138,7 @@ export default function ShowcaseSection() {
             <div className='flex w-full shrink-0 flex-col items-center gap-3 sm:w-auto sm:flex-row'>
               <HeroActionButton
                 variant='primary'
-                href={CLUB_CONFIG.website.appUrl}
+                href={CLUB_CONFIG.website.signupUrl}
                 target='_blank'
                 rel='noopener noreferrer'
                 trailing={<ArrowRight className='size-4 transition-transform duration-200 group-hover:translate-x-0.5' />}

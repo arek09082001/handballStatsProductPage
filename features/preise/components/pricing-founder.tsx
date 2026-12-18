@@ -118,7 +118,7 @@ export default function PricingFounder({ sheet }: { sheet: PriceSheet }) {
             </p>
 
             <a
-              href={CLUB_CONFIG.website.appUrl}
+              href={CLUB_CONFIG.website.signupUrl}
               target='_blank'
               rel='noopener noreferrer'
               className='mt-6 inline-flex h-12 w-full items-center justify-center rounded-xl bg-primary px-5 font-display text-[15px] font-bold tracking-tight text-white shadow-[0_14px_26px_-14px_hsl(22_90%_45%/0.85)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#ea580c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-paper active:scale-[0.99]'>

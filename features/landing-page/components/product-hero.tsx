@@ -68,7 +68,7 @@ export default function ProductHero() {
           <div className='relative mt-5 flex flex-col items-center gap-2.5 sm:flex-row sm:flex-wrap sm:justify-center lg:justify-start'>
             <HeroActionButton
               variant='primary'
-              href={CLUB_CONFIG.website.appUrl}
+              href={CLUB_CONFIG.website.signupUrl}
               target='_blank'
               rel='noopener noreferrer'
               trailing={

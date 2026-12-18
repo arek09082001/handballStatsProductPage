@@ -49,7 +49,7 @@ export default function FinalCTASection() {
             />
             <HeroActionButton
               variant='primary'
-              href={CLUB_CONFIG.website.appUrl}
+              href={CLUB_CONFIG.website.signupUrl}
               target='_blank'
               rel='noopener noreferrer'
               trailing={

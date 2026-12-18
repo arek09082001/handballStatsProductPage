@@ -56,7 +56,7 @@ export default function ErfahrungenHeader() {
           <HeroActionButton
             variant='primary'
             icon={<UserPlus className='size-4' />}
-            href={CLUB_CONFIG.website.appUrl}
+            href={CLUB_CONFIG.website.signupUrl}
             target='_blank'
             rel='noopener noreferrer'>
             {tCommon('ctaRegister')}

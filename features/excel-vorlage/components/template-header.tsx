@@ -120,7 +120,7 @@ export default function TemplateHeader() {
               </p>
               <div className='mt-3 flex flex-wrap items-center gap-x-4 gap-y-2'>
                 <a
-                  href={CLUB_CONFIG.website.appUrl}
+                  href={CLUB_CONFIG.website.signupUrl}
                   target='_blank'
                   rel='noopener noreferrer'
                   onClick={() => trackRegisterClick('template')}
