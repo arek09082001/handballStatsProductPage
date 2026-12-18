@@ -403,7 +403,7 @@ export function generateVideoRequestConfirmationEmail(
 ): { subject: string; htmlContent: string } {
   const safeName = escapeHtml(data.name);
   const safeTier = escapeHtml(data.tierLabel);
-  const appUrl = CLUB_CONFIG.website.appUrl;
+  const appUrl = CLUB_CONFIG.website.signupUrl;
   const subject = `Deine Anfrage zur Video-Freischaltung ist eingegangen – ${CLUB_CONFIG.name}`;
 
   const content = `

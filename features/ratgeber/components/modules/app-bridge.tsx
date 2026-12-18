@@ -33,7 +33,7 @@ export default function AppBridge({
       <p className='mt-2 text-[16px] leading-7 text-ink/75'>{text}</p>
       <div className='mt-4 flex flex-wrap items-center gap-x-5 gap-y-3'>
         <a
-          href={CLUB_CONFIG.website.appUrl}
+          href={CLUB_CONFIG.website.signupUrl}
           target='_blank'
           rel='noopener noreferrer'
           className='inline-flex h-11 items-center gap-1.5 rounded-xl bg-primary px-5 font-display text-[15px] font-bold tracking-tight text-white no-underline transition-colors hover:bg-[#ea580c]'>

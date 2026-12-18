@@ -62,7 +62,7 @@ export default function VideoHeader() {
           </HeroActionButton>
           <HeroActionButton
             variant='secondary'
-            href={CLUB_CONFIG.website.appUrl}
+            href={CLUB_CONFIG.website.signupUrl}
             target='_blank'
             rel='noopener noreferrer'>
             {t('ctaSecondary')}

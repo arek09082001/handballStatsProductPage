@@ -234,7 +234,7 @@ export default function PricingSummary({
         <div className='mt-6 flex flex-col gap-3'>
           {quote.free ? (
             <a
-              href={CLUB_CONFIG.website.appUrl}
+              href={CLUB_CONFIG.website.signupUrl}
               target='_blank'
               rel='noopener noreferrer'
               onClick={() => trackRegisterClick('pricing')}
@@ -266,7 +266,7 @@ export default function PricingSummary({
                 {t('summary.buyLocked', labels)}
               </button>
               <a
-                href={CLUB_CONFIG.website.appUrl}
+                href={CLUB_CONFIG.website.signupUrl}
                 target='_blank'
                 rel='noopener noreferrer'
                 onClick={() => trackRegisterClick('pricing')}

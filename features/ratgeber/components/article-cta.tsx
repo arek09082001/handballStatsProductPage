@@ -58,7 +58,7 @@ export default function ArticleCta({ copy }: { copy?: ArticleCtaCopy }) {
               className='absolute -top-10 left-6 hidden h-14 w-28 sm:block'
             />
             <a
-              href={CLUB_CONFIG.website.appUrl}
+              href={CLUB_CONFIG.website.signupUrl}
               target='_blank'
               rel='noopener noreferrer'
               className='group inline-flex h-13 items-center justify-center gap-2 rounded-xl bg-primary px-7 font-display text-[15px] font-bold tracking-tight text-white shadow-[0_14px_26px_-14px_hsl(22_90%_45%/0.85)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#ea580c] hover:shadow-[0_18px_30px_-14px_hsl(22_90%_45%/0.8)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-court active:translate-y-0 sm:h-14'>

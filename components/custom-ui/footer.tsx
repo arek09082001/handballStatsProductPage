@@ -70,7 +70,7 @@ export default function Footer() {
             </div>
 
             <Link
-              href={CLUB_CONFIG.website.appUrl}
+              href={CLUB_CONFIG.website.signupUrl}
               target='_blank'
               rel='noopener noreferrer'
               title={t('registerCta')}

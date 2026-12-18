@@ -85,7 +85,7 @@ export default function ProsSection() {
 
         <div className='mt-12 text-center'>
           <a
-            href={CLUB_CONFIG.website.appUrl}
+            href={CLUB_CONFIG.website.signupUrl}
             target='_blank'
             rel='noopener noreferrer'
             onClick={() => trackRegisterClick('pros')}

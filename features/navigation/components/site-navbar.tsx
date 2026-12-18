@@ -220,7 +220,7 @@ export default function SiteNavbar() {
           <div className='ml-auto hidden shrink-0 items-center justify-end gap-3 lg:flex lg:min-w-60'>
             <LanguageSwitcher />
             <Link
-              href={CLUB_CONFIG.website.appUrl}
+              href={CLUB_CONFIG.website.signupUrl}
               target='_blank'
               rel='noopener noreferrer'
               title={t('registerCta')}
@@ -236,7 +236,7 @@ export default function SiteNavbar() {
            * card opens the panel) — two orange round things side by side read
            * as two calls to action, and this one is the conversion. */}
           <Link
-            href={CLUB_CONFIG.website.appUrl}
+            href={CLUB_CONFIG.website.signupUrl}
             target='_blank'
             rel='noopener noreferrer'
             title={t('registerCta')}
@@ -332,7 +332,7 @@ export default function SiteNavbar() {
                 {/* Above the groups, not below them: the panel now scrolls, and
                  * the primary conversion should not be at the end of it. */}
                 <Link
-                  href={CLUB_CONFIG.website.appUrl}
+                  href={CLUB_CONFIG.website.signupUrl}
                   target='_blank'
                   rel='noopener noreferrer'
                   title={t('registerCta')}

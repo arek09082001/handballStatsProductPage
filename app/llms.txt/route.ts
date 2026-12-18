@@ -132,7 +132,7 @@ ${name} ist eine ${business.primaryService} für ${business.audience}. Trainer, 
 - Preis: Bis zum 31.12.2026 kostenlos ohne Kreditkarte und ohne Bezahlvorgang in der App. Ab dem 1.1.2027 ein Produkt mit zwei kombinierbaren Stufen. App-Stufe: Basis 0 € (dauerhaft), Trainer 79 € je Saison bzw. 9,90 € im Monat, Pro 149 € je Saison bzw. 14,90 € im Monat. Video-Stufe für alle Mannschaften, in denen das buchende Konto Cheftrainer ist – Speicher und Credits teilen sie sich (enthält App Basis): Video Basis 149 € (100 GB), Video Team 399 € (300 GB, 40 Rechen-Credits, Panorama, Schwenk-Fassung, Livestream) je Saison bzw. 14,90 € und 39,90 € im Monat. Eine dritte Stufe „Video Analyse“ (Laufwege, Heatmaps, Ballerkennung aus dem Bild) ist noch in Arbeit und nur auf Anfrage. Neben einer Video-Stufe kostet die App-Stufe je Saison nur den Paketpreis (Trainer 39 €, Pro 75 €). Eine Saison läuft vom 1.7. bis 30.6.; wer mitten in der Saison bucht, zahlt zuerst den Rest nach angefangenen Monaten, von April bis Juni gibt es nur das Monatsabo. Endpreise, keine Umsatzsteuer nach § 19 UStG. Gebucht wird auf ${absoluteUrl('/preise')} (Plan zusammenstellen, dann Anmeldung und Bezahlung in der App). Konten, die vor dem 1.1.2027 angelegt wurden, behalten den Trainer-Plan kostenlos bis zum Ende der Saison 26/27 am 30.6.2027 und danach dauerhaft einen Gründerpreis im Saisonabo ohne Video (Trainer 59 €, Pro 109 €, abschließbar bis 30.9.2027)
 - Entwickler: Arkadiusz Weiss (Handballer, Deutschland)
 - Website: ${SITE_URL}
-- App (Registrierung, kostenlos starten): ${CLUB_CONFIG.website.appUrl}
+- App (Registrierung, kostenlos starten): ${CLUB_CONFIG.website.signupUrl}
 - Live-Demo (ohne Account): ${CLUB_CONFIG.website.demoUrl}
 
 ## Funktionen
@@ -163,7 +163,7 @@ ${ratgeber}
 
 ## Links
 - Startseite: ${SITE_URL}
-- App / Registrierung: ${CLUB_CONFIG.website.appUrl}
+- App / Registrierung: ${CLUB_CONFIG.website.signupUrl}
 - Handball-Statistiken (Themenseite: welche Kennzahlen es im Handball gibt, Formeln für Wurfquote, Angriffseffektivität, Paradenquote und Tempoanteil, Richtwerte aus dem Amateurbereich und eine Anleitung zum Live-Erfassen): ${absoluteUrl('/handball-statistiken')}
 - Handball-Videoanalyse (Themenseite: Spiel filmen, Video mit der Spielzeit abgleichen, Szenen taggen, Videobesprechung mit der Mannschaft und Clips an einzelne Spielerinnen; Checkliste, was eine Videoanalyse-Software für Handball können muss, und kostenlose Wege im Vergleich. Die Video-Funktionen von Statix sind eine geschlossene Beta): ${absoluteUrl('/handball-videoanalyse')}
 - Preise (was Statix kostet, inklusive aller Grenzen des kostenlosen Zugangs): ${absoluteUrl('/preise')}

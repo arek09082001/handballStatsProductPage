@@ -111,6 +111,13 @@ export const CLUB_CONFIG = {
     get urlWithoutProtocol() {
       return this.url.replace('https://', '');
     },
+    /**
+     * Wohin „Kostenlos starten/registrieren“ führt: die Registrierung der App,
+     * nicht ihre Wurzel — die schickt jeden ohne Sitzung zum Login.
+     */
+    get signupUrl() {
+      return `${this.appUrl}/signup`;
+    },
     get appUrlWithoutProtocol() {
       return this.appUrl.replace('https://', '');
     },
