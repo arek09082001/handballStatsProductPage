@@ -28,7 +28,9 @@
       "cta": "Prefer on Google",
       "title": "Add Statix as a preferred source on Google"
     },
-    "copyright": "Copyright © {year}. All rights reserved."
+    "copyright": "Copyright © {year}. All rights reserved.",
+    "loginCta": "Sign in",
+    "loginPrompt": "Already have an account?"
   },
   "agbPage": {
     "header": {
@@ -363,7 +365,8 @@
     "languageSwitcher": {
       "label": "Switch language"
     },
-    "brandTagline": "Statistics app for handball"
+    "brandTagline": "Statistics app for handball",
+    "loginCta": "Sign in"
   },
   "legalPage": {
     "header": {

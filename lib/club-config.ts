@@ -118,6 +118,10 @@ export const CLUB_CONFIG = {
     get signupUrl() {
       return `${this.appUrl}/signup`;
     },
+    /** „Anmelden“ für Trainer mit Konto — direkt zum Login der App. */
+    get loginUrl() {
+      return `${this.appUrl}/login`;
+    },
     get appUrlWithoutProtocol() {
       return this.appUrl.replace('https://', '');
     },

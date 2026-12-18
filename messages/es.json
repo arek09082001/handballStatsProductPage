@@ -28,7 +28,9 @@
       "cta": "Preferir en Google",
       "title": "Añadir Statix como fuente preferida en Google"
     },
-    "copyright": "Copyright © {year}. Todos los derechos reservados."
+    "copyright": "Copyright © {year}. Todos los derechos reservados.",
+    "loginCta": "Iniciar sesión",
+    "loginPrompt": "¿Ya tienes cuenta?"
   },
   "agbPage": {
     "header": {
@@ -363,7 +365,8 @@
     "languageSwitcher": {
       "label": "Cambiar de idioma"
     },
-    "brandTagline": "App de estadísticas para balonmano"
+    "brandTagline": "App de estadísticas para balonmano",
+    "loginCta": "Iniciar sesión"
   },
   "legalPage": {
     "header": {

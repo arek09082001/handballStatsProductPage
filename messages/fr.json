@@ -28,7 +28,9 @@
       "cta": "Privilégier sur Google",
       "title": "Ajouter Statix comme source privilégiée sur Google"
     },
-    "copyright": "Copyright © {year}. Tous droits réservés."
+    "copyright": "Copyright © {year}. Tous droits réservés.",
+    "loginCta": "Se connecter",
+    "loginPrompt": "Déjà un compte ?"
   },
   "agbPage": {
     "header": {
@@ -363,7 +365,8 @@
     "languageSwitcher": {
       "label": "Changer de langue"
     },
-    "brandTagline": "Appli de statistiques pour le handball"
+    "brandTagline": "Appli de statistiques pour le handball",
+    "loginCta": "Se connecter"
   },
   "legalPage": {
     "header": {
