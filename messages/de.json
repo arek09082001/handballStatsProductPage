@@ -28,7 +28,9 @@
       "cta": "Bei Google bevorzugen",
       "title": "Statix bei Google als bevorzugte Quelle hinzufügen"
     },
-    "copyright": "Copyright © {year}. Alle Rechte vorbehalten."
+    "copyright": "Copyright © {year}. Alle Rechte vorbehalten.",
+    "loginCta": "Anmelden",
+    "loginPrompt": "Schon ein Konto?"
   },
   "agbPage": {
     "header": {
@@ -363,7 +365,8 @@
     "languageSwitcher": {
       "label": "Sprache wechseln"
     },
-    "brandTagline": "Statistik-App für Handball"
+    "brandTagline": "Statistik-App für Handball",
+    "loginCta": "Anmelden"
   },
   "legalPage": {
     "header": {
