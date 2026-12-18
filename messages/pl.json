@@ -28,7 +28,9 @@
       "cta": "Preferuj w Google",
       "title": "Dodaj Statix jako preferowane źródło w Google"
     },
-    "copyright": "Copyright © {year}. Wszelkie prawa zastrzeżone."
+    "copyright": "Copyright © {year}. Wszelkie prawa zastrzeżone.",
+    "loginCta": "Zaloguj się",
+    "loginPrompt": "Masz już konto?"
   },
   "agbPage": {
     "header": {
@@ -363,7 +365,8 @@
     "languageSwitcher": {
       "label": "Zmień język"
     },
-    "brandTagline": "Aplikacja statystyczna do piłki ręcznej"
+    "brandTagline": "Aplikacja statystyczna do piłki ręcznej",
+    "loginCta": "Zaloguj się"
   },
   "legalPage": {
     "header": {

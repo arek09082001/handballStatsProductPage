@@ -220,6 +220,11 @@ export default function SiteNavbar() {
           <div className='ml-auto hidden shrink-0 items-center justify-end gap-3 lg:flex lg:min-w-60'>
             <LanguageSwitcher />
             <Link
+              href={CLUB_CONFIG.website.loginUrl}
+              className='inline-flex h-10 items-center whitespace-nowrap rounded-full px-3 text-sm font-semibold text-slate-700 transition-colors hover:text-slate-950'>
+              {t('loginCta')}
+            </Link>
+            <Link
               href={CLUB_CONFIG.website.signupUrl}
               target='_blank'
               rel='noopener noreferrer'
@@ -343,6 +348,15 @@ export default function SiteNavbar() {
                   className='inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-primary px-4 py-3 font-display text-sm font-bold tracking-tight text-ink shadow-[0_8px_18px_-10px_hsl(22_90%_45%/0.9)] transition-all duration-200 hover:bg-[#ea580c] active:scale-95'>
                   {t('registerCta')}
                   <ArrowRight className='size-4 shrink-0' />
+                </Link>
+
+                {/* Wer schon ein Konto hat: direkt zum Login, nicht durch den
+                 * Einstieg der Registrierung. */}
+                <Link
+                  href={CLUB_CONFIG.website.loginUrl}
+                  onClick={closeMenu}
+                  className='inline-flex w-full items-center justify-center rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-800 transition-colors hover:bg-slate-50'>
+                  {t('loginCta')}
                 </Link>
 
                 <NavSpotlight

@@ -80,6 +80,15 @@ export default function Footer() {
               {t('registerCta')}
             </Link>
 
+            <p className='-mt-2 text-[13px] text-slate-300'>
+              {t('loginPrompt')}{' '}
+              <Link
+                href={CLUB_CONFIG.website.loginUrl}
+                className='font-semibold text-white underline-offset-4 hover:underline'>
+                {t('loginCta')}
+              </Link>
+            </p>
+
             <div className='space-y-3 border-t border-white/10 pt-5'>
               <Link
                 href={`mailto:${CLUB_CONFIG.email.main}`}
