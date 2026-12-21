@@ -1,9 +1,10 @@
 'use client';
 
 import Link from 'next/link';
-import { Download, Loader2, Plus, RotateCcw } from 'lucide-react';
+import { ArrowRight, Download, Loader2, Plus, RotateCcw } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { featurePath } from '@/features/funktionen/data/features';
+import { CLUB_CONFIG } from '@/lib/club-config';
 import { cn } from '@/lib/utils';
 import type { Catalog, CatalogStats, Suggestion } from '../lib/catalog';
 
@@ -142,14 +143,25 @@ export default function CatalogOverview({
             <RotateCcw aria-hidden className='size-4' />
             {t('resetCta')}
           </button>
-          <p className='text-[14px] leading-6 text-chalk/70'>
-            {t('appHint')}{' '}
+          <div className='mt-2 rounded-xl border border-primary/40 bg-primary/[0.08] p-4'>
+            <p className='font-display text-[16px] font-extrabold leading-snug'>
+              {status.tone === 'done' ? t('appPitchDoneTitle') : t('appPitchTitle')}
+            </p>
+            <p className='mt-1 text-[14px] leading-6 text-chalk/80'>
+              {t('appHint')}
+            </p>
+            <a
+              href={CLUB_CONFIG.website.signupUrl}
+              className='mt-3 inline-flex min-h-11 items-center gap-2 rounded-lg bg-chalk px-4 text-[14px] font-bold text-court transition-colors hover:bg-primary hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary'>
+              {t('appPitchCta')}
+              <ArrowRight aria-hidden className='size-4' />
+            </a>
             <Link
               href={featurePath('mannschaftskasse')}
-              className='inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4 hover:text-chalk'>
+              className='ml-3 inline-flex min-h-11 items-center text-[14px] font-semibold text-primary underline underline-offset-4 hover:text-chalk'>
               {t('appHintLink')}
             </Link>
-          </p>
+          </div>
         </div>
       </div>
 

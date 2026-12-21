@@ -12,15 +12,16 @@ import {
 export const metadata: Metadata = createPageMetadata({
   // Absolute: with the "| Statix" suffix the title would run past what a
   // result shows, and the keyword has to lead.
-  title: 'Strafenkatalog Handball: Generator & PDF-Vorlage kostenlos',
+  title: 'Strafenkatalog Handball Vorlage – kostenlos als PDF',
   absoluteTitle: true,
   description:
-    'Strafenkatalog für deine Handballmannschaft erstellen: Vorlage für Hobby, Jugend, Aktive oder Leistungsklasse wählen, Beträge anpassen, als PDF herunterladen.',
+    'Kostenlose Strafenkatalog-Vorlage für Handball: 5 fertige Vorlagen von Jugend bis Profi, Beträge anpassen, PDF in 2 Minuten. Strafen danach per App tracken.',
   path: CATALOG_PAGE_PATH,
   keywords: [
     'strafenkatalog handball',
     'strafenkatalog vorlage',
     'vorlage strafenkatalog handball',
+    'strafenkatalog handball vorlage',
     'mannschaftskasse',
     'strafenkatalog mannschaft',
     'strafenkatalog jugend',
