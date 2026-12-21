@@ -8044,7 +8044,10 @@
       "dragCancel": "Przesuwanie anulowane.",
       "appHint": "Zamiast listy z kreskami: w aplikacji Statix karę wpisujesz dwoma dotknięciami.",
       "appHintLink": "Jak działa kasa drużyny",
-      "dragInstructions": "Spacja, aby podnieść, strzałki, aby przesunąć, spacja, aby upuścić."
+      "dragInstructions": "Spacja, aby podnieść, strzałki, aby przesunąć, spacja, aby upuścić.",
+      "appPitchTitle": "Chcesz łatwiej śledzić kary?",
+      "appPitchDoneTitle": "Gotowe! Teraz prowadź kasę",
+      "appPitchCta": "Zacznij za darmo"
     },
     "categories": {
       "training": "Trening",

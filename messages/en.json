@@ -8044,7 +8044,10 @@
       "dragCancel": "Move cancelled.",
       "appHint": "Instead of a tally sheet: in the Statix app you record fines with two taps.",
       "appHintLink": "How the team kitty works",
-      "dragInstructions": "Press space to pick up, use the arrow keys to move, press space to drop."
+      "dragInstructions": "Press space to pick up, use the arrow keys to move, press space to drop.",
+      "appPitchTitle": "Want to track fines more easily?",
+      "appPitchDoneTitle": "Done! Now run the kitty",
+      "appPitchCta": "Start for free"
     },
     "categories": {
       "training": "Training",

@@ -7951,8 +7951,8 @@
   "fineCatalogPage": {
     "hero": {
       "kicker": "Kostenloser Generator",
-      "titleLead": "Strafenkatalog für Handball",
-      "titleHighlight": "erstellen",
+      "titleLead": "Strafenkatalog-Vorlage für Handball",
+      "titleHighlight": "kostenlos als PDF",
       "lede": "Vorlage wählen, Posten und Beträge anpassen, als PDF herunterladen – fertig für den Aushang in der Kabine oder die Mannschaftsgruppe. Ohne Anmeldung, und alles bleibt in deinem Browser.",
       "facts": [
         "5 Vorlagen von Jugend bis Profi",
@@ -8042,9 +8042,12 @@
       "dragMove": "Position {position}",
       "dragDrop": "Abgelegt an Position {position}.",
       "dragCancel": "Verschieben abgebrochen.",
-      "appHint": "Statt Strichliste: In der Statix-App trägst du Strafen mit zwei Tipps ein.",
+      "appHint": "Statt Strichliste: In der Statix-App trägst du jede Strafe mit zwei Tipps ein, und jede Spielerin sieht ihr Konto.",
       "appHintLink": "So funktioniert die Mannschaftskasse",
-      "dragInstructions": "Mit Leertaste aufnehmen, mit den Pfeiltasten verschieben, mit Leertaste ablegen."
+      "dragInstructions": "Mit Leertaste aufnehmen, mit den Pfeiltasten verschieben, mit Leertaste ablegen.",
+      "appPitchTitle": "Strafen leichter tracken?",
+      "appPitchDoneTitle": "Fertig! Jetzt die Kasse führen",
+      "appPitchCta": "Kostenlos starten"
     },
     "categories": {
       "training": "Training",

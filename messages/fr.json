@@ -8044,7 +8044,10 @@
       "dragCancel": "Déplacement annulé.",
       "appHint": "Au lieu d’une liste à bâtons : dans l’app Statix, une amende se saisit en deux touches.",
       "appHintLink": "Comment fonctionne la caisse d’équipe",
-      "dragInstructions": "Espace pour saisir, flèches pour déplacer, Espace pour déposer."
+      "dragInstructions": "Espace pour saisir, flèches pour déplacer, Espace pour déposer.",
+      "appPitchTitle": "Suivre les amendes plus facilement ?",
+      "appPitchDoneTitle": "C'est prêt ! Gère maintenant la caisse",
+      "appPitchCta": "Commencer gratuitement"
     },
     "categories": {
       "training": "Entraînement",

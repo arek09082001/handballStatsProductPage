@@ -8044,7 +8044,10 @@
       "dragCancel": "Movimiento cancelado.",
       "appHint": "En lugar de una lista de palotes: en la app Statix anotas multas con dos toques.",
       "appHintLink": "Así funciona la caja del equipo",
-      "dragInstructions": "Pulsa espacio para coger, usa las flechas para mover y espacio para soltar."
+      "dragInstructions": "Pulsa espacio para coger, usa las flechas para mover y espacio para soltar.",
+      "appPitchTitle": "¿Quieres controlar las multas más fácil?",
+      "appPitchDoneTitle": "¡Listo! Ahora lleva la caja",
+      "appPitchCta": "Empezar gratis"
     },
     "categories": {
       "training": "Entrenamiento",
