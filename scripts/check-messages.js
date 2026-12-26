@@ -53,6 +53,16 @@ for (const locale of LOCALES) {
   }
 }
 
+// 〈…〉 marks a passage that still needs a decision (e.g. a legal basis). It
+// must never reach the live page.
+for (const locale of LOCALES) {
+  const open = JSON.stringify(bundles[locale]).match(/〈[^〉]*〉/g);
+  if (open) {
+    failed = true;
+    console.error(`unresolved placeholder in ${locale}:`, open);
+  }
+}
+
 if (failed) process.exit(1);
 
 console.log(
