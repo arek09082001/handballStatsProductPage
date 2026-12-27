@@ -1929,7 +1929,7 @@
     },
     "finalCta": {
       "title": "Dein nächstes Spiel kann das erste mit echten Zahlen sein.",
-      "description": "Konto anlegen, Team eintragen, erstes Spiel live erfassen – Live-Statistiken, Wurfbilder und KI-Analyse inklusive. Direkt im Browser, kostenlos starten.",
+      "description": "Konto anlegen, Team eintragen, erstes Spiel live erfassen – Wurfquoten und Spielerwerte stehen beim Schlusspfiff fertig da. Direkt im Browser, kostenlos starten.",
       "primaryCta": "Kostenlos starten",
       "note": "Läuft direkt im Browser – auf dem Tablet am Spielfeldrand genauso wie am Laptop zur Nachbereitung.",
       "badge": "Statix ist live · kostenlos starten",
@@ -2570,7 +2570,7 @@
             },
             {
               "label": "KI-Analysen",
-              "hint": "im Monat, je Konto über alle Mannschaften zusammen",
+              "hint": "im Monat, je Konto über alle Mannschaften zusammen; in der Basis höchstens eine je Woche",
               "basis": "4",
               "trainer": "20",
               "pro": "40"
@@ -3405,7 +3405,7 @@
       "kicker": "Für Jugendtrainer",
       "titleLead": "Handball-Statistik für",
       "titleHighlight": "Jugendtrainer",
-      "lede": "Du coachst, wechselst und redest – und sollst nebenbei mitschreiben. Statix macht daraus einen Tap pro Aktion. Nach dem Spiel siehst du, wer sich entwickelt, deine Spieler sehen ihre eigenen Werte im Kartenalbum, und die Eltern verfolgen das Spiel im Live-Ticker. Kostet aktuell nichts.",
+      "lede": "Du coachst, wechselst und redest – und sollst nebenbei mitschreiben. Statix macht daraus einen Tap pro Aktion. Nach dem Spiel siehst du, wer sich entwickelt, deine Spieler sehen ihre eigenen Werte im Kartenalbum, und die Eltern verfolgen das Spiel im Live-Ticker. Die Basis-Stufe ist dauerhaft kostenlos.",
       "trust": [
         "Ein Tap pro Aktion",
         "Aktuell 0 €",
@@ -3479,7 +3479,7 @@
         },
         {
           "question": "„Kostet das den Verein Geld?“",
-          "answer": "Aktuell nicht. Statix ist kostenlos nutzbar, ohne Kreditkarte und ohne Bezahlvorgang in der App. Du brauchst also niemanden zu fragen, um am Samstag anzufangen."
+          "answer": "Zum Anfangen nicht. Die Basis-Stufe ist dauerhaft kostenlos und braucht keine Kreditkarte: eine Mannschaft, 20 Spieler:innen, 10 gespeicherte Spiele. Du brauchst also niemanden zu fragen, um am Samstag anzufangen."
         }
       ],
       "links": "Was der kostenlose Zugang genau umfasst, steht unter <free>Handball-Statistik-App kostenlos</free>. Wenn ihr im Verein mehrere Mannschaften auf einen Stand bringen wollt, lies <clubs>Statix für Vereine</clubs>. Und wer erstmal auf Papier anfangen will, nimmt die <template>kostenlose Excel-Vorlage</template>."
@@ -3507,7 +3507,7 @@
         },
         {
           "question": "Ist eine Handball-Statistik-App für Jugendtrainer kostenlos?",
-          "answer": "Ja, aktuell kostet Statix nichts: kein Bezahlvorgang, keine Kreditkarte, keine Testphase mit Ablaufdatum. Die Live-Demo läuft sogar ganz ohne Account."
+          "answer": "Ja, in der Basis-Stufe: dauerhaft 0 €, keine Kreditkarte, keine Testphase mit Ablaufdatum, für eine Mannschaft. Mehr Mannschaften, Co-Trainer und Wurfbilder gehören zur bezahlten Stufe Trainer. Die Live-Demo läuft sogar ganz ohne Account."
         },
         {
           "question": "Was mache ich mit den Zahlen im Training?",
@@ -3620,7 +3620,7 @@
       "titleLead": "Handball-Statistik-App",
       "titleHighlight": "kostenlos",
       "titleTail": "nutzen",
-      "lede": "Ja – Statix ist eine kostenlose Handball-Statistik-App. Du erfasst Spiele live per Tap, bekommst Wurfquoten, Wurfbilder und Spielerwerte automatisch und teilst sie mit dem Team. Ohne Kreditkarte, ohne Testphase mit Ablaufdatum. Die Live-Demo läuft sogar ganz ohne Account im Browser.",
+      "lede": "Ja – Statix ist in der Basis-Stufe eine kostenlose Handball-Statistik-App. Du erfasst Spiele live per Tap, bekommst Wurfquoten und Spielerwerte je Spiel automatisch und teilst sie als Bericht. Für eine Mannschaft, ohne Kreditkarte, ohne Ablaufdatum. Die Live-Demo läuft sogar ganz ohne Account im Browser.",
       "trust": [
         "Ohne Kreditkarte",
         "Demo ohne Account",
@@ -3637,36 +3637,40 @@
       "noLimit": "ohne Grenze",
       "rows": [
         {
-          "feature": "Spiele live erfassen und auswerten",
-          "limit": "200 Spiele pro Team"
+          "feature": "Spiele live erfassen und speichern",
+          "limit": "10 Spiele, die letzten 5 in voller Tiefe"
         },
         {
           "feature": "Kader pflegen",
-          "limit": "25 Spieler pro Team"
+          "limit": "20 Spieler:innen"
         },
         {
           "feature": "Mannschaften auf deinem Konto",
-          "limit": "3 Teams"
+          "limit": "1 Mannschaft"
         },
         {
-          "feature": "Trainerteam einladen",
-          "limit": "5 Trainer pro Team, offene Einladungen mitgezählt"
+          "feature": "Co-Trainer einladen",
+          "limit": "nicht enthalten – ab App-Stufe Trainer"
         },
         {
-          "feature": "Wurfquoten, Spielerwerte, Wurfbilder",
-          "limit": "ohne Grenze"
+          "feature": "Wurfquoten und Spielerwerte je Spiel",
+          "limit": "in den letzten 5 Spielen"
+        },
+        {
+          "feature": "Wurfbilder, Heatmaps und xG",
+          "limit": "nicht enthalten – ab App-Stufe Trainer"
         },
         {
           "feature": "Turniere mit Tabelle und Spielplan",
-          "limit": "10 Turniere pro Team"
+          "limit": "3 Turniere"
         },
         {
-          "feature": "Gegner-Bilanz (Head-to-Head)",
-          "limit": "60 Gegner pro Team"
+          "feature": "Gegner-Bilanz und Scouting",
+          "limit": "nicht enthalten – ab App-Stufe Trainer"
         },
         {
           "feature": "Spieler-Umfragen",
-          "limit": "20 Umfragen pro Team"
+          "limit": "nicht enthalten – ab App-Stufe Trainer"
         },
         {
           "feature": "Öffentlicher Live-Ticker",
@@ -3682,18 +3686,18 @@
         },
         {
           "feature": "KI-Analysen (Spiel, Team, Spieler, Turnier)",
-          "limit": "3 in 24 Stunden, 25 in 30 Tagen, 1 gleichzeitig"
+          "limit": "1 je Woche, 4 im Monat"
         },
         {
-          "feature": "Berichte als PDF teilen",
-          "limit": "3 in 24 Stunden"
+          "feature": "Berichte als PDF oder Link teilen",
+          "limit": "4 im Monat"
         },
         {
           "feature": "Live-Demo ohne Account",
           "limit": "ohne Grenze"
         }
       ],
-      "closing": "Die Kontingente für KI-Analysen und geteilte Berichte laufen in rollierenden Zeitfenstern: Eine Analyse zählt genau 24 Stunden beziehungsweise 30 Tage nach ihrem Start nicht mehr mit – es gibt keinen festen Reset um Mitternacht. Gelöschte Berichte geben das Kontingent nicht zurück; gelöschte Spieler, Spiele oder Turniere geben ihren Platz dagegen wieder frei. Was ein Abo daran später ändern würde, steht auf der Seite <pricing>Preise für die Handball-Statistik-App</pricing>."
+      "closing": "Kein Limit greift während eines laufenden Spiels: Geprüft wird beim Anlegen, und eine begonnene Erfassung läuft immer zu Ende. Ältere Spiele bleiben gespeichert, werden aber unscharf angezeigt. Wurfposition und Torzone erfasst du auch in der Basis, das Wurfbild daraus zeigt die Stufe Trainer. Was die bezahlten Stufen dazulegen und kosten, steht auf der Seite <pricing>Preise für die Handball-Statistik-App</pricing>."
     },
     "demo": {
       "kicker": "Null Aufwand",
@@ -3707,7 +3711,7 @@
     "why": {
       "kicker": "Kein Haken",
       "title": "Warum es eine kostenlose Version gibt",
-      "paragraph": "Ich habe Statix gebaut, weil ich selbst an der Bank stand und mir die Zahlen gefehlt haben. Eine App, die man erst kaufen muss, bevor man weiß, ob sie in der Halle funktioniert, hätte ich nie ausprobiert – und du vermutlich auch nicht. Also ist sie kostenlos, solange sie wächst: Ich brauche Trainer, die sie wirklich benutzen und mir sagen, was fehlt. Später wird ein Abo den Betrieb tragen, aber wer heute anfängt, zahlt heute nichts und wird vorher informiert, wenn sich etwas ändert."
+      "paragraph": "Ich habe Statix gebaut, weil ich selbst an der Bank stand und mir die Zahlen gefehlt haben. Eine App, die man erst kaufen muss, bevor man weiß, ob sie in der Halle funktioniert, hätte ich nie ausprobiert – und du vermutlich auch nicht. Also bleibt die Basis kostenlos: Du sollst ein echtes Spiel erfassen können, bevor du über Geld nachdenkst. Den Betrieb tragen die bezahlten Stufen für alle, die mehr Mannschaften, die ganze Saison oder tiefere Auswertung brauchen."
     },
     "alternatives": {
       "kicker": "Fair verglichen",
@@ -3732,7 +3736,7 @@
           "name": "Statix",
           "cost": "Basis dauerhaft 0 €",
           "good": "Ein Tap pro Aktion, Auswertung fertig beim Schlusspfiff, offline nutzbar, teilbar per Link.",
-          "bad": "Du brauchst ein Handy oder Tablet und ein Konto. Für die KI-Analysen und geteilte Berichte gelten Tageskontingente."
+          "bad": "Du brauchst ein Handy oder Tablet und ein Konto. In der Basis sind Spiele, KI-Analysen und geteilte Berichte begrenzt, Wurfbilder und Co-Trainer gibt es ab der Stufe Trainer."
         }
       ],
       "closing": "Wenn du bei der Tabelle bleiben willst, nimm eine, die schon rechnet: Unsere <template>kostenlose Handball-Statistik Excel-Vorlage</template> bringt Kader, Spielprotokoll, Auswertung, Wurfbild und Saisonblatt mit fertigen Formeln mit – Download ohne Anmeldung. Für eine einzelne Quote zwischendurch reicht der <calculator>Wurfquoten-Rechner</calculator>, und im Ratgeber steht, wie du <guide>eine Handball-Statistik sauber führst</guide>.",
@@ -3754,7 +3758,7 @@
             "values": [
               "Von Hand gezeichnet",
               "Nein",
-              "Automatisch je Spielerin und Torzone"
+              "Automatisch je Spielerin und Torzone, ab Stufe Trainer"
             ]
           },
           {
@@ -3770,7 +3774,7 @@
             "values": [
               "Foto vom Zettel",
               "Datei per Mail, Versionen laufen auseinander",
-              "Gemeinsames Team, bis zu 5 Trainer"
+              "Bericht als PDF oder Link; gemeinsames Team ab Stufe Trainer"
             ]
           },
           {
@@ -3799,7 +3803,7 @@
       "items": [
         {
           "question": "Gibt es eine wirklich kostenlose Handball-Statistik-App?",
-          "answer": "Ja. Bis zum 31. Dezember 2026 ist Statix mit vollem Funktionsumfang kostenlos nutzbar, und danach bleibt die Basis-Stufe dauerhaft kostenlos: Spiele live erfassen, auswerten, Termine planen, Kaderkarten, öffentlicher Live-Ticker. Es gibt keinen Bezahlvorgang in der App und keine Kreditkartenabfrage."
+          "answer": "Ja. Die Basis-Stufe von Statix bleibt dauerhaft kostenlos: Spiele live erfassen und auswerten, Termine planen, Kaderkarten, öffentlicher Live-Ticker – für eine Mannschaft und ohne Kreditkarte. Wer mehr braucht, bucht eine bezahlte Stufe; von selbst wird aus der Basis nie ein Abo."
         },
         {
           "question": "Funktioniert die Handball-Statistik-App offline in der Halle?",
@@ -3807,7 +3811,7 @@
         },
         {
           "question": "Kann mein Co-Trainer mittragen?",
-          "answer": "Ja. Du lädst deinen Co-Trainer per Link in die Mannschaft ein, im kostenlosen Zugang bis zu 5 Trainer pro Team. Ihr seht dieselben Spiele, denselben Kader und dieselben Auswertungen – ohne Dateien hin- und herzuschicken."
+          "answer": "Ab der Stufe Trainer: Dort lädst du zwei Co-Trainer je Mannschaft per E-Mail ein, bei Pro fünf, und ihr seht dieselben Spiele, denselben Kader und dieselben Auswertungen. In der Basis arbeitest du allein und teilst Berichte als PDF oder Link, vier im Monat."
         },
         {
           "question": "Gibt es eine Android-App?",
@@ -3815,11 +3819,11 @@
         },
         {
           "question": "Was ist xGoals?",
-          "answer": "xGoals (Expected Goals, xG) gibt an, wie viele Tore aus den Würfen eines Spiels zu erwarten waren – je nach Wurfposition. Liegt eine Spielerin über ihrem xG, macht sie mehr aus ihren Chancen; das Gegenstück für Torhüter sind die Expected Saves. Statix rechnet beides live aus der Erfassung, je Spiel und Saison."
+          "answer": "xGoals (Expected Goals, xG) gibt an, wie viele Tore aus den Würfen eines Spiels zu erwarten waren – je nach Wurfposition. Liegt eine Spielerin über ihrem xG, macht sie mehr aus ihren Chancen; das Gegenstück für Torhüter sind die Expected Saves. Statix rechnet beides live aus der Erfassung, je Spiel und Saison. xG gehört zur App-Stufe Trainer, nicht zur kostenlosen Basis."
         },
         {
           "question": "Muss ich für die kostenlose Nutzung Zahlungsdaten hinterlegen?",
-          "answer": "Nein. Es gibt in der App keinen Bezahlvorgang und kein Feld für Karten- oder Bankdaten. Für ein eigenes Team brauchst du nur eine E-Mail-Adresse, für die Live-Demo nicht einmal die."
+          "answer": "Nein. Für die Basis brauchst du nur eine E-Mail-Adresse, für die Live-Demo nicht einmal die. Zahlungsdaten gibst du erst ein, wenn du selbst eine bezahlte Stufe buchst."
         },
         {
           "question": "Was kann ich ohne Account ausprobieren?",
@@ -3827,7 +3831,7 @@
         },
         {
           "question": "Welche Grenzen hat der kostenlose Zugang?",
-          "answer": "Bis zum 31. Dezember 2026: pro Team 25 Spieler, 200 Spiele, 10 Turniere, 60 Gegner, 20 Umfragen und 5 Trainer inklusive offener Einladungen; pro Konto 3 Teams. Dazu 3 KI-Analysen in 24 Stunden und 25 in 30 Tagen (eine gleichzeitig) sowie 3 geteilte Berichte in 24 Stunden. Ab dem 1. Januar 2027 gelten für neue Konten die Grenzen der Basis-Stufe: eine Mannschaft, 20 Spieler:innen, 10 Spiele, die letzten fünf davon in voller Tiefe, 3 Turniere sowie 4 KI-Analysen und 4 geteilte Berichte im Monat."
+          "answer": "Eine Mannschaft, 20 Spieler:innen, 10 gespeicherte Spiele, die letzten fünf davon in voller Tiefe, 3 Turniere, eine KI-Analyse je Woche und höchstens vier im Monat sowie vier geteilte Berichte im Monat. Nicht enthalten sind Co-Trainer, Wurfbilder, Heatmaps und xG, Gegner-Scouting und Umfragen; sie gehören zur Stufe Trainer."
         },
         {
           "question": "Bleibt Statix kostenlos?",
@@ -3852,7 +3856,7 @@
       "items": [
         {
           "title": "Team und Kader anlegen",
-          "text": "E-Mail-Adresse eintragen, Mannschaft benennen, Spielerinnen und Spieler mit Rückennummer erfassen. Den Co-Trainer lädst du per Link dazu.",
+          "text": "E-Mail-Adresse eintragen, Mannschaft benennen, Spielerinnen und Spieler mit Rückennummer erfassen. Mehr braucht es vor dem ersten Spiel nicht.",
           "alt": "Handball-Statistik-App: Kader mit Rückennummern auf dem Handy anlegen",
           "label": "Kader anlegen"
         },
@@ -3863,10 +3867,10 @@
           "label": "Live erfassen"
         },
         {
-          "title": "Wurfbilder und Quoten lesen",
-          "text": "Beim Schlusspfiff stehen Wurfquoten, Wurfbilder je Spielerin und Torhüter-Paraden fertig da. Teilen per Link, ohne abzutippen.",
-          "alt": "Wurfbild in der Handball-Statistik-App: Würfe nach Position und Torzone",
-          "label": "Wurfbild auswerten"
+          "title": "Quoten und Spielerwerte lesen",
+          "text": "Beim Schlusspfiff stehen Tore, Würfe, Wurfquoten und Torhüter-Paraden je Spielerin fertig da. Teilen als PDF oder Link, ohne abzutippen.",
+          "alt": "Handball-Statistik-App: Tore, Würfe und Quote je Spieler auf dem Handy",
+          "label": "Spielerwerte"
         }
       ]
     }
@@ -4048,7 +4052,7 @@
       "description": "Dieselben Aktionen, nur getippt statt geschrieben – und die Auswertung steht, wenn die Sirene geht.",
       "paragraph": "Statix ist im Kern dieselbe Idee wie diese Vorlage: eine Zeile pro Aktion. Nur dass die Zeile ein Tap auf dem Handy ist, dass die Wurfposition mitkommt und daraus ein Wurfbild entsteht, und dass nach dem Spiel niemand mehr etwas abtippt. Offline in der Halle funktioniert es auch – die Daten wandern hoch, sobald wieder Netz da ist.",
       "statsLink": "Welche Kennzahlen überhaupt zusammengehören – und welcher Richtwert im Amateurbereich normal ist – steht im Überblick <stats>Handball-Statistiken</stats>.",
-      "costLink": "Was das kostet, steht auf der Seite <pricing>Preise für die Handball-Statistik-App</pricing> – kurz gesagt: aktuell nichts. Wie weit du damit <free>kostenlos kommst</free>, steht dort im Detail. Und wenn du erst wissen willst, was die App überhaupt macht: <brand>Was ist Statix?</brand>",
+      "costLink": "Was das kostet, steht auf der Seite <pricing>Preise für die Handball-Statistik-App</pricing> – kurz gesagt: Die Basis kostet dauerhaft nichts. Wie weit du damit <free>kostenlos kommst</free>, steht dort im Detail. Und wenn du erst wissen willst, was die App überhaupt macht: <brand>Was ist Statix?</brand>",
       "screenshotAlt": "Spielerstatistiken und Wurfquoten in der Statix Handball-App statt in einer Excel-Tabelle",
       "screenshotLabel": "Auswertung direkt nach dem Schlusspfiff"
     },

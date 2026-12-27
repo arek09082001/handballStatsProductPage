@@ -1929,7 +1929,7 @@
     },
     "finalCta": {
       "title": "Faites de votre prochain match le premier avec de vrais chiffres.",
-      "description": "Créez votre compte, ajoutez votre équipe et saisissez votre premier match en direct — statistiques en direct, cartes de tirs et analyse par IA. Directement dans votre navigateur, gratuit pour commencer.",
+      "description": "Créez votre compte, ajoutez votre équipe et saisissez votre premier match en direct — pourcentages de tir et valeurs de joueurs sont prêts au coup de sifflet final. Directement dans votre navigateur, gratuit pour commencer.",
       "primaryCta": "Commencer gratuitement",
       "note": "Fonctionne dans le navigateur — sur une tablette au bord du terrain comme sur un portable pour le débriefing.",
       "badge": "Statix est en ligne · démarrage gratuit",
@@ -2570,7 +2570,7 @@
             },
             {
               "label": "Analyses IA",
-              "hint": "par mois, par compte et toutes équipes confondues",
+              "hint": "par mois, par compte et toutes équipes confondues ; en Base, une par semaine au maximum",
               "basis": "4",
               "trainer": "20",
               "pro": "40"
@@ -3405,7 +3405,7 @@
       "kicker": "Pour les entraîneurs de jeunes",
       "titleLead": "Des statistiques de handball pour les",
       "titleHighlight": "entraîneurs de jeunes",
-      "lede": "Vous coachez, vous changez, vous parlez – et vous devriez en plus prendre des notes. Statix en fait un geste par action. Après le match, vous voyez qui progresse, vos joueurs voient leurs propres valeurs dans l’album de cartes, et les parents suivent la rencontre en direct. Pour l’instant, cela ne coûte rien.",
+      "lede": "Vous coachez, vous changez, vous parlez – et vous devriez en plus prendre des notes. Statix en fait un geste par action. Après le match, vous voyez qui progresse, vos joueurs voient leurs propres valeurs dans l’album de cartes, et les parents suivent la rencontre en direct. Le niveau Base est gratuit pour toujours.",
       "trust": [
         "Un geste par action",
         "Actuellement 0 €",
@@ -3479,7 +3479,7 @@
         },
         {
           "question": "« Est-ce que cela coûte de l’argent au club ? »",
-          "answer": "Pas pour l’instant. Statix est utilisable gratuitement, sans carte bancaire et sans paiement dans l’application. Vous n’avez donc à demander à personne pour commencer samedi."
+          "answer": "Pas pour commencer. Le niveau Base est gratuit pour toujours et ne demande pas de carte bancaire : une équipe, 20 joueuses et joueurs, 10 matchs enregistrés. Vous n’avez donc à demander à personne pour commencer samedi."
         }
       ],
       "links": "Ce que couvre exactement l’accès gratuit se trouve sous <free>application de statistiques de handball gratuite</free>. Si vous voulez mettre plusieurs équipes du club au même niveau, lisez <clubs>Statix pour les clubs</clubs>. Et qui veut d’abord commencer sur papier prend le <template>modèle Excel gratuit</template>."
@@ -3507,7 +3507,7 @@
         },
         {
           "question": "Une application de statistiques de handball est-elle gratuite pour les entraîneurs de jeunes ?",
-          "answer": "Oui, pour l’instant Statix ne coûte rien : pas de paiement, pas de carte bancaire, pas de période d’essai avec date d’expiration. La démo en direct fonctionne même totalement sans compte."
+          "answer": "Oui, au niveau Base : 0 € pour toujours, sans carte bancaire, sans période d’essai avec date d’expiration, pour une équipe. Davantage d’équipes, les adjoints et les cartes de tirs relèvent du niveau payant Entraîneur. La démo en direct fonctionne même totalement sans compte."
         },
         {
           "question": "Que faire des chiffres à l’entraînement ?",
@@ -3620,7 +3620,7 @@
       "titleLead": "Utiliser l’application de statistiques de handball",
       "titleHighlight": "gratuitement",
       "titleTail": "",
-      "lede": "Oui – Statix est une application de statistiques de handball gratuite. Vous saisissez les matchs en direct d’un geste, obtenez automatiquement pourcentages de tir, cartes de tirs et valeurs de joueurs, et les partagez avec l’équipe. Sans carte bancaire, sans période d’essai avec date d’expiration. La démo en direct tourne même totalement sans compte, dans le navigateur.",
+      "lede": "Oui – au niveau Base, Statix est une application de statistiques de handball gratuite. Vous saisissez les matchs en direct d’un geste, obtenez automatiquement pourcentages de tir et valeurs de joueurs par match, et les partagez sous forme de rapport. Pour une équipe, sans carte bancaire, sans date d’expiration. La démo en direct tourne même totalement sans compte, dans le navigateur.",
       "trust": [
         "Sans carte bancaire",
         "Démo sans compte",
@@ -3637,36 +3637,40 @@
       "noLimit": "sans limite",
       "rows": [
         {
-          "feature": "Saisir et analyser les matchs en direct",
-          "limit": "200 matchs par équipe"
+          "feature": "Saisir et enregistrer les matchs en direct",
+          "limit": "10 matchs, les 5 derniers en détail"
         },
         {
           "feature": "Gérer l’effectif",
-          "limit": "25 joueurs par équipe"
+          "limit": "20 joueuses et joueurs"
         },
         {
           "feature": "Équipes sur votre compte",
-          "limit": "3 équipes"
+          "limit": "1 équipe"
         },
         {
-          "feature": "Inviter le staff",
-          "limit": "5 entraîneurs par équipe, invitations en attente comprises"
+          "feature": "Inviter des adjoints",
+          "limit": "non inclus – dès le niveau d’application Entraîneur"
         },
         {
-          "feature": "Pourcentages de tir, valeurs de joueurs, cartes de tirs",
-          "limit": "sans limite"
+          "feature": "Pourcentages de tir et valeurs de joueurs par match",
+          "limit": "dans les 5 derniers matchs"
+        },
+        {
+          "feature": "Cartes de tirs, cartes de chaleur et xG",
+          "limit": "non inclus – dès le niveau d’application Entraîneur"
         },
         {
           "feature": "Tournois avec classement et calendrier",
-          "limit": "10 tournois par équipe"
+          "limit": "3 tournois"
         },
         {
-          "feature": "Bilan face aux adversaires",
-          "limit": "60 adversaires par équipe"
+          "feature": "Bilan face aux adversaires et scouting",
+          "limit": "non inclus – dès le niveau d’application Entraîneur"
         },
         {
           "feature": "Sondages joueurs",
-          "limit": "20 sondages par équipe"
+          "limit": "non inclus – dès le niveau d’application Entraîneur"
         },
         {
           "feature": "Direct public",
@@ -3682,18 +3686,18 @@
         },
         {
           "feature": "Analyses IA (match, équipe, joueur, tournoi)",
-          "limit": "3 en 24 heures, 25 en 30 jours, 1 à la fois"
+          "limit": "1 par semaine, 4 par mois"
         },
         {
-          "feature": "Partager des rapports en PDF",
-          "limit": "3 en 24 heures"
+          "feature": "Partager des rapports en PDF ou par lien",
+          "limit": "4 par mois"
         },
         {
           "feature": "Démo en direct sans compte",
           "limit": "sans limite"
         }
       ],
-      "closing": "Les quotas d’analyses IA et de rapports partagés fonctionnent en fenêtres glissantes : une analyse cesse de compter exactement 24 heures ou 30 jours après son lancement – il n’y a pas de remise à zéro fixe à minuit. Les rapports supprimés ne rendent pas le quota ; les joueurs, matchs ou tournois supprimés libèrent en revanche leur place. Ce qu’un abonnement changerait plus tard à cela se trouve sur la page <pricing>tarifs de l’application de statistiques de handball</pricing>."
+      "closing": "Aucune limite ne s’applique pendant un match en cours : elle est vérifiée à la création, et une saisie commencée va toujours jusqu’au bout. Les matchs plus anciens restent enregistrés mais s’affichent floutés. Vous saisissez aussi la position de tir et la zone du but en Base ; la carte de tirs qui en découle est affichée par le niveau Entraîneur. Ce que les niveaux payants ajoutent et coûtent se trouve sur la page <pricing>tarifs de l’application de statistiques de handball</pricing>."
     },
     "demo": {
       "kicker": "Zéro effort",
@@ -3707,7 +3711,7 @@
     "why": {
       "kicker": "Pas de piège",
       "title": "Pourquoi il existe une version gratuite",
-      "paragraph": "J’ai construit Statix parce que j’étais moi-même sur le banc et qu’il me manquait les chiffres. Une application qu’il faut acheter avant de savoir si elle fonctionne dans la salle, je ne l’aurais jamais essayée – et vous non plus, probablement. Elle est donc gratuite tant qu’elle grandit : j’ai besoin d’entraîneurs qui l’utilisent vraiment et me disent ce qui manque. Plus tard, un abonnement portera l’exploitation, mais qui commence aujourd’hui ne paie rien aujourd’hui et sera prévenu à l’avance si quelque chose change."
+      "paragraph": "J’ai construit Statix parce que j’étais moi-même sur le banc et qu’il me manquait les chiffres. Une application qu’il faut acheter avant de savoir si elle fonctionne dans la salle, je ne l’aurais jamais essayée – et vous non plus, probablement. Le niveau Base reste donc gratuit : vous devez pouvoir saisir un vrai match avant de penser à l’argent. Ce sont les niveaux payants qui portent l’exploitation, pour celles et ceux qui ont besoin de plus d’équipes, de toute la saison ou d’une analyse plus poussée."
     },
     "alternatives": {
       "kicker": "Comparaison honnête",
@@ -3732,7 +3736,7 @@
           "name": "Statix",
           "cost": "Base 0 € pour toujours",
           "good": "Un geste par action, analyse prête au coup de sifflet final, utilisable hors ligne, partageable par lien.",
-          "bad": "Il vous faut un téléphone ou une tablette et un compte. Des quotas journaliers s’appliquent aux analyses IA et aux rapports partagés."
+          "bad": "Il vous faut un téléphone ou une tablette et un compte. En Base, les matchs, analyses IA et rapports partagés sont limités ; cartes de tirs et adjoints arrivent avec le niveau Entraîneur."
         }
       ],
       "closing": "Si vous voulez rester au tableur, prenez-en un qui calcule déjà : notre <template>modèle Excel gratuit de statistiques de handball</template> contient effectif, feuille de match, analyse, carte de tirs et feuille de saison avec des formules toutes faites – téléchargement sans inscription. Pour un pourcentage isolé, le <calculator>calculateur de pourcentage de tir</calculator> suffit, et le guide explique comment <guide>tenir proprement une statistique de handball</guide>.",
@@ -3754,7 +3758,7 @@
             "values": [
               "Dessinées à la main",
               "Non",
-              "Automatiques par joueuse et zone"
+              "Automatiques par joueuse et zone, dès le niveau Entraîneur"
             ]
           },
           {
@@ -3770,7 +3774,7 @@
             "values": [
               "Photo de la feuille",
               "Fichier par e-mail, versions divergentes",
-              "Équipe commune, jusqu'à 5 entraîneurs"
+              "Rapport en PDF ou par lien ; équipe commune dès le niveau Entraîneur"
             ]
           },
           {
@@ -3786,7 +3790,7 @@
             "values": [
               "0 €",
               "0 €",
-              "Basis gratuit pour toujours"
+              "Base gratuit pour toujours"
             ]
           }
         ]
@@ -3799,7 +3803,7 @@
       "items": [
         {
           "question": "Existe-t-il une application de statistiques de handball vraiment gratuite ?",
-          "answer": "Oui. Jusqu’au 31 décembre 2026, Statix est utilisable gratuitement avec toutes ses fonctions, et ensuite le niveau Base reste gratuit pour toujours : saisir les matchs en direct, les analyser, planifier les rendez-vous, fiches d’effectif, direct public. Il n’y a aucun paiement dans l’application et aucune demande de carte bancaire."
+          "answer": "Oui. Le niveau Base de Statix reste gratuit pour toujours : saisir et analyser les matchs en direct, planifier les rendez-vous, fiches d’effectif, direct public – pour une équipe et sans carte bancaire. Pour aller plus loin, vous réservez un niveau payant ; Base ne devient jamais de lui-même un abonnement."
         },
         {
           "question": "L'application de statistiques de handball fonctionne-t-elle hors ligne ?",
@@ -3807,7 +3811,7 @@
         },
         {
           "question": "Mon entraîneur adjoint peut-il participer ?",
-          "answer": "Oui. Tu invites ton adjoint dans l'équipe par lien – jusqu'à 5 entraîneurs par équipe en accès gratuit. Vous voyez les mêmes matchs, le même effectif et les mêmes analyses, sans vous envoyer de fichiers."
+          "answer": "Dès le niveau Entraîneur : tu y invites par e-mail deux adjoints par équipe, cinq avec Pro, et vous voyez les mêmes matchs, le même effectif et les mêmes analyses. En Base, tu travailles seul et partages des rapports en PDF ou par lien, quatre par mois."
         },
         {
           "question": "Existe-t-il une application Android ?",
@@ -3815,11 +3819,11 @@
         },
         {
           "question": "Qu'est-ce que les xGoals ?",
-          "answer": "Les xGoals (buts attendus, xG) indiquent combien de buts les tirs d'un match auraient dû produire selon la position de tir. Une joueuse au-dessus de son xG tire mieux parti de ses occasions ; l'équivalent pour les gardiennes, ce sont les arrêts attendus. Statix calcule les deux en direct, par match et par saison."
+          "answer": "Les xGoals (buts attendus, xG) indiquent combien de buts les tirs d'un match auraient dû produire selon la position de tir. Une joueuse au-dessus de son xG tire mieux parti de ses occasions ; l'équivalent pour les gardiennes, ce sont les arrêts attendus. Statix calcule les deux en direct, par match et par saison. Le xG fait partie du niveau d’application Entraîneur, pas du niveau Base gratuit."
         },
         {
           "question": "Dois-je enregistrer des données de paiement pour l’utilisation gratuite ?",
-          "answer": "Non. Il n’y a dans l’application ni paiement ni champ pour des données bancaires. Pour votre propre équipe, une adresse e-mail suffit ; pour la démo en direct, même pas."
+          "answer": "Non. Pour le niveau Base, une adresse e-mail suffit ; pour la démo en direct, même pas. Vous ne saisissez des données de paiement que si vous réservez vous-même un niveau payant."
         },
         {
           "question": "Que puis-je essayer sans compte ?",
@@ -3827,7 +3831,7 @@
         },
         {
           "question": "Quelles sont les limites de l’accès gratuit ?",
-          "answer": "Jusqu’au 31 décembre 2026 : par équipe 25 joueurs, 200 matchs, 10 tournois, 60 adversaires, 20 sondages et 5 entraîneurs, invitations en attente comprises ; par compte 3 équipes. Plus 3 analyses IA en 24 heures et 25 en 30 jours (une à la fois) ainsi que 3 rapports partagés en 24 heures. À partir du 1er janvier 2027, les limites du niveau Base s’appliquent aux nouveaux comptes : une équipe, 20 joueurs, 10 matchs dont les cinq derniers en profondeur complète, 3 tournois ainsi que 4 analyses IA et 4 rapports partagés par mois."
+          "answer": "Une équipe, 20 joueuses et joueurs, 10 matchs enregistrés dont les cinq derniers en détail, 3 tournois, une analyse IA par semaine et quatre au maximum par mois, ainsi que quatre rapports partagés par mois. Ne sont pas inclus : adjoints, cartes de tirs, cartes de chaleur et xG, scouting des adversaires et sondages ; ils relèvent du niveau Entraîneur."
         },
         {
           "question": "Statix restera-t-il gratuit ?",
@@ -3852,7 +3856,7 @@
       "items": [
         {
           "title": "Créer l'équipe et l'effectif",
-          "text": "Saisis ton e-mail, nomme l'équipe et ajoute les joueuses avec leur numéro. Invite ton entraîneur adjoint par lien.",
+          "text": "Saisis ton e-mail, nomme l'équipe et ajoute les joueuses avec leur numéro. Il n'en faut pas plus avant le premier match.",
           "alt": "Application de statistiques de handball : créer l'effectif avec les numéros sur le téléphone",
           "label": "Créer l'effectif"
         },
@@ -3863,10 +3867,10 @@
           "label": "Saisie en direct"
         },
         {
-          "title": "Lire cartes de tirs et pourcentages",
-          "text": "Au coup de sifflet final, pourcentages de réussite, cartes de tirs par joueuse et arrêts de la gardienne sont prêts. Partage par lien, sans ressaisie.",
-          "alt": "Carte de tirs dans l'application de statistiques de handball : tirs par position et zone du but",
-          "label": "Carte de tirs"
+          "title": "Lire pourcentages et valeurs",
+          "text": "Au coup de sifflet final, buts, tirs, pourcentages et arrêts de chaque joueuse sont prêts. Partage en PDF ou par lien, sans ressaisie.",
+          "alt": "Application de statistiques de handball : buts, tirs et pourcentage par joueur sur téléphone",
+          "label": "Valeurs de joueurs"
         }
       ]
     }
@@ -4048,7 +4052,7 @@
       "description": "Les mêmes actions, saisies d’un geste plutôt qu’écrites – et l’analyse est prête quand la sirène retentit.",
       "paragraph": "Au fond, Statix, c’est la même idée que ce modèle : une ligne par action. Sauf que la ligne est un geste sur le téléphone, que la position du tir suit et se transforme en carte de tirs, et qu’après le match plus personne ne ressaisit quoi que ce soit. Hors ligne dans la salle, cela fonctionne aussi – les données remontent dès qu’il y a du réseau.",
       "statsLink": "Quels indicateurs vont ensemble – et quelle valeur de référence est normale chez les amateurs – se trouve dans l’aperçu <stats>statistiques de handball</stats>.",
-      "costLink": "Ce que cela coûte est sur la page <pricing>tarifs de l’application de statistiques de handball</pricing> – en bref : actuellement rien. Jusqu’où vous allez <free>gratuitement</free> y est détaillé. Et si vous voulez d’abord savoir ce que fait l’application : <brand>qu’est-ce que Statix ?</brand>",
+      "costLink": "Ce que cela coûte est sur la page <pricing>tarifs de l’application de statistiques de handball</pricing> – en bref : Base est gratuit pour toujours. Jusqu’où vous allez <free>gratuitement</free> y est détaillé. Et si vous voulez d’abord savoir ce que fait l’application : <brand>qu’est-ce que Statix ?</brand>",
       "screenshotAlt": "Statistiques de joueurs et pourcentages de tir dans l’application Statix plutôt que dans un tableur Excel",
       "screenshotLabel": "L’analyse dès le coup de sifflet final"
     },

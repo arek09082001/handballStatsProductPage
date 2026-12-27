@@ -1929,7 +1929,7 @@
     },
     "finalCta": {
       "title": "Make your next game the first one with real numbers.",
-      "description": "Create your account, add your team and track your first game live – with live stats, shot maps and AI analysis. Right in your browser, free to start.",
+      "description": "Create your account, add your team and track your first game live – shooting percentages and player values are ready at the final whistle. Right in your browser, free to start.",
       "primaryCta": "Start for free",
       "note": "Runs right in your browser – on a tablet at the sideline just as well as on a laptop for the debrief.",
       "badge": "Statix is live · free to start",
@@ -2570,7 +2570,7 @@
             },
             {
               "label": "AI analyses",
-              "hint": "per month, per account across all teams together",
+              "hint": "per month, per account across all teams together; at most one per week on Basic",
               "basis": "4",
               "trainer": "20",
               "pro": "40"
@@ -3405,7 +3405,7 @@
       "kicker": "For youth coaches",
       "titleLead": "Handball statistics for",
       "titleHighlight": "youth coaches",
-      "lede": "You coach, you substitute, you talk – and you are supposed to take notes on the side. Statix turns that into one tap per action. After the match you see who is developing, your players see their own values in the card album, and the parents follow the match on the live ticker. Costs nothing at the moment.",
+      "lede": "You coach, you substitute, you talk – and you are supposed to take notes on the side. Statix turns that into one tap per action. After the match you see who is developing, your players see their own values in the card album, and the parents follow the match on the live ticker. The Basic tier is free forever.",
       "trust": [
         "One tap per action",
         "Currently €0",
@@ -3479,7 +3479,7 @@
         },
         {
           "question": "“Does this cost the club money?”",
-          "answer": "Not at the moment. Statix is free to use, with no credit card and no payment process in the app. So you do not need to ask anyone in order to start on Saturday."
+          "answer": "Not to get started. The Basic tier is free forever and needs no credit card: one team, 20 players, 10 saved matches. So you do not need to ask anyone in order to start on Saturday."
         }
       ],
       "links": "What free access covers exactly is under <free>handball statistics app for free</free>. If you want to bring several teams in the club up to the same standard, read <clubs>Statix for clubs</clubs>. And whoever wants to start on paper first takes the <template>free Excel template</template>."
@@ -3507,7 +3507,7 @@
         },
         {
           "question": "Is a handball statistics app free for youth coaches?",
-          "answer": "Yes, at the moment Statix costs nothing: no payment process, no credit card, no trial with an expiry date. The live demo even runs without an account at all."
+          "answer": "Yes, in the Basic tier: €0 forever, no credit card, no trial with an expiry date, for one team. More teams, assistant coaches and shot maps belong to the paid Coach tier. The live demo even runs without an account at all."
         },
         {
           "question": "What do I do with the numbers in training?",
@@ -3620,7 +3620,7 @@
       "titleLead": "Use the handball statistics app",
       "titleHighlight": "for free",
       "titleTail": "",
-      "lede": "Yes – Statix is a free handball statistics app. You record matches live with a tap, get shooting percentages, shot maps and player values automatically, and share them with the team. No credit card, no trial with an expiry date. The live demo even runs in the browser without an account at all.",
+      "lede": "Yes – in its Basic tier Statix is a free handball statistics app. You record matches live with a tap, get shooting percentages and player values per match automatically, and share them as a report. For one team, no credit card, no expiry date. The live demo even runs in the browser without an account at all.",
       "trust": [
         "No credit card",
         "Demo without an account",
@@ -3637,36 +3637,40 @@
       "noLimit": "no limit",
       "rows": [
         {
-          "feature": "Record and analyse matches live",
-          "limit": "200 matches per team"
+          "feature": "Record and save matches live",
+          "limit": "10 matches, the last 5 in full depth"
         },
         {
           "feature": "Maintain the squad",
-          "limit": "25 players per team"
+          "limit": "20 players"
         },
         {
           "feature": "Teams on your account",
-          "limit": "3 teams"
+          "limit": "1 team"
         },
         {
-          "feature": "Invite the coaching staff",
-          "limit": "5 coaches per team, open invitations counted"
+          "feature": "Invite assistant coaches",
+          "limit": "not included – from the Coach app tier"
         },
         {
-          "feature": "Shooting percentages, player values, shot maps",
-          "limit": "no limit"
+          "feature": "Shooting percentages and player values per match",
+          "limit": "in the last 5 matches"
+        },
+        {
+          "feature": "Shot maps, heatmaps and xG",
+          "limit": "not included – from the Coach app tier"
         },
         {
           "feature": "Tournaments with table and fixture list",
-          "limit": "10 tournaments per team"
+          "limit": "3 tournaments"
         },
         {
-          "feature": "Head-to-head record",
-          "limit": "60 opponents per team"
+          "feature": "Opponent record and scouting",
+          "limit": "not included – from the Coach app tier"
         },
         {
           "feature": "Player surveys",
-          "limit": "20 surveys per team"
+          "limit": "not included – from the Coach app tier"
         },
         {
           "feature": "Public live ticker",
@@ -3682,18 +3686,18 @@
         },
         {
           "feature": "AI analyses (match, team, player, tournament)",
-          "limit": "3 in 24 hours, 25 in 30 days, 1 at a time"
+          "limit": "1 per week, 4 per month"
         },
         {
-          "feature": "Share reports as PDF",
-          "limit": "3 in 24 hours"
+          "feature": "Share reports as PDF or link",
+          "limit": "4 per month"
         },
         {
           "feature": "Live demo without an account",
           "limit": "no limit"
         }
       ],
-      "closing": "The quotas for AI analyses and shared reports run in rolling windows: an analysis stops counting exactly 24 hours or 30 days after it started – there is no fixed reset at midnight. Deleted reports do not give the quota back; deleted players, matches or tournaments do free their slot again. What a subscription would later change about this is on the page <pricing>pricing for the handball statistics app</pricing>."
+      "closing": "No limit kicks in during a running match: it is checked when a match is created, and a recording that has started always runs to the end. Older matches stay saved but are shown blurred. You record shot position and goal zone in Basic too; the shot map built from them comes with the Coach tier. What the paid tiers add and cost is on the page <pricing>pricing for the handball statistics app</pricing>."
     },
     "demo": {
       "kicker": "Zero effort",
@@ -3707,7 +3711,7 @@
     "why": {
       "kicker": "No catch",
       "title": "Why there is a free version",
-      "paragraph": "I built Statix because I stood on the bench myself and the numbers were missing. An app you have to buy before you know whether it works in the hall is one I would never have tried – and probably neither would you. So it is free while it grows: I need coaches who really use it and tell me what is missing. Later a subscription will carry the running costs, but anyone starting today pays nothing today and will be told in advance if something changes."
+      "paragraph": "I built Statix because I stood on the bench myself and the numbers were missing. An app you have to buy before you know whether it works in the hall is one I would never have tried – and probably neither would you. So Basic stays free: you should be able to record a real match before you think about money. The running costs are carried by the paid tiers, for everyone who needs more teams, the whole season or deeper analysis."
     },
     "alternatives": {
       "kicker": "Fairly compared",
@@ -3732,7 +3736,7 @@
           "name": "Statix",
           "cost": "Basic €0 forever",
           "good": "One tap per action, analysis done at the final whistle, usable offline, shareable by link.",
-          "bad": "You need a phone or tablet and an account. Daily quotas apply to AI analyses and shared reports."
+          "bad": "You need a phone or tablet and an account. In Basic, matches, AI analyses and shared reports are limited; shot maps and assistant coaches come with the Coach tier."
         }
       ],
       "closing": "If you want to stay with a spreadsheet, take one that already does the arithmetic: our <template>free handball statistics Excel template</template> comes with squad, match sheet, analysis, shot map and season sheet with finished formulas – download without signing up. For a single percentage in between, the <calculator>shooting percentage calculator</calculator> is enough, and the guide explains how to <guide>keep handball statistics properly</guide>.",
@@ -3754,7 +3758,7 @@
             "values": [
               "Drawn by hand",
               "No",
-              "Automatic per player and goal zone"
+              "Automatic per player and goal zone, from the Coach tier"
             ]
           },
           {
@@ -3770,7 +3774,7 @@
             "values": [
               "Photo of the sheet",
               "File by email, versions drift apart",
-              "Shared team, up to 5 coaches"
+              "Report as PDF or link; shared team from the Coach tier"
             ]
           },
           {
@@ -3799,7 +3803,7 @@
       "items": [
         {
           "question": "Is there a genuinely free handball statistics app?",
-          "answer": "Yes. Until 31 December 2026 Statix is free to use with its full feature set, and after that the Basic tier stays free forever: record matches live, analyse them, plan fixtures, squad cards, public live ticker. There is no payment process in the app and no credit card prompt."
+          "answer": "Yes. Statix’s Basic tier stays free forever: record and analyse matches live, plan fixtures, squad cards, public live ticker – for one team and with no credit card. If you need more, you book a paid tier; Basic never turns into a subscription by itself."
         },
         {
           "question": "Does the handball statistics app work offline in the gym?",
@@ -3807,7 +3811,7 @@
         },
         {
           "question": "Can my assistant coach work with me?",
-          "answer": "Yes. Invite your assistant coach to the team by link – up to 5 coaches per team on free access. You see the same matches, squad and analyses without sending files back and forth."
+          "answer": "From the Coach tier: there you invite two assistant coaches per team by email, five on Pro, and you all see the same matches, squad and analyses. On Basic you work alone and share reports as a PDF or link, four per month."
         },
         {
           "question": "Is there an Android app?",
@@ -3815,11 +3819,11 @@
         },
         {
           "question": "What is xGoals?",
-          "answer": "xGoals (expected goals, xG) tells you how many goals a match's shots should have produced, based on shooting position. A player above her xG makes more of her chances; the goalkeeper counterpart is expected saves. Statix calculates both live from your recording, per match and season."
+          "answer": "xGoals (expected goals, xG) tells you how many goals a match's shots should have produced, based on shooting position. A player above her xG makes more of her chances; the goalkeeper counterpart is expected saves. Statix calculates both live from your recording, per match and season. xG belongs to the Coach app tier, not to the free Basic tier."
         },
         {
           "question": "Do I have to store payment details for free use?",
-          "answer": "No. There is no payment process in the app and no field for card or bank details. For your own team you only need an email address; for the live demo not even that."
+          "answer": "No. For Basic you only need an email address; for the live demo not even that. You enter payment details only when you book a paid tier yourself."
         },
         {
           "question": "What can I try without an account?",
@@ -3827,7 +3831,7 @@
         },
         {
           "question": "What are the limits of free access?",
-          "answer": "Until 31 December 2026: per team 25 players, 200 matches, 10 tournaments, 60 opponents, 20 surveys and 5 coaches including open invitations; per account 3 teams. Plus 3 AI analyses in 24 hours and 25 in 30 days (one at a time) and 3 shared reports in 24 hours. From 1 January 2027 the Basic tier limits apply to new accounts: one team, 20 players, 10 matches, the last five of them in full depth, 3 tournaments plus 4 AI analyses and 4 shared reports per month."
+          "answer": "One team, 20 players, 10 saved matches, the last five of them in full depth, 3 tournaments, one AI analysis per week and at most four per month, plus four shared reports per month. Not included are assistant coaches, shot maps, heatmaps and xG, opponent scouting and surveys; they belong to the Coach tier."
         },
         {
           "question": "Will Statix stay free?",
@@ -3852,7 +3856,7 @@
       "items": [
         {
           "title": "Create your team and squad",
-          "text": "Enter your email, name the team and add your players with shirt numbers. Invite your assistant coach with a link.",
+          "text": "Enter your email, name the team and add your players with shirt numbers. That is all you need before the first match.",
           "alt": "Handball statistics app: setting up the squad with shirt numbers on a phone",
           "label": "Set up squad"
         },
@@ -3863,10 +3867,10 @@
           "label": "Record live"
         },
         {
-          "title": "Read shot charts and percentages",
-          "text": "At the final whistle, shooting percentages, shot charts per player and goalkeeper saves are ready. Share them by link, no retyping.",
-          "alt": "Shot chart in the handball statistics app: shots by position and goal zone",
-          "label": "Shot chart"
+          "title": "Read percentages and player values",
+          "text": "At the final whistle, goals, shots, shooting percentages and goalkeeper saves are ready for every player. Share as a PDF or link, no retyping.",
+          "alt": "Handball statistics app: goals, shots and percentage per player on a phone",
+          "label": "Player values"
         }
       ]
     }
@@ -4048,7 +4052,7 @@
       "description": "The same actions, tapped instead of written – and the analysis is there when the buzzer goes.",
       "paragraph": "At its core, Statix is the same idea as this template: one row per action. Except that the row is a tap on a phone, that the shot position comes along and turns into a shot map, and that nobody types anything up after the match. It works offline in the hall too – the data goes up as soon as there is a signal again.",
       "statsLink": "Which figures actually belong together – and what counts as a normal benchmark in amateur handball – is in the overview <stats>handball statistics</stats>.",
-      "costLink": "What that costs is on the page <pricing>pricing for the handball statistics app</pricing> – in short: currently nothing. How far you get <free>for free</free> is set out there in detail. And if you first want to know what the app actually does: <brand>what is Statix?</brand>",
+      "costLink": "What that costs is on the page <pricing>pricing for the handball statistics app</pricing> – in short: Basic is free forever. How far you get <free>for free</free> is set out there in detail. And if you first want to know what the app actually does: <brand>what is Statix?</brand>",
       "screenshotAlt": "Player statistics and shooting percentages in the Statix handball app instead of an Excel spreadsheet",
       "screenshotLabel": "Analysis straight after the final whistle"
     },

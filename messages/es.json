@@ -1929,7 +1929,7 @@
     },
     "finalCta": {
       "title": "Haz que tu próximo partido sea el primero con datos reales.",
-      "description": "Crea tu cuenta, añade a tu equipo y registra tu primer partido en directo, con estadísticas en vivo, mapas de lanzamiento y análisis con IA. En tu navegador y gratis para empezar.",
+      "description": "Crea tu cuenta, añade a tu equipo y registra tu primer partido en directo: porcentajes de tiro y valores de jugador listos con el pitido final. En tu navegador y gratis para empezar.",
       "primaryCta": "Empieza gratis",
       "note": "Funciona en el navegador: igual de bien en una tableta a pie de pista que en un portátil para el repaso.",
       "badge": "Statix está en marcha · empezar es gratis",
@@ -2570,7 +2570,7 @@
             },
             {
               "label": "Análisis con IA",
-              "hint": "al mes, por cuenta y sumando todos los equipos",
+              "hint": "al mes, por cuenta y sumando todos los equipos; en Básico, como máximo uno por semana",
               "basis": "4",
               "trainer": "20",
               "pro": "40"
@@ -3405,7 +3405,7 @@
       "kicker": "Para entrenadores de base",
       "titleLead": "Estadísticas de balonmano para",
       "titleHighlight": "entrenadores de base",
-      "lede": "Entrenas, cambias y hablas, y encima tienes que ir anotando. Statix convierte eso en un toque por acción. Después del partido ves quién progresa, tus jugadores ven sus propios valores en el álbum de cromos y las familias siguen el partido en el marcador en directo. Ahora mismo no cuesta nada.",
+      "lede": "Entrenas, cambias y hablas, y encima tienes que ir anotando. Statix convierte eso en un toque por acción. Después del partido ves quién progresa, tus jugadores ven sus propios valores en el álbum de cromos y las familias siguen el partido en el marcador en directo. El nivel Básico es gratis para siempre.",
       "trust": [
         "Un toque por acción",
         "Ahora mismo 0 €",
@@ -3479,7 +3479,7 @@
         },
         {
           "question": "«¿Le cuesta dinero al club?»",
-          "answer": "Ahora mismo no. Statix se puede usar gratis, sin tarjeta de crédito y sin ningún proceso de pago en la app. Así que no necesitas preguntar a nadie para empezar el sábado."
+          "answer": "Para empezar, no. El nivel Básico es gratis para siempre y no necesita tarjeta de crédito: un equipo, 20 jugadoras/es, 10 partidos guardados. Así que no necesitas preguntar a nadie para empezar el sábado."
         }
       ],
       "links": "Lo que incluye exactamente el acceso gratuito está en <free>app de estadísticas de balonmano gratis</free>. Si en el club queréis poner varios equipos al mismo nivel, lee <clubs>Statix para clubes</clubs>. Y quien quiera empezar de momento en papel, que use la <template>plantilla de Excel gratuita</template>."
@@ -3507,7 +3507,7 @@
         },
         {
           "question": "¿Una app de estadísticas de balonmano es gratuita para entrenadores de base?",
-          "answer": "Sí, ahora mismo Statix no cuesta nada: sin proceso de pago, sin tarjeta de crédito y sin periodo de prueba con fecha de caducidad. La demo en directo funciona incluso sin cuenta."
+          "answer": "Sí, en el nivel Básico: 0 € para siempre, sin tarjeta de crédito y sin periodo de prueba con fecha de caducidad, para un equipo. Más equipos, segundos entrenadores y mapas de tiro pertenecen al nivel de pago Entrenador. La demo en directo funciona incluso sin cuenta."
         },
         {
           "question": "¿Qué hago con los números en el entrenamiento?",
@@ -3620,7 +3620,7 @@
       "titleLead": "Usar la app de estadísticas de balonmano",
       "titleHighlight": "gratis",
       "titleTail": "",
-      "lede": "Sí, Statix es una app de estadísticas de balonmano gratuita. Registras los partidos en directo con un toque, obtienes automáticamente porcentajes de tiro, mapas de tiro y valores de jugador, y los compartes con el equipo. Sin tarjeta de crédito y sin periodo de prueba con fecha de caducidad. La demo en directo funciona incluso sin cuenta, en el navegador.",
+      "lede": "Sí: en el nivel Básico, Statix es una app de estadísticas de balonmano gratuita. Registras los partidos en directo con un toque, obtienes automáticamente porcentajes de tiro y valores de jugador por partido, y los compartes como informe. Para un equipo, sin tarjeta de crédito y sin fecha de caducidad. La demo en directo funciona incluso sin cuenta, en el navegador.",
       "trust": [
         "Sin tarjeta de crédito",
         "Demo sin cuenta",
@@ -3637,36 +3637,40 @@
       "noLimit": "sin límite",
       "rows": [
         {
-          "feature": "Registrar y analizar partidos en directo",
-          "limit": "200 partidos por equipo"
+          "feature": "Registrar y guardar partidos en directo",
+          "limit": "10 partidos, los últimos 5 con todo detalle"
         },
         {
           "feature": "Mantener la plantilla",
-          "limit": "25 jugadores por equipo"
+          "limit": "20 jugadoras/es"
         },
         {
           "feature": "Equipos en tu cuenta",
-          "limit": "3 equipos"
+          "limit": "1 equipo"
         },
         {
-          "feature": "Invitar al cuerpo técnico",
-          "limit": "5 entrenadores por equipo, invitaciones pendientes incluidas"
+          "feature": "Invitar a segundos entrenadores",
+          "limit": "no incluido; desde el nivel de app Entrenador"
         },
         {
-          "feature": "Porcentajes de tiro, valores de jugador, mapas de tiro",
-          "limit": "sin límite"
+          "feature": "Porcentajes de tiro y valores de jugador por partido",
+          "limit": "en los últimos 5 partidos"
+        },
+        {
+          "feature": "Mapas de tiro, mapas de calor y xG",
+          "limit": "no incluido; desde el nivel de app Entrenador"
         },
         {
           "feature": "Torneos con clasificación y calendario",
-          "limit": "10 torneos por equipo"
+          "limit": "3 torneos"
         },
         {
-          "feature": "Balance ante rivales (cara a cara)",
-          "limit": "60 rivales por equipo"
+          "feature": "Balance ante rivales y scouting",
+          "limit": "no incluido; desde el nivel de app Entrenador"
         },
         {
           "feature": "Encuestas a jugadores",
-          "limit": "20 encuestas por equipo"
+          "limit": "no incluido; desde el nivel de app Entrenador"
         },
         {
           "feature": "Marcador público en directo",
@@ -3682,18 +3686,18 @@
         },
         {
           "feature": "Análisis con IA (partido, equipo, jugador, torneo)",
-          "limit": "3 en 24 horas, 25 en 30 días, 1 simultáneo"
+          "limit": "1 por semana, 4 al mes"
         },
         {
-          "feature": "Compartir informes en PDF",
-          "limit": "3 en 24 horas"
+          "feature": "Compartir informes en PDF o por enlace",
+          "limit": "4 al mes"
         },
         {
           "feature": "Demo en directo sin cuenta",
           "limit": "sin límite"
         }
       ],
-      "closing": "Los cupos de análisis con IA e informes compartidos van en ventanas móviles: un análisis deja de contar exactamente 24 horas o 30 días después de haber empezado; no hay un reinicio fijo a medianoche. Los informes borrados no devuelven el cupo; los jugadores, partidos o torneos borrados sí liberan su plaza. Lo que una suscripción cambiaría más adelante está en la página <pricing>precios de la app de estadísticas de balonmano</pricing>."
+      "closing": "Ningún límite actúa durante un partido en curso: se comprueba al crear el partido, y un registro empezado siempre llega hasta el final. Los partidos más antiguos siguen guardados, pero se muestran difuminados. La posición de tiro y la zona de portería también las registras en Básico; el mapa de tiro que sale de ellas lo muestra el nivel Entrenador. Qué añaden y cuánto cuestan los niveles de pago está en la página <pricing>precios de la app de estadísticas de balonmano</pricing>."
     },
     "demo": {
       "kicker": "Cero esfuerzo",
@@ -3707,7 +3711,7 @@
     "why": {
       "kicker": "Sin truco",
       "title": "Por qué hay una versión gratuita",
-      "paragraph": "Construí Statix porque yo mismo estaba en el banquillo y me faltaban los números. Una app que hay que comprar antes de saber si funciona en el pabellón no la habría probado nunca, y tú probablemente tampoco. Así que es gratuita mientras crece: necesito entrenadores que la usen de verdad y me digan qué falta. Más adelante una suscripción sostendrá el funcionamiento, pero quien empieza hoy no paga nada hoy y será avisado antes si algo cambia."
+      "paragraph": "Construí Statix porque yo mismo estaba en el banquillo y me faltaban los números. Una app que hay que comprar antes de saber si funciona en el pabellón no la habría probado nunca, y tú probablemente tampoco. Así que Básico sigue siendo gratis: deberías poder registrar un partido de verdad antes de pensar en dinero. El funcionamiento lo sostienen los niveles de pago, para quien necesita más equipos, la temporada completa o un análisis más profundo."
     },
     "alternatives": {
       "kicker": "Comparado con honestidad",
@@ -3732,7 +3736,7 @@
           "name": "Statix",
           "cost": "Básico 0 € para siempre",
           "good": "Un toque por acción, análisis listo al pitido final, uso sin conexión y compartir por enlace.",
-          "bad": "Necesitas un móvil o una tableta y una cuenta. Para los análisis con IA y los informes compartidos rigen cupos diarios."
+          "bad": "Necesitas un móvil o una tableta y una cuenta. En Básico están limitados los partidos, los análisis con IA y los informes compartidos; los mapas de tiro y los segundos entrenadores llegan con el nivel Entrenador."
         }
       ],
       "closing": "Si quieres seguir con la hoja de cálculo, usa una que ya calcule: nuestra <template>plantilla de Excel gratuita para estadísticas de balonmano</template> incluye plantilla, acta de partido, análisis, mapa de tiro y hoja de temporada con fórmulas ya hechas, y se descarga sin registro. Para un porcentaje suelto basta la <calculator>calculadora de efectividad de tiro</calculator>, y en la guía se explica cómo <guide>llevar bien una estadística de balonmano</guide>.",
@@ -3754,7 +3758,7 @@
             "values": [
               "Dibujados a mano",
               "No",
-              "Automáticos por jugadora y zona"
+              "Automáticos por jugadora y zona, desde el nivel Entrenador"
             ]
           },
           {
@@ -3770,7 +3774,7 @@
             "values": [
               "Foto de la hoja",
               "Archivo por e-mail, versiones distintas",
-              "Equipo compartido, hasta 5 entrenadores"
+              "Informe en PDF o por enlace; equipo compartido desde el nivel Entrenador"
             ]
           },
           {
@@ -3786,7 +3790,7 @@
             "values": [
               "0 €",
               "0 €",
-              "Basis siempre 0 €"
+              "Básico siempre 0 €"
             ]
           }
         ]
@@ -3799,7 +3803,7 @@
       "items": [
         {
           "question": "¿Existe una app de estadísticas de balonmano realmente gratuita?",
-          "answer": "Sí. Hasta el 31 de diciembre de 2026 Statix se puede usar gratis con todas sus funciones, y después el nivel Básico sigue siendo gratuito para siempre: registrar partidos en directo, analizarlos, planificar citas, fichas de plantilla y marcador público en directo. No hay ningún proceso de pago en la app ni petición de tarjeta de crédito."
+          "answer": "Sí. El nivel Básico de Statix sigue siendo gratuito para siempre: registrar y analizar partidos en directo, planificar citas, fichas de plantilla y marcador público en directo, para un equipo y sin tarjeta de crédito. Quien necesite más contrata un nivel de pago; Básico nunca se convierte por sí solo en una suscripción."
         },
         {
           "question": "¿Funciona la app de estadísticas de balonmano sin conexión?",
@@ -3807,7 +3811,7 @@
         },
         {
           "question": "¿Puede colaborar mi segundo entrenador?",
-          "answer": "Sí. Invitas a tu segundo entrenador al equipo con un enlace; en el acceso gratuito, hasta 5 entrenadores por equipo. Veis los mismos partidos, la misma plantilla y los mismos análisis sin enviaros archivos."
+          "answer": "Desde el nivel Entrenador: allí invitas por e-mail a dos segundos entrenadores por equipo, cinco en Pro, y veis los mismos partidos, la misma plantilla y los mismos análisis. En Básico trabajas solo y compartes informes en PDF o por enlace, cuatro al mes."
         },
         {
           "question": "¿Hay una app para Android?",
@@ -3815,11 +3819,11 @@
         },
         {
           "question": "¿Qué son los xGoals?",
-          "answer": "Los xGoals (goles esperados, xG) indican cuántos goles cabía esperar de los tiros de un partido según la posición de tiro. Una jugadora por encima de su xG aprovecha mejor sus ocasiones; el equivalente para porteras son las paradas esperadas. Statix calcula ambos en directo, por partido y temporada."
+          "answer": "Los xGoals (goles esperados, xG) indican cuántos goles cabía esperar de los tiros de un partido según la posición de tiro. Una jugadora por encima de su xG aprovecha mejor sus ocasiones; el equivalente para porteras son las paradas esperadas. Statix calcula ambos en directo, por partido y temporada. El xG pertenece al nivel de app Entrenador, no al nivel Básico gratuito."
         },
         {
           "question": "¿Tengo que dar datos de pago para el uso gratuito?",
-          "answer": "No. En la app no hay proceso de pago ni campo para datos de tarjeta o bancarios. Para un equipo propio solo necesitas una dirección de correo; para la demo en directo, ni siquiera eso."
+          "answer": "No. Para Básico solo necesitas una dirección de correo; para la demo en directo, ni siquiera eso. Los datos de pago los introduces solo cuando tú mismo contratas un nivel de pago."
         },
         {
           "question": "¿Qué puedo probar sin cuenta?",
@@ -3827,7 +3831,7 @@
         },
         {
           "question": "¿Qué límites tiene el acceso gratuito?",
-          "answer": "Hasta el 31 de diciembre de 2026: por equipo 25 jugadores, 200 partidos, 10 torneos, 60 rivales, 20 encuestas y 5 entrenadores incluidas las invitaciones pendientes; por cuenta 3 equipos. Además, 3 análisis con IA en 24 horas y 25 en 30 días (uno simultáneo) y 3 informes compartidos en 24 horas. A partir del 1 de enero de 2027 rigen para las cuentas nuevas los límites del nivel Básico: un equipo, 20 jugadores, 10 partidos, los últimos cinco con toda la profundidad, 3 torneos y 4 análisis con IA y 4 informes compartidos al mes."
+          "answer": "Un equipo, 20 jugadoras/es, 10 partidos guardados, los últimos cinco con todo detalle, 3 torneos, un análisis con IA por semana y como máximo cuatro al mes, y cuatro informes compartidos al mes. No incluye segundos entrenadores, mapas de tiro, mapas de calor y xG, scouting de rivales ni encuestas; pertenecen al nivel Entrenador."
         },
         {
           "question": "¿Statix seguirá siendo gratuito?",
@@ -3852,7 +3856,7 @@
       "items": [
         {
           "title": "Crear equipo y plantilla",
-          "text": "Introduce tu e-mail, pon nombre al equipo y añade a las jugadoras con su dorsal. Invita a tu segundo entrenador con un enlace.",
+          "text": "Introduce tu e-mail, pon nombre al equipo y añade a las jugadoras con su dorsal. No hace falta más antes del primer partido.",
           "alt": "App de estadísticas de balonmano: crear la plantilla con dorsales en el móvil",
           "label": "Crear plantilla"
         },
@@ -3863,10 +3867,10 @@
           "label": "Registrar en directo"
         },
         {
-          "title": "Leer mapas de tiro y porcentajes",
-          "text": "Con el pitido final tienes porcentajes de tiro, mapas de tiro por jugadora y paradas de la portera. Compártelos por enlace, sin teclear nada.",
-          "alt": "Mapa de tiro en la app de estadísticas de balonmano: tiros por posición y zona de portería",
-          "label": "Mapa de tiro"
+          "title": "Leer porcentajes y valores de jugador",
+          "text": "Con el pitido final tienes goles, tiros, porcentajes de tiro y paradas de cada jugadora. Compártelos en PDF o por enlace, sin teclear nada.",
+          "alt": "App de estadísticas de balonmano: goles, tiros y porcentaje por jugador en el móvil",
+          "label": "Valores de jugador"
         }
       ]
     }
@@ -4048,7 +4052,7 @@
       "description": "Las mismas acciones, tocadas en lugar de escritas, y el análisis listo cuando suena la bocina.",
       "paragraph": "En el fondo, Statix es la misma idea que esta plantilla: una fila por acción. Solo que la fila es un toque en el móvil, que la posición del tiro viene incluida y se convierte en un mapa de tiro, y que después del partido nadie transcribe nada. Sin conexión en el pabellón también funciona: los datos suben en cuanto vuelve la cobertura.",
       "statsLink": "Qué indicadores encajan entre sí, y qué valor de referencia es normal en el ámbito amateur, está en el resumen <stats>estadísticas de balonmano</stats>.",
-      "costLink": "Lo que cuesta está en la página <pricing>precios de la app de estadísticas de balonmano</pricing>: en resumen, ahora mismo nada. Hasta dónde llegas <free>gratis</free> se detalla allí. Y si primero quieres saber qué hace la app: <brand>¿qué es Statix?</brand>",
+      "costLink": "Lo que cuesta está en la página <pricing>precios de la app de estadísticas de balonmano</pricing>: en resumen, Básico es gratis para siempre. Hasta dónde llegas <free>gratis</free> se detalla allí. Y si primero quieres saber qué hace la app: <brand>¿qué es Statix?</brand>",
       "screenshotAlt": "Estadísticas de jugadores y efectividad de tiro en la app Statix en lugar de en una tabla de Excel",
       "screenshotLabel": "Análisis justo tras el pitido final"
     },

@@ -1929,7 +1929,7 @@
     },
     "finalCta": {
       "title": "Niech następny mecz będzie pierwszym z prawdziwymi liczbami.",
-      "description": "Załóż konto, dodaj drużynę i zapisz pierwszy mecz na żywo — ze statystykami na bieżąco, mapami rzutów i analizą AI. Wprost w przeglądarce, start za darmo.",
+      "description": "Załóż konto, dodaj drużynę i zapisz pierwszy mecz na żywo — skuteczność rzutów i wartości zawodników są gotowe po końcowym gwizdku. Wprost w przeglądarce, start za darmo.",
       "primaryCta": "Zacznij za darmo",
       "note": "Działa w przeglądarce — na tablecie przy linii bocznej tak samo dobrze jak na laptopie przy omówieniu.",
       "badge": "Statix działa · start za darmo",
@@ -2570,7 +2570,7 @@
             },
             {
               "label": "Analizy AI",
-              "hint": "miesięcznie, na konto łącznie dla wszystkich drużyn",
+              "hint": "miesięcznie, na konto łącznie dla wszystkich drużyn; na poziomie Baza najwyżej jedna tygodniowo",
               "basis": "4",
               "trainer": "20",
               "pro": "40"
@@ -3405,7 +3405,7 @@
       "kicker": "Dla trenerów młodzieżowych",
       "titleLead": "Statystyki piłki ręcznej dla",
       "titleHighlight": "trenerów młodzieżowych",
-      "lede": "Trenujesz, zmieniasz i mówisz – a przy okazji masz jeszcze notować. Statix zamienia to w jedno dotknięcie na akcję. Po meczu widzisz, kto się rozwija, twoi zawodnicy widzą własne wartości w albumie kart, a rodzice śledzą mecz w relacji na żywo. Obecnie nic nie kosztuje.",
+      "lede": "Trenujesz, zmieniasz i mówisz – a przy okazji masz jeszcze notować. Statix zamienia to w jedno dotknięcie na akcję. Po meczu widzisz, kto się rozwija, twoi zawodnicy widzą własne wartości w albumie kart, a rodzice śledzą mecz w relacji na żywo. Poziom Baza jest bezpłatny na zawsze.",
       "trust": [
         "Jedno dotknięcie na akcję",
         "Obecnie 0 €",
@@ -3479,7 +3479,7 @@
         },
         {
           "question": "„Czy to kosztuje klub pieniądze?”",
-          "answer": "Obecnie nie. Ze Statix można korzystać bezpłatnie, bez karty kredytowej i bez żadnej płatności w aplikacji. Nie musisz więc nikogo pytać, żeby zacząć w sobotę."
+          "answer": "Na początek nie. Poziom Baza jest bezpłatny na zawsze i nie wymaga karty kredytowej: jedna drużyna, 20 zawodniczek i zawodników, 10 zapisanych meczów. Nie musisz więc nikogo pytać, żeby zacząć w sobotę."
         }
       ],
       "links": "Co dokładnie obejmuje bezpłatny dostęp, opisuje <free>aplikacja do statystyk piłki ręcznej za darmo</free>. Jeśli w klubie chcecie ustawić kilka drużyn na jednym poziomie, przeczytaj <clubs>Statix dla klubów</clubs>. A kto chce na razie zacząć na papierze, bierze <template>bezpłatny szablon Excel</template>."
@@ -3507,7 +3507,7 @@
         },
         {
           "question": "Czy aplikacja do statystyk piłki ręcznej jest bezpłatna dla trenerów młodzieżowych?",
-          "answer": "Tak, obecnie Statix nic nie kosztuje: żadnej płatności, żadnej karty kredytowej, żadnego okresu próbnego z datą wygaśnięcia. Demo na żywo działa nawet całkiem bez konta."
+          "answer": "Tak, na poziomie Baza: 0 € na zawsze, bez karty kredytowej, bez okresu próbnego z datą wygaśnięcia, dla jednej drużyny. Więcej drużyn, asystenci i mapy rzutów należą do płatnego poziomu Trener. Demo na żywo działa nawet całkiem bez konta."
         },
         {
           "question": "Co zrobić z liczbami na treningu?",
@@ -3620,7 +3620,7 @@
       "titleLead": "Korzystaj z aplikacji do statystyk piłki ręcznej",
       "titleHighlight": "za darmo",
       "titleTail": "",
-      "lede": "Tak – Statix to bezpłatna aplikacja do statystyk piłki ręcznej. Rejestrujesz mecze na żywo jednym dotknięciem, dostajesz automatycznie skuteczność rzutów, mapy rzutów i wartości zawodników i udostępniasz je drużynie. Bez karty kredytowej, bez okresu próbnego z datą wygaśnięcia. Demo na żywo działa nawet całkiem bez konta, w przeglądarce.",
+      "lede": "Tak – na poziomie Baza Statix to bezpłatna aplikacja do statystyk piłki ręcznej. Rejestrujesz mecze na żywo jednym dotknięciem, dostajesz automatycznie skuteczność rzutów i wartości zawodników dla każdego meczu i udostępniasz je jako raport. Dla jednej drużyny, bez karty kredytowej, bez daty wygaśnięcia. Demo na żywo działa nawet całkiem bez konta, w przeglądarce.",
       "trust": [
         "Bez karty kredytowej",
         "Demo bez konta",
@@ -3637,36 +3637,40 @@
       "noLimit": "bez limitu",
       "rows": [
         {
-          "feature": "Rejestrowanie i analiza meczów na żywo",
-          "limit": "200 meczów na drużynę"
+          "feature": "Rejestrowanie i zapisywanie meczów na żywo",
+          "limit": "10 meczów, ostatnie 5 w pełnej głębi"
         },
         {
           "feature": "Prowadzenie kadry",
-          "limit": "25 zawodników na drużynę"
+          "limit": "20 zawodniczek i zawodników"
         },
         {
           "feature": "Drużyny na twoim koncie",
-          "limit": "3 drużyny"
+          "limit": "1 drużyna"
         },
         {
-          "feature": "Zapraszanie sztabu",
-          "limit": "5 trenerów na drużynę, wliczając otwarte zaproszenia"
+          "feature": "Zapraszanie asystentów",
+          "limit": "brak – od poziomu aplikacji Trener"
         },
         {
-          "feature": "Skuteczność rzutów, wartości zawodników, mapy rzutów",
-          "limit": "bez limitu"
+          "feature": "Skuteczność rzutów i wartości zawodników dla meczu",
+          "limit": "w ostatnich 5 meczach"
+        },
+        {
+          "feature": "Mapy rzutów, mapy ciepła i xG",
+          "limit": "brak – od poziomu aplikacji Trener"
         },
         {
           "feature": "Turnieje z tabelą i terminarzem",
-          "limit": "10 turniejów na drużynę"
+          "limit": "3 turnieje"
         },
         {
-          "feature": "Bilans z rywalami (head-to-head)",
-          "limit": "60 rywali na drużynę"
+          "feature": "Bilans z rywalami i scouting",
+          "limit": "brak – od poziomu aplikacji Trener"
         },
         {
           "feature": "Ankiety dla zawodników",
-          "limit": "20 ankiet na drużynę"
+          "limit": "brak – od poziomu aplikacji Trener"
         },
         {
           "feature": "Publiczna relacja na żywo",
@@ -3682,18 +3686,18 @@
         },
         {
           "feature": "Analizy AI (mecz, drużyna, zawodnik, turniej)",
-          "limit": "3 w 24 godziny, 25 w 30 dni, 1 jednocześnie"
+          "limit": "1 tygodniowo, 4 miesięcznie"
         },
         {
-          "feature": "Udostępnianie raportów w PDF",
-          "limit": "3 w 24 godziny"
+          "feature": "Udostępnianie raportów jako PDF lub link",
+          "limit": "4 miesięcznie"
         },
         {
           "feature": "Demo na żywo bez konta",
           "limit": "bez limitu"
         }
       ],
-      "closing": "Limity analiz AI i udostępnionych raportów działają w oknach ruchomych: analiza przestaje się liczyć dokładnie 24 godziny albo 30 dni po jej rozpoczęciu – nie ma stałego zerowania o północy. Usunięte raporty nie zwracają limitu; usunięci zawodnicy, mecze czy turnieje zwalniają natomiast swoje miejsce. Co zmieniłby w tym później abonament, opisuje strona <pricing>ceny aplikacji do statystyk piłki ręcznej</pricing>."
+      "closing": "Żaden limit nie działa w trakcie trwającego meczu: sprawdza się go przy zakładaniu, a rozpoczęta rejestracja zawsze dobiega końca. Starsze mecze pozostają zapisane, ale są pokazywane jako rozmyte. Pozycję rzutu i strefę bramki rejestrujesz także na poziomie Baza; mapę rzutów z tych danych pokazuje poziom Trener. Co dokładają i ile kosztują płatne poziomy, opisuje strona <pricing>ceny aplikacji do statystyk piłki ręcznej</pricing>."
     },
     "demo": {
       "kicker": "Zero wysiłku",
@@ -3707,7 +3711,7 @@
     "why": {
       "kicker": "Bez haczyka",
       "title": "Dlaczego istnieje wersja bezpłatna",
-      "paragraph": "Zbudowałem Statix, bo sam stałem przy ławce i brakowało mi liczb. Aplikacji, którą trzeba kupić, zanim wiadomo, czy sprawdza się w hali, nigdy bym nie wypróbował – i ty pewnie też nie. Dlatego jest bezpłatna, dopóki rośnie: potrzebuję trenerów, którzy naprawdę z niej korzystają i mówią mi, czego brakuje. Później abonament utrzyma jej działanie, ale kto zaczyna dziś, dziś nic nie płaci i zostanie wcześniej poinformowany, jeśli coś się zmieni."
+      "paragraph": "Zbudowałem Statix, bo sam stałem przy ławce i brakowało mi liczb. Aplikacji, którą trzeba kupić, zanim wiadomo, czy sprawdza się w hali, nigdy bym nie wypróbował – i ty pewnie też nie. Dlatego Baza pozostaje bezpłatna: masz móc zarejestrować prawdziwy mecz, zanim pomyślisz o pieniądzach. Działanie utrzymują płatne poziomy dla tych, którzy potrzebują większej liczby drużyn, całego sezonu albo głębszej analizy."
     },
     "alternatives": {
       "kicker": "Uczciwe porównanie",
@@ -3732,7 +3736,7 @@
           "name": "Statix",
           "cost": "Baza 0 € na zawsze",
           "good": "Jedno dotknięcie na akcję, analiza gotowa po ostatnim gwizdku, działa offline, udostępniasz linkiem.",
-          "bad": "Potrzebujesz telefonu albo tabletu i konta. Dla analiz AI i udostępnianych raportów obowiązują limity dzienne."
+          "bad": "Potrzebujesz telefonu albo tabletu i konta. Na poziomie Baza mecze, analizy AI i udostępniane raporty są limitowane, a mapy rzutów i asystenci są od poziomu Trener."
         }
       ],
       "closing": "Jeśli chcesz zostać przy arkuszu, weź taki, który już liczy: nasz <template>bezpłatny szablon Excel do statystyk piłki ręcznej</template> zawiera kadrę, protokół meczu, analizę, mapę rzutów i arkusz sezonu z gotowymi formułami – pobranie bez rejestracji. Do pojedynczego wskaźnika wystarczy <calculator>kalkulator skuteczności rzutów</calculator>, a w poradniku opisujemy, jak <guide>porządnie prowadzić statystykę piłki ręcznej</guide>.",
@@ -3754,7 +3758,7 @@
             "values": [
               "Rysowane ręcznie",
               "Nie",
-              "Automatycznie według zawodniczki i strefy"
+              "Automatycznie według zawodniczki i strefy, od poziomu Trener"
             ]
           },
           {
@@ -3770,7 +3774,7 @@
             "values": [
               "Zdjęcie kartki",
               "Plik mailem, wersje się rozjeżdżają",
-              "Wspólna drużyna, do 5 trenerów"
+              "Raport jako PDF lub link; wspólna drużyna od poziomu Trener"
             ]
           },
           {
@@ -3786,7 +3790,7 @@
             "values": [
               "0 €",
               "0 €",
-              "Basis zawsze 0 €"
+              "Baza zawsze 0 €"
             ]
           }
         ]
@@ -3799,7 +3803,7 @@
       "items": [
         {
           "question": "Czy istnieje naprawdę bezpłatna aplikacja do statystyk piłki ręcznej?",
-          "answer": "Tak. Do 31 grudnia 2026 Statix można używać bezpłatnie w pełnym zakresie, a potem poziom Baza pozostaje bezpłatny na zawsze: rejestrowanie meczów na żywo, analiza, planowanie terminów, karty kadry, publiczna relacja na żywo. W aplikacji nie ma żadnej płatności ani pytania o kartę kredytową."
+          "answer": "Tak. Poziom Baza w Statix pozostaje bezpłatny na zawsze: rejestrowanie i analiza meczów na żywo, planowanie terminów, karty kadry, publiczna relacja na żywo – dla jednej drużyny i bez karty kredytowej. Kto potrzebuje więcej, wykupuje płatny poziom; Baza nigdy sama nie zmienia się w subskrypcję."
         },
         {
           "question": "Czy aplikacja do statystyk piłki ręcznej działa offline?",
@@ -3807,7 +3811,7 @@
         },
         {
           "question": "Czy mój drugi trener może współpracować?",
-          "answer": "Tak. Zapraszasz drugiego trenera do drużyny linkiem – w darmowym dostępie do 5 trenerów na drużynę. Widzicie te same mecze, tę samą kadrę i te same analizy, bez przesyłania plików."
+          "answer": "Od poziomu Trener: zapraszasz tam e-mailem dwóch asystentów na drużynę, na poziomie Pro pięciu, i widzicie te same mecze, tę samą kadrę i te same analizy. Na poziomie Baza pracujesz samodzielnie i udostępniasz raporty jako PDF lub link, cztery miesięcznie."
         },
         {
           "question": "Czy jest aplikacja na Androida?",
@@ -3815,11 +3819,11 @@
         },
         {
           "question": "Czym są xGoals?",
-          "answer": "xGoals (oczekiwane gole, xG) mówią, ile goli powinny dać rzuty w meczu, zależnie od pozycji rzutu. Zawodniczka powyżej swojego xG lepiej wykorzystuje okazje; odpowiednikiem dla bramkarek są oczekiwane obrony. Statix liczy oba na żywo z rejestracji, dla meczu i sezonu."
+          "answer": "xGoals (oczekiwane gole, xG) mówią, ile goli powinny dać rzuty w meczu, zależnie od pozycji rzutu. Zawodniczka powyżej swojego xG lepiej wykorzystuje okazje; odpowiednikiem dla bramkarek są oczekiwane obrony. Statix liczy oba na żywo z rejestracji, dla meczu i sezonu. xG należy do poziomu aplikacji Trener, a nie do bezpłatnego poziomu Baza."
         },
         {
           "question": "Czy do bezpłatnego korzystania muszę podać dane do płatności?",
-          "answer": "Nie. W aplikacji nie ma płatności ani pola na dane karty czy konta. Do własnej drużyny potrzebny jest tylko adres e-mail, a do demo na żywo nawet on nie."
+          "answer": "Nie. Do poziomu Baza potrzebny jest tylko adres e-mail, a do demo na żywo nawet on nie. Dane do płatności podajesz dopiero wtedy, gdy samodzielnie wykupujesz płatny poziom."
         },
         {
           "question": "Co mogę wypróbować bez konta?",
@@ -3827,7 +3831,7 @@
         },
         {
           "question": "Jakie limity ma bezpłatny dostęp?",
-          "answer": "Do 31 grudnia 2026: na drużynę 25 zawodników, 200 meczów, 10 turniejów, 60 rywali, 20 ankiet i 5 trenerów wraz z otwartymi zaproszeniami; na konto 3 drużyny. Do tego 3 analizy AI w 24 godziny i 25 w 30 dni (jedna jednocześnie) oraz 3 udostępnione raporty w 24 godziny. Od 1 stycznia 2027 dla nowych kont obowiązują limity poziomu Baza: jedna drużyna, 20 zawodników, 10 meczów, z tego pięć ostatnich w pełnej głębi, 3 turnieje oraz 4 analizy AI i 4 udostępnione raporty miesięcznie."
+          "answer": "Jedna drużyna, 20 zawodniczek i zawodników, 10 zapisanych meczów, z tego pięć ostatnich w pełnej głębi, 3 turnieje, jedna analiza AI tygodniowo i najwyżej cztery miesięcznie oraz cztery udostępnione raporty miesięcznie. Nie obejmuje asystentów, map rzutów, map ciepła i xG, scoutingu rywali ani ankiet; należą do poziomu Trener."
         },
         {
           "question": "Czy Statix pozostanie bezpłatny?",
@@ -3852,7 +3856,7 @@
       "items": [
         {
           "title": "Utwórz drużynę i kadrę",
-          "text": "Wpisz e-mail, nazwij drużynę i dodaj zawodniczki z numerami. Drugiego trenera zaprosisz linkiem.",
+          "text": "Wpisz e-mail, nazwij drużynę i dodaj zawodniczki z numerami. Przed pierwszym meczem nic więcej nie trzeba.",
           "alt": "Aplikacja do statystyk piłki ręcznej: tworzenie kadry z numerami na telefonie",
           "label": "Utwórz kadrę"
         },
@@ -3863,10 +3867,10 @@
           "label": "Na żywo"
         },
         {
-          "title": "Czytaj mapy rzutów i skuteczność",
-          "text": "Po końcowym gwizdku skuteczność, mapy rzutów zawodniczek i obrony bramkarki są gotowe. Udostępniasz linkiem, bez przepisywania.",
-          "alt": "Mapa rzutów w aplikacji do statystyk piłki ręcznej: rzuty według pozycji i strefy bramki",
-          "label": "Mapa rzutów"
+          "title": "Czytaj skuteczność i wartości",
+          "text": "Po końcowym gwizdku bramki, rzuty, skuteczność i obrony każdej zawodniczki są gotowe. Udostępniasz jako PDF lub link, bez przepisywania.",
+          "alt": "Aplikacja do statystyk piłki ręcznej: bramki, rzuty i skuteczność zawodnika na telefonie",
+          "label": "Wartości zawodników"
         }
       ]
     }
@@ -4048,7 +4052,7 @@
       "description": "Te same akcje, tylko dotknięte zamiast zapisane – a analiza jest gotowa, gdy zabrzmi syrena.",
       "paragraph": "W istocie Statix to ten sam pomysł co ten szablon: jeden wiersz na akcję. Tyle że wiersz jest dotknięciem na telefonie, że dochodzi pozycja rzutu i powstaje z niej mapa rzutów, i że po meczu nikt już niczego nie przepisuje. Offline w hali też działa – dane trafiają na serwer, gdy tylko wróci zasięg.",
       "statsLink": "Które wskaźniki w ogóle do siebie pasują – i jaka wartość jest normalna na poziomie amatorskim – opisuje przegląd <stats>statystyki piłki ręcznej</stats>.",
-      "costLink": "Ile to kosztuje, opisuje strona <pricing>ceny aplikacji do statystyk piłki ręcznej</pricing> – w skrócie: obecnie nic. Jak daleko dojdziesz <free>za darmo</free>, opisano tam szczegółowo. A jeśli najpierw chcesz wiedzieć, co aplikacja w ogóle robi: <brand>czym jest Statix?</brand>",
+      "costLink": "Ile to kosztuje, opisuje strona <pricing>ceny aplikacji do statystyk piłki ręcznej</pricing> – w skrócie: Baza jest bezpłatna na zawsze. Jak daleko dojdziesz <free>za darmo</free>, opisano tam szczegółowo. A jeśli najpierw chcesz wiedzieć, co aplikacja w ogóle robi: <brand>czym jest Statix?</brand>",
       "screenshotAlt": "Statystyki zawodników i skuteczność rzutów w aplikacji Statix zamiast w arkuszu Excela",
       "screenshotLabel": "Analiza od razu po ostatnim gwizdku"
     },
