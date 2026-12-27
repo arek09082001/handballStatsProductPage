@@ -44,7 +44,7 @@ interface PricingSummaryProps {
  *  - **checkout open** (launched, or `?kasse=vorschau`): a plain link to the
  *    app's intent route, which handles login, registration and Stripe;
  *  - **before the launch**: a disabled button that names the date, and next
- *    to it the registration that secures the founder terms.
+ *    to it the free registration.
  * @returns A JSX element rendering the selection summary and its action.
  */
 export default function PricingSummary({
@@ -264,7 +264,7 @@ export default function PricingSummary({
                 onClick={() => trackRegisterClick('pricing')}
                 className={PRIMARY_ACTION}>
                 <UserPlus className='size-4 shrink-0' aria-hidden />
-                {t('summary.registerFounder')}
+                {t('summary.register')}
               </a>
             </>
           )}

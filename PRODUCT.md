@@ -218,7 +218,7 @@ The scope itself:
   login or registration and the Stripe checkout. This site never takes payment
   details. The button opens by itself at the launch instant the app names
   (`launchAt`); before that it reads "Buchbar ab 1. Januar 2027", next to the
-  registration that secures the founder terms. `?kasse=vorschau` makes it
+  free registration. `?kasse=vorschau` makes it
   clickable early — harmless, because the app refuses anybody not on its
   internal preview list. Everywhere else the action stays registration.
 - **One product, two dials, and the figures are decided.** App tier: Basis 0 €
@@ -265,7 +265,9 @@ The scope itself:
   founder price** on a season subscription without video — Trainer 59 €
   instead of 79 €, Pro 109 € instead of 149 € — for as long as it runs without
   interruption; it can be taken until 30.9.2027. Do not weaken or quietly drop
-  either half.
+  either half. Since 1.1.2027 it is **information for those accounts, never an
+  offer**: no countdown, no "register now", and say that new accounts are not
+  covered.
 - **Recording is never gated.** In no tier is live capture limited, and a limit
   is checked when a game is created, never during one. A paywall in the 58th
   minute costs the match record, not the customer.

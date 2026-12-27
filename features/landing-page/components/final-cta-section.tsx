@@ -6,7 +6,6 @@ import { trackDemoClick, trackRegisterClick } from '@/lib/analytics';
 import { CLUB_CONFIG } from '@/lib/club-config';
 import HeroActionButton from './hero-action-button';
 import DemoPreview from './demo-preview';
-import FounderCountdown from './founder-countdown';
 import { BoardKicker, CourtDiagram, Grain, MarkerArrow } from './tactic';
 
 export default function FinalCTASection() {
@@ -69,12 +68,6 @@ export default function FinalCTASection() {
           </div>
 
           <p className='mt-5 text-sm text-chalk/60'>{t('note')}</p>
-
-          {/* The deadline again at the last ask — whoever scrolled this far
-              is deciding now, and the founder terms are the reason to. */}
-          <div className='mt-7 flex justify-center lg:justify-start'>
-            <FounderCountdown tone='court' />
-          </div>
         </div>
 
         <div className='relative'>

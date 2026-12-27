@@ -1671,11 +1671,6 @@
       "noteTablet": "Gdzie mecz się odwrócił",
       "notePhone": "Skuteczność od razu"
     },
-    "founderOffer": {
-      "titleDated": "Oferta założycielska do 31 grudnia 2026",
-      "titleCountdown": "{days, plural, one {Został # dzień} few {Zostały # dni} many {Zostało # dni} other {Zostało # dni}} oferty założycielskiej",
-      "text": "Zarejestruj się teraz: plan Trainer za darmo do 30 czerwca 2027, potem stała cena założycielska."
-    },
     "stats": {
       "srTitle": "Statystyki piłki ręcznej w skrócie",
       "items": [
@@ -2032,7 +2027,7 @@
             "description": "Podczas każdego czasu drużyny, tuż pod wynikiem."
           }
         ],
-        "note": "Sponsorzy w tickerze są dostępni od poziomu Trener – kto zarejestruje się przed 1 stycznia 2027, ma go za darmo do 30 czerwca 2027.",
+        "note": "Sponsorzy w tickerze są dostępni od poziomu aplikacji Trener.",
         "pricingLink": "Zobacz ceny"
       },
       "primaryCta": "Zacznij za darmo",
@@ -2278,8 +2273,6 @@
       "ctaPrimary": "Zarejestruj się za darmo",
       "ctaSecondary": "Demo na żywo bez konta",
       "configureLink": "Albo od razu skomponuj swój plan",
-      "deadline": "Termin: {founderDeadline}",
-      "deadlineNote": "· potem płacą tylko nowe rejestracje",
       "trust": [
         "Baza zostaje na 0 € na zawsze",
         "Bez karty na start",
@@ -2288,10 +2281,10 @@
     },
     "why": {
       "kicker": "Słowo od autora",
-      "title": "Dlaczego Statix od stycznia kosztuje",
+      "title": "Dlaczego Statix kosztuje",
       "description": "Projekt hobbystyczny, z którego korzysta {coachCount}, przestaje być projektem hobbystycznym – przynajmniej na rachunku.",
       "paragraph1": "Statix powstał, bo miałem dość kreskowania na kartce przy linii bocznej – dla własnej drużyny, wieczorami po treningu. Dziś {coachCount} rejestruje w nim swoje mecze i za każdym razem mnie to cieszy.",
-      "paragraph2": "Tyle że z każdą drużyną rośnie też rachunek: serwer i baza danych pracują całą dobę, każda analiza AI to płatne wywołanie modelu, każdy udostępniony raport generuje PDF i wysyła e-mail, każde wideo z meczu trwale zajmuje miejsce, a każda analiza z obrazu kosztuje godzinę pracy karty graficznej. Na dłuższą metę nie mogę tego finansować prywatnie. Dlatego od {launchDate} pojawią się płatne poziomy – a wideo, które kosztuje najwięcej, jako osobny poziom zamiast schowane w najdroższym planie.",
+      "paragraph2": "Tyle że z każdą drużyną rośnie też rachunek: serwer i baza danych pracują całą dobę, każda analiza AI to płatne wywołanie modelu, każdy udostępniony raport generuje PDF i wysyła e-mail, każde wideo z meczu trwale zajmuje miejsce, a każda analiza z obrazu kosztuje godzinę pracy karty graficznej. Na dłuższą metę nie mogę tego finansować prywatnie. Dlatego od {launchDate} są płatne poziomy – a wideo, które kosztuje najwięcej, jako osobny poziom zamiast schowane w najdroższym planie.",
       "paragraph3": "Czego nie będzie: Statix nie zniknie za kasą. Funkcje podstawowe pozostają bezpłatne – ograniczone, owszem, ale w pełni używalne, żeby trener młodzieżowy z jedną drużyną mógł dalej z nich korzystać. Płaci się za to, co naprawdę kosztuje czas obliczeniowy, pamięć i wysyłkę. A samo rejestrowanie nie jest okrojone w żadnym planie: mur płatności w 58. minucie nie kosztuje klienta, tylko protokół meczu.",
       "signatureRole": "Twórca Statix, trener piłki ręcznej"
     },
@@ -2423,13 +2416,12 @@
         "launchNoteMonth": "Do wykupienia od {launchDate}. Pierwszy miesiąc jest płatny przy zakupie.",
         "fallbackNote": "Kwotę za resztę trwającego sezonu pokaże Ci strona płatności.",
         "freeText": "Aplikacja Baza bez wideo nic nie kosztuje – bez karty i bez daty wygaśnięcia. Wideo albo wyższy poziom aplikacji możesz dodać w każdej chwili.",
-        "founderNote": "Cena założycielska: kto zarejestruje się do {founderDeadline}, płaci za tę subskrypcję sezonową na stałe {founder} zamiast {standard}.",
+        "founderNote": "Cena założycielska: konta zarejestrowane do {founderDeadline} płacą za tę subskrypcję sezonową {founder} zamiast {standard}. Nie dotyczy nowych kont.",
         "vatNote": "Ceny końcowe. Jako mały przedsiębiorca w rozumieniu § 19 UStG nie wykazuję podatku VAT.",
         "buy": "Przejdź do płatności",
         "buyHint": "Dalej w aplikacji: zaloguj się lub zarejestruj, płatność obsługuje Stripe. Wiążąca jest kwota na stronie płatności.",
         "buyLocked": "Do wykupienia od {launchDate}",
         "register": "Zarejestruj się za darmo",
-        "registerFounder": "Zarejestruj się za darmo i zachowaj prawa nabyte",
         "previewBadge": "Podgląd płatności",
         "mobileToday": "dziś",
         "jump": "Podsumowanie"
@@ -2437,10 +2429,10 @@
     },
     "founder": {
       "kicker": "Dla tych, którzy już są z nami",
-      "title": "Kto zarejestruje się teraz, za sezon 26/27 nie zapłaci nic – a potem mniej",
-      "description": "Od {launchDate} płacą wyłącznie nowe rejestracje. Każde konto założone wcześniej zachowuje plan Trener do {founderFreeUntil} – za darmo, bez wniosku i bez danych do płatności. Potem obowiązuje stała cena założycielska.",
+      "title": "Konto sprzed {launchDate}? Trener pozostaje bezpłatny do {founderFreeUntil}",
+      "description": "Ta zasada dotyczy tylko kont zarejestrowanych przed {launchDate}. Zachowują plan Trener do {founderFreeUntil} – bezpłatnie, bez wniosku i bez danych do płatności – a potem płacą cenę założycielską w subskrypcji sezonowej. Nowe konta zaczynają na bezpłatnym poziomie Baza; dla nich obowiązują ceny powyżej.",
       "cardTitle": "Prawa nabyte",
-      "cardDeadlineLabel": "Rejestracja do",
+      "cardDeadlineLabel": "Zarejestrowane do",
       "cardPlanLabel": "Twój plan",
       "cardPlanValue": "Trener",
       "cardFreeUntilLabel": "Bezpłatnie do",
@@ -2451,18 +2443,17 @@
         "pro": "Pro {founder} <strike>{standard}</strike>"
       },
       "cardNote": "To nie jest okres próbny: {founderFreeUntil} nic nie zostanie pobrane, bo żadna karta nie jest zapisana. Bez subskrypcji Twoje konto działa potem dalej w planie Baza – nic nie zostaje usunięte.",
-      "cardCta": "Załóż konto i zachowaj plan",
       "closing": "Powód to nie chwyt reklamowy, tylko rachunek: trenerzy, którzy korzystali ze Statix przez cały sezon, są jako ambasadorzy wielokrotnie więcej warci niż to, co wnieśliby jako pierwsi płacący. I nikt w środku rundy rewanżowej nie powinien zastać swojego sezonu za kasą.",
       "steps": [
         {
           "number": 1,
-          "title": "Zarejestruj się do {founderDeadline}",
-          "text": "Wystarczy adres e-mail. Nie ma pola na dane do płatności, bo przed {launchDate} nikt nie może niczego kupić."
+          "title": "Dla kont założonych do {founderDeadline}",
+          "text": "Liczy się dzień założenia konta. Nie musisz o nic wnioskować ani niczego klikać."
         },
         {
           "number": 2,
           "title": "Twoje konto stoi na planie Trener",
-          "text": "Nie jako okres próbny, tylko jako ustawiona wartość. 1 stycznia zmienia się wyłącznie ustawienie domyślne dla nowych rejestracji – Twoje konto zachowuje to, co ma."
+          "text": "Nie jako okres próbny, tylko na stałe do końca sezonu. Nowe konta od {launchDate} zaczynają na poziomie Baza."
         },
         {
           "number": 3,
@@ -2895,11 +2886,11 @@
           "answer": "Od {launchDate} są dwa suwaki: poziom aplikacji – Baza pozostaje bezpłatna na zawsze, Trener kosztuje 79 € za sezon lub 9,90 € miesięcznie, Pro 149 € za sezon lub 14,90 € miesięcznie – oraz, jeśli nagrywacie mecze, poziom wideo dla wszystkich drużyn, w których jesteś trenerem głównym (dzielą się miejscem i kredytami): Wideo Baza 149 €, Wideo Drużyna 399 € za sezon (14,90 € i 39,90 € miesięcznie); Wideo Analiza z trasami biegu i wykrywaniem piłki jest jeszcze w przygotowaniu i dostępna na zapytanie. Obok poziomu wideo poziom aplikacji kosztuje w sezonie tylko cenę pakietową: Trener 39 €, Pro 75 €. Wszystkie ceny są cenami końcowymi."
         },
         {
-          "question": "Już korzystam ze Statix – czy od stycznia muszę płacić?",
+          "question": "Moje konto powstało przed 2027 rokiem – czy muszę teraz płacić?",
           "answer": "Nie. Każde konto założone przed {launchDate} zachowuje plan Trener za darmo do {founderFreeUntil} – czyli trwający sezon 26/27 w całości. Nie musisz nic robić, niczego klikać ani zapisywać danych do płatności. Potem obowiązuje Cię stała cena założycielska: 59 € zamiast 79 € za Trener, 109 € zamiast 149 € za Pro, jako subskrypcja sezonowa bez wideo."
         },
         {
-          "question": "Co stanie się z moim kontem 30 czerwca 2027?",
+          "question": "Co stanie się 30 czerwca 2027 z kontem sprzed 2027 roku?",
           "answer": "Prawa nabyte wygasają i nic nie zostaje pobrane – przecież żadna karta nie jest zapisana. Bez subskrypcji Twoje konto działa od 1 lipca dalej w planie Baza: nic nie zostaje usunięte, starsze mecze pozostają zapisane i są wyświetlane rozmyte, a to, co przekracza limity Bazy, pozostaje do odczytu. Jeśli chcesz dalej pracować z planem Trener lub Pro, wykup do {founderRedeemUntil} subskrypcję sezonową w cenie założycielskiej – obowiązuje na stałe, dopóki subskrypcja nie zostanie przerwana."
         },
         {
@@ -2924,7 +2915,7 @@
         },
         {
           "question": "Jak kupić plan?",
-          "answer": "Komponujesz go tutaj na stronie i klikasz „Przejdź do płatności”. Przycisk prowadzi do aplikacji: tam logujesz się lub rejestrujesz, Twój wybór czeka w tym czasie, a potem płacisz przez Stripe. Wykupić można od {launchDate}; do tego czasu bezpłatna rejestracja zabezpiecza Twoje prawa nabyte."
+          "answer": "Komponujesz go tutaj na stronie i klikasz „Przejdź do płatności”. Przycisk prowadzi do aplikacji: tam logujesz się lub rejestrujesz, Twój wybór czeka w tym czasie, a potem płacisz przez Stripe."
         },
         {
           "question": "Czy stracę dane, jeśli zostanę w planie Baza?",
@@ -2945,9 +2936,9 @@
       ]
     },
     "cta": {
-      "kicker": "Teraz albo od stycznia",
-      "title": "Do {founderDeadline} liczy się każda rejestracja",
-      "description": "Rejestracja nic nie kosztuje i zajmuje minutę – nie ma pola na dane do płatności. Kto założy konto dziś, zachowa plan Trener za darmo do {founderFreeUntil}, a potem cenę założycielską. Wolisz najpierw się rozejrzeć? Demo na żywo działa na prawdziwych danych meczowych, całkiem bez konta.",
+      "kicker": "Zacznij za darmo",
+      "title": "Najpierw rejestruj, potem decyduj",
+      "description": "Rejestracja nic nie kosztuje, trwa minutę i nie wymaga danych do płatności. Zaczynasz na poziomie Baza, który pozostaje bezpłatny na zawsze, a poziom płatny wykupujesz dopiero wtedy, gdy go potrzebujesz. Wolisz najpierw zobaczyć? Demo na żywo działa na prawdziwych danych meczowych, bez konta.",
       "linkLabel": "Zapisz się do newslettera i dowiedz się o zmianach pierwszy"
     }
   },
@@ -3840,7 +3831,7 @@
         },
         {
           "question": "Czy Statix pozostanie bezpłatny?",
-          "answer": "Tak. Od 1 stycznia 2027 bezpłatny dostęp nazywa się Baza i zostaje na 0 € na zawsze: całe rejestrowanie na żywo, kompletny terminarz, karty kadry i publiczna relacja na żywo, dla jednej drużyny. Od tego momentu płaci się za to, co kosztuje prawdziwe pieniądze – analizy AI w większej liczbie, analizę wideo, udostępniane raporty i kilka drużyn. Kto zarejestruje się przed 1 stycznia 2027, zachowa plan Trener bezpłatnie do końca sezonu 26/27, czyli do 30 czerwca 2027."
+          "answer": "Tak. Bezpłatny dostęp nazywa się Baza i zostaje na 0 € na zawsze: całe rejestrowanie na żywo, kompletny terminarz, karty kadry i publiczna relacja na żywo, dla jednej drużyny. Płaci się za to, co kosztuje prawdziwe pieniądze – analizy AI w większej liczbie, analizę wideo, udostępniane raporty w większej liczbie i kilka drużyn. Konta zarejestrowane przed 1 stycznia 2027 zachowują plan Trener bezpłatnie do 30 czerwca 2027; nowych kont to nie dotyczy."
         },
         {
           "question": "Czy bezpłatna aplikacja ma w ogóle sens dla klubu?",

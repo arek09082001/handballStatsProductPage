@@ -4,7 +4,6 @@ import { ArrowRight } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { trackDemoClick, trackRegisterClick } from '@/lib/analytics';
 import { CLUB_CONFIG } from '@/lib/club-config';
-import FounderCountdown from './founder-countdown';
 import HeroDevices from './hero-devices';
 import HeroActionButton from './hero-action-button';
 import HeroTrustBadge from './hero-trust-badge';
@@ -92,13 +91,6 @@ export default function ProductHero() {
               <HeroTrustBadge key={item} label={item} />
             ))}
           </div>
-
-          {/* The one honest deadline on the page: the founder terms. On a
-              phone it moves under the devices (below), so the product shows
-              on the first screen instead of a fourth block of copy. */}
-          <div className='mt-7 hidden justify-start lg:flex'>
-            <FounderCountdown tone='court' />
-          </div>
         </div>
 
         {/* Real product proof follows the CTA pair immediately on phones. */}
@@ -106,9 +98,6 @@ export default function ProductHero() {
           <HeroDevices />
           <div className='mt-5 flex flex-wrap justify-center gap-x-4 gap-y-2 lg:hidden'>
             {trustItems.map((item) => <HeroTrustBadge key={item} label={item} />)}
-          </div>
-          <div className='mt-5 flex justify-center lg:hidden'>
-            <FounderCountdown tone='court' />
           </div>
         </div>
       </div>

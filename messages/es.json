@@ -1671,11 +1671,6 @@
       "noteTablet": "Dónde cambió el partido",
       "notePhone": "Porcentajes al instante"
     },
-    "founderOffer": {
-      "titleDated": "Oferta fundador hasta el 31 de diciembre de 2026",
-      "titleCountdown": "{days, plural, one {Queda # día} other {Quedan # días}} de oferta fundador",
-      "text": "Regístrate ahora: el plan Trainer gratis hasta el 30 de junio de 2027 y después un precio de fundador permanente."
-    },
     "stats": {
       "srTitle": "Las estadísticas de balonmano de un vistazo",
       "items": [
@@ -2032,7 +2027,7 @@
             "description": "Durante cada tiempo muerto del equipo, justo debajo del marcador."
           }
         ],
-        "note": "Los patrocinadores en el ticker forman parte del nivel Entrenador; quien se registre antes del 1 de enero de 2027 lo tiene gratis hasta el 30 de junio de 2027.",
+        "note": "Los patrocinadores en el ticker están disponibles desde el nivel de app Entrenador.",
         "pricingLink": "Ver precios"
       },
       "primaryCta": "Empezar gratis",
@@ -2278,8 +2273,6 @@
       "ctaPrimary": "Regístrate gratis ahora",
       "ctaSecondary": "Demo en directo sin cuenta",
       "configureLink": "O configura tu plan ahora mismo",
-      "deadline": "Fecha límite: {founderDeadline}",
-      "deadlineNote": "· después solo pagan los nuevos registros",
       "trust": [
         "Básico se queda en 0 € para siempre",
         "Sin tarjeta para empezar",
@@ -2288,10 +2281,10 @@
     },
     "why": {
       "kicker": "Unas palabras personales",
-      "title": "Por qué Statix cuesta dinero a partir de enero",
+      "title": "Por qué Statix cuesta dinero",
       "description": "Un proyecto personal que usan {coachCount} ya no es un proyecto personal, al menos no en la factura.",
       "paragraph1": "Statix nació porque estaba harto de la hoja de conteo a pie de pista, para mi propio equipo, en las noches después del entrenamiento. Hoy {coachCount} registran sus partidos con la app, y eso me alegra cada vez.",
-      "paragraph2": "Pero la factura crece con cada equipo: el servidor y la base de datos funcionan las veinticuatro horas, cada análisis con IA es una llamada de pago a un modelo, cada informe compartido genera un PDF y envía un correo, cada vídeo de partido ocupa almacenamiento de forma permanente y cada análisis a partir de la imagen cuesta una hora de tarjeta gráfica. No puedo asumirlo de forma privada a largo plazo. Por eso habrá niveles de pago a partir del {launchDate}, y el vídeo, lo que más cuesta, como nivel propio en lugar de escondido en el plan más caro.",
+      "paragraph2": "Pero la factura crece con cada equipo: el servidor y la base de datos funcionan las veinticuatro horas, cada análisis con IA es una llamada de pago a un modelo, cada informe compartido genera un PDF y envía un correo, cada vídeo de partido ocupa almacenamiento de forma permanente y cada análisis a partir de la imagen cuesta una hora de tarjeta gráfica. No puedo asumirlo de forma privada a largo plazo. Por eso hay niveles de pago desde el {launchDate}, y el vídeo, lo que más cuesta, como nivel propio en lugar de escondido en el plan más caro.",
       "paragraph3": "Lo que no va a pasar: Statix no va a desaparecer detrás de una caja registradora. Las funciones básicas siguen siendo gratuitas —limitadas, sí, pero plenamente utilizables— para que un entrenador de base con un equipo pueda seguir trabajando con ellas. Se paga lo que realmente cuesta tiempo de cálculo, almacenamiento y envío. Y el registro en sí no está recortado en ningún plan: un muro de pago en el minuto 58 no te cuesta el cliente, te cuesta el acta del partido.",
       "signatureRole": "Desarrollador de Statix, entrenador de balonmano"
     },
@@ -2423,13 +2416,12 @@
         "launchNoteMonth": "Contratable a partir del {launchDate}. El primer mes se cobra al contratar.",
         "fallbackNote": "El importe para el resto de la temporada en curso te lo muestra el pago.",
         "freeText": "App Básico sin vídeo no cuesta nada: sin tarjeta y sin fecha de caducidad. Puedes añadir vídeo o un nivel de app superior en cualquier momento.",
-        "founderNote": "Precio de fundador: quien esté registrado antes del {founderDeadline} paga por esta suscripción de temporada {founder} en lugar de {standard}, de forma permanente.",
+        "founderNote": "Precio de fundador: las cuentas registradas hasta el {founderDeadline} pagan {founder} en lugar de {standard} por esta suscripción de temporada. No se aplica a cuentas nuevas.",
         "vatNote": "Precios finales. Como pequeño empresario según el § 19 UStG no repercuto IVA.",
         "buy": "Continuar al pago",
         "buyHint": "Continúa en la app: inicia sesión o regístrate; el pago se realiza a través de Stripe. El importe vinculante es el del pago.",
         "buyLocked": "Contratable a partir del {launchDate}",
         "register": "Registrarse gratis",
-        "registerFounder": "Regístrate gratis ahora y asegura tu derecho adquirido",
         "previewBadge": "Vista previa del pago",
         "mobileToday": "hoy",
         "jump": "Resumen"
@@ -2437,8 +2429,8 @@
     },
     "founder": {
       "kicker": "Para quienes ya están dentro",
-      "title": "Quien se registre ahora no paga nada en la temporada 26/27, y después paga menos",
-      "description": "A partir del {launchDate} pagan únicamente los nuevos registros. Toda cuenta que exista antes conserva el plan Entrenador hasta el {founderFreeUntil}: gratis, sin solicitud y sin datos de pago. Después se aplica un precio de fundador permanente.",
+      "title": "¿Cuenta anterior al {launchDate}? Entrenador sigue gratis hasta el {founderFreeUntil}",
+      "description": "Esta regla solo vale para las cuentas registradas antes del {launchDate}. Conservan el plan Entrenador hasta el {founderFreeUntil}, gratis, sin solicitud y sin datos de pago, y después pagan un precio de fundador en la suscripción de temporada. Las cuentas nuevas empiezan en el nivel Básico gratuito; para ellas rigen los precios de arriba.",
       "cardTitle": "Derecho adquirido",
       "cardDeadlineLabel": "Registro hasta el",
       "cardPlanLabel": "Tu plan",
@@ -2451,18 +2443,17 @@
         "pro": "Pro {founder} <strike>{standard}</strike>"
       },
       "cardNote": "Esto no es una fase de prueba: el {founderFreeUntil} no se cobra nada, porque no hay ninguna tarjeta guardada. Sin suscripción, tu cuenta sigue después en Básico; no se borra nada.",
-      "cardCta": "Crear cuenta y asegurarlo",
       "closing": "El motivo no es un truco publicitario, sino una cuenta: los entrenadores que han usado Statix durante toda una temporada valen como prescriptores mucho más de lo que aportarían como primeros pagadores. Y nadie que esté en plena segunda vuelta debería encontrarse su temporada detrás de una caja.",
       "steps": [
         {
           "number": 1,
-          "title": "Registrarse antes del {founderDeadline}",
-          "text": "Basta con una dirección de correo. No hay ningún campo para datos de pago, porque antes del {launchDate} nadie puede comprar nada."
+          "title": "Para cuentas creadas hasta el {founderDeadline}",
+          "text": "Cuenta el día en que creaste tu cuenta. No tienes que solicitar ni pulsar nada."
         },
         {
           "number": 2,
           "title": "Tu cuenta queda en Entrenador",
-          "text": "No como fase de prueba, sino como valor fijado. El 1 de enero solo cambia el valor por defecto para los nuevos registros; tu cuenta conserva lo que tiene."
+          "text": "No como fase de prueba, sino como estado fijo hasta el final de la temporada. Las cuentas nuevas empiezan en Básico desde el {launchDate}."
         },
         {
           "number": 3,
@@ -2482,7 +2473,7 @@
       "description": "Completo y sin asteriscos: cada función y cada límite tal y como los aplicará la app desde el lanzamiento, primero los niveles de app y después los de vídeo.",
       "included": "incluido",
       "notIncluded": "no incluido",
-      "limitsNote": "Las cifras son límites máximos, válidos a partir del {launchDate}.",
+      "limitsNote": "Las cifras son límites máximos, válidos desde el {launchDate}.",
       "rowHeaderSr": "Función o límite",
       "captionSuffix": "funciones y límites por plan",
       "appHeading": "Niveles de app",
@@ -2895,11 +2886,11 @@
           "answer": "Desde el {launchDate} hay dos reguladores: el nivel de app – Básico sigue siendo gratis para siempre, Entrenador cuesta 79 € por temporada o 9,90 € al mes, Pro 149 € por temporada o 14,90 € al mes – y, si grabáis, un nivel de vídeo para todos los equipos en los que eres entrenador jefe (comparten almacenamiento y créditos): Vídeo Básico 149 €, Vídeo Equipo 399 € por temporada (14,90 € y 39,90 € al mes); Vídeo Análisis, con recorridos y detección del balón, aún está en desarrollo y bajo petición. Junto a un nivel de vídeo, el nivel de app solo cuesta el precio de paquete en la temporada: Entrenador 39 €, Pro 75 €. Todos los precios son precios finales."
         },
         {
-          "question": "Ya uso Statix, ¿tengo que pagar a partir de enero?",
+          "question": "Creé mi cuenta antes de 2027: ¿tengo que pagar ahora?",
           "answer": "No. Toda cuenta creada antes del {launchDate} conserva el plan Entrenador gratis hasta el {founderFreeUntil}, es decir, la temporada 26/27 completa. No tienes que hacer nada, ni pulsar nada, ni guardar datos de pago. Después se te aplica un precio de fundador permanente: 59 € en lugar de 79 € por Entrenador y 109 € en lugar de 149 € por Pro, como suscripción de temporada sin vídeo."
         },
         {
-          "question": "¿Qué pasa con mi cuenta el 30 de junio de 2027?",
+          "question": "¿Qué pasa el 30 de junio de 2027 con una cuenta anterior a 2027?",
           "answer": "Termina el derecho adquirido y no se cobra nada, porque no hay ninguna tarjeta guardada. Sin suscripción, tu cuenta sigue en Básico a partir del 1 de julio: no se borra nada, los partidos antiguos siguen guardados y se muestran difuminados, y lo que supere los límites de Básico sigue siendo legible. Si quieres seguir con Entrenador o Pro, contrata hasta el {founderRedeemUntil} una suscripción de temporada al precio de fundador; se mantiene mientras la suscripción no se interrumpa."
         },
         {
@@ -2924,7 +2915,7 @@
         },
         {
           "question": "¿Cómo contrato un plan?",
-          "answer": "Lo configuras aquí en la página y pulsas «Continuar al pago». El botón te lleva a la app: allí inicias sesión o te registras, tu selección te espera mientras tanto y después pagas a través de Stripe. Se puede contratar a partir del {launchDate}; hasta entonces, un registro gratuito te asegura el derecho adquirido."
+          "answer": "Lo configuras aquí en la página y pulsas «Continuar al pago». El botón te lleva a la app: allí inicias sesión o te registras, tu selección te espera mientras tanto y después pagas a través de Stripe."
         },
         {
           "question": "¿Pierdo datos si me quedo en Básico?",
@@ -2945,9 +2936,9 @@
       ]
     },
     "cta": {
-      "kicker": "Ahora o a partir de enero",
-      "title": "Hasta el {founderDeadline} cuenta cada registro",
-      "description": "Registrarse no cuesta nada y lleva un minuto: no hay ningún campo para datos de pago. Quien crea hoy una cuenta conserva el plan Entrenador gratis hasta el {founderFreeUntil} y después el precio de fundador. ¿Prefieres mirar primero? La demo en directo funciona con datos reales de partido y sin cuenta.",
+      "kicker": "Empezar gratis",
+      "title": "Primero registra, luego decide",
+      "description": "Registrarse no cuesta nada y lleva un minuto, y no necesitas datos de pago. Empiezas en Básico, que sigue siendo gratis para siempre, y contratas un nivel solo cuando lo necesitas. ¿Prefieres mirar primero? La demo en directo funciona con datos reales de partidos y sin cuenta.",
       "linkLabel": "Suscríbete al boletín y entérate antes de los cambios"
     }
   },
@@ -3840,7 +3831,7 @@
         },
         {
           "question": "¿Statix seguirá siendo gratuito?",
-          "answer": "Sí. A partir del 1 de enero de 2027 el acceso gratuito se llama Básico y se queda en 0 € para siempre: todo el registro en directo, el calendario completo, las fichas de plantilla y el marcador público en directo, para un equipo. Desde entonces se paga lo que cuesta dinero de verdad: análisis con IA en mayor número, análisis de vídeo, informes compartidos y varios equipos. Quien se registre antes del 1 de enero de 2027 conserva el plan Entrenador gratis hasta el final de la temporada 26/27, el 30 de junio de 2027."
+          "answer": "Sí. El acceso gratuito se llama Básico y se queda en 0 € para siempre: todo el registro en directo, el calendario completo, las fichas de plantilla y el marcador público en directo, para un equipo. Se paga lo que cuesta dinero de verdad: análisis con IA en mayor número, análisis de vídeo, informes compartidos en mayor número y varios equipos. Las cuentas registradas antes del 1 de enero de 2027 conservan el plan Entrenador gratis hasta el 30 de junio de 2027; para las cuentas nuevas no se aplica."
         },
         {
           "question": "¿Tiene sentido una app gratuita para un club?",

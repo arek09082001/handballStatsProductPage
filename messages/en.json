@@ -1671,11 +1671,6 @@
       "noteTablet": "Where the game turned",
       "notePhone": "Rates instantly"
     },
-    "founderOffer": {
-      "titleDated": "Founder offer until 31 December 2026",
-      "titleCountdown": "{days, plural, one {# day} other {# days}} left on the founder offer",
-      "text": "Register now: the Trainer plan free until 30 June 2027, then a permanent founder price."
-    },
     "stats": {
       "srTitle": "Handball statistics at a glance",
       "items": [
@@ -2032,7 +2027,7 @@
             "description": "During every team timeout, right below the score."
           }
         ],
-        "note": "Sponsors in the ticker are part of the Coach tier – sign up before 1 January 2027 and you get it free until 30 June 2027.",
+        "note": "Sponsors in the ticker are part of the Coach app tier and above.",
         "pricingLink": "See pricing"
       },
       "primaryCta": "Start for free",
@@ -2278,8 +2273,6 @@
       "ctaPrimary": "Register free now",
       "ctaSecondary": "Live demo, no account",
       "configureLink": "Or put your plan together right away",
-      "deadline": "Deadline {founderDeadline}",
-      "deadlineNote": "· after that only new registrations pay",
       "trust": [
         "Basic stays €0 forever",
         "No credit card to start",
@@ -2288,10 +2281,10 @@
     },
     "why": {
       "kicker": "A word from me",
-      "title": "Why Statix starts costing money in January",
+      "title": "Why Statix costs money",
       "description": "A hobby project used by {coachCount} is no longer a hobby project – not on the invoice, at least.",
       "paragraph1": "Statix came about because I was fed up with the tally sheet on the sideline – for my own team, on evenings after training. Today {coachCount} record their matches with it, and that still makes me happy every time.",
-      "paragraph2": "But the bill grows with every team: servers and database run around the clock, every AI analysis is a paid model call, every shared report renders a PDF and sends an email, every match video takes up storage permanently, and every analysis from the picture costs an hour on a graphics card. I cannot carry that privately in the long run. That is why there are paid tiers from {launchDate} – and video, the most expensive part, as a tier of its own instead of hidden in the priciest plan.",
+      "paragraph2": "But the bill grows with every team: servers and database run around the clock, every AI analysis is a paid model call, every shared report renders a PDF and sends an email, every match video takes up storage permanently, and every analysis from the picture costs an hour on a graphics card. I cannot carry that privately in the long run. That is why there have been paid tiers since {launchDate} – and video, the most expensive part, as a tier of its own instead of hidden in the priciest plan.",
       "paragraph3": "What will not happen: Statix disappearing behind a checkout. The core features stay free – limited, yes, but fully usable, so a youth coach with one team can keep working with it. What you pay for is what actually costs computing time, storage and delivery. And recording itself is not cut back in any plan: a paywall in the 58th minute does not cost you the customer, it costs you the match record.",
       "signatureRole": "Developer of Statix, handball coach"
     },
@@ -2423,13 +2416,12 @@
         "launchNoteMonth": "Bookable from {launchDate}. The first month is due when you book.",
         "fallbackNote": "The checkout shows you the amount for the rest of the running season.",
         "freeText": "App Basic without video costs nothing – no card, no expiry date. You can add video or a higher app tier at any time.",
-        "founderNote": "Founder price: accounts registered by {founderDeadline} pay {founder} instead of {standard} for this season subscription, permanently.",
+        "founderNote": "Founder price: accounts registered by {founderDeadline} pay {founder} instead of {standard} for this season subscription. It does not apply to new accounts.",
         "vatNote": "End prices. As a small business under § 19 UStG I do not charge VAT.",
         "buy": "Continue to checkout",
         "buyHint": "Continues in the app: log in or register, payment is handled by Stripe. The amount in the checkout is binding.",
         "buyLocked": "Bookable from {launchDate}",
         "register": "Register for free",
-        "registerFounder": "Register free now and secure grandfathering",
         "previewBadge": "Checkout preview",
         "mobileToday": "today",
         "jump": "Summary"
@@ -2437,10 +2429,10 @@
     },
     "founder": {
       "kicker": "For everyone already on board",
-      "title": "Register now and pay nothing for the 26/27 season – and less afterwards",
-      "description": "From {launchDate} only new registrations pay. Every account that already exists keeps the Coach plan until {founderFreeUntil} – free, without an application and without payment details. After that a permanent founder price applies.",
+      "title": "Account from before {launchDate}? Coach stays free until {founderFreeUntil}",
+      "description": "This rule only covers accounts registered before {launchDate}. They keep the Coach plan until {founderFreeUntil} – free, without an application and without payment details – and then pay a founder price on a season subscription. New accounts start in the free Basic tier; the prices above apply to them.",
       "cardTitle": "Grandfathering",
-      "cardDeadlineLabel": "Register by",
+      "cardDeadlineLabel": "Registered by",
       "cardPlanLabel": "Your plan",
       "cardPlanValue": "Coach",
       "cardFreeUntilLabel": "Free until",
@@ -2451,18 +2443,17 @@
         "pro": "Pro {founder} <strike>{standard}</strike>"
       },
       "cardNote": "This is not a trial: nothing is charged on {founderFreeUntil}, because no card is stored. Without a subscription your account then carries on in Basic – nothing is deleted.",
-      "cardCta": "Create an account and secure it",
       "closing": "The reason is not a marketing trick but arithmetic: the coaches who have used Statix for a whole season are worth many times more as advocates than they would bring in as first payers. And nobody in the middle of the second half of the season should find their season behind a checkout.",
       "steps": [
         {
           "number": 1,
-          "title": "Register by {founderDeadline}",
-          "text": "An email address is enough. There is no field for payment details, because nobody can buy anything before {launchDate}."
+          "title": "For accounts created by {founderDeadline}",
+          "text": "What counts is the day you created your account. You do not have to apply for or click anything."
         },
         {
           "number": 2,
           "title": "Your account is set to Coach",
-          "text": "Not as a trial, but as a fixed setting. On 1 January only the default for new registrations changes – your account keeps what it has."
+          "text": "Not as a trial, but as a fixed setting until the season ends. New accounts have started in Basic since {launchDate}."
         },
         {
           "number": 3,
@@ -2482,7 +2473,7 @@
       "description": "Complete, no asterisks: every feature and every limit exactly as the app applies them from the launch – first the app tiers, then the video tiers.",
       "included": "included",
       "notIncluded": "not included",
-      "limitsNote": "Numbers are upper limits, valid from {launchDate}.",
+      "limitsNote": "Numbers are upper limits, valid since {launchDate}.",
       "rowHeaderSr": "Feature or limit",
       "captionSuffix": "features and limits per plan",
       "appHeading": "App tiers",
@@ -2895,11 +2886,11 @@
           "answer": "Since {launchDate} there are two dials: the app tier – Basic stays free forever, Coach costs €79 per season or €9.90 per month, Pro €149 per season or €14.90 per month – and, if you film, a video tier for every team you lead as head coach (they share storage and credits): Video Basic €149, Video Team €399 per season (€14.90 and €39.90 per month); Video Analysis with running paths and ball detection is still in progress and available on request. Next to a video tier the app tier costs only the bundle price on a season: Coach €39, Pro €75. All prices are end prices."
         },
         {
-          "question": "I already use Statix – do I have to pay from January?",
+          "question": "I created my account before 2027 – do I have to pay now?",
           "answer": "No. Every account created before {launchDate} keeps the Coach plan free until {founderFreeUntil} – the whole of the current 26/27 season. You do not have to do anything, click anything or store any payment details. After that a permanent founder price applies to you: €59 instead of €79 for Coach, €109 instead of €149 for Pro, as a season subscription without video."
         },
         {
-          "question": "What happens to my account on 30 June 2027?",
+          "question": "What happens on 30 June 2027 to an account from before 2027?",
           "answer": "The grandfathering ends, and nothing is charged – no card is stored, after all. Without a subscription your account carries on in Basic from 1 July: nothing is deleted, older matches stay saved and are shown blurred, and whatever goes beyond Basic’s limits stays readable. If you want to keep working with Coach or Pro, take out a season subscription at the founder price by {founderRedeemUntil} – it applies permanently as long as the subscription is not interrupted."
         },
         {
@@ -2924,7 +2915,7 @@
         },
         {
           "question": "How do I buy a plan?",
-          "answer": "Put it together here on this page and click “Continue to checkout”. The button takes you into the app: you log in or register there, your selection waits until you have, and you then pay through Stripe. It can be booked from {launchDate}; until then, a free registration secures your grandfathering."
+          "answer": "Put it together here on this page and click “Continue to checkout”. The button takes you into the app: you log in or register there, your selection waits until you have, and you then pay through Stripe."
         },
         {
           "question": "Do I lose data if I stay on Basic?",
@@ -2945,9 +2936,9 @@
       ]
     },
     "cta": {
-      "kicker": "Now or from January",
-      "title": "Every sign-up before {founderDeadline} counts",
-      "description": "Registering costs nothing and takes a minute – there is no field for payment details. Create an account today and you keep the Coach plan free until {founderFreeUntil}, and the founder price after that. Rather look around first? The live demo runs on real match data without an account.",
+      "kicker": "Start for free",
+      "title": "Record first, decide later",
+      "description": "Registering costs nothing and takes a minute, and you need no payment details for it. You start in Basic, which stays free forever, and book a tier only when you need it. Rather look first? The live demo runs on real match data without an account.",
       "linkLabel": "Subscribe to the newsletter and hear about changes first"
     }
   },
@@ -3840,7 +3831,7 @@
         },
         {
           "question": "Will Statix stay free?",
-          "answer": "Yes. From 1 January 2027 free access is called Basic and stays at €0 forever: all live recording, the complete schedule, the squad cards and the public live ticker, for one team. From then you pay for what costs real money – AI analyses in larger numbers, video analysis, shared reports and several teams. Anyone who registers before 1 January 2027 keeps the Coach plan free until the 26/27 season ends on 30 June 2027."
+          "answer": "Yes. Free access is called Basic and stays at €0 forever: all live recording, the complete schedule, the squad cards and the public live ticker, for one team. You pay for what costs real money – AI analyses in larger numbers, video analysis, shared reports in larger numbers and several teams. Accounts registered before 1 January 2027 keep the Coach plan free until 30 June 2027; this does not apply to new accounts."
         },
         {
           "question": "Does a free app make sense for a club at all?",
