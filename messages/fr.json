@@ -4419,7 +4419,7 @@
     "cta": {
       "kicker": "Plutôt que des bâtons",
       "title": "Vos chiffres naissent pendant le match, pas après",
-      "description": "Saisissez chaque action d’un geste – pourcentages de tir, carte de tirs et valeurs de joueurs sont prêts au coup de sifflet final. Inscription gratuite, ou regardez d’abord la démo en direct avec de vraies données de match.",
+      "description": "Saisissez chaque action d’un geste – pourcentages de tir et valeurs de joueurs sont prêts au coup de sifflet final. Inscription gratuite, ou regardez d’abord la démo en direct avec de vraies données de match. Les cartes de tirs s’ajoutent à partir du niveau Entraîneur.",
       "linkLabel": "Ce que comprend l’accès gratuit"
     }
   },
@@ -4569,7 +4569,7 @@
           "text": "Une valeur issue d’un match est un instantané. Seule la courbe sur plusieurs matchs montre si quelque chose change – vers le haut comme vers le bas."
         }
       ],
-      "closing": "Quels indicateurs existent à côté du pourcentage de tir et comment ils s’articulent se trouve dans l’aperçu <stats>statistiques de handball : saisir, calculer, comprendre</stats>. La version détaillée sur le pourcentage de tir est dans le guide : <rate>calculer le pourcentage de tir au handball – formule, exemples et repères</rate>. Comment juger équitablement un gardien se trouve dans <keeper>évaluer la performance du gardien avec des statistiques</keeper>. Et si vous ne voulez plus rassembler à la main pourcentage et carte de tirs : Statix saisit les deux en direct d’un geste – <free>gratuitement, avec une démo en direct sans compte</free>."
+      "closing": "Quels indicateurs existent à côté du pourcentage de tir et comment ils s’articulent se trouve dans l’aperçu <stats>statistiques de handball : saisir, calculer, comprendre</stats>. La version détaillée sur le pourcentage de tir est dans le guide : <rate>calculer le pourcentage de tir au handball – formule, exemples et repères</rate>. Comment juger équitablement un gardien se trouve dans <keeper>évaluer la performance du gardien avec des statistiques</keeper>. Et si vous ne voulez plus calculer le pourcentage à la main : Statix saisit chaque tir en direct d’un geste – <free>gratuitement, avec une démo en direct sans compte</free> ; la carte de tirs arrive avec le niveau Entraîneur."
     },
     "embed": {
       "kicker": "Pour votre site",
@@ -4614,7 +4614,7 @@
     "cta": {
       "kicker": "Plutôt que du calcul mental",
       "title": "Des pourcentages qui se calculent tout seuls",
-      "description": "Dans Statix, le pourcentage de tir naît au moment de la saisie – par joueur, par poste, avec la carte de tirs à côté. Inscrivez-vous gratuitement et saisissez vous-même, ou jetez d’abord un œil à la démo en direct sans compte.",
+      "description": "Dans Statix, le pourcentage de tir naît au moment de la saisie – par joueur et par poste. Inscrivez-vous gratuitement et saisissez vous-même, ou jetez d’abord un œil à la démo en direct sans compte. La carte de tirs arrive avec le niveau Entraîneur.",
       "linkLabel": "Utiliser Statix gratuitement"
     }
   },
@@ -4818,7 +4818,7 @@
     "cta": {
       "kicker": "Après le dessin",
       "title": "Si la combinaison a marché, ce sont les chiffres qui le disent",
-      "description": "Dans Statix, vous saisissez chaque action en direct d’un geste et voyez après le match de quelles situations viennent vos buts – carte de tirs comprise. Inscrivez-vous gratuitement, ou jetez d’abord un œil à la démo en direct sans compte.",
+      "description": "Dans Statix, vous saisissez chaque action en direct d’un geste et retrouvez buts, tirs et pourcentages prêts après le match. Inscrivez-vous gratuitement, ou jetez d’abord un œil à la démo en direct sans compte. De quelles zones viennent vos buts, la carte de tirs le montre à partir du niveau Entraîneur.",
       "linkLabel": "Ou calculez d’abord le pourcentage de tir"
     },
     "tool": {
@@ -5786,7 +5786,7 @@
           },
           {
             "question": "Existe-t-il un modèle de carte des tirs en PDF ?",
-            "answer": "Oui. Cette page propose un modèle gratuit et imprimable en PDF : demi-terrain avec 8 zones, but avec 9 zones, champs pour joueuse, match et date et un décompte par zone. Statix crée la carte automatiquement pendant la saisie en direct."
+            "answer": "Oui. Cette page propose un modèle gratuit et imprimable en PDF : demi-terrain avec 8 zones, but avec 9 zones, champs pour joueuse, match et date et un décompte par zone. À partir du niveau Entraîneur, Statix crée la carte automatiquement pendant la saisie en direct."
           },
           {
             "question": "Combien de temps prend la saisie avec la position de tir ?",
@@ -7740,7 +7740,7 @@
       "authorLink": "En savoir plus sur Statix",
       "ctaKicker": "Disponible maintenant",
       "ctaTitle": "La statistique handball sans paperasse",
-      "ctaDescription": "Saisissez buts, tirs et arrêts en direct d'une touche et laissez Statix calculer tout seul les pourcentages de tir, les cartes de tirs et les tendances des joueuses – hors ligne dans la salle. Inscrivez-vous gratuitement et essayez avec votre équipe."
+      "ctaDescription": "Saisissez buts, tirs et arrêts en direct d'une touche et laissez Statix calculer tout seul les pourcentages de tir – hors ligne dans la salle. Inscrivez-vous gratuitement et essayez avec votre équipe. Les cartes de tirs et les courbes de forme arrivent avec le niveau Entraîneur."
     },
     "related": {
       "default": {

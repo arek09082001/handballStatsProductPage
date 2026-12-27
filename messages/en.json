@@ -4419,7 +4419,7 @@
     "cta": {
       "kicker": "Instead of a tally sheet",
       "title": "Your numbers come about during the match, not after it",
-      "description": "Record every action with a tap – shooting percentages, shot map and player values are ready at the final whistle. Registration is free, or take a look at the live demo with real match data first.",
+      "description": "Record every action with a tap – shooting percentages and player values are ready at the final whistle. Registration is free, or take a look at the live demo with real match data first. Shot maps are added from the Coach tier.",
       "linkLabel": "What free access includes"
     }
   },
@@ -4569,7 +4569,7 @@
           "text": "A value from one match is a snapshot. Only the trend across several matches shows whether something is changing – upwards as well as downwards."
         }
       ],
-      "closing": "Which metrics exist besides the shooting percentage and how they fit together is in the overview <stats>handball statistics: recorded, calculated, understood</stats>. The full version on the shooting percentage is in the guide: <rate>calculating the shooting percentage in handball – formula, examples and benchmarks</rate>. How to judge goalkeeping fairly is in <keeper>assessing goalkeeper performance with statistics</keeper>. And if you no longer want to piece percentage and shot map together by hand: Statix records both live with a tap – <free>free, with a live demo and no account</free>."
+      "closing": "Which metrics exist besides the shooting percentage and how they fit together is in the overview <stats>handball statistics: recorded, calculated, understood</stats>. The full version on the shooting percentage is in the guide: <rate>calculating the shooting percentage in handball – formula, examples and benchmarks</rate>. How to judge goalkeeping fairly is in <keeper>assessing goalkeeper performance with statistics</keeper>. And if you no longer want to work out the percentage by hand: Statix records every shot live with a tap – <free>free, with a live demo and no account</free>; the shot map to go with it comes with the Coach tier."
     },
     "embed": {
       "kicker": "For your homepage",
@@ -4614,7 +4614,7 @@
     "cta": {
       "kicker": "Instead of mental arithmetic",
       "title": "Percentages that work themselves out",
-      "description": "In Statix the shooting percentage comes about as you tap – per player, per position, with the shot map alongside. Register free and record for yourself, or look into the live demo without an account first.",
+      "description": "In Statix the shooting percentage comes about as you tap – per player and per position. Register free and record for yourself, or look into the live demo without an account first. The shot map to go with it comes with the Coach tier.",
       "linkLabel": "Use Statix for free"
     }
   },
@@ -4818,7 +4818,7 @@
     "cta": {
       "kicker": "After the drawing",
       "title": "Whether the move worked is shown by the numbers",
-      "description": "In Statix you record every action live with a tap and see after the match which situations your goals come from – shot map included. Register free, or look into the live demo without an account first.",
+      "description": "In Statix you record every action live with a tap and have goals, shots and percentages ready after the match. Register free, or look into the live demo without an account first. Which zones your goals come from is shown by the shot map, from the Coach tier.",
       "linkLabel": "Or work out the shooting percentage first"
     },
     "tool": {
@@ -5786,7 +5786,7 @@
           },
           {
             "question": "Is there a shot chart template as a PDF?",
-            "answer": "Yes. This page offers a free, printable shot chart template as a PDF: half court with 8 shot zones, goal with 9 zones, fields for player, match and date, and a tally per zone. If you would rather not count on paper: Statix creates the shot chart automatically during live recording."
+            "answer": "Yes. This page offers a free, printable shot chart template as a PDF: half court with 8 shot zones, goal with 9 zones, fields for player, match and date, and a tally per zone. If you would rather not count on paper: from the Coach tier, Statix creates the shot chart automatically during live recording."
           },
           {
             "question": "How long does recording with the shooting position take?",
@@ -7740,7 +7740,7 @@
       "authorLink": "More about Statix",
       "ctaKicker": "Available now",
       "ctaTitle": "Handball statistics without scraps of paper",
-      "ctaDescription": "Record goals, shots and saves live with a tap and let Statix work out shooting percentages, shot maps and player trends automatically – offline in the hall. Register free of charge and try it out with your own team."
+      "ctaDescription": "Record goals, shots and saves live with a tap and let Statix work out the shooting percentages automatically – offline in the hall. Register free of charge and try it out with your own team. Shot maps and form curves come with the Coach tier."
     },
     "related": {
       "default": {

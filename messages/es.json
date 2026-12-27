@@ -4419,7 +4419,7 @@
     "cta": {
       "kicker": "En lugar de palotes",
       "title": "Tus números nacen en el partido, no después",
-      "description": "Registra cada acción con un toque: la efectividad, el mapa de tiro y los valores de jugador están listos al pitido final. El registro es gratuito, o mira antes la demo en directo con datos reales de partido.",
+      "description": "Registra cada acción con un toque: la efectividad y los valores de jugador están listos al pitido final. El registro es gratuito, o mira antes la demo en directo con datos reales de partido. Los mapas de tiro se añaden a partir del nivel Entrenador.",
       "linkLabel": "Qué incluye el acceso gratuito"
     }
   },
@@ -4569,7 +4569,7 @@
           "text": "Un valor de un partido es una instantánea. Solo la trayectoria a lo largo de varios partidos muestra si algo cambia, hacia arriba o hacia abajo."
         }
       ],
-      "closing": "Qué indicadores existen además de la efectividad y cómo se relacionan está en el resumen <stats>estadísticas de balonmano: registrar, calcular, entender</stats>. La versión completa sobre la efectividad está en la guía: <rate>calcular la efectividad de tiro en balonmano: fórmula, ejemplos y referencias</rate>. Cómo valorar con justicia al portero está en <keeper>evaluar el rendimiento del portero con estadísticas</keeper>. Y si ya no quieres juntar a mano porcentaje y mapa de tiro: Statix registra ambos en directo con un toque, <free>gratis y con demo en directo sin cuenta</free>."
+      "closing": "Qué indicadores existen además de la efectividad y cómo se relacionan está en el resumen <stats>estadísticas de balonmano: registrar, calcular, entender</stats>. La versión completa sobre la efectividad está en la guía: <rate>calcular la efectividad de tiro en balonmano: fórmula, ejemplos y referencias</rate>. Cómo valorar con justicia al portero está en <keeper>evaluar el rendimiento del portero con estadísticas</keeper>. Y si ya no quieres calcular el porcentaje a mano: Statix registra cada tiro en directo con un toque, <free>gratis y con demo en directo sin cuenta</free>; el mapa de tiro llega con el nivel Entrenador."
     },
     "embed": {
       "kicker": "Para vuestra web",
@@ -4614,7 +4614,7 @@
     "cta": {
       "kicker": "En lugar de calcular a mano",
       "title": "Porcentajes que se calculan solos",
-      "description": "En Statix la efectividad nace al tocar la pantalla: por jugador, por posición y con el mapa de tiro al lado. Regístrate gratis y registra tú mismo, o asómate antes a la demo en directo sin cuenta.",
+      "description": "En Statix la efectividad nace al tocar la pantalla: por jugador y por posición. Regístrate gratis y registra tú mismo, o asómate antes a la demo en directo sin cuenta. El mapa de tiro llega con el nivel Entrenador.",
       "linkLabel": "Usar Statix gratis"
     }
   },
@@ -4818,7 +4818,7 @@
     "cta": {
       "kicker": "Después de dibujar",
       "title": "Si la jugada funcionó lo dicen los números",
-      "description": "En Statix registras cada acción en directo con un toque y ves después del partido de qué situaciones salen vuestros goles, con mapa de tiro incluido. Regístrate gratis o asómate antes a la demo en directo sin cuenta.",
+      "description": "En Statix registras cada acción en directo con un toque y tienes goles, tiros y porcentajes listos después del partido. Regístrate gratis o asómate antes a la demo en directo sin cuenta. De qué zonas salen vuestros goles lo muestra el mapa de tiro, a partir del nivel Entrenador.",
       "linkLabel": "O calcula primero la efectividad de tiro"
     },
     "tool": {
@@ -5786,7 +5786,7 @@
           },
           {
             "question": "¿Hay una plantilla de mapa de lanzamientos en PDF?",
-            "answer": "Sí. En esta página hay una plantilla gratuita e imprimible en PDF: media pista con 8 zonas, portería con 9 zonas, campos para jugadora, partido y fecha y un recuento por zona. Statix crea el mapa automáticamente durante el registro en directo."
+            "answer": "Sí. En esta página hay una plantilla gratuita e imprimible en PDF: media pista con 8 zonas, portería con 9 zonas, campos para jugadora, partido y fecha y un recuento por zona. A partir del nivel Entrenador, Statix crea el mapa automáticamente durante el registro en directo."
           },
           {
             "question": "¿Cuánto se tarda en registrar con la posición de lanzamiento?",
@@ -7740,7 +7740,7 @@
       "authorLink": "Más sobre Statix",
       "ctaKicker": "Ya disponible",
       "ctaTitle": "Estadística de balonmano sin papelitos",
-      "ctaDescription": "Registra goles, lanzamientos y paradas en directo con un toque y deja que Statix calcule solo los porcentajes, los mapas de tiro y la evolución de las jugadoras, sin cobertura en el pabellón. Regístrate gratis y pruébalo con tu equipo."
+      "ctaDescription": "Registra goles, lanzamientos y paradas en directo con un toque y deja que Statix calcule solo los porcentajes, sin cobertura en el pabellón. Regístrate gratis y pruébalo con tu equipo. Los mapas de tiro y las curvas de forma llegan con el nivel Entrenador."
     },
     "related": {
       "default": {

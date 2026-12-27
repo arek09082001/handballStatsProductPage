@@ -4419,7 +4419,7 @@
     "cta": {
       "kicker": "Zamiast listy z kreskami",
       "title": "Twoje liczby powstają w meczu, a nie po nim",
-      "description": "Rejestruj każdą akcję jednym dotknięciem – skuteczność, mapa rzutów i wartości zawodników są gotowe po ostatnim gwizdku. Rejestracja bezpłatna albo najpierw zobacz demo na żywo z prawdziwymi danymi meczowymi.",
+      "description": "Rejestruj każdą akcję jednym dotknięciem – skuteczność i wartości zawodników są gotowe po ostatnim gwizdku. Rejestracja bezpłatna albo najpierw zobacz demo na żywo z prawdziwymi danymi meczowymi. Mapy rzutów dochodzą od poziomu Trener.",
       "linkLabel": "Co obejmuje bezpłatny dostęp"
     }
   },
@@ -4569,7 +4569,7 @@
           "text": "Wartość z jednego meczu to migawka. Dopiero przebieg przez kilka meczów pokazuje, czy coś się zmienia – w górę albo w dół."
         }
       ],
-      "closing": "Jakie wskaźniki istnieją obok skuteczności rzutów i jak się łączą, opisuje przegląd <stats>statystyki piłki ręcznej: rejestrować, liczyć, rozumieć</stats>. Obszerną wersję o skuteczności rzutów znajdziesz w poradniku: <rate>obliczanie skuteczności rzutów w piłce ręcznej – wzór, przykłady i wartości odniesienia</rate>. Jak sprawiedliwie ocenić bramkarza, opisuje <keeper>ocena pracy bramkarza na podstawie statystyk</keeper>. A jeśli nie chcesz już ręcznie zestawiać wskaźnika i mapy rzutów: Statix rejestruje jedno i drugie na żywo jednym dotknięciem – <free>bezpłatnie, z demo na żywo bez konta</free>."
+      "closing": "Jakie wskaźniki istnieją obok skuteczności rzutów i jak się łączą, opisuje przegląd <stats>statystyki piłki ręcznej: rejestrować, liczyć, rozumieć</stats>. Obszerną wersję o skuteczności rzutów znajdziesz w poradniku: <rate>obliczanie skuteczności rzutów w piłce ręcznej – wzór, przykłady i wartości odniesienia</rate>. Jak sprawiedliwie ocenić bramkarza, opisuje <keeper>ocena pracy bramkarza na podstawie statystyk</keeper>. A jeśli nie chcesz już ręcznie liczyć skuteczności: Statix rejestruje każdy rzut na żywo jednym dotknięciem – <free>bezpłatnie, z demo na żywo bez konta</free>; mapa rzutów jest dostępna od poziomu Trener."
     },
     "embed": {
       "kicker": "Na waszą stronę",
@@ -4614,7 +4614,7 @@
     "cta": {
       "kicker": "Zamiast liczyć w pamięci",
       "title": "Wskaźniki, które liczą się same",
-      "description": "W Statix skuteczność rzutów powstaje w trakcie dotykania ekranu – na zawodnika, na pozycję, a obok mapa rzutów. Zarejestruj się bezpłatnie i rejestruj sam albo zajrzyj najpierw do demo na żywo bez konta.",
+      "description": "W Statix skuteczność rzutów powstaje w trakcie dotykania ekranu – na zawodnika i na pozycję. Zarejestruj się bezpłatnie i rejestruj sam albo zajrzyj najpierw do demo na żywo bez konta. Mapa rzutów jest dostępna od poziomu Trener.",
       "linkLabel": "Korzystaj ze Statix za darmo"
     }
   },
@@ -4818,7 +4818,7 @@
     "cta": {
       "kicker": "Po rysowaniu",
       "title": "Czy akcja zadziałała, pokazują liczby",
-      "description": "W Statix rejestrujesz każdą akcję na żywo jednym dotknięciem i po meczu widzisz, z jakich sytuacji padają wasze bramki – razem z mapą rzutów. Zarejestruj się bezpłatnie albo zajrzyj najpierw do demo na żywo bez konta.",
+      "description": "W Statix rejestrujesz każdą akcję na żywo jednym dotknięciem, a po meczu masz gotowe bramki, rzuty i skuteczność. Zarejestruj się bezpłatnie albo zajrzyj najpierw do demo na żywo bez konta. Z których stref padają wasze bramki, pokazuje mapa rzutów od poziomu Trener.",
       "linkLabel": "Albo policz najpierw skuteczność rzutów"
     },
     "tool": {
@@ -5786,7 +5786,7 @@
           },
           {
             "question": "Czy jest szablon mapy rzutów w PDF?",
-            "answer": "Tak. Na tej stronie jest darmowy szablon mapy rzutów w PDF do wydruku: połowa boiska z 8 strefami, bramka z 9 strefami, pola na zawodniczkę, mecz i datę oraz podsumowanie stref. Statix tworzy mapę automatycznie podczas rejestracji na żywo."
+            "answer": "Tak. Na tej stronie jest darmowy szablon mapy rzutów w PDF do wydruku: połowa boiska z 8 strefami, bramka z 9 strefami, pola na zawodniczkę, mecz i datę oraz podsumowanie stref. Od poziomu Trener Statix tworzy mapę automatycznie podczas rejestracji na żywo."
           },
           {
             "question": "Ile trwa zapis razem z pozycją rzutu?",
@@ -7740,7 +7740,7 @@
       "authorLink": "Więcej o Statix",
       "ctaKicker": "Już dostępne",
       "ctaTitle": "Statystyka piłki ręcznej bez papierków",
-      "ctaDescription": "Zapisuj bramki, rzuty i obrony na żywo jednym dotknięciem, a Statix sam policzy skuteczność, mapy rzutów i trendy zawodniczek – offline w hali. Zarejestruj się za darmo i wypróbuj to z własną drużyną."
+      "ctaDescription": "Zapisuj bramki, rzuty i obrony na żywo jednym dotknięciem, a Statix sam policzy skuteczność – offline w hali. Zarejestruj się za darmo i wypróbuj to z własną drużyną. Mapy rzutów i krzywe formy są dostępne od poziomu Trener."
     },
     "related": {
       "default": {

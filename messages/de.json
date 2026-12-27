@@ -4419,7 +4419,7 @@
     "cta": {
       "kicker": "Statt Strichliste",
       "title": "Deine Zahlen entstehen im Spiel, nicht danach",
-      "description": "Erfasse jede Aktion mit einem Tap – Wurfquoten, Wurfbild und Spielerwerte stehen beim Schlusspfiff fertig da. Registrierung kostenlos, oder erst einmal die Live-Demo mit echten Spieldaten ansehen.",
+      "description": "Erfasse jede Aktion mit einem Tap – Wurfquoten und Spielerwerte stehen beim Schlusspfiff fertig da. Registrierung kostenlos, oder erst einmal die Live-Demo mit echten Spieldaten ansehen. Wurfbilder kommen ab der Stufe Trainer dazu.",
       "linkLabel": "Was der kostenlose Zugang enthält"
     }
   },
@@ -4569,7 +4569,7 @@
           "text": "Ein Wert aus einem Spiel ist eine Momentaufnahme. Erst der Verlauf über mehrere Spiele zeigt, ob sich etwas verändert – nach oben wie nach unten."
         }
       ],
-      "closing": "Welche Kennzahlen es neben der Wurfquote gibt und wie sie zusammenhängen, steht im Überblick <stats>Handball-Statistiken: erfassen, berechnen, verstehen</stats>. Die ausführliche Version zur Wurfquote steht im Ratgeber: <rate>Wurfquote im Handball berechnen – Formel, Beispiele und Richtwerte</rate>. Wie du Torwartleistung fair bewertest, steht in <keeper>Torwartleistung mit Statistik bewerten</keeper>. Und wenn du Quote und Wurfbild nicht mehr von Hand zusammensuchen willst: Statix erfasst beides live per Tap – <free>kostenlos, mit Live-Demo ohne Account</free>."
+      "closing": "Welche Kennzahlen es neben der Wurfquote gibt und wie sie zusammenhängen, steht im Überblick <stats>Handball-Statistiken: erfassen, berechnen, verstehen</stats>. Die ausführliche Version zur Wurfquote steht im Ratgeber: <rate>Wurfquote im Handball berechnen – Formel, Beispiele und Richtwerte</rate>. Wie du Torwartleistung fair bewertest, steht in <keeper>Torwartleistung mit Statistik bewerten</keeper>. Und wenn du die Quote nicht mehr von Hand ausrechnen willst: Statix erfasst jeden Wurf live per Tap – <free>kostenlos, mit Live-Demo ohne Account</free>; das Wurfbild dazu gibt es ab der Stufe Trainer."
     },
     "embed": {
       "kicker": "Für eure Homepage",
@@ -4614,7 +4614,7 @@
     "cta": {
       "kicker": "Statt Kopfrechnen",
       "title": "Quoten, die sich selbst ausrechnen",
-      "description": "In Statix entsteht die Wurfquote beim Tippen – pro Spieler, pro Position, dazu das Wurfbild. Kostenlos registrieren und selbst erfassen, oder vorher in der Live-Demo ohne Account reinschauen.",
+      "description": "In Statix entsteht die Wurfquote beim Tippen – pro Spieler und pro Position. Kostenlos registrieren und selbst erfassen, oder vorher in der Live-Demo ohne Account reinschauen. Das Wurfbild dazu gibt es ab der Stufe Trainer.",
       "linkLabel": "Statix kostenlos nutzen"
     }
   },
@@ -4818,7 +4818,7 @@
     "cta": {
       "kicker": "Nach dem Zeichnen",
       "title": "Ob der Zug funktioniert hat, zeigen die Zahlen",
-      "description": "In Statix erfasst du jede Aktion live per Tap und siehst nach dem Spiel, aus welchen Situationen eure Tore fallen – inklusive Wurfbild. Kostenlos registrieren, oder vorher in der Live-Demo ohne Account reinschauen.",
+      "description": "In Statix erfasst du jede Aktion live per Tap und hast Tore, Würfe und Quoten nach dem Spiel fertig vor dir. Kostenlos registrieren, oder vorher in der Live-Demo ohne Account reinschauen. Aus welchen Zonen eure Tore fallen, zeigt das Wurfbild ab der Stufe Trainer.",
       "linkLabel": "Oder zuerst die Wurfquote ausrechnen"
     },
     "tool": {
@@ -5786,7 +5786,7 @@
           },
           {
             "question": "Gibt es eine Wurfbild-Vorlage als PDF?",
-            "answer": "Ja. Auf dieser Seite gibt es eine kostenlose, druckbare Wurfbild-Vorlage als PDF: Spielfeldhälfte mit 8 Wurfzonen, Tor mit 9 Zonen, Felder für Spieler/in, Spiel und Datum und eine Auswertung je Zone. Wer nicht mehr auf Papier zählen will: Statix erstellt das Wurfbild beim Live-Erfassen automatisch."
+            "answer": "Ja. Auf dieser Seite gibt es eine kostenlose, druckbare Wurfbild-Vorlage als PDF: Spielfeldhälfte mit 8 Wurfzonen, Tor mit 9 Zonen, Felder für Spieler/in, Spiel und Datum und eine Auswertung je Zone. Wer nicht mehr auf Papier zählen will: Statix erstellt das Wurfbild ab der Stufe Trainer beim Live-Erfassen automatisch."
           },
           {
             "question": "Wie lange dauert das Erfassen mit Wurfposition?",
@@ -7740,7 +7740,7 @@
       "authorLink": "Mehr über Statix",
       "ctaKicker": "Jetzt verfügbar",
       "ctaTitle": "Handball-Statistik ohne Zettelwirtschaft",
-      "ctaDescription": "Erfasse Tore, Würfe und Paraden live per Tap und lass Statix Wurfquoten, Wurfbilder und Spielertrends automatisch berechnen – offline in der Halle. Registriere dich kostenlos und probier es mit deinem Team selbst aus."
+      "ctaDescription": "Erfasse Tore, Würfe und Paraden live per Tap und lass Statix die Wurfquoten automatisch berechnen – offline in der Halle. Registriere dich kostenlos und probier es mit deinem Team selbst aus. Wurfbilder und Formkurven gibt es ab der Stufe Trainer."
     },
     "related": {
       "default": {
