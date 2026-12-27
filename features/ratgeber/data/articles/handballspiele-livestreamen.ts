@@ -18,7 +18,7 @@ export const handballspieleLivestreamen: Article = {
   category: 'Kennzahlen & Analyse',
   archetype: 'entscheidung',
   datePublished: '2026-10-06',
-  dateModified: '2026-11-21',
+  dateModified: '2027-01-01',
   readingTimeMinutes: 7,
   excerpt:
     'Eltern, Großeltern, verletzte Spielerinnen: Viele würden gern zusehen und können nicht in die Halle. Was ein Livestream im Amateurhandball wirklich braucht – vom Stativ bis zur Spielstand-Einblendung.',
@@ -59,7 +59,7 @@ Es gibt drei typische Wege, ein Handballspiel zu übertragen. Die Matrix verglei
 
 ## Schritt für Schritt: ein Livestream mit Statix
 
-So läuft ein Livestream mit [Statix](/funktionen/handball-livestream) – die Funktion ist gerade in der Beta und noch nicht für alle Konten freigeschaltet:
+So läuft ein Livestream mit [Statix](/funktionen/handball-livestream) – die Funktion gehört zur Video-Stufe Video Team:
 
 1. **Livestream wählen.** In der Live-Regie auf dem Tablet wählst du „Livestream“ statt Ticker und ein oder zwei Handys.
 2. **Handys koppeln.** Jede Kamera zeigt einen QR-Code. Mit dem Handy scannen – die Kamera läuft im Browser, ohne App.

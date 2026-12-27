@@ -335,7 +335,7 @@
       "faq": "FAQ",
       "newsletter": "Newsletter",
       "feedback": "Feedback",
-      "videoRequest": "Video access",
+      "videoRequest": "Video request",
       "tacticsBoard": "Tactics board",
       "handballStats": "Handball statistics",
       "schedule": "Fixtures & attendance",
@@ -1871,7 +1871,7 @@
         },
         {
           "question": "Is there a free handball statistics app?",
-          "answer": "Yes. Statix’s Basic tier stays free forever – live recording, schedule, squad cards and live ticker for one team, with no credit card. From 1 January 2027 paid app and video tiers are added; anyone who registers before then keeps the Coach plan free until 30 June 2027. What each tier costs is on the pricing page."
+          "answer": "Yes. Statix’s Basic tier stays free forever – live recording, schedule, squad cards and live ticker for one team, with no credit card. Since 1 January 2027 there are also paid app and video tiers; accounts created before then keep the Coach plan free until 30 June 2027. What each tier costs is on the pricing page."
         },
         {
           "question": "Do I need any technical knowledge?",
@@ -1902,8 +1902,12 @@
           "answer": "Privacy is built in: player names are pseudonymised before any data reaches an AI – the analysis works with neutral identifiers instead of real names. You can delete AI reports at any time, and you decide which analyses you share."
         },
         {
+          "question": "Can I analyse match videos with Statix too?",
+          "answer": "Yes, with a video tier. You upload the recording and set the two throw-offs – after that every action recorded live sits in the video as a scene. You tag further scenes, search across all matches, show them in briefing mode and send them to individual players; for every scene you see whether it was watched and understood. You book Video Basic and Video Team on the pricing page."
+        },
+        {
           "question": "How much does Statix cost?",
-          "answer": "Nothing until 31 December 2026: register at app.statix-app.de and track your first game with no commitment and no credit card. From 1 January 2027 Basic stays free, and paid app tiers plus video tiers for every team you lead as head coach are added – the prices are on the pricing page. Create an account before then and you keep the Coach plan free until 30 June 2027. Want to look around first? The live demo runs without an account."
+          "answer": "Getting started costs nothing: register at app.statix-app.de and track your first game with no credit card. Basic stays free forever; on top there are paid app tiers and video tiers for every team you lead as head coach – the prices are on the pricing page. Accounts created before 1 January 2027 keep the Coach plan free until 30 June 2027. Want to look around first? The live demo runs without an account."
         },
         {
           "question": "Who is behind Statix?",
@@ -1939,10 +1943,14 @@
     },
     "more": {
       "kicker": "And also",
-      "title": "Tournaments and your coaching staff",
+      "title": "Video, tournaments and your coaching staff",
       "description": "Everything beyond the single game – without switching to another tool for it.",
       "linkLabel": "Every feature in detail",
       "points": [
+        {
+          "title": "Video analysis",
+          "description": "Actions recorded live sit in the match video as scenes. Tag, search across all matches, brief the team and send scenes to players – with a video tier."
+        },
         {
           "title": "Tournaments",
           "description": "Set up a tournament with several teams and start live games straight from the schedule – the standings update themselves after every result."
@@ -2128,36 +2136,38 @@
     "missingCategory": "Please choose what your feedback is about."
   },
   "videoRequestPage": {
-    "metaTitle": "Request video access",
-    "kicker": "Video beta",
-    "title": "Have video enabled for your account",
-    "description": "Video tagging, the livestream and the analysis from the picture are finished enough to work with – and run as a closed beta until the launch, enabled by hand per account. One request, one minute, and we get back to you personally.",
-    "mailSubject": "Video access for my Statix account",
+    "metaTitle": "Request Video Analysis",
+    "kicker": "Video in Statix",
+    "title": "Request Video Analysis – or ask a question about video",
+    "description": "You book Video Basic and Video Team straight on the pricing page. This form is for everything else: Video Analysis with running paths and ball detection from the picture, which is still in progress, video for the whole club, or a question before you buy. We get back to you personally.",
+    "bookCta": "Book Video Basic or Team",
+    "mailSubject": "Question about video in Statix",
     "contactLabel": "Who is asking?",
     "namePlaceholder": "Your name",
-    "emailPlaceholder": "E-mail of your Statix account",
-    "emailHint": "The account under exactly this address is the one we enable. No account yet? Register free at {app} first – with the same address.",
+    "emailPlaceholder": "Your e-mail address",
+    "emailHint": "If you already have a Statix account, it is best to use its address. You can create an account for free at {app}.",
     "teamLabel": "Team and club",
     "teamPlaceholder": "e.g. Women 1, VfL Musterstadt",
-    "tierLabel": "Which video tier do you have in mind?",
+    "tierLabel": "What is it about?",
     "tiers": {
       "basis": "Video Basic",
       "team": "Video Team",
       "analyse": "Video Analysis",
+      "club": "Video for the club",
       "unsure": "Not sure yet"
     },
-    "tierHint": "A direction, not an order – what sets the tiers apart is on the <pricing>pricing page</pricing>. During the beta the video costs nothing.",
+    "tierHint": "A request, not an order. You can book Video Basic and Video Team yourself right away – what sets the tiers apart and what they cost is on the <pricing>pricing page</pricing>.",
     "messageLabel": "How do you film, what are you planning?",
     "messagePlaceholder": "One phone at the centre line or two? Match videos for the review, a livestream for the parents, running paths from the picture? Anything that helps us judge what you need.",
     "optional": "(optional)",
-    "button": "Request access",
+    "button": "Send request",
     "pending": "Sending…",
     "privacyPrefix": "I accept the",
     "privacyLink": "privacy policy",
     "privacySuffix": "and agree to the processing of my data.",
     "note": "We use your details solely to handle your request.",
     "successTitle": "Request sent!",
-    "successDescription": "Thank you – a confirmation is on its way. We read every request ourselves and get back to you as soon as your account is enabled.",
+    "successDescription": "Thank you – a confirmation is on its way. We read every request ourselves and get back to you personally.",
     "errorTitle": "Sending failed",
     "invalidEmail": "Please enter a valid e-mail address.",
     "next": {
@@ -2168,17 +2178,17 @@
           "title": "A person reads the request",
           "body": "No queue, no robot: we read who you are and how you film, and get in touch directly if anything is unclear."
         },
-        "enable": {
-          "title": "Your account is enabled",
-          "body": "As soon as there is room in the beta, we switch video on for the account under your address – for every team in which you are head coach."
+        "answer": {
+          "title": "You get a personal answer",
+          "body": "On Video Analysis we tell you honestly what already works and what does not. For a club we work out how many teams film and how much storage you need."
         },
-        "feedback": {
-          "title": "You give feedback",
-          "body": "The beta lives on what comes back from the hall. Tell us what gets in the way – it ends up in the next version."
+        "start": {
+          "title": "You do not have to wait",
+          "body": "Uploading, tagging, briefing and sending scenes already works with Video Basic, panorama and livestream with Video Team – you book both on the pricing page."
         }
       },
-      "taggingLink": "What video tagging can do today",
-      "livestreamLink": "What the livestream can do today"
+      "taggingLink": "What video tagging can do",
+      "livestreamLink": "What the livestream can do"
     }
   },
   "sportWaitlistPage": {
@@ -2264,7 +2274,7 @@
       "kicker": "Pricing & costs",
       "titleLead": "Pricing for the handball statistics app",
       "titleBrand": "Statix",
-      "lede": "Statix is one product with two dials: the app tier – Basic stays free forever, Coach costs €79 and Pro €149 per season – and, if you film, a video tier for every team you lead as head coach. Bookable from {launchDate}. Register before then and you keep the Coach plan free until {founderFreeUntil}.",
+      "lede": "Statix is one product with two dials: the app tier – Basic stays free forever, Coach costs €79 and Pro €149 per season – and, if you film, a video tier for every team you lead as head coach. Bookable since {launchDate}. Accounts created before then keep the Coach plan free until {founderFreeUntil}.",
       "ctaPrimary": "Register free now",
       "ctaSecondary": "Live demo, no account",
       "configureLink": "Or put your plan together right away",
@@ -2365,9 +2375,10 @@
             "name": "Video Basic",
             "audience": "For match video as a weekly routine",
             "highlights": [
-              "Tagging bench, playlists, clips to players",
-              "Team library, briefing mode",
-              "Video runs in sync with the match log"
+              "Actions recorded live sit in the video as scenes",
+              "Tagging, playlists, search across all matches, lineup filter",
+              "Scenes to players – with “watched” and “understood”",
+              "Team library, briefing mode"
             ]
           },
           {
@@ -2386,15 +2397,12 @@
         "creditsMonth": "{credits} credits per month",
         "noCredits": "no credits",
         "creditsTitle": "Compute credits",
-        "creditsText": "One credit is one hour on a graphics card in the EU – for panorama, follow-cam, running paths or ball detection. Trial runs cost nothing, and runs that finally fail are credited back.",
+        "creditsText": "Credits pay for jobs on a graphics card in the EU: panorama, follow-cam version, downsizing and burning in the score cost 1 credit per run, the follow-cam version from two 4K recordings 3. A livestream with a stitched panorama costs 1 credit per started hour of broadcast. Trial runs and failed runs cost nothing. If you book mid-season, you get the included credits pro rata.",
         "creditPacks": "Top up from Video Team: {smallCredits} credits for {smallPrice}, {largeCredits} credits for {largePrice}.",
-        "betaNote": "Video is a closed beta until {launchDate}. The analysis from the picture only ever suggests – it never creates a scene or a statistics entry on its own.",
-        "requestCta": "Request video access",
-        "requestHint": "Want to use the video before the launch? Request access for your account – during the beta it costs nothing.",
         "soon": {
           "name": "Video Analysis",
           "badge": "On request · in progress",
-          "text": "Player tracks, heatmaps and ball detection from the footage are still being built – this tier can't be booked on 1 January. If you'd like to try it, just ask.",
+          "text": "Player tracks, heatmaps and ball detection from the footage are still being built – this tier cannot be booked yet. If you would like to try it, just ask.",
           "cta": "Request analysis"
         }
       },
@@ -2422,8 +2430,6 @@
         "buyLocked": "Bookable from {launchDate}",
         "register": "Register for free",
         "registerFounder": "Register free now and secure grandfathering",
-        "requestVideo": "Request video access",
-        "requestVideoHint": "Until the launch the video runs as a closed beta: enabled per account, on request and free of charge.",
         "previewBadge": "Checkout preview",
         "mobileToday": "today",
         "jump": "Summary"
@@ -2697,7 +2703,7 @@
       "video": {
         "id": "video",
         "title": "Video",
-        "note": "Every video tier applies to every team you lead as head coach – they share storage and credits – and includes App Basic. The analysis from the picture runs on a rented graphics card in the EU and only ever suggests – it never creates a scene or a statistics entry on its own.",
+        "note": "Every video tier applies to every team you lead as head coach – they share storage and credits – and includes App Basic. Panorama, follow-cam version and burned-in score are computed on a rented graphics card in the EU and cost credits.",
         "rows": [
           {
             "label": "Storage for recordings",
@@ -2708,7 +2714,7 @@
           },
           {
             "label": "Compute credits per season",
-            "hint": "On a monthly plan 3 or 15 per month; one credit is one GPU hour",
+            "hint": "3 per month on a monthly plan, pro rata mid-season; panorama, follow-cam, downsizing and burn-in 1 credit each, follow-cam from two 4K recordings 3",
             "basis": false,
             "team": "40",
             "analyse": "180"
@@ -2722,6 +2728,27 @@
           },
           {
             "label": "Tagging bench, playlists, clips to players",
+            "basis": true,
+            "team": true,
+            "analyse": true
+          },
+          {
+            "label": "Search across all matches, lineup filter",
+            "hint": "Scenes by action, player and by who was on court together – if the substitutions were logged",
+            "basis": true,
+            "team": true,
+            "analyse": true
+          },
+          {
+            "label": "Your own set plays with outcome",
+            "hint": "Note whether a play worked and filter by it",
+            "basis": true,
+            "team": true,
+            "analyse": true
+          },
+          {
+            "label": "Feedback on scenes you sent",
+            "hint": "“Watched” and “understood” for every scene",
             "basis": true,
             "team": true,
             "analyse": true
@@ -2760,7 +2787,7 @@
           },
           {
             "label": "Live stream",
-            "hint": "Live panorama costs credits",
+            "hint": "Live panorama: 1 credit per started hour of broadcast; a single phone needs no credits",
             "basis": false,
             "team": true,
             "analyse": true
@@ -2865,7 +2892,7 @@
       "items": [
         {
           "question": "What does Statix cost?",
-          "answer": "Nothing until {founderDeadline}. From {launchDate} there are two dials: the app tier – Basic stays free forever, Coach costs €79 per season or €9.90 per month, Pro €149 per season or €14.90 per month – and, if you film, a video tier for every team you lead as head coach (they share storage and credits): Video Basic €149, Video Team €399 per season (€14.90 and €39.90 per month); Video Analysis with running paths and ball detection is still in progress and available on request. Next to a video tier the app tier costs only the bundle price on a season: Coach €39, Pro €75. All prices are end prices."
+          "answer": "Since {launchDate} there are two dials: the app tier – Basic stays free forever, Coach costs €79 per season or €9.90 per month, Pro €149 per season or €14.90 per month – and, if you film, a video tier for every team you lead as head coach (they share storage and credits): Video Basic €149, Video Team €399 per season (€14.90 and €39.90 per month); Video Analysis with running paths and ball detection is still in progress and available on request. Next to a video tier the app tier costs only the bundle price on a season: Coach €39, Pro €75. All prices are end prices."
         },
         {
           "question": "I already use Statix – do I have to pay from January?",
@@ -2893,7 +2920,7 @@
         },
         {
           "question": "What do I need a video tier for, and what are compute credits?",
-          "answer": "For teams that film their matches. A video tier applies to every team you lead as head coach – they share storage and credits. Video Basic brings 100 GB of storage, tagging, playlists, clips to players and the team library, in sync with the match log. Video Team adds 300 GB, panorama from two cameras, the follow-cam version, the score overlay and live streaming. Running paths, heatmaps and ball detection (Video Analysis) are still in progress and on request only. The analysis from the picture runs on a graphics card; one credit is one hour of it. Video Team includes 40 credits per season (3 per month on a monthly plan); you can top up 10 for €19 or 30 for €49. Trial runs cost nothing, failed runs are credited back."
+          "answer": "For teams that film their matches. A video tier applies to every team you lead as head coach – they share storage and credits. Video Basic brings 100 GB of storage, tagging, search across all matches, playlists, clips to players with feedback and the team library, in sync with the match log. Video Team brings 300 GB of storage instead of 100, panorama from two cameras, the follow-cam version, the score overlay and live streaming. Running paths, heatmaps and ball detection (Video Analysis) are still in progress and on request only. Credits pay for jobs on a graphics card: panorama, follow-cam version, downsizing and burning in the score cost 1 credit each, the follow-cam version from two 4K recordings 3, a livestream with a stitched panorama 1 per started hour of broadcast. Video Team includes 40 credits per full season (pro rata mid-season, 3 per month on a monthly plan); you can top up 10 for €19 or 30 for €49. Trial runs and failed runs cost nothing."
         },
         {
           "question": "How do I buy a plan?",
@@ -2950,7 +2977,7 @@
       "titlePrefix": "What is",
       "titleBrand": "Statix",
       "titleSuffix": "?",
-      "lede": "Statix is the handball statistics app for coaches, clubs and teams: record matches live with a tap – goals, shots, saves, suspensions and substitutions – and get shooting percentages, shot maps, player values and AI analyses worked out automatically. Built in Germany, straight in the browser, works offline in the hall. Plus video analysis: tag match scenes, review them with the team and send clips to individual players (beta).",
+      "lede": "Statix is the handball statistics app for coaches, clubs and teams: record matches live with a tap – goals, shots, saves, suspensions and substitutions – and get shooting percentages, shot maps, player values and AI analyses worked out automatically. Built in Germany, straight in the browser, works offline in the hall. Plus video analysis: tag match scenes, review them with the team and send clips to individual players – with a video tier.",
       "ctaFeatures": "See all features",
       "trust": [
         "Made in Germany",
@@ -2992,8 +3019,12 @@
           "value": "Web app in the browser – smartphone, tablet/iPad and laptop, works offline"
         },
         {
+          "label": "Languages",
+          "value": "German, English, Spanish, French and Polish"
+        },
+        {
           "label": "Price",
-          "value": "Basic free forever – paid tiers from 1 January 2027, from €79 per season"
+          "value": "Basic free forever – app tiers from €79, video tiers from €149 per season (end prices)"
         },
         {
           "label": "Developer",
@@ -3078,7 +3109,7 @@
         },
         {
           "question": "Is Statix free?",
-          "answer": "Nothing until 31 December 2026: register at {appUrl} and record your first match with no obligation and no credit card. From 1 January 2027 Basic stays at €0, Coach costs €79 per season and Pro €149; if you film, you add a video tier from €149 per season – for every team you lead as head coach. Anyone who registers before then keeps the Coach plan free for the whole 26/27 season, that is until 30 June 2027, and a founder price after that."
+          "answer": "Yes, in the Basic tier: it stays at €0 for good. Register at {appUrl} and record your first match with no credit card. Coach costs €79 per season and Pro €149; if you film, you add a video tier from €149 per season – for every team you lead as head coach. Accounts created before 1 January 2027 keep the Coach plan free for the whole 26/27 season, that is until 30 June 2027, and a founder price after that."
         },
         {
           "question": "How can I try Statix?",
@@ -5018,16 +5049,19 @@
     "statusLabel": {
       "live": "Available",
       "beta": "In progress",
-      "onRequest": "On request"
+      "onRequest": "On request",
+      "videoTier": "Video tier"
     },
     "statusHint": {
       "live": "Finished and enabled for every account.",
       "beta": "Being built right now. Already usable for selected teams, not yet visible to everyone else.",
-      "onRequest": "Finished, but set up for you rather than created yourself."
+      "onRequest": "Finished, but set up for you rather than created yourself.",
+      "videoTier": "Finished and bookable – part of a video tier, not of the free Basic tier."
     },
     "stateNote": {
       "beta": "In progress — being built and not yet enabled for every account.",
-      "onRequest": "Set up for the club rather than created yourself."
+      "onRequest": "Set up for the club rather than created yourself.",
+      "videoTier": "Bookable as part of a video tier, not included in the free Basic tier."
     },
     "newLabel": "New",
     "items": [
@@ -5050,7 +5084,7 @@
           },
           {
             "term": "Recording depth",
-            "value": "Quick, normal or detailed"
+            "value": "Quick, normal or detailed – detailed with the run to the shot drawn in"
           },
           {
             "term": "Runs on",
@@ -5076,7 +5110,7 @@
           },
           {
             "title": "Set the shot position when there is time",
-            "body": "One tap on the court graphic fixes where the shot came from, a second one which corner of the goal. Both are optional: without the position only the shot map is missing, not a number."
+            "body": "One tap on the court graphic fixes where the shot came from, a second one which corner of the goal. Both are optional: without the position only the shot map is missing, not a number. In detailed mode you swipe the shooter’s run onto the court instead: the end of the line is where the shot was taken."
           },
           {
             "title": "Straighten it out after the match",
@@ -5100,7 +5134,7 @@
         "limits": [
           "The opponent is more than noise: during live recording and while scouting, Statix records opposing shots with jersey number, shot position and goal corner – giving you shot charts per opposing player. If you only want your own team, simply skip it.",
           "One match is recorded by one person. Two devices on the same match at once are not provided for, because two recordings inevitably drift apart.",
-          "Live recording comes from a person who saw the action. Analysis from the video picture (running paths, ball, beta) only suggests and never creates a stat entry on its own."
+          "Live recording comes from a person who saw the action – the run to the shot is drawn, not measured, too. Running paths and ball from the video picture (Video Analysis) are still in progress, only suggest and never create a stat entry on their own."
         ],
         "faq": [
           {
@@ -5118,6 +5152,10 @@
           {
             "question": "Do I need a tablet?",
             "answer": "No. Statix runs on a phone just as it does on a tablet, iPad or laptop. A tablet is more comfortable because more of the squad is visible at once — necessary it is not."
+          },
+          {
+            "question": "Can I record running paths as well?",
+            "answer": "Yes, the run to the shot: in detailed mode you put your finger down where the shooter’s run starts and drag to where she shoots. Statix keeps the path and the shooting point and derives the shot zone for the shot map and xG from it. The path then appears in the match log; the map with every run per player belongs to the Coach app tier, like the heatmaps. Runs without a shot are not recorded."
           }
         ]
       },
@@ -5235,6 +5273,10 @@
           {
             "term": "Installation",
             "value": "Straight from the browser, without an app store"
+          },
+          {
+            "term": "Languages",
+            "value": "German, English, Spanish, French and Polish"
           }
         ],
         "steps": [
@@ -5381,8 +5423,8 @@
         ],
         "facts": [
           {
-            "term": "Status",
-            "value": "Beta — being built, not yet for every account"
+            "term": "Tier",
+            "value": "From Video Team"
           },
           {
             "term": "Cameras",
@@ -5425,7 +5467,7 @@
         ],
         "capabilities": {
           "title": "What else comes with the livestream",
-          "intro": "The overlay and the panorama are what people see. Around them is everything that carries a match day in the hall — all part of the same beta.",
+          "intro": "The overlay and the panorama are what people see. Around them is everything that carries a match day in the hall — all in the same tier.",
           "groups": [
             {
               "name": "Record & send",
@@ -5564,7 +5606,7 @@
           }
         ],
         "limits": [
-          "The livestream is being built and is limited to selected accounts while that lasts. If you don't see it yet, you can keep publishing the live ticker for the same game — each game has either a ticker or a livestream.",
+          "The livestream comes with Video Team, not with the free Basic tier – there you publish the live ticker for the same game. Each game has either a ticker or a livestream. The stitched panorama uses one compute credit per started hour of broadcast and runs for four hours at most; with a single phone you stream without credits.",
           "Live doesn't mean simultaneous: with one phone the picture runs a few seconds behind the hall, and the stitched panorama another 10 to 20 seconds on top, because it's first built on a GPU.",
           "The phones need upload bandwidth, via Wi-Fi or mobile data. If it isn't enough, the resolution drops first, then the frame rate — and without a connection the phone keeps recording and uploads later. Over a whole game, a power socket or power bank is part of the setup.",
           "Overlay and rates come from the live recording. If nobody records, the picture still runs, but nothing shows up in it that wasn't tapped.",
@@ -5588,8 +5630,8 @@
             "answer": "It lands in the video library as a match video, already synced to the game clock. You can jump straight to any recorded action, watch or download the game with the score overlay, tag scenes and send clips to players."
           },
           {
-            "question": "Can I use the livestream today?",
-            "answer": "Only if your account has been enabled for the video beta. The livestream is currently being built and tested with a few teams. If you want to take part, request access on the “Request video access” page – a short form, and we get back to you personally."
+            "question": "How do I get the livestream?",
+            "answer": "With the Video Team tier. You put it together on the pricing page, sign in to the app and pay there. After that the livestream is in the live control room of every team you lead as head coach."
           }
         ]
       },
@@ -5657,7 +5699,7 @@
         ],
         "limits": [
           "Statix calculates from what was recorded. Tap only goals and you get no shooting percentage — that is not a gap, that is arithmetic.",
-          "Statix does not measure running paths, distances or load. That needs sensors, not a thumb on the sideline.",
+          "Statix does not measure distances, speed or load. That needs sensors, not a thumb on the sideline. The run to the shot you draw in yourself, in the detailed recording mode.",
           "There is no comparison with other clubs. The point of reference is your own season."
         ],
         "faq": [
@@ -6138,7 +6180,7 @@
         "name": "Video & tagging",
         "short": "Video tagging",
         "headline": "A recording turns into a question",
-        "summary": "Upload match recordings, tag scenes, filter by action and player, and send edits to individual players.",
+        "summary": "Upload match recordings, find actions recorded live as scenes in the video, tag, filter across all matches and send edits to individual players.",
         "tagline": "The recording is on the phone anyway. Tagged, it becomes a question you can ask: \"every fast break against a 5-1\".",
         "intro": [
           "Video tagging is the workbench next to the statistic. You upload the recording of a match and lay scenes on top of it: shot, turnover, defensive action, save, suspension, game situation. Every scene is an interval in the video plus the note of what happened in it — and who.",
@@ -6147,8 +6189,8 @@
         ],
         "facts": [
           {
-            "term": "Status",
-            "value": "Beta — being built, not yet for every account"
+            "term": "Tier",
+            "value": "From Video Basic; score overlay, panorama and follow-cam from Video Team"
           },
           {
             "term": "Scenes",
@@ -6164,7 +6206,7 @@
           },
           {
             "term": "Passing on",
-            "value": "Clips to a player or the coaching staff, a library for the squad"
+            "value": "Clips to a player or the coaching staff, with “watched” and “understood” per scene; a library for the squad"
           },
           {
             "term": "Usable without a match",
@@ -6191,7 +6233,7 @@
         ],
         "capabilities": {
           "title": "The video area does more than tagging",
-          "intro": "Tagging is the workbench. Around it sits everything a recording needs on its way from the phone to the changing room — and everything that happens to it afterwards. All of it is part of the same beta.",
+          "intro": "Tagging is the workbench. Around it sits everything a recording needs on its way from the phone to the changing room — and everything that happens to it afterwards. Whatever starts with Video Team says so; everything else is already in Video Basic.",
           "groups": [
             {
               "name": "Recording",
@@ -6224,8 +6266,12 @@
               "intro": "What the workbench does beyond action, player and context.",
               "items": [
                 {
-                  "name": "Your own set plays",
-                  "body": "The team's playbook: name a play once, tap it on the video and note whether it worked."
+                  "name": "Live actions are already in the video",
+                  "body": "What you recorded during the match – goals, shots, saves, suspensions – sits on the timeline as scenes by itself once you have set the two throw-offs. With a livestream recording even that is already done."
+                },
+                {
+                  "name": "Your own set plays with outcome",
+                  "body": "The team's playbook: name a play once, tap it on the video and note whether it worked. The filter counts how often it came off and how often it did not."
                 },
                 {
                   "name": "Your own tags",
@@ -6240,8 +6286,12 @@
                   "body": "Every button tells you beforehand how many scenes lie behind it. Shot and goal maps filter by zone, just like in the statistics."
                 },
                 {
-                  "name": "Scenes across all matches",
-                  "body": "One question put to every video of the season instead of one — saved as a playlist for the whole squad."
+                  "name": "Search across all matches",
+                  "body": "Every one-on-one of a player, from every match of the season: one question put to all videos instead of one. The hits play match by match and can be saved as a playlist or sent."
+                },
+                {
+                  "name": "Lineup filter",
+                  "body": "Who was on court together – and in which position? Statix shows every action with that lineup or plays the full minutes. For this the substitutions have to be logged during the match."
                 },
                 {
                   "name": "Match log from the video",
@@ -6255,7 +6305,7 @@
               "items": [
                 {
                   "name": "Score overlay",
-                  "body": "Score, match minute and shirt colours over the picture like a broadcast, plus a card for goals, saves and time-outs."
+                  "body": "Score, match minute and shirt colours over the picture like a broadcast, plus a card for goals, saves and time-outs. From Video Team."
                 },
                 {
                   "name": "Briefing mode",
@@ -6266,8 +6316,8 @@
                   "body": "How many seconds run before and after a scene is set once per device."
                 },
                 {
-                  "name": "Deliveries",
-                  "body": "Send scenes to a player or the coaching staff, the whole match if you like and with download. The list shows who opened it."
+                  "name": "Sent scenes with feedback",
+                  "body": "Send single scenes or a whole selection to a player or the coaching staff, the whole match if you like and with download. For every scene you see whether it was watched – and whether the player tapped “Understood”."
                 },
                 {
                   "name": "Squad library",
@@ -6275,18 +6325,28 @@
                 },
                 {
                   "name": "Download",
-                  "body": "The whole video or only the scenes of a selection as MP4 — with the score burned in, if you want."
+                  "body": "The whole video or only the scenes of a selection as MP4 — from Video Team with the score burned in, if you want."
                 }
               ]
             },
             {
-              "name": "Analysis from the picture",
-              "intro": "The youngest part, computed on a rented graphics card in the EU. What it finds are suggestions.",
+              "name": "With two cameras",
+              "intro": "From Video Team. Computed on a rented graphics card in the EU; a run costs compute credits.",
               "items": [
                 {
-                  "name": "Court calibration",
-                  "body": "Set distinctive points of the court in a still frame — from then on every pixel is a place in court metres."
+                  "name": "Panorama from two cameras",
+                  "body": "Two cameras, one for each half of the hall, are stitched into one picture of the whole court."
                 },
+                {
+                  "name": "Follow-cam version",
+                  "body": "The panorama becomes a panning frame like on television that follows play by itself."
+                }
+              ]
+            },
+            {
+              "name": "Video Analysis: still in progress",
+              "intro": "This tier cannot be booked yet, only requested. What it finds in the picture are suggestions.",
+              "items": [
                 {
                   "name": "Running paths & heatmaps",
                   "body": "Every person in the picture is tracked, with distance, speed and heatmap. Statix suggests which player it is; you confirm."
@@ -6296,12 +6356,8 @@
                   "body": "Ball flights are detected and split into shots and passes. Where a shot arrives in the goal is suggested as a zone."
                 },
                 {
-                  "name": "Panorama from two cameras",
-                  "body": "Two cameras, one for each half of the hall, are stitched into one picture of the whole court."
-                },
-                {
-                  "name": "Follow-cam version",
-                  "body": "The panorama becomes a panning frame like on television, steered by the running paths and the ball."
+                  "name": "Court calibration",
+                  "body": "Set distinctive points of the court in a still frame — from then on every pixel is a place in court metres."
                 }
               ]
             }
@@ -6338,16 +6394,16 @@
           }
         ],
         "limits": [
-          "The feature is being built. It is limited to selected accounts while that lasts — not as a sales tier, but because an unfinished upload path in front of every team produces real money and orphaned files.",
+          "Video is not part of the free Basic tier. Uploading, tagging, briefing and sending come with Video Basic; score overlay, panorama, follow-cam version and livestream with Video Team.",
           "A tag moves no number. The statistic comes from live recording; tagged scenes are a reading of the video. The one exception is \"match log from the video\" — and that can only be switched on for a match that has no log yet.",
           "Jump marks from live recording, the score overlay and power play or short-handed phases only exist for a video that has been lined up with the match clock.",
-          "Tagging is done by hand. The analysis from the picture detects people and ball flights but only turns them into suggestions — it never creates a scene or an entry in the statistics by itself.",
-          "The analysis from the picture needs a court calibration; the point of impact in the goal also needs the two upper goal corners."
+          "Tagging is done by hand, on top of the actions recorded live. Statix does not detect scenes from the picture automatically: the analysis from the picture (Video Analysis) is still in progress and only makes suggestions.",
+          "The lineup filter needs logged substitutions, the score overlay a recorded match. Without live recording there is still tagging by hand."
         ],
         "faq": [
           {
-            "question": "Can I use video tagging today?",
-            "answer": "Only if your account is enabled for it. The function is being built right now and runs with a few teams who give feedback. If you want to be part of it, request access on the “Request video access” page – a short form, and we get back to you personally."
+            "question": "How do I get video tagging?",
+            "answer": "With a video tier, starting with Video Basic. You put it together on the pricing page, sign in to the app and pay there; after that you can upload. The tier applies to every team you lead as head coach, and your assistant coach works with it there."
           },
           {
             "question": "What is the difference between a tag and a recorded action?",
@@ -6356,6 +6412,10 @@
           {
             "question": "Does a player see the whole match when I send her scenes?",
             "answer": "Not when you send her scenes: a delivery serves only the pieces of the video those scenes cover. For everything else there is no address — not merely no button, but no reachable place. She only sees the whole match if you deliberately send it to her as the whole video or release it to the squad."
+          },
+          {
+            "question": "Can I tell whether a player has watched her scenes?",
+            "answer": "Yes. A scene counts as watched once it has played almost to the end – just opening it is not enough. The player can also tap “Understood”. You see both for every scene. There is no text reply."
           },
           {
             "question": "How much storage does a match need?",
@@ -6377,8 +6437,8 @@
         ],
         "facts": [
           {
-            "term": "Status",
-            "value": "Beta — being built, not yet for every account"
+            "term": "Tier",
+            "value": "From Video Basic"
           },
           {
             "term": "Way in",
@@ -6438,7 +6498,7 @@
           }
         ],
         "limits": [
-          "Briefing mode is part of the video beta and limited to selected accounts while the video area is being built.",
+          "Briefing mode belongs to the video tiers and is included from Video Basic, not in the free Basic tier.",
           "Drawings are not saved. They belong to the still and disappear as soon as the video plays on or the clip changes – a prepared briefing is drawn again in front of the team.",
           "A clip you send arrives without drawings. To pass the drawings on, record the briefing.",
           "The picture is recorded, not the screen – a slide or a second window does not come along. Until it is uploaded the recording lives in the browser’s memory; close the tab before that and it is gone.",
@@ -6459,8 +6519,8 @@
             "answer": "Through “Record”: picture, drawings and your voice become a video stored with the match. Once it is processed, send it to individual players from its page or share it with the team."
           },
           {
-            "question": "Can I use briefing mode today?",
-            "answer": "Only if your account is enabled for the video beta. The video area is being built with a few teams right now. Request access on the “Request video access” page – a short form, and we get back to you personally."
+            "question": "Which tier includes briefing mode?",
+            "answer": "From Video Basic, together with tagging, playlists and sent clips. You book the tier on the pricing page; it applies to every team you lead as head coach. Your assistant coach uses it there too."
           }
         ]
       },
@@ -7328,7 +7388,7 @@
         ],
         "limits": [
           "Sponsors only appear where a match is public – in the live ticker or in the livestream. A private match shows no advertising.",
-          "The spot in the livestream picture only exists with the livestream, and that is still in beta.",
+          "The spot in the livestream picture only exists with the livestream, and that belongs to the Video Team tier.",
           "You are responsible for the logos: free of third-party rights, no advertising for gambling, alcohol or tobacco. A label such as “presented by” is always shown.",
           "Statix does not broker sponsors and does no billing. What a spot costs is something you agree with the sponsor."
         ],
@@ -7433,7 +7493,7 @@
       "titleLead": "Every",
       "titleHighlight": "feature",
       "titleTail": "of Statix",
-      "lede": "{count} features, each with a page of its own: what it does, how it feels in the hall, real captures from the app — and what it expressly cannot do. A few of them are being built right now and are marked as such.",
+      "lede": "{count} features, each with a page of its own: what it does, how it feels in the hall, real captures from the app — and what it expressly cannot do. Whatever belongs to a video tier is marked.",
       "groupNavLabel": "Feature groups",
       "priceCta": "What does it cost?",
       "groupCounter": "{index} of {total}",
@@ -7443,11 +7503,11 @@
       "faq": [
         {
           "question": "Are all features included in the free access?",
-          "answer": "Until 31 December 2026, yes: Statix has not been switched to a subscription yet, so every finished feature is open to every account. From 1 January 2027 there are three app tiers and, for a team that films, three video tiers — recording, the calendar and the squad cards stay complete in every app tier, the computation-heavy features move into the paid ones. The cut is set out on the pricing page."
+          "answer": "No. Recording, the calendar and the squad cards are complete in every app tier, including the free Basic one. Other features belong to the Coach or Pro app tiers, and for a team that films there are the video tiers Video Basic and Video Team. The cut is set out on the pricing page."
         },
         {
-          "question": "What does \"In progress\" mean on a feature?",
-          "answer": "That it is being built and runs with a few teams who give feedback. A new account does not see it. We list it anyway, because it is visible in the app and because a feature list that keeps quiet about the state is caught out on the first click."
+          "question": "What does “Video tier” mean on a feature?",
+          "answer": "That it is finished and belongs to a video tier you book on top of the app tier. Tagging and briefing come with Video Basic, the livestream with Video Team. Running paths and ball detection from the picture (Video Analysis) are still in progress and on request only."
         },
         {
           "question": "What does \"On request\" mean?",
@@ -7476,8 +7536,8 @@
       "title": "What is being built right now",
       "description": "Statix grows out of what comes back from the hall. What is not finished yet still stands here — as what it is.",
       "cardCta": "What works already, and what does not",
-      "contact": "Do you want to be in early on one of these features and give feedback? The waiting list is a short form – <request>request access</request>.",
-      "requestCta": "Request video access"
+      "contact": "Do you want to be in early on one of these features and give feedback? Write to us with the short form – <request>send a request</request>.",
+      "requestCta": "Send a request"
     },
     "detail": {
       "breadcrumbLabel": "Breadcrumbs",
@@ -7485,7 +7545,7 @@
       "breadcrumbFeatures": "Features",
       "groupFallback": "Feature",
       "allFeaturesCta": "All features",
-      "requestCta": "Request access",
+      "planCta": "Choose a video tier",
       "overviewKicker": "What it is about",
       "factsTitle": "In short",
       "shotsKicker": "From the app",
@@ -7775,9 +7835,9 @@
       "titleHighlight": "Handball video analysis",
       "titleTail": "from match footage to team briefing",
       "lede": "Handball video analysis means filming the match, marking the scenes that decided it and showing them to the team or to a single player so that something changes in the next training session. This page shows how that works without a staff of analysts – with a phone, a tripod and software that brings video and statistics together.",
-      "ctaPrimary": "Request access to the video beta",
+      "ctaPrimary": "Video tiers and prices",
       "ctaSecondary": "Start statistics for free",
-      "betaNote": "The video features of Statix are in a closed beta and are enabled for individual accounts on request. Live statistics are open to everyone.",
+      "tierNote": "The video features belong to the video tiers Video Basic and Video Team. Live statistics are permanently free in the Basic tier.",
       "trust": [
         "With a phone and a tripod",
         "Video and statistics in one",
@@ -7869,7 +7929,7 @@
           "name": "Handball app with statistics and video",
           "effort": "The statistics do the groundwork",
           "good": "Because every action from live recording already has a match time, the video is pre-sorted once synced: goals, saves and misses are jump marks, and the tags come from handball.",
-          "bad": "The head start only exists if statistics were kept during the match. In Statix the video features are still in a closed beta.",
+          "bad": "The head start only exists if statistics were kept during the match. In Statix video is a separate, paid tier.",
           "linkLabel": "See video tagging in Statix"
         }
       ]
@@ -7877,7 +7937,7 @@
     "showcase": {
       "kicker": "What it looks like",
       "title": "Video analysis in Statix",
-      "description": "Three stations from the app: the scenes as lanes, the briefing in full screen and the clip that reaches the player. The video features are in beta and are enabled on request.",
+      "description": "Three stations from the app: the scenes as lanes, the briefing in full screen and the clip that reaches the player. Actions recorded live are already in the video, the search runs across all matches, and for every scene you send you see “watched” and “understood”. All of it comes with Video Basic.",
       "items": [
         {
           "label": "The lanes: one half, sorted by action",
@@ -7913,11 +7973,15 @@
         },
         {
           "question": "Which software is suitable for handball video analysis?",
-          "answer": "To get started, a phone video, a video player and notes are enough. If you analyse regularly, you need software that uploads long recordings, marks scenes with handball tags, filters them, lets you draw during the briefing and sends clips to players. Statix combines this with live statistics; the video features are currently in a closed beta."
+          "answer": "To get started, a phone video, a video player and notes are enough. If you analyse regularly, you need software that uploads long recordings, marks scenes with handball tags, filters them, lets you draw during the briefing and sends clips to players. Statix combines this with live statistics: what was recorded during the match then sits in the video as a scene. You book the video features as a separate video tier."
         },
         {
           "question": "Is there free handball video analysis?",
-          "answer": "Yes, with limits: filming with a phone, playing it back in a free player and noting match times on a list costs nothing but time. In Statix, live statistics are permanently free in the Basis tier; the video features belong to the paid video tiers and are currently enabled on request."
+          "answer": "Yes, with limits: filming with a phone, playing it back in a free player and noting match times on a list costs nothing but time. In Statix, live statistics are permanently free in the Basic tier; the video features belong to the paid video tiers."
+        },
+        {
+          "question": "What does video analysis in Statix cost?",
+          "answer": "Video Basic costs €149 per season or €14.90 per month, Video Team €399 per season or €39.90 per month – each for every team you lead as head coach, App Basic included. A season runs from 1 July to 30 June and renews every 1 July; if you book in between, you first pay for the rest by started months, and from April to June only the monthly plan is available. These are end prices; no VAT is shown under § 19 UStG. What each tier contains is on the pricing page."
         },
         {
           "question": "Where do I put the camera for handball video analysis?",
@@ -7937,15 +8001,15 @@
         },
         {
           "question": "Does Statix detect scenes in the video automatically?",
-          "answer": "The jump marks in Statix come from the live statistics, not from the picture. Analysis from the picture – running paths, ball flight, a panorama from two cameras – is the youngest part of the beta and only makes suggestions; a scene or a statistics entry is never created on its own."
+          "answer": "No. The jump marks in Statix come from the live statistics, not from the picture. Running paths and ball detection from the picture (Video Analysis) are still in progress, on request only, and merely make suggestions; a scene or a statistics entry is never created on its own."
         }
       ]
     },
     "cta": {
-      "kicker": "Video beta",
+      "kicker": "Video in Statix",
       "title": "Statistics first, then every scene at the push of a button",
-      "description": "Live statistics are free for everyone today – and they are what later finds every scene in the video. We are currently enabling the video features for selected accounts.",
-      "linkLabel": "Request access to the video beta"
+      "description": "Live statistics are free in the Basic tier – and they are what later finds every scene in the video. If you film, you add a video tier.",
+      "linkLabel": "See video tiers and prices"
     }
   },
   "fineCatalogPage": {

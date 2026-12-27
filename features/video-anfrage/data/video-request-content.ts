@@ -1,12 +1,11 @@
 /**
- * Shared vocabulary of the video access request.
+ * Shared vocabulary of the video request.
  *
- * The video area — tagging bench, livestream, analysis from the picture — is
- * finished enough to run, but it runs as a closed beta: an account sees it
- * only once it is on the app's allowlist. Until this form existed the site
- * said "schreib uns" in four places and offered no button; the request now has
- * its own route (`/video-anfrage`), and the pricing configurator, the two
- * video feature pages and the "in progress" band all point here.
+ * Since 1 January 2027 Video Basis and Video Team are booked on `/preise`. What
+ * is left for a form is everything that cannot be booked: the "Video Analyse"
+ * tier, which is still being built, video for a whole club, and a question
+ * before buying. The pricing configurator's "Video Analyse" card, the footer
+ * and older links point here (`/video-anfrage`).
  *
  * The ids live in this module because both ends need them: the client renders
  * the tiers as radio chips (labels from `videoRequestPage.tiers.*`, so the UI
@@ -19,14 +18,15 @@
 export const VIDEO_REQUEST_PAGE_PATH = '/video-anfrage';
 
 /**
- * The tier a visitor has in mind. The three paid video tiers of the price
- * list plus "unsure", which is the honest default for somebody who has only
- * just read that the video exists.
+ * What the request is about: one of the three video tiers, video for a club,
+ * or "unsure", the honest default. The two bookable tiers stay in the list for
+ * questions about them — and because links from before the launch carry them.
  */
 export const VIDEO_REQUEST_TIER_IDS = [
   'basis',
   'team',
   'analyse',
+  'club',
   'unsure',
 ] as const;
 
@@ -74,8 +74,8 @@ export function isVideoRequestSourceId(
 
 /**
  * The request page with the tier and the origin in the query, so a visitor who
- * has just picked "Video Team" in the configurator finds it preselected and
- * the team sees which page the request came from.
+ * comes from the "Video Analyse" card finds it preselected and the team sees
+ * which page the request came from.
  *
  * @param options.tier The video tier the visitor has in mind, if any.
  * @param options.source The page the button sits on.
@@ -113,6 +113,7 @@ export const VIDEO_REQUEST_TIER_EMAIL_LABELS: Record<
   basis: 'Video Basis',
   team: 'Video Team',
   analyse: 'Video Analyse',
+  club: 'Video für den Verein',
   unsure: 'Noch unklar',
 };
 

@@ -5,18 +5,17 @@ import PageSchema from '@/components/seo/page-schema';
 import { createPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = createPageMetadata({
-  title: 'Video-Freischaltung anfragen – Video-Tagging & Livestream in Statix',
+  title: 'Video Analyse anfragen – Fragen zum Video in Statix',
   description:
-    'Die Video-Funktionen von Statix – Video-Tagging, Livestream und Analyse aus dem Bild – laufen als geschlossene Beta. Frag hier die Freischaltung für dein Konto an; wir melden uns persönlich.',
+    'Video Basis und Video Team buchst du auf der Preisseite. Hier fragst du Video Analyse (noch in Arbeit) oder Video für den ganzen Verein an – oder stellst eine Frage vor dem Kauf.',
   path: VIDEO_REQUEST_PAGE_PATH,
   absoluteTitle: true,
   imagePath: '/video-tagging-spuren.png',
   keywords: [
-    'statix video freischaltung',
-    'statix video beta',
-    'handball video tagging anfrage',
-    'handball livestream app beta',
     'statix video anfrage',
+    'statix video analyse',
+    'handball laufwege aus video',
+    'handball video verein',
   ],
 });
 
@@ -26,14 +25,14 @@ export default function Page() {
       <PageSchema
         id='video-anfrage'
         type='WebPage'
-        name='Video-Freischaltung anfragen – Video-Tagging & Livestream in Statix'
-        description='Anfrageformular für die Video-Beta der Handball-Statistik-App Statix: Video-Tagging, Livestream und Analyse aus dem Bild für das eigene Konto freischalten lassen.'
+        name='Video Analyse anfragen – Fragen zum Video in Statix'
+        description='Anfrageformular der Handball-Statistik-App Statix für Video Analyse (Laufwege und Ballerkennung aus dem Bild, noch in Arbeit), Video für den ganzen Verein und Fragen vor dem Kauf.'
         path={VIDEO_REQUEST_PAGE_PATH}
         imagePath='/video-tagging-spuren.png'
         breadcrumbs={[
           { name: 'Startseite', path: '/' },
           {
-            name: 'Video-Freischaltung anfragen',
+            name: 'Video-Anfrage',
             path: VIDEO_REQUEST_PAGE_PATH,
           },
         ]}

@@ -67,23 +67,24 @@ screenshot and no navigation entry behind it.
 
 Every entry carries a `status`, and the site shows it:
 
-- **`live`** — finished, open to every account. Twenty of the twenty-three.
-- **`beta`** — being built, restricted to named accounts. Listed anyway, marked
-  "In Arbeit" on the card, in the hero and in `llms.txt`. Never described as
-  something a new account gets today. Currently: **Video‑Tagging**,
-  **Video‑Besprechung** and **Livestream**. All three carry a `requestPath`
-  to **`/video-anfrage`**, the one form for asking to have the video beta enabled for an account (name, the
-  account's e‑mail, squad, the tier in mind, a free line); the request mails
-  the team and a receipt to the visitor, nothing is stored. The pricing
-  configurator, the three video feature heroes and the "Was gerade gebaut wird" band
-  all link there — wherever the site says "closed beta" it also says how to
-  get in.
+- **`live`** — finished, open to every account.
+- **`videoTier`** — finished and bookable, but part of a paid video tier, so
+  never described as free. Marked "Video‑Stufe". Since 1.1.2027:
+  **Video‑Tagging** and **Video‑Besprechung** (from Video Basis) and
+  **Livestream** (from Video Team). All three carry a `planPath` to
+  `/preise#plaene`.
+- **`beta`** — being built. No feature carries it today. The unfinished tier
+  **Video Analyse** (running paths, heatmaps, ball detection from the picture)
+  is on request only, through **`/video-anfrage`** — the one form for what
+  cannot be booked: that tier, video for a whole club, a question before
+  buying. It mails the team and a receipt to the visitor, nothing is stored.
 - **`onRequest`** — finished, but set up for a club rather than self‑served.
   Currently: **Vereinsbereich**.
 
 The scope itself:
 
-- **Live erfassen:** 1‑tap capture, quick mode, shot position & 7‑m, 2‑minute
+- **Live erfassen:** in detail mode the shooter's run to the shot is swiped onto
+  the court by hand (map per player: app tier Trainer); 1‑tap capture, quick mode, shot position & 7‑m, 2‑minute
   timers, guided game assistant, post‑game action editing, offline, PWA install.
 - **Halten & Wischen** (new, marked `isNew`; the header spotlight moved on to
   the livestream on 2026‑10‑06):
@@ -133,7 +134,7 @@ The scope itself:
   their own side of the app — schedule with RSVPs, their own stats, surveys,
   fine account. A coach sees who is linked and can unlink; a player controls
   whether her name shows on public pages, and that overrides the team setting.
-- **Livestream — BETA, not generally available** (`/funktionen/handball-livestream`,
+- **Livestream — from Video Team** (`/funktionen/handball-livestream`,
   marked `isNew` and spotlighted in the header): stream a game from one phone
   (panned by hand) or two phones on a tripod at the centre line, stitched live
   into a panorama on a rented EU GPU with an automatic follow‑cam crop. Over
@@ -144,7 +145,7 @@ The scope itself:
   picture's frame time, so it survives rewinding. Viewers need a link or QR
   code, no account, no app. After the final whistle the recording lands in the
   video library already synced to the game clock (jump marks, overlay,
-  download with burned‑in score). Same allowlist as Video‑Tagging; per game
+  download with burned‑in score). Per game
   either ticker or livestream. Say the delay honestly: a few seconds with one
   phone, 10–20 s more for the stitched panorama. The rules live in the app
   repo (`docs/live-uebertragung.md`, `lib/live/`, viewer in liveStatixMatches).
@@ -165,24 +166,28 @@ The scope itself:
 - **Zusammenarbeit:** share games with other coaches (read‑only, by link/email,
   lands in their Statix inbox), invite a coaching staff, player surveys
   (no‑account answers), PDF export & revocable share links.
-- **Video & Tagging — BETA, not generally available:** upload a recording, sync
+- **Video & Tagging — from Video Basis:** upload a recording, sync
   it to the game clock, tag scenes (action + player + qualifiers such as phase,
   defence, strength, shot origin), read them as lanes, save filters as
-  playlists, and send one player a compilation of only her scenes. Gated to an
-  allowlist while it is built. Anything the site says about it must say that
-  too. Around the bench the area has grown — and `/funktionen/video-tagging`
+  playlists, and send one player a compilation of only her scenes. From Video Basis; score overlay,
+  panorama and follow-cam from Video Team. Actions captured live appear as
+  scenes once both throw-offs are set (no work at all for a livestream
+  recording). Around the bench the area has grown — and `/funktionen/video-tagging`
   lists it in `capabilities`: uploads in blocks, resumable, trimmed and
   rotated before upload; recordings of trainings; the team's own set plays and
   custom tags; power play / short-handed derived from the log; scene search
   across every video; building the match log from the video (only on a game
   without one); a TV-style score overlay; a briefing mode with drawing and
-  recording; clips to players or the coaching staff with open tracking; a
+  recording; clips to players or the coaching staff with per-scene feedback ("angesehen"
+  once it played almost to the end, "verstanden" tapped by the player; no text
+  reply); a lineup filter from the logged substitutions; set plays with outcome
+  — counted, the app shows NO success percentage, so never claim one; a
   squad library with optional download; MP4 download. The **analysis from the
-  picture** (court calibration, running paths & heatmaps, ball flight and
-  point of impact, two-camera panorama, follow-cam version) is the youngest
-  part: it runs on a rented GPU in the EU and only ever *suggests* — it never
-  creates a scene or a statistic entry by itself. Say so wherever it is named.
-- **Video‑Besprechung — BETA, same allowlist** (`/funktionen/video-besprechung`,
+  picture** (court calibration, running paths & heatmaps, ball flight) is the
+  tier Video Analyse: still being built, NOT bookable, only ever *suggests* and
+  never creates a scene or a statistic entry by itself. Panorama and follow-cam
+  are Video Team and do not need it.
+- **Video‑Besprechung — from Video Basis** (`/funktionen/video-besprechung`,
   `isNew`): the briefing mode at the end of the bench. The current selection
   plays full screen, clip by clip (auto-next or loop), with the clip list
   beside it. Drawing on the paused picture — pen, arrow, run, circle, zone,
@@ -197,7 +202,7 @@ The scope itself:
 - **Themenseite `/handball-videoanalyse`** (Nov 2026): the pillar for the
   head term "Handball-Videoanalyse" and its app/software/kostenlos variants.
   It answers the question first (workflow, software checklist, three ways)
-  and shows the beta last, with the request form as primary action. The
+  and shows the video area last, with the plan configurator as primary action. The
   feature page `video-tagging` keeps the tagging intent in its title so the
   two do not compete. The SEO and demo-footage plan (incl. the CC BY 3.0
   full match on Wikimedia Commons) lives in `features/handball-videoanalyse/PLAN.md`.
@@ -228,8 +233,10 @@ The scope itself:
   credits / 15 per month, court calibration, running paths, ball detection
   (beta), retraining). Next to any video tier the app tier costs the PACKAGE
   price on a season: Trainer 39 €, Pro 75 €. Monthly has no discount of any
-  kind. Credits top up from Video Team: 10 for 19 €, 30 for 49 € (a credit is
-  one GPU hour; trial runs free, failed runs refunded). Video is no longer part
+  kind. Credits top up from Video Team: 10 for 19 €, 30 for 49 € (cost per
+  run: panorama, follow-cam, downsizing, burn-in 1 each, follow-cam from two 4K
+  halves 3, live panorama 1 per started hour; trial and failed runs free;
+  included credits pro rata mid-season). Video is no longer part
   of Pro.
 - **The season rule belongs to the app.** A season runs 1 July – 30 June and
   renews every 1 July. Buying mid-season costs the rest by started months,

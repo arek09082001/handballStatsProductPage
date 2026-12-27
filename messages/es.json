@@ -335,7 +335,7 @@
       "faq": "Preguntas frecuentes",
       "newsletter": "Boletín",
       "feedback": "Opiniones",
-      "videoRequest": "Acceso al vídeo",
+      "videoRequest": "Solicitud de vídeo",
       "tacticsBoard": "Pizarra táctica",
       "handballStats": "Estadísticas de balonmano",
       "schedule": "Calendario y asistencia",
@@ -1871,7 +1871,7 @@
         },
         {
           "question": "¿Hay alguna app gratuita de estadísticas de balonmano?",
-          "answer": "Sí. El nivel Básico de Statix sigue siendo gratis para siempre: registro en directo, calendario, cartas de plantilla y ticker en directo para un equipo, sin tarjeta de crédito. A partir del 1 de enero de 2027 se añaden niveles de pago de app y de vídeo; quien se registre antes conserva el plan Entrenador gratis hasta el 30 de junio de 2027. Lo que cuesta cada nivel está en la página de precios."
+          "answer": "Sí. El nivel Básico de Statix sigue siendo gratis para siempre: registro en directo, calendario, cartas de plantilla y ticker en directo para un equipo, sin tarjeta de crédito. Desde el 1 de enero de 2027 hay además niveles de pago de app y de vídeo; las cuentas creadas antes conservan el plan Entrenador gratis hasta el 30 de junio de 2027. Lo que cuesta cada nivel está en la página de precios."
         },
         {
           "question": "¿Necesito conocimientos técnicos?",
@@ -1902,8 +1902,12 @@
           "answer": "La privacidad viene de serie: los nombres de los jugadores se seudonimizan antes de que ningún dato llegue a una IA; el análisis trabaja con identificadores neutros en lugar de nombres reales. Puedes borrar los informes de IA cuando quieras y tú decides qué análisis compartes."
         },
         {
+          "question": "¿Puedo analizar también vídeos de partidos con Statix?",
+          "answer": "Sí, con un nivel de vídeo. Subes la grabación y fijas los dos saques iniciales; a partir de ahí cada acción registrada en directo está en el vídeo como escena. Etiquetas más escenas, buscas en todos los partidos, las muestras en el modo charla y las envías a cada jugadora; en cada escena ves si se ha visto y entendido. Vídeo Básico y Vídeo Equipo se contratan en la página de precios."
+        },
+        {
           "question": "¿Cuánto cuesta Statix?",
-          "answer": "Hasta el 31 de diciembre de 2026, nada: regístrate en app.statix-app.de y registra tu primer partido sin compromiso y sin tarjeta de crédito. A partir del 1 de enero de 2027, Básico sigue siendo gratis y se añaden niveles de app de pago y niveles de vídeo para todos los equipos en los que eres entrenador jefe; los precios están en la página de precios. Quien cree una cuenta antes conserva el plan Entrenador gratis hasta el 30 de junio de 2027. Si prefieres mirar primero, prueba la demo en directo sin cuenta."
+          "answer": "Empezar no cuesta nada: regístrate en app.statix-app.de y registra tu primer partido sin tarjeta de crédito. Básico sigue siendo gratis para siempre; además hay niveles de app de pago y niveles de vídeo para todos los equipos en los que eres entrenador jefe; los precios están en la página de precios. Las cuentas creadas antes del 1 de enero de 2027 conservan el plan Entrenador gratis hasta el 30 de junio de 2027. Si prefieres mirar primero, prueba la demo en directo sin cuenta."
         },
         {
           "question": "¿Quién está detrás de Statix?",
@@ -1939,10 +1943,14 @@
     },
     "more": {
       "kicker": "Y además",
-      "title": "Torneos y tu cuerpo técnico",
+      "title": "Vídeo, torneos y tu cuerpo técnico",
       "description": "Todo lo que va más allá de un solo partido, sin cambiar de herramienta.",
       "linkLabel": "Todas las funciones en detalle",
       "points": [
+        {
+          "title": "Videoanálisis",
+          "description": "Las acciones registradas en directo están en el vídeo como escenas. Etiqueta, busca en todos los partidos, coméntalas en el vestuario y envíalas a las jugadoras, con un nivel de vídeo."
+        },
         {
           "title": "Torneos",
           "description": "Monta un torneo con varios equipos y arranca partidos en directo desde el propio calendario: la clasificación se actualiza sola tras cada resultado."
@@ -2128,36 +2136,38 @@
     "missingCategory": "Elige sobre qué es tu opinión."
   },
   "videoRequestPage": {
-    "metaTitle": "Solicitar acceso al vídeo",
-    "kicker": "Beta de vídeo",
-    "title": "Activar el vídeo para tu cuenta",
-    "description": "El etiquetado de vídeo, la retransmisión en directo y el análisis a partir de la imagen están lo bastante terminados para trabajar con ellos, y hasta el lanzamiento funcionan como beta cerrada que activamos a mano cuenta por cuenta. Una solicitud, un minuto, y te respondemos personalmente.",
-    "mailSubject": "Acceso al vídeo para mi cuenta de Statix",
+    "metaTitle": "Solicitar Vídeo Análisis",
+    "kicker": "Vídeo en Statix",
+    "title": "Solicita Vídeo Análisis o pregúntanos sobre el vídeo",
+    "description": "Vídeo Básico y Vídeo Equipo se contratan directamente en la página de precios. Este formulario es para todo lo demás: Vídeo Análisis, con recorridos y detección del balón a partir de la imagen, que aún está en desarrollo, vídeo para todo el club o una pregunta antes de comprar. Te respondemos personalmente.",
+    "bookCta": "Contratar Vídeo Básico o Equipo",
+    "mailSubject": "Pregunta sobre el vídeo en Statix",
     "contactLabel": "¿Quién lo solicita?",
     "namePlaceholder": "Tu nombre",
-    "emailPlaceholder": "Correo de tu cuenta Statix",
-    "emailHint": "Activamos la cuenta registrada exactamente con esta dirección. ¿Aún no tienes cuenta? Regístrate gratis antes en {app}, con la misma dirección.",
+    "emailPlaceholder": "Tu correo electrónico",
+    "emailHint": "Si ya tienes una cuenta de Statix, lo mejor es usar su dirección. Puedes crear una cuenta gratis en {app}.",
     "teamLabel": "Equipo y club",
     "teamPlaceholder": "p. ej. Femenino 1, VfL Musterstadt",
-    "tierLabel": "¿Qué nivel de vídeo tienes en mente?",
+    "tierLabel": "¿De qué se trata?",
     "tiers": {
       "basis": "Vídeo Básico",
       "team": "Vídeo Equipo",
       "analyse": "Vídeo Análisis",
+      "club": "Vídeo para el club",
       "unsure": "Aún no lo sé"
     },
-    "tierHint": "Solo una orientación, no un pedido: lo que diferencia a los niveles está en la <pricing>página de precios</pricing>. Durante la beta el vídeo no cuesta nada.",
+    "tierHint": "Solo una consulta, no un pedido. Vídeo Básico y Vídeo Equipo los puedes contratar tú mismo al momento: qué diferencia a los niveles y cuánto cuestan está en la <pricing>página de precios</pricing>.",
     "messageLabel": "¿Cómo grabáis y qué tenéis previsto?",
     "messagePlaceholder": "¿Un móvil en la línea central o dos? ¿Vídeos de partido para analizar, retransmisión para las familias, trayectorias a partir de la imagen? Todo lo que nos ayude a entender lo que necesitáis.",
     "optional": "(opcional)",
-    "button": "Solicitar acceso",
+    "button": "Enviar solicitud",
     "pending": "Enviando…",
     "privacyPrefix": "Acepto la",
     "privacyLink": "política de privacidad",
     "privacySuffix": "y consiento el tratamiento de mis datos.",
     "note": "Usamos tus datos únicamente para tramitar tu solicitud.",
     "successTitle": "¡Solicitud enviada!",
-    "successDescription": "Gracias: la confirmación está en camino. Leemos cada solicitud personalmente y te avisamos en cuanto tu cuenta esté activada.",
+    "successDescription": "Gracias: la confirmación está en camino. Leemos cada solicitud personalmente y te respondemos.",
     "errorTitle": "Error al enviar",
     "invalidEmail": "Introduce una dirección de correo electrónico válida.",
     "next": {
@@ -2168,17 +2178,17 @@
           "title": "Una persona lee la solicitud",
           "body": "Sin cola ni autómata: leemos quiénes sois y cómo grabáis, y os contactamos directamente si hay dudas."
         },
-        "enable": {
-          "title": "Se activa tu cuenta",
-          "body": "En cuanto haya sitio en la beta, activamos el vídeo para la cuenta con tu dirección, en todos los equipos en los que seas primer entrenador."
+        "answer": {
+          "title": "Recibes una respuesta personal",
+          "body": "Sobre Vídeo Análisis te decimos con franqueza qué funciona ya y qué todavía no. Para el club aclaramos cuántos equipos graban y cuánto almacenamiento necesitáis."
         },
-        "feedback": {
-          "title": "Nos dais vuestra opinión",
-          "body": "La beta vive de lo que vuelve del pabellón. Lo que falle, nos lo contáis, y acaba en la siguiente versión."
+        "start": {
+          "title": "No tienes que esperar",
+          "body": "Subir, etiquetar, comentar y enviar escenas ya funciona con Vídeo Básico; la panorámica y la retransmisión en directo, con Vídeo Equipo. Ambos se contratan en la página de precios."
         }
       },
-      "taggingLink": "Qué puede hacer hoy el etiquetado de vídeo",
-      "livestreamLink": "Qué puede hacer hoy la retransmisión en directo"
+      "taggingLink": "Qué puede hacer el etiquetado de vídeo",
+      "livestreamLink": "Qué puede hacer la retransmisión en directo"
     }
   },
   "sportWaitlistPage": {
@@ -2264,7 +2274,7 @@
       "kicker": "Precios y costes",
       "titleLead": "Precios de la app de estadísticas de balonmano",
       "titleBrand": "Statix",
-      "lede": "Statix es un producto con dos reguladores: el nivel de app – Básico sigue siendo gratis para siempre, Entrenador cuesta 79 € y Pro 149 € por temporada – y, si grabáis, un nivel de vídeo para todos los equipos en los que eres entrenador jefe. Contratable a partir del {launchDate}. Quien se registre antes conserva el plan Entrenador gratis hasta el {founderFreeUntil}.",
+      "lede": "Statix es un producto con dos reguladores: el nivel de app – Básico sigue siendo gratis para siempre, Entrenador cuesta 79 € y Pro 149 € por temporada – y, si grabáis, un nivel de vídeo para todos los equipos en los que eres entrenador jefe. Contratable desde el {launchDate}. Las cuentas creadas antes conservan el plan Entrenador gratis hasta el {founderFreeUntil}.",
       "ctaPrimary": "Regístrate gratis ahora",
       "ctaSecondary": "Demo en directo sin cuenta",
       "configureLink": "O configura tu plan ahora mismo",
@@ -2365,9 +2375,10 @@
             "name": "Vídeo Básico",
             "audience": "Para el vídeo de partido como rutina semanal",
             "highlights": [
-              "Mesa de etiquetado, listas, envíos a jugadoras",
-              "Videoteca del equipo, modo de charla",
-              "El vídeo va sincronizado con el acta"
+              "Las acciones registradas en directo están en el vídeo como escenas",
+              "Etiquetado, listas, búsqueda en todos los partidos, filtro por alineación",
+              "Escenas a jugadoras, con «visto» y «entendido»",
+              "Videoteca del equipo, modo de charla"
             ]
           },
           {
@@ -2386,15 +2397,12 @@
         "creditsMonth": "{credits} créditos al mes",
         "noCredits": "sin créditos",
         "creditsTitle": "Créditos de cálculo",
-        "creditsText": "Un crédito es una hora en una tarjeta gráfica en la UE: para la panorámica, la versión con seguimiento, los recorridos o la detección del balón. Las pruebas no cuestan nada y las ejecuciones que fallan definitivamente se abonan.",
+        "creditsText": "Los créditos pagan cálculos en una tarjeta gráfica en la UE: la panorámica, la versión con seguimiento, la reducción de tamaño y el marcador incrustado cuestan 1 crédito por ejecución; la versión con seguimiento a partir de dos grabaciones 4K, 3. Una retransmisión con panorámica cosida cuesta 1 crédito por cada hora de emisión empezada. Las pruebas y las ejecuciones fallidas no cuestan nada. Quien contrata a mitad de temporada recibe los créditos incluidos de forma proporcional.",
         "creditPacks": "Recarga a partir de Vídeo Equipo: {smallCredits} créditos por {smallPrice}, {largeCredits} créditos por {largePrice}.",
-        "betaNote": "El vídeo es una beta cerrada hasta el {launchDate}. El análisis a partir de la imagen solo sugiere: nunca crea por sí mismo una escena ni una entrada estadística.",
-        "requestCta": "Solicitar acceso al vídeo",
-        "requestHint": "¿Quieres usar el vídeo antes del lanzamiento? Solicita la activación para tu cuenta: durante la beta no cuesta nada.",
         "soon": {
           "name": "Vídeo Análisis",
           "badge": "Bajo petición · en desarrollo",
-          "text": "Recorridos, mapas de calor y detección del balón a partir del vídeo aún están en desarrollo: este nivel no se puede contratar el 1 de enero. Si quieres probarlo, pregúntanos.",
+          "text": "Recorridos, mapas de calor y detección del balón a partir del vídeo aún están en desarrollo: este nivel todavía no se puede contratar. Si quieres probarlo, pregúntanos.",
           "cta": "Solicitar análisis"
         }
       },
@@ -2422,8 +2430,6 @@
         "buyLocked": "Contratable a partir del {launchDate}",
         "register": "Registrarse gratis",
         "registerFounder": "Regístrate gratis ahora y asegura tu derecho adquirido",
-        "requestVideo": "Solicitar acceso al vídeo",
-        "requestVideoHint": "Hasta el lanzamiento, el vídeo funciona como beta cerrada: se activa cuenta por cuenta, bajo solicitud y sin coste.",
         "previewBadge": "Vista previa del pago",
         "mobileToday": "hoy",
         "jump": "Resumen"
@@ -2697,7 +2703,7 @@
       "video": {
         "id": "video",
         "title": "Vídeo",
-        "note": "Cada nivel de vídeo se aplica a todos los equipos en los que eres entrenador jefe —comparten almacenamiento y créditos— e incluye App Básico. El análisis a partir de la imagen se ejecuta en una tarjeta gráfica alquilada en la UE y solo sugiere: nunca crea por sí mismo una escena ni una entrada estadística.",
+        "note": "Cada nivel de vídeo se aplica a todos los equipos en los que eres entrenador jefe —comparten almacenamiento y créditos— e incluye App Básico. La panorámica, la versión con seguimiento y el marcador incrustado se calculan en una tarjeta gráfica alquilada en la UE y cuestan créditos.",
         "rows": [
           {
             "label": "Almacenamiento para grabaciones",
@@ -2708,7 +2714,7 @@
           },
           {
             "label": "Créditos de cálculo por temporada",
-            "hint": "Con suscripción mensual, 3 o 15 al mes; un crédito es una hora de GPU",
+            "hint": "3 al mes con suscripción mensual, proporcionales a mitad de temporada; panorámica, seguimiento, reducción e incrustación 1 crédito cada uno, seguimiento desde dos grabaciones 4K 3",
             "basis": false,
             "team": "40",
             "analyse": "180"
@@ -2722,6 +2728,27 @@
           },
           {
             "label": "Mesa de etiquetado, listas, envíos",
+            "basis": true,
+            "team": true,
+            "analyse": true
+          },
+          {
+            "label": "Búsqueda en todos los partidos, filtro por alineación",
+            "hint": "Escenas por acción, jugadora y por quién estaba junto en la pista, si se anotaron los cambios",
+            "basis": true,
+            "team": true,
+            "analyse": true
+          },
+          {
+            "label": "Jugadas propias con resultado",
+            "hint": "Anotar si una jugada salió bien y filtrar por ello",
+            "basis": true,
+            "team": true,
+            "analyse": true
+          },
+          {
+            "label": "Respuesta a las escenas enviadas",
+            "hint": "«Visto» y «entendido» en cada escena",
             "basis": true,
             "team": true,
             "analyse": true
@@ -2760,7 +2787,7 @@
           },
           {
             "label": "Retransmisión en directo",
-            "hint": "La panorámica en directo cuesta créditos",
+            "hint": "Panorámica en directo: 1 crédito por hora de emisión empezada; con un solo móvil, sin créditos",
             "basis": false,
             "team": true,
             "analyse": true
@@ -2865,7 +2892,7 @@
       "items": [
         {
           "question": "¿Cuánto cuesta Statix?",
-          "answer": "Hasta el {founderDeadline}, nada. A partir del {launchDate} hay dos reguladores: el nivel de app – Básico sigue siendo gratis para siempre, Entrenador cuesta 79 € por temporada o 9,90 € al mes, Pro 149 € por temporada o 14,90 € al mes – y, si grabáis, un nivel de vídeo para todos los equipos en los que eres entrenador jefe (comparten almacenamiento y créditos): Vídeo Básico 149 €, Vídeo Equipo 399 €, Vídeo Análisis 849 € por temporada (14,90 €, 39,90 € y 84,90 € al mes). Junto a un nivel de vídeo, el nivel de app solo cuesta el precio de paquete en la temporada: Entrenador 39 €, Pro 75 €. Todos los precios son precios finales."
+          "answer": "Desde el {launchDate} hay dos reguladores: el nivel de app – Básico sigue siendo gratis para siempre, Entrenador cuesta 79 € por temporada o 9,90 € al mes, Pro 149 € por temporada o 14,90 € al mes – y, si grabáis, un nivel de vídeo para todos los equipos en los que eres entrenador jefe (comparten almacenamiento y créditos): Vídeo Básico 149 €, Vídeo Equipo 399 € por temporada (14,90 € y 39,90 € al mes); Vídeo Análisis, con recorridos y detección del balón, aún está en desarrollo y bajo petición. Junto a un nivel de vídeo, el nivel de app solo cuesta el precio de paquete en la temporada: Entrenador 39 €, Pro 75 €. Todos los precios son precios finales."
         },
         {
           "question": "Ya uso Statix, ¿tengo que pagar a partir de enero?",
@@ -2893,7 +2920,7 @@
         },
         {
           "question": "¿Para qué necesito un nivel de vídeo y qué son los créditos de cálculo?",
-          "answer": "Para equipos que graban sus partidos. Un nivel de vídeo se aplica a todos los equipos en los que eres entrenador jefe, que comparten almacenamiento y créditos. Vídeo Básico trae 100 GB de almacenamiento, etiquetado, listas, envíos y la videoteca, sincronizados con el acta. Vídeo Equipo añade 300 GB, panorámica de dos cámaras, versión con seguimiento, marcador sobreimpreso y retransmisión en directo; Vídeo Análisis, 500 GB, recorridos, mapas de calor y detección del balón. El análisis a partir de la imagen se calcula en una tarjeta gráfica; un crédito es una hora de ella. Vídeo Equipo incluye 40 créditos por temporada y Vídeo Análisis 180 (3 y 15 al mes con suscripción mensual); puedes recargar 10 por 19 € o 30 por 49 €. Las pruebas no cuestan nada y las ejecuciones fallidas se abonan."
+          "answer": "Para equipos que graban sus partidos. Un nivel de vídeo se aplica a todos los equipos en los que eres entrenador jefe, que comparten almacenamiento y créditos. Vídeo Básico trae 100 GB de almacenamiento, etiquetado, búsqueda en todos los partidos, listas, envíos con respuesta y la videoteca, sincronizados con el acta. Vídeo Equipo trae 300 GB en lugar de 100, panorámica de dos cámaras, versión con seguimiento, marcador sobreimpreso y retransmisión en directo. Los recorridos, los mapas de calor y la detección del balón (Vídeo Análisis) aún están en desarrollo y solo bajo petición. Los créditos pagan cálculos en una tarjeta gráfica: panorámica, versión con seguimiento, reducción de tamaño y marcador incrustado, 1 crédito cada uno; la versión con seguimiento a partir de dos grabaciones 4K, 3; la retransmisión con panorámica cosida, 1 por hora de emisión empezada. Vídeo Equipo incluye 40 créditos por temporada completa (proporcionales a mitad de temporada, 3 al mes con suscripción mensual); puedes recargar 10 por 19 € o 30 por 49 €. Las pruebas y las ejecuciones fallidas no cuestan nada."
         },
         {
           "question": "¿Cómo contrato un plan?",
@@ -2950,7 +2977,7 @@
       "titlePrefix": "¿Qué es",
       "titleBrand": "Statix",
       "titleSuffix": "?",
-      "lede": "Statix es la app de estadísticas de balonmano para entrenadores, clubes y equipos: registra los partidos en directo con un toque —goles, tiros, paradas, exclusiones y cambios— y obtén automáticamente porcentajes de tiro, mapas de tiro, valores de jugador y análisis con IA. Desarrollada en Alemania, directamente en el navegador y con funcionamiento sin conexión en el pabellón. Además, videoanálisis: etiquetar escenas del partido, analizarlas con el equipo y enviar clips a cada jugadora (beta).",
+      "lede": "Statix es la app de estadísticas de balonmano para entrenadores, clubes y equipos: registra los partidos en directo con un toque —goles, tiros, paradas, exclusiones y cambios— y obtén automáticamente porcentajes de tiro, mapas de tiro, valores de jugador y análisis con IA. Desarrollada en Alemania, directamente en el navegador y con funcionamiento sin conexión en el pabellón. Además, videoanálisis: etiquetar escenas del partido, analizarlas con el equipo y enviar clips a cada jugadora, con un nivel de vídeo.",
       "ctaFeatures": "Ver todas las funciones",
       "trust": [
         "Hecho en Alemania",
@@ -2992,8 +3019,12 @@
           "value": "App web en el navegador: móvil, tableta/iPad y portátil, con modo sin conexión"
         },
         {
+          "label": "Idiomas",
+          "value": "Alemán, inglés, español, francés y polaco"
+        },
+        {
           "label": "Precio",
-          "value": "Básico gratuito para siempre; niveles de pago desde el 1 de enero de 2027, desde 79 € por temporada"
+          "value": "Básico gratuito para siempre; niveles de app desde 79 €, niveles de vídeo desde 149 € por temporada (precios finales)"
         },
         {
           "label": "Desarrollador",
@@ -3078,7 +3109,7 @@
         },
         {
           "question": "¿Statix es gratuito?",
-          "answer": "Hasta el 31 de diciembre de 2026, nada: regístrate en {appUrl} y registra tu primer partido sin compromiso y sin tarjeta de crédito. A partir del 1 de enero de 2027, Básico se queda en 0 €, Entrenador cuesta 79 € por temporada y Pro 149 €; si grabáis, añadís desde 149 € por temporada un nivel de vídeo para todos los equipos en los que eres entrenador jefe. Quien se registre antes conserva el plan Entrenador gratis durante toda la temporada 26/27, es decir, hasta el 30 de junio de 2027, y después un precio de fundador."
+          "answer": "Sí, en el nivel Básico: se queda en 0 € para siempre. Regístrate en {appUrl} y registra tu primer partido sin tarjeta de crédito. Entrenador cuesta 79 € por temporada y Pro 149 €; si grabáis, añadís un nivel de vídeo desde 149 € por temporada para todos los equipos en los que eres entrenador jefe. Las cuentas creadas antes del 1 de enero de 2027 conservan el plan Entrenador gratis durante toda la temporada 26/27, es decir, hasta el 30 de junio de 2027, y después un precio de fundador."
         },
         {
           "question": "¿Cómo puedo probar Statix?",
@@ -5018,16 +5049,19 @@
     "statusLabel": {
       "live": "Disponible",
       "beta": "En desarrollo",
-      "onRequest": "Bajo consulta"
+      "onRequest": "Bajo consulta",
+      "videoTier": "Nivel de vídeo"
     },
     "statusHint": {
       "live": "Terminado y activado para todas las cuentas.",
       "beta": "Se está construyendo ahora. Ya utilizable para equipos seleccionados y todavía no visible para el resto.",
-      "onRequest": "Terminado, pero se configura para vosotros en lugar de crearlo vosotros mismos."
+      "onRequest": "Terminado, pero se configura para vosotros en lugar de crearlo vosotros mismos.",
+      "videoTier": "Terminado y contratable: forma parte de un nivel de vídeo, no del nivel Básico gratuito."
     },
     "stateNote": {
       "beta": "En construcción: se está desarrollando y todavía no está habilitada para todas las cuentas.",
-      "onRequest": "Se configura para el club en vez de crearse por cuenta propia."
+      "onRequest": "Se configura para el club en vez de crearse por cuenta propia.",
+      "videoTier": "Contratable como parte de un nivel de vídeo, no incluido en el nivel Básico gratuito."
     },
     "newLabel": "Nuevo",
     "items": [
@@ -5050,7 +5084,7 @@
           },
           {
             "term": "Nivel de detalle",
-            "value": "Rápido, normal o detallado"
+            "value": "Rápido, normal o detallado; en detallado, con el recorrido hacia el tiro dibujado"
           },
           {
             "term": "Funciona en",
@@ -5076,7 +5110,7 @@
           },
           {
             "title": "Marcar la posición de tiro cuando haya tiempo",
-            "body": "Un toque sobre el gráfico de la pista fija desde dónde se lanzó y un segundo a qué esquina. Ambos son opcionales: sin la posición solo falta el mapa de tiro, ninguna cifra."
+            "body": "Un toque sobre el gráfico de la pista fija desde dónde se lanzó y un segundo a qué esquina. Ambos son opcionales: sin la posición solo falta el mapa de tiro, ninguna cifra. En el modo detallado, en cambio, dibujas con el dedo el recorrido de la lanzadora en la pista: el final de la línea es el punto de tiro."
           },
           {
             "title": "Ajustar después del partido",
@@ -5100,7 +5134,7 @@
         "limits": [
           "El rival no es solo ruido: durante el registro en directo y al hacer scouting, Statix registra los lanzamientos rivales con dorsal, posición de lanzamiento y esquina de la portería, con mapas de lanzamiento por jugadora rival. Si solo quieres tu equipo, simplemente lo omites.",
           "Un partido lo registra una persona. Dos dispositivos a la vez en el mismo partido no están previstos, porque dos registros acaban divergiendo.",
-          "El registro en directo lo hace una persona que vio la acción. El análisis a partir del vídeo (recorridos, balón, beta) solo sugiere y nunca crea por sí mismo una entrada estadística."
+          "El registro en directo lo hace una persona que vio la acción; también el recorrido hacia el tiro está dibujado, no medido. Los recorridos y el balón a partir de la imagen (Vídeo Análisis) aún están en desarrollo, solo sugieren y nunca crean por sí mismos una entrada estadística."
         ],
         "faq": [
           {
@@ -5118,6 +5152,10 @@
           {
             "question": "¿Necesito una tableta?",
             "answer": "No. Statix funciona en el móvil igual que en tableta, iPad o portátil. Una tableta es más cómoda porque se ve más plantilla de golpe, pero no es necesaria."
+          },
+          {
+            "question": "¿Puedo registrar también los recorridos?",
+            "answer": "Sí, el recorrido hacia el tiro: en el modo detallado pones el dedo donde empieza la carrera de la lanzadora y lo arrastras hasta el punto de tiro. Statix guarda el recorrido y el punto, y deduce de ellos la zona para el mapa de tiro y el xG. Después el recorrido aparece en el desarrollo del partido; el mapa con todos los recorridos por jugadora pertenece, como los mapas de calor, al nivel de app Entrenador. Los recorridos sin tiro no se registran."
           }
         ]
       },
@@ -5235,6 +5273,10 @@
           {
             "term": "Instalación",
             "value": "Directamente desde el navegador, sin tienda de apps"
+          },
+          {
+            "term": "Idiomas",
+            "value": "Alemán, inglés, español, francés y polaco"
           }
         ],
         "steps": [
@@ -5381,8 +5423,8 @@
         ],
         "facts": [
           {
-            "term": "Estado",
-            "value": "Beta: en construcción, todavía no para todas las cuentas"
+            "term": "Nivel",
+            "value": "Desde Vídeo Equipo"
           },
           {
             "term": "Cámaras",
@@ -5425,7 +5467,7 @@
         ],
         "capabilities": {
           "title": "Qué más incluye el directo",
-          "intro": "El grafismo y el panorama son lo que se ve. Alrededor está lo que sostiene una jornada en el pabellón, todo parte de la misma beta.",
+          "intro": "El grafismo y el panorama son lo que se ve. Alrededor está lo que sostiene una jornada en el pabellón, todo en el mismo nivel.",
           "groups": [
             {
               "name": "Grabar y emitir",
@@ -5564,7 +5606,7 @@
           }
         ],
         "limits": [
-          "La retransmisión en directo está en construcción y, mientras se construye, limitada a cuentas seleccionadas. Si todavía no la ves, puedes seguir publicando el marcador en directo del mismo partido: en cada partido hay o marcador en directo o retransmisión.",
+          "La retransmisión en directo está disponible desde Vídeo Equipo, no en el nivel Básico gratuito; allí publicas el marcador en directo del mismo partido. En cada partido hay o marcador en directo o retransmisión. La panorámica cosida consume un crédito por cada hora de emisión empezada y dura como máximo cuatro horas; con un solo móvil retransmites sin créditos.",
           "En directo no significa simultáneo: con un móvil, la imagen va unos segundos por detrás del pabellón; el panorama unido, otros 10 a 20 segundos más, porque primero se genera en una tarjeta gráfica.",
           "Los móviles necesitan subida, por wifi o datos móviles. Si no basta, primero baja la resolución y luego la frecuencia de imagen, y sin red el móvil sigue grabando y sube lo pendiente después. Para un partido entero hace falta un enchufe o una batería externa.",
           "El grafismo y los porcentajes salen del registro en directo. Si nadie registra, la imagen se emite, pero en ella no aparece nada que no se haya tocado.",
@@ -5588,8 +5630,8 @@
             "answer": "Llega a la videoteca como vídeo del partido, ya sincronizada con el reloj de juego. Puedes saltar al momento a cualquier acción registrada, ver o descargar el partido con el marcador sobreimpresionado, etiquetar escenas y enviar clips a las jugadoras."
           },
           {
-            "question": "¿Puedo usar la retransmisión en directo ya hoy?",
-            "answer": "Solo si tu cuenta tiene activada la beta de vídeo. La retransmisión en directo se está construyendo y probando con algunos equipos. Si queréis participar, solicitad la activación en la página «Solicitar acceso al vídeo»: un formulario breve, y os respondemos personalmente."
+            "question": "¿Cómo consigo la retransmisión en directo?",
+            "answer": "Con el nivel Vídeo Equipo. Lo configuras en la página de precios, inicias sesión en la app y pagas allí. Después, la retransmisión está disponible en todos los equipos en los que eres entrenador jefe."
           }
         ]
       },
@@ -5657,7 +5699,7 @@
         ],
         "limits": [
           "Statix calcula con lo que se ha registrado. Quien solo toca los goles no obtiene porcentaje de acierto: no es una carencia, es aritmética.",
-          "Statix no mide desplazamientos, distancias ni carga. Para eso hacen falta sensores, no un pulgar en la banda.",
+          "Statix no mide distancias, velocidad ni carga. Para eso hacen falta sensores, no un pulgar en la banda. El recorrido hacia el tiro lo dibujas tú en el modo de registro detallado.",
           "No hay comparación con otros clubes. La referencia es vuestra propia temporada."
         ],
         "faq": [
@@ -6138,7 +6180,7 @@
         "name": "Vídeo y etiquetado",
         "short": "Etiquetado de vídeo",
         "headline": "Una grabación se convierte en una pregunta",
-        "summary": "Sube grabaciones de partidos, etiqueta escenas, filtra por acción y jugadora y envía montajes a jugadoras concretas.",
+        "summary": "Sube grabaciones de partidos, encuentra en el vídeo como escenas las acciones registradas en directo, etiqueta, filtra en todos los partidos y envía montajes a cada jugadora.",
         "tagline": "La grabación ya está en el móvil. Etiquetada se convierte en una pregunta que se puede hacer: «todos los contraataques contra 5:1».",
         "intro": [
           "El etiquetado de vídeo es el banco de trabajo que acompaña a la estadística. Subes la grabación de un partido y colocas escenas encima: lanzamiento, pérdida, acción defensiva, parada, exclusión, situación de juego. Cada escena es un intervalo del vídeo más la indicación de qué pasó en él, y de quién.",
@@ -6147,8 +6189,8 @@
         ],
         "facts": [
           {
-            "term": "Estado",
-            "value": "Beta: en construcción, todavía no para todas las cuentas"
+            "term": "Nivel",
+            "value": "Desde Vídeo Básico; marcador sobreimpreso, panorámica y seguimiento desde Vídeo Equipo"
           },
           {
             "term": "Escenas",
@@ -6164,7 +6206,7 @@
           },
           {
             "term": "Compartir",
-            "value": "Clips a una jugadora o al cuerpo técnico, videoteca para el equipo"
+            "value": "Clips a una jugadora o al cuerpo técnico, con «visto» y «entendido» por escena; videoteca para el equipo"
           },
           {
             "term": "Usable sin partido",
@@ -6191,7 +6233,7 @@
         ],
         "capabilities": {
           "title": "El área de vídeo hace más que etiquetar",
-          "intro": "El etiquetado es el banco de trabajo. A su alrededor está todo lo que una grabación necesita desde el móvil hasta el vestuario, y lo que pasa con ella después. Todo forma parte de la misma beta.",
+          "intro": "El etiquetado es el banco de trabajo. A su alrededor está todo lo que una grabación necesita desde el móvil hasta el vestuario, y lo que pasa con ella después. Lo que empieza en Vídeo Equipo se indica; todo lo demás ya está en Vídeo Básico.",
           "groups": [
             {
               "name": "Grabar",
@@ -6224,8 +6266,12 @@
               "intro": "Lo que el banco de trabajo hace más allá de acción, jugadora y contexto.",
               "items": [
                 {
-                  "name": "Jugadas propias",
-                  "body": "El libro de jugadas del equipo: se nombra una vez, se marca en el vídeo y se anota si salió bien."
+                  "name": "Las acciones en directo ya están en el vídeo",
+                  "body": "Lo que registraste en el partido —goles, tiros, paradas, exclusiones— aparece solo como escena en la línea de tiempo en cuanto fijas los dos saques iniciales. En una grabación de la retransmisión incluso eso ya está hecho."
+                },
+                {
+                  "name": "Jugadas propias con resultado",
+                  "body": "El libro de jugadas del equipo: se nombra una vez, se marca en el vídeo y se anota si salió bien. El filtro cuenta cuántas veces funcionó y cuántas no."
                 },
                 {
                   "name": "Etiquetas propias",
@@ -6240,8 +6286,12 @@
                   "body": "Cada botón dice de antemano cuántas escenas hay detrás. Los mapas de lanzamiento y de portería filtran por zona, igual que en la estadística."
                 },
                 {
-                  "name": "Escenas de todos los partidos",
-                  "body": "Una pregunta a cada vídeo de la temporada en lugar de a uno, guardada como lista de reproducción de todo el equipo."
+                  "name": "Búsqueda en todos los partidos",
+                  "body": "Todos los uno contra uno de una jugadora, de cada partido de la temporada: una pregunta a todos los vídeos en lugar de a uno. Los resultados se reproducen partido a partido y se pueden guardar como lista o enviar."
+                },
+                {
+                  "name": "Filtro por alineación",
+                  "body": "¿Quién estaba junto en la pista, y en qué puesto? Statix muestra todas las acciones con esa alineación o reproduce los minutos enteros. Para ello hay que haber anotado los cambios durante el partido."
                 },
                 {
                   "name": "Acta desde el vídeo",
@@ -6255,7 +6305,7 @@
               "items": [
                 {
                   "name": "Marcador sobreimpreso",
-                  "body": "Marcador, minuto y colores de camiseta sobre la imagen como en una retransmisión, con una tarjeta en goles, paradas y tiempos muertos."
+                  "body": "Marcador, minuto y colores de camiseta sobre la imagen como en una retransmisión, con una tarjeta en goles, paradas y tiempos muertos. Desde Vídeo Equipo."
                 },
                 {
                   "name": "Modo charla",
@@ -6266,8 +6316,8 @@
                   "body": "Cuántos segundos corren antes y después de una escena se ajusta una vez por dispositivo."
                 },
                 {
-                  "name": "Envíos",
-                  "body": "Envía escenas a una jugadora o al cuerpo técnico, si quieres el partido entero y con descarga. La lista muestra quién lo abrió."
+                  "name": "Envíos con respuesta",
+                  "body": "Envía escenas sueltas o una selección entera a una jugadora o al cuerpo técnico, si quieres el partido entero y con descarga. En cada escena ves si se ha visto y si la jugadora ha tocado «Entendido»."
                 },
                 {
                   "name": "Videoteca del equipo",
@@ -6275,18 +6325,28 @@
                 },
                 {
                   "name": "Descargar",
-                  "body": "El vídeo entero o solo las escenas de una selección en MP4, con el marcador incrustado si lo deseas."
+                  "body": "El vídeo entero o solo las escenas de una selección en MP4; desde Vídeo Equipo, con el marcador incrustado si lo deseas."
                 }
               ]
             },
             {
-              "name": "Análisis de la imagen",
-              "intro": "La parte más reciente, calculada en una tarjeta gráfica alquilada en la UE. Lo que encuentra son propuestas.",
+              "name": "Con dos cámaras",
+              "intro": "Desde Vídeo Equipo. Calculado en una tarjeta gráfica alquilada en la UE; cada ejecución cuesta créditos.",
               "items": [
                 {
-                  "name": "Calibración de la pista",
-                  "body": "Marca puntos reconocibles de la pista en un fotograma: a partir de ahí cada píxel es un lugar en metros de pista."
+                  "name": "Panorama con dos cámaras",
+                  "body": "Dos cámaras, una por cada mitad del pabellón, se cosen en una imagen de toda la pista."
                 },
+                {
+                  "name": "Versión con seguimiento",
+                  "body": "El panorama se convierte en un encuadre como en televisión que sigue el juego por sí solo."
+                }
+              ]
+            },
+            {
+              "name": "Vídeo Análisis: aún en desarrollo",
+              "intro": "Este nivel todavía no se puede contratar, solo solicitar. Lo que encuentra en la imagen son propuestas.",
+              "items": [
                 {
                   "name": "Recorridos y mapas de calor",
                   "body": "Se sigue a cada persona de la imagen, con distancia, velocidad y mapa de calor. Statix propone qué jugadora es; tú confirmas."
@@ -6296,12 +6356,8 @@
                   "body": "Se detectan los vuelos del balón y se separan en lanzamientos y pases. Dónde llega un lanzamiento a la portería se propone como zona."
                 },
                 {
-                  "name": "Panorama con dos cámaras",
-                  "body": "Dos cámaras, una por cada mitad del pabellón, se cosen en una imagen de toda la pista."
-                },
-                {
-                  "name": "Versión con seguimiento",
-                  "body": "El panorama se convierte en un encuadre que sigue el juego como en televisión, guiado por los recorridos y el balón."
+                  "name": "Calibración de la pista",
+                  "body": "Marca puntos reconocibles de la pista en un fotograma: a partir de ahí cada píxel es un lugar en metros de pista."
                 }
               ]
             }
@@ -6338,16 +6394,16 @@
           }
         ],
         "limits": [
-          "La función está en construcción. Mientras se construye está limitada a cuentas seleccionadas, no como escalón de venta, sino porque un camino de subida sin terminar delante de cada equipo produce dinero real y ficheros huérfanos.",
+          "El vídeo no forma parte del nivel Básico gratuito. Subir, etiquetar, comentar y enviar está disponible desde Vídeo Básico; el marcador sobreimpreso, la panorámica, la versión con seguimiento y la retransmisión, desde Vídeo Equipo.",
           "Una etiqueta no mueve ninguna cifra. La estadística sale del registro en directo; las escenas etiquetadas son una lectura del vídeo. La única excepción es «acta desde el vídeo», y solo se puede activar en un partido que todavía no tiene acta.",
           "Los puntos de salto del registro en directo, el marcador sobreimpreso y la superioridad o inferioridad solo existen para un vídeo sincronizado con el reloj de partido.",
-          "Se etiqueta a mano. El análisis de la imagen detecta personas y vuelos del balón, pero solo los convierte en propuestas: nunca crea por sí mismo una escena ni una entrada en la estadística.",
-          "El análisis de la imagen necesita una calibración de la pista; el punto de impacto en la portería necesita además las dos esquinas superiores de la portería."
+          "Se etiqueta a mano, y a ello se suman las acciones registradas en directo. Statix no detecta escenas en la imagen automáticamente: el análisis de la imagen (Vídeo Análisis) aún está en desarrollo y solo hace propuestas.",
+          "El filtro por alineación necesita los cambios anotados; el marcador sobreimpreso, un partido registrado. Sin registro en directo queda el etiquetado a mano."
         ],
         "faq": [
           {
-            "question": "¿Puedo usar ya el etiquetado de vídeo?",
-            "answer": "Solo si tu cuenta está habilitada. La función se está construyendo y funciona con unos pocos equipos que dan su opinión. Si queréis participar, solicitad la activación en la página «Solicitar acceso al vídeo»: un formulario breve, y os respondemos personalmente."
+            "question": "¿Cómo consigo el etiquetado de vídeo?",
+            "answer": "Con un nivel de vídeo, desde Vídeo Básico. Lo configuras en la página de precios, inicias sesión en la app y pagas allí; después ya puedes subir vídeos. El nivel vale para todos los equipos en los que eres entrenador jefe, y tu segundo entrenador también trabaja con él."
           },
           {
             "question": "¿Qué diferencia hay entre una etiqueta y una acción registrada?",
@@ -6356,6 +6412,10 @@
           {
             "question": "¿Ve la jugadora el partido entero si le envío escenas?",
             "answer": "No si le envías escenas: un envío entrega solo los trozos de vídeo que cubren esas escenas. Para lo demás no hay dirección: no es que falte un botón, es que no hay ningún sitio al que llegar. El partido entero solo lo ve si se lo envías expresamente como vídeo completo o lo liberas para el equipo."
+          },
+          {
+            "question": "¿Sé si una jugadora ha visto sus escenas?",
+            "answer": "Sí. Una escena cuenta como vista cuando se ha reproducido casi entera; abrirla no basta. Además, la jugadora puede tocar «Entendido». Ves ambas cosas en cada escena. No hay respuesta por texto."
           },
           {
             "question": "¿Cuánto espacio ocupa un partido?",
@@ -6377,8 +6437,8 @@
         ],
         "facts": [
           {
-            "term": "Estado",
-            "value": "Beta: en construcción, todavía no para todas las cuentas"
+            "term": "Nivel",
+            "value": "Desde Vídeo Básico"
           },
           {
             "term": "Acceso",
@@ -6438,7 +6498,7 @@
           }
         ],
         "limits": [
-          "El modo charla forma parte de la beta de vídeo y está limitado a cuentas seleccionadas mientras se construye el área de vídeo.",
+          "El modo charla pertenece a los niveles de vídeo y está incluido desde Vídeo Básico, no en el nivel Básico gratuito.",
           "Los dibujos no se guardan. Pertenecen a la imagen fija y desaparecen en cuanto el vídeo sigue o cambia el clip: una charla preparada se vuelve a dibujar delante del equipo.",
           "Un clip enviado llega sin dibujos. Para hacer llegar los dibujos, graba la charla.",
           "Se graba la imagen, no la pantalla: una diapositiva o una segunda ventana no entran. Hasta que se sube, la grabación está en la memoria del navegador; si se cierra la pestaña antes, se pierde.",
@@ -6459,8 +6519,8 @@
             "answer": "Con «Grabar»: imagen, dibujos y tu voz se convierten en un vídeo que se guarda junto al partido. Cuando está procesado, lo envías desde su página a jugadoras concretas o lo compartes con el equipo."
           },
           {
-            "question": "¿Puedo usar ya el modo charla?",
-            "answer": "Solo si tu cuenta tiene activada la beta de vídeo. El área de vídeo se está construyendo ahora con algunos equipos. Solicita la activación en la página «Solicitar acceso al vídeo»: un formulario breve, y te respondemos personalmente."
+            "question": "¿En qué nivel está el modo charla?",
+            "answer": "Desde Vídeo Básico, junto con el etiquetado, las listas y los envíos. El nivel se contrata en la página de precios y vale para todos los equipos en los que eres entrenador jefe. Tu segundo entrenador también lo usa allí."
           }
         ]
       },
@@ -7328,7 +7388,7 @@
         ],
         "limits": [
           "Los patrocinadores solo aparecen donde un partido es público: en el marcador en directo o en la retransmisión. Un partido privado no muestra publicidad.",
-          "El espacio en la imagen de la retransmisión solo existe con la retransmisión en directo, y esta todavía está en beta.",
+          "El espacio en la imagen de la retransmisión solo existe con la retransmisión en directo, que pertenece al nivel Vídeo Equipo.",
           "Los logos son responsabilidad vuestra: libres de derechos de terceros, sin publicidad de apuestas, alcohol ni tabaco. Siempre se muestra una indicación como «presentado por».",
           "Statix no busca patrocinadores ni gestiona la facturación. Cuánto cuesta un espacio lo acordáis vosotros con el patrocinador."
         ],
@@ -7433,7 +7493,7 @@
       "titleLead": "Todas las",
       "titleHighlight": "funciones",
       "titleTail": "de Statix",
-      "lede": "{count} funciones, cada una con su propia página: qué hace, cómo se siente en el pabellón, capturas reales de la app y qué es lo que expresamente no puede hacer. Algunas se están construyendo ahora mismo y aparecen marcadas como tales.",
+      "lede": "{count} funciones, cada una con su propia página: qué hace, cómo se siente en el pabellón, capturas reales de la app y qué es lo que expresamente no puede hacer. Lo que pertenece a un nivel de vídeo está señalado.",
       "groupNavLabel": "Grupos de funciones",
       "priceCta": "¿Cuánto cuesta?",
       "groupCounter": "{index} de {total}",
@@ -7443,11 +7503,11 @@
       "faq": [
         {
           "question": "¿Están todas las funciones incluidas en el acceso gratuito?",
-          "answer": "Hasta el 31 de diciembre de 2026, sí: Statix aún no ha pasado a un modelo de suscripción, así que cada función terminada está abierta a todas las cuentas. A partir del 1 de enero de 2027 hay tres niveles de app y, para un equipo que graba, tres niveles de vídeo: el registro, el calendario y las cartas de plantilla siguen completos en cada nivel de app, y las funciones que más cálculo requieren pasan a los de pago. El reparto está en la página de precios."
+          "answer": "No. El registro, el calendario y las cartas de plantilla están completos en cada nivel de app, también en el Básico gratuito. Otras funciones pertenecen a los niveles de app Entrenador o Pro, y para un equipo que graba existen los niveles de vídeo Vídeo Básico y Vídeo Equipo. El reparto está en la página de precios."
         },
         {
-          "question": "¿Qué significa «En construcción» en una función?",
-          "answer": "Que se está construyendo y funciona con unos pocos equipos que dan su opinión. Una cuenta nueva no la ve. La listamos igualmente, porque es visible en la app y porque una lista de funciones que calla el estado se descubre al primer clic."
+          "question": "¿Qué significa «Nivel de vídeo» en una función?",
+          "answer": "Que está terminada y pertenece a un nivel de vídeo que contratas además del nivel de app. El etiquetado y la charla están desde Vídeo Básico; la retransmisión, desde Vídeo Equipo. Los recorridos y la detección del balón a partir de la imagen (Vídeo Análisis) aún están en desarrollo y solo bajo petición."
         },
         {
           "question": "¿Qué significa «Bajo petición»?",
@@ -7476,8 +7536,8 @@
       "title": "Lo que se está construyendo ahora",
       "description": "Statix nace de lo que vuelve del pabellón. Lo que aún no está terminado aparece igualmente aquí, como lo que es.",
       "cardCta": "Qué funciona ya y qué todavía no",
-      "contact": "¿Queréis estar pronto en una de estas funciones y dar vuestra opinión? La lista de espera es un formulario breve: <request>solicitar acceso</request>.",
-      "requestCta": "Solicitar acceso al vídeo"
+      "contact": "¿Queréis estar pronto en una de estas funciones y dar vuestra opinión? Escribidnos con el formulario breve: <request>enviar solicitud</request>.",
+      "requestCta": "Enviar solicitud"
     },
     "detail": {
       "breadcrumbLabel": "Ruta de navegación",
@@ -7485,7 +7545,7 @@
       "breadcrumbFeatures": "Funciones",
       "groupFallback": "Función",
       "allFeaturesCta": "Todas las funciones",
-      "requestCta": "Solicitar acceso",
+      "planCta": "Elegir nivel de vídeo",
       "overviewKicker": "De qué se trata",
       "factsTitle": "En corto",
       "shotsKicker": "Desde la app",
@@ -7775,9 +7835,9 @@
       "titleHighlight": "Análisis de vídeo en balonmano",
       "titleTail": "del vídeo del partido a la charla",
       "lede": "El análisis de vídeo en balonmano consiste en grabar el partido, marcar las jugadas decisivas y mostrárselas al equipo o a una sola jugadora de forma que algo cambie en el siguiente entrenamiento. Aquí verás cómo hacerlo sin un equipo de analistas: con un móvil, un trípode y un software que une vídeo y estadística.",
-      "ctaPrimary": "Solicitar acceso a la beta de vídeo",
+      "ctaPrimary": "Niveles de vídeo y precios",
       "ctaSecondary": "Empezar gratis con la estadística",
-      "betaNote": "Las funciones de vídeo de Statix están en una beta cerrada y se activan bajo petición para cuentas concretas. La estadística en directo está abierta a todos.",
+      "tierNote": "Las funciones de vídeo pertenecen a los niveles Vídeo Básico y Vídeo Equipo. La estadística en directo es gratis para siempre en el nivel Básico.",
       "trust": [
         "Con móvil y trípode",
         "Vídeo y estadística en uno",
@@ -7869,7 +7929,7 @@
           "name": "App de balonmano con estadística y vídeo",
           "effort": "La estadística hace el trabajo previo",
           "good": "Como cada acción del registro en directo ya tiene su minuto, el vídeo queda ordenado tras la sincronización: goles, paradas y fallos son marcas de salto y las etiquetas vienen del balonmano.",
-          "bad": "La ventaja solo existe si se llevó estadística durante el partido. En Statix las funciones de vídeo siguen en una beta cerrada.",
+          "bad": "La ventaja solo existe si se llevó estadística durante el partido. En Statix el vídeo es un nivel aparte, de pago.",
           "linkLabel": "Ver el etiquetado de vídeo en Statix"
         }
       ]
@@ -7877,7 +7937,7 @@
     "showcase": {
       "kicker": "Así se ve",
       "title": "Análisis de vídeo en Statix",
-      "description": "Tres estaciones de la app: las jugadas como pistas, la charla a pantalla completa y el clip que llega a la jugadora. Las funciones de vídeo están en beta y se activan bajo petición.",
+      "description": "Tres estaciones de la app: las jugadas como pistas, la charla a pantalla completa y el clip que llega a la jugadora. Las acciones registradas en directo ya están en el vídeo, la búsqueda abarca todos los partidos y en cada escena enviada ves «visto» y «entendido». Todo ello desde Vídeo Básico.",
       "items": [
         {
           "label": "Las pistas: una parte, ordenada por acción",
@@ -7913,11 +7973,15 @@
         },
         {
           "question": "¿Qué software sirve para el análisis de vídeo en balonmano?",
-          "answer": "Para empezar bastan el vídeo del móvil, un reproductor y notas. Quien analiza con regularidad necesita un software que suba grabaciones largas, marque jugadas con etiquetas de balonmano, filtre, permita dibujar en la charla y envíe clips a las jugadoras. Statix lo combina con la estadística en directo; las funciones de vídeo están ahora en una beta cerrada."
+          "answer": "Para empezar bastan el vídeo del móvil, un reproductor y notas. Quien analiza con regularidad necesita un software que suba grabaciones largas, marque jugadas con etiquetas de balonmano, filtre, permita dibujar en la charla y envíe clips a las jugadoras. Statix lo combina con la estadística en directo: lo registrado en el partido queda después en el vídeo como escena. Las funciones de vídeo se contratan como un nivel de vídeo aparte."
         },
         {
           "question": "¿Existe análisis de vídeo de balonmano gratis?",
-          "answer": "Sí, con límites: grabar con el móvil, verlo en un reproductor gratuito y anotar los tiempos en una lista no cuesta nada salvo tiempo. En Statix la estadística en directo es gratis para siempre en el nivel Basis; las funciones de vídeo forman parte de los niveles de vídeo de pago y ahora se activan bajo petición."
+          "answer": "Sí, con límites: grabar con el móvil, verlo en un reproductor gratuito y anotar los tiempos en una lista no cuesta nada salvo tiempo. En Statix la estadística en directo es gratis para siempre en el nivel Básico; las funciones de vídeo forman parte de los niveles de vídeo de pago."
+        },
+        {
+          "question": "¿Cuánto cuesta el videoanálisis en Statix?",
+          "answer": "Vídeo Básico cuesta 149 € por temporada o 14,90 € al mes; Vídeo Equipo, 399 € por temporada o 39,90 € al mes, en ambos casos para todos los equipos en los que eres entrenador jefe y con App Básico incluido. Una temporada va del 1 de julio al 30 de junio y se renueva cada 1 de julio; quien contrata a mitad paga primero el resto por meses empezados, y de abril a junio solo existe la suscripción mensual. Son precios finales; según el § 19 UStG no se desglosa el IVA. Qué incluye cada nivel está en la página de precios."
         },
         {
           "question": "¿Dónde coloco la cámara para el análisis de vídeo?",
@@ -7937,15 +8001,15 @@
         },
         {
           "question": "¿Detecta Statix las jugadas automáticamente en el vídeo?",
-          "answer": "Las marcas de salto de Statix salen de la estadística en directo, no de la imagen. El análisis a partir de la imagen (trayectorias, vuelo del balón, panorámica con dos cámaras) es la parte más reciente de la beta y solo hace sugerencias; nunca se crea por sí sola una jugada ni una entrada estadística."
+          "answer": "No. Las marcas de salto de Statix salen de la estadística en directo, no de la imagen. Los recorridos y la detección del balón a partir de la imagen (Vídeo Análisis) aún están en desarrollo, solo bajo petición, y únicamente hacen sugerencias; nunca se crea por sí sola una jugada ni una entrada estadística."
         }
       ]
     },
     "cta": {
-      "kicker": "Beta de vídeo",
+      "kicker": "Vídeo en Statix",
       "title": "Primero la estadística, después cada jugada con un clic",
-      "description": "La estadística en directo es hoy gratuita para todos, y es lo que después encuentra cada jugada en el vídeo. Estamos activando las funciones de vídeo para cuentas seleccionadas.",
-      "linkLabel": "Solicitar acceso a la beta de vídeo"
+      "description": "La estadística en directo es gratuita en el nivel Básico, y es lo que después encuentra cada jugada en el vídeo. Si grabáis, añades un nivel de vídeo.",
+      "linkLabel": "Ver niveles de vídeo y precios"
     }
   },
   "fineCatalogPage": {

@@ -13,38 +13,35 @@ import {
 } from '@/lib/seo';
 import { SITE_CONTENT_LANGUAGES } from '@/i18n/config';
 
-/** The paid tiers of both dials, at their season price (see `/preise`). */
+/**
+ * The bookable tiers of both dials, at their season price (see `/preise`).
+ * "Video Analyse" is not among them: it is still being built and on request.
+ */
 const PAID_OFFERS_VALID_FROM = '2027-01-01';
 const PAID_OFFERS = [
   {
     name: 'Trainer',
     price: '79',
     description:
-      'App-Stufe Trainer: 79 € je Saison oder 9,90 € im Monat, ab dem 1. Januar 2027.',
+      'App-Stufe Trainer: 79 € je Saison oder 9,90 € im Monat.',
   },
   {
     name: 'Pro',
     price: '149',
     description:
-      'App-Stufe Pro: 149 € je Saison oder 14,90 € im Monat, ab dem 1. Januar 2027.',
+      'App-Stufe Pro: 149 € je Saison oder 14,90 € im Monat.',
   },
   {
     name: 'Video Basis',
     price: '149',
     description:
-      'Video-Stufe für alle Mannschaften, in denen du Cheftrainer bist, mit 100 GB Speicher (gemeinsam): 149 € je Saison oder 14,90 € im Monat, ab dem 1. Januar 2027.',
+      'Video-Stufe für alle Mannschaften, in denen du Cheftrainer bist, mit 100 GB Speicher (gemeinsam), Tagging, Suche über alle Spiele, Besprechungsmodus und Szenen an Spielerinnen: 149 € je Saison oder 14,90 € im Monat.',
   },
   {
     name: 'Video Team',
     price: '399',
     description:
-      'Video-Stufe für alle Mannschaften, in denen du Cheftrainer bist, mit 300 GB Speicher (gemeinsam), Panorama und Livestream: 399 € je Saison oder 39,90 € im Monat, ab dem 1. Januar 2027.',
-  },
-  {
-    name: 'Video Analyse',
-    price: '849',
-    description:
-      'Video-Stufe für alle Mannschaften, in denen du Cheftrainer bist, mit 500 GB Speicher (gemeinsam), Laufwegen und Ballerkennung: 849 € je Saison oder 84,90 € im Monat, ab dem 1. Januar 2027.',
+      'Video-Stufe für alle Mannschaften, in denen du Cheftrainer bist, mit 300 GB Speicher (gemeinsam), 40 Rechen-Credits je voller Saison, Panorama, Schwenk-Fassung, Spielstand-Einblendung und Livestream: 399 € je Saison oder 39,90 € im Monat.',
   },
 ] as const;
 
@@ -119,9 +116,8 @@ export default async function StructuredData() {
           '@type': 'Audience',
           audienceType: CLUB_CONFIG.business.audience,
         },
-        // One offer per tier of both dials, at the season price. The paid ones
-        // are `PreOrder` until the payment start: nothing can be bought before
-        // it. Figures as on `/preise` (`app/preise/page.tsx` carries the same
+        // One offer per bookable tier of both dials, at the season price.
+        // Figures as on `/preise` (`app/preise/page.tsx` carries the same
         // offers with descriptions).
         offers: [
           {
@@ -139,7 +135,7 @@ export default async function StructuredData() {
             name: offer.name,
             price: offer.price,
             priceCurrency: 'EUR',
-            availability: 'https://schema.org/PreOrder',
+            availability: 'https://schema.org/InStock',
             priceValidFrom: PAID_OFFERS_VALID_FROM,
             description: offer.description,
             url: absoluteUrl('/preise'),

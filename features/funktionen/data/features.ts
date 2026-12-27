@@ -1,5 +1,4 @@
 import { DE_MESSAGES } from '@/lib/messages';
-import { VIDEO_REQUEST_PAGE_PATH } from '@/features/video-anfrage/data/video-request-content';
 
 /**
  * The Statix feature catalogue — the single source of truth for every surface
@@ -27,9 +26,9 @@ import { VIDEO_REQUEST_PAGE_PATH } from '@/features/video-anfrage/data/video-req
  * translated catalogue reaches the page through `useFeatures()`.
  *
  * Rules for editing:
- *  - **Only real, shipping behaviour.** Everything not generally available
+ *  - **Only real, shipping behaviour.** Everything a free account does not get
  *    carries a `status` other than `live` and says so in its own copy — see
- *    `video-tagging`, which is a closed beta.
+ *    `video-tagging`, which belongs to a paid video tier.
  *  - **No price, ever.** Not in copy, not in a fact row, not in an FAQ answer.
  *    See PRODUCT.md, "Commercial truth".
  *  - Screenshots are real app captures from `scripts/screenshots/capture.mjs`.
@@ -77,14 +76,19 @@ export const FEATURE_RESOURCES = {
 
 export type FeatureResourceId = keyof typeof FEATURE_RESOURCES;
 
+/** The plan configurator — where a feature of a paid video tier is booked. */
+const PLAN_PATH = '/preise#plaene';
+
 /**
- * How far along a feature is.
+ * How far along a feature is, and how a coach gets it.
  *
- * `live` is the default and the only one that needs no explanation. The other
- * two exist because the site would otherwise have to either hide a feature a
- * coach can already see in the app, or claim it is finished when it is not.
+ * `live` is the default and the only one that needs no explanation.
+ * `videoTier` is finished and bookable, but part of a paid video tier — it has
+ * its own state because "enabled for every account" would be untrue. `beta` is
+ * still being built (no feature today; the request page wears it for the
+ * unfinished "Video Analyse" tier), `onRequest` is set up for a club.
  */
-export type FeatureStatus = 'live' | 'beta' | 'onRequest';
+export type FeatureStatus = 'live' | 'videoTier' | 'beta' | 'onRequest';
 
 export type FeatureGroupId =
   | 'erfassen'
@@ -125,7 +129,7 @@ export interface FeatureCapability {
  * The rest of a feature's area, listed rather than pictured. `video-tagging`
  * carries one: the video area grew a dozen functions around the tagging bench,
  * and a page that shows only the bench undersells the area by the dozen — while
- * a feature page for each would scatter one beta across the whole index.
+ * a feature page for each would scatter one area across the whole index.
  * `handball-livestream` carries one for the same reason: sound switch, second
  * quality, sponsor in the picture and the recording afterwards are each a line,
  * not a page.
@@ -224,13 +228,11 @@ export interface FeatureRecord {
    */
   isNew?: true;
   /**
-   * Where a reader asks to have a `beta` feature enabled for their account.
-   * Set on the two video features: the hero shows the request button beside
-   * the "In Arbeit" badge, so the page that says "not for everyone yet" also
-   * says how to get in. A beta without a route here still wears the badge,
-   * just without the button.
+   * Where a reader books the tier a `videoTier` feature belongs to. The hero
+   * shows the button beside the "Video-Stufe" badge, so the page that says
+   * "not in the free tier" also says how to get it.
    */
-  requestPath?: string;
+  planPath?: string;
   /**
    * Title, description and keywords of the route — German, because the server
    * renders the head and the canonical URL is the German page.
@@ -370,8 +372,8 @@ export const FEATURE_RECORDS: FeatureRecord[] = [
   {
     slug: 'handball-livestream',
     group: 'erfassen',
-    status: 'beta',
-    requestPath: `${VIDEO_REQUEST_PAGE_PATH}?von=livestream`,
+    status: 'videoTier',
+    planPath: PLAN_PATH,
     shots: [
       { src: '/livestream-einblendung-tor.png', width: 2880, height: 1620 },
       { src: '/livestream-auszeit-quoten.png', width: 2880, height: 1620 },
@@ -388,7 +390,7 @@ export const FEATURE_RECORDS: FeatureRecord[] = [
     meta: {
       title: 'Handballspiele livestreamen mit Spielstand & Statistik im Bild',
       description:
-        'Handballspiele mit dem Handy live übertragen: Panorama aus zwei Handys mit automatischem Schwenk, Spielstand-Einblendung mit Live-Statistik und eine Aufzeichnung, die danach synchron zur Statistik ist. Beta.',
+        'Handballspiele mit dem Handy live übertragen: Panorama aus zwei Handys mit automatischem Schwenk, Spielstand-Einblendung mit Live-Statistik und eine Aufzeichnung, die danach synchron zur Statistik ist. Ab Video Team.',
       keywords: [
         'handballspiele livestreamen',
         'handball livestream',
@@ -566,8 +568,8 @@ export const FEATURE_RECORDS: FeatureRecord[] = [
   {
     slug: 'video-tagging',
     group: 'auswerten',
-    status: 'beta',
-    requestPath: `${VIDEO_REQUEST_PAGE_PATH}?von=video-tagging`,
+    status: 'videoTier',
+    planPath: PLAN_PATH,
     shots: [
       { src: '/video-tagging-spuren.png', width: 2500, height: 1152 },
       { src: '/video-filter.png', width: 2560, height: 1800 },
@@ -585,10 +587,9 @@ export const FEATURE_RECORDS: FeatureRecord[] = [
       // The head term "handball videoanalyse" belongs to the pillar page
       // `/handball-videoanalyse`; this page keeps the tagging intent so the two
       // do not compete for one query. It links the pillar under "Kostenlos dazu".
-      title:
-        'Handball Video-Tagging (Beta) – Szenen taggen, filtern, teilen',
+      title: 'Handball Video-Tagging – Szenen taggen, filtern, teilen',
       description:
-        'Spielaufnahmen hochladen, Szenen mit Aktion, Spielerin, Phase und Abwehr taggen, nach allem filtern, Zusammenschnitte an Spielerinnen schicken und Videos für die Mannschaft freigeben. Die Funktion ist im Aufbau und noch nicht für alle Konten freigeschaltet.',
+        'Live erfasste Aktionen liegen als Szenen im Spielvideo. Dazu taggen, über alle Spiele und nach Aufstellung suchen, eigene Spielzüge auswerten und Szenen an Spielerinnen schicken – mit Rückmeldung. Ab Video Basis.',
       keywords: [
         'handball video tagging',
         'handball szenen taggen',
@@ -607,8 +608,8 @@ export const FEATURE_RECORDS: FeatureRecord[] = [
     // on the screenshot machine, and the first caption says so.
     slug: 'video-besprechung',
     group: 'auswerten',
-    status: 'beta',
-    requestPath: `${VIDEO_REQUEST_PAGE_PATH}?von=video-besprechung`,
+    status: 'videoTier',
+    planPath: PLAN_PATH,
     shots: [
       { src: '/besprechung-zeichnen.png', width: 2880, height: 1800 },
       { src: '/besprechung-lupe.png', width: 2880, height: 1800 },
@@ -620,10 +621,9 @@ export const FEATURE_RECORDS: FeatureRecord[] = [
     ogImage: '/besprechung-zeichnen.png',
     isNew: true,
     meta: {
-      title:
-        'Handball Videobesprechung (Beta) – Szenen zeigen, zeichnen, aufnehmen',
+      title: 'Handball Videobesprechung – Szenen zeigen, zeichnen, aufnehmen',
       description:
-        'Getaggte Szenen im Vollbild für Kabine, Beamer oder Videokonferenz: anhalten, mit Pfeil, Laufweg und Scheinwerfer zeichnen, zoomen und die Besprechung samt Stimme als Video zum Spiel speichern. Die Funktion ist im Aufbau und noch nicht für alle Konten freigeschaltet.',
+        'Getaggte Szenen im Vollbild für Kabine, Beamer oder Videokonferenz: anhalten, mit Pfeil, Laufweg und Scheinwerfer zeichnen, zoomen und die Besprechung samt Stimme als Video zum Spiel speichern. Ab Video Basis.',
       keywords: [
         'handball videobesprechung',
         'handball video zeichnen',

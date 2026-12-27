@@ -7,7 +7,7 @@ import type {
 
 interface VideoRequestData {
   name: string;
-  /** The address the Statix account runs on — the allowlist is keyed by it. */
+  /** The address the answer goes to. */
   email: string;
   /** Optional — squad and club, so the team knows who is asking. */
   team?: string;

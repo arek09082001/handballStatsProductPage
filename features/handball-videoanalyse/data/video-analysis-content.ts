@@ -1,18 +1,11 @@
 import { DE_MESSAGES } from '@/lib/messages';
 import { featurePath } from '@/features/funktionen/data/features';
-import { videoRequestHref } from '@/features/video-anfrage/data/video-request-content';
 
 /** Route of the Handball-Videoanalyse pillar page. */
 export const VIDEO_ANALYSIS_PAGE_PATH = '/handball-videoanalyse';
 
-/**
- * Where the pillar's "ask for the beta" actions point: the one request form,
- * tagged with this page as the source so the notification mail says where
- * the visitor came from.
- */
-export const VIDEO_ANALYSIS_REQUEST_PATH = videoRequestHref({
-  source: 'videoanalyse',
-});
+/** Where the pillar's main actions point: the plan configurator. */
+export const VIDEO_ANALYSIS_PLAN_PATH = '/preise#plaene';
 
 export interface VideoAnalysisStep {
   title: string;

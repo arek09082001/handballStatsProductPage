@@ -29,10 +29,9 @@ const INPUT_CLASS =
   'h-12 w-full rounded-xl border border-ink/15 bg-white pl-10 pr-3.5 text-sm text-ink outline-none transition-all duration-200 placeholder:text-ink/60 hover:border-ink/25 focus:border-primary focus:ring-2 focus:ring-primary/25';
 
 /**
- * The request form. Two required answers — who, and the address the Statix
- * account runs on, because that is what the app's allowlist is keyed by — and
- * three the visitor may skip: the squad, the tier they have in mind (defaults
- * to "noch unklar") and a free line about how they film. Posted to
+ * The request form. Two required answers — who, and the address to reply to —
+ * and three the visitor may skip: the squad, what the request is about
+ * (defaults to "noch unklar") and a free line about how they film. Posted to
  * `/api/video-request`, which mails the team and sends the visitor a receipt.
  *
  * The tier and the origin arrive as `?stufe=` and `?von=` from the buttons on

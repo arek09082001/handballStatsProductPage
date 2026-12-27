@@ -9,14 +9,14 @@ import VideoChecklist from '../components/video-checklist';
 import VideoWays from '../components/video-ways';
 import VideoShowcase from '../components/video-showcase';
 import VideoGuides from '../components/video-guides';
-import { VIDEO_ANALYSIS_REQUEST_PATH } from '../data/video-analysis-content';
+import { VIDEO_ANALYSIS_PLAN_PATH } from '../data/video-analysis-content';
 
 /**
  * Pillar page `/handball-videoanalyse` — the topic hub for "Handball-
  * Videoanalyse" and its commercial variants (software, app, kostenlos). It
  * answers the question first (what it is, how it runs, what a tool must do,
- * the three ways) and only then shows the video area of Statix, which is a
- * closed beta and says so everywhere it appears. The feature pages
+ * the three ways) and only then shows the video area of Statix, which is
+ * booked as a paid video tier. The feature pages
  * `/funktionen/video-tagging` and `/funktionen/video-besprechung` keep the
  * product detail, so the three pages do not compete for the same query.
  * @returns A JSX element composing the ordered pillar-page sections.
@@ -43,7 +43,7 @@ export default function HandballVideoanalysePage() {
         kicker={t('cta.kicker')}
         title={t('cta.title')}
         description={t('cta.description')}
-        linkHref={VIDEO_ANALYSIS_REQUEST_PATH}
+        linkHref={VIDEO_ANALYSIS_PLAN_PATH}
         linkLabel={t('cta.linkLabel')}
       />
     </div>

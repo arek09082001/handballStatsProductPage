@@ -163,8 +163,8 @@ one thing they came for.
   labels and table rows become texture. Phone captures group into their own row
   at `max-w-[19rem]`, which is the only size at which a 780×1688 shot means
   anything.
-- **Status is part of the card.** `live`, `beta` and `onRequest` render as one
-  badge component in three tones; `live` is a quiet ink/chalk chip on purpose,
+- **Status is part of the card.** `live`, `videoTier`, `beta` and `onRequest` render as one
+  badge component in four tones; `live` is a quiet ink/chalk chip on purpose,
   because on a page where fourteen of fifteen entries are finished, the ones
   that are not are the news.
 - **A drawn picture inside a real capture says so too.** The livestream shots

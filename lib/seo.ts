@@ -143,7 +143,7 @@ export const SITE_LINKS = [
         name: 'Funktionen',
         path: '/funktionen',
         description:
-            'Alle Funktionen von Statix mit einer eigenen Seite je Funktion: Live-Erfassung, Wurfbilder, KI-Analyse, Terminverwaltung mit Trainingsbeteiligung, Turniere, Live-Ticker, Vereinsbereich und das Video-Tagging im Aufbau.',
+            'Alle Funktionen von Statix mit einer eigenen Seite je Funktion: Live-Erfassung, Wurfbilder, KI-Analyse, Terminverwaltung mit Trainingsbeteiligung, Turniere, Live-Ticker, Vereinsbereich, dazu Video-Tagging, Videobesprechung und Livestream in den Video-Stufen.',
     },
     {
         name: 'Handball-Statistiken',
@@ -155,13 +155,13 @@ export const SITE_LINKS = [
         name: 'Handball-Videoanalyse',
         path: '/handball-videoanalyse',
         description:
-            'Handball-Videoanalyse für Trainer: Spiel filmen, Szenen taggen, mit der Mannschaft besprechen und Clips an einzelne Spielerinnen schicken – mit Checkliste für die Software-Wahl und kostenlosen Wegen im Vergleich. Die Video-Funktionen von Statix laufen als geschlossene Beta.',
+            'Handball-Videoanalyse für Trainer: Spiel filmen, Szenen taggen, mit der Mannschaft besprechen und Clips an einzelne Spielerinnen schicken – mit Checkliste für die Software-Wahl und kostenlosen Wegen im Vergleich. In Statix gehört Video zu den Video-Stufen Video Basis und Video Team.',
     },
     {
         name: 'Preise',
         path: '/preise',
         description:
-            'Was die Handball-Statistik-App Statix kostet: Basis dauerhaft 0 €, Trainer 79 € und Pro 149 € je Saison, Video-Stufen ab 149 € für alle Mannschaften, in denen du Cheftrainer bist – ab dem 1. Januar 2027, mit Plan-Konfigurator und allen Funktionen und Grenzen je Stufe im Vergleich. Wer sich vorher registriert, behält den Trainer-Plan kostenlos bis 30. Juni 2027.',
+            'Was die Handball-Statistik-App Statix kostet: Basis dauerhaft 0 €, Trainer 79 € und Pro 149 € je Saison, Video-Stufen ab 149 € für alle Mannschaften, in denen du Cheftrainer bist – mit Plan-Konfigurator und allen Funktionen und Grenzen je Stufe im Vergleich.',
     },
     {
         name: 'Erfahrungen',
@@ -322,7 +322,7 @@ export const HOMEPAGE_FAQS = [
     {
         question: 'Gibt es eine kostenlose Handball-Statistik-App?',
         answer:
-            'Ja. Die Basis-Stufe von Statix bleibt dauerhaft kostenlos – Live-Erfassung, Terminplan, Kaderkarten und Live-Ticker für eine Mannschaft, ohne Kreditkarte. Ab dem 1. Januar 2027 kommen bezahlte App- und Video-Stufen dazu; wer sich vorher registriert, behält den Trainer-Plan bis zum 30. Juni 2027 kostenlos. Was welche Stufe kostet, steht auf der Preisseite.',
+            'Ja. Die Basis-Stufe von Statix bleibt dauerhaft kostenlos – Live-Erfassung, Terminplan, Kaderkarten und Live-Ticker für eine Mannschaft, ohne Kreditkarte. Seit dem 1. Januar 2027 gibt es dazu bezahlte App- und Video-Stufen; Konten, die vorher angelegt wurden, behalten den Trainer-Plan bis zum 30. Juni 2027 kostenlos. Was welche Stufe kostet, steht auf der Preisseite.',
     },
     {
         question: 'Brauche ich technisches Vorwissen?',
@@ -340,9 +340,14 @@ export const HOMEPAGE_FAQS = [
             'Selbstverständlich. Spieler und Co-Trainer erhalten Zugriff auf Auswertungen, Wurfbilder und Entwicklungsverläufe – als Link oder PDF-Export.',
     },
     {
+        question: 'Kann ich mit Statix auch Spielvideos auswerten?',
+        answer:
+            'Ja, mit einer Video-Stufe. Du lädst die Aufnahme hoch und stellst die beiden Anpfiffe ein – danach liegt jede live erfasste Aktion als Szene im Video. Du taggst weitere Szenen, suchst über alle Spiele, zeigst sie im Besprechungsmodus und schickst sie einzelnen Spielerinnen; je Szene siehst du, ob sie angesehen und verstanden wurde. Video Basis und Video Team buchst du auf der Preisseite.',
+    },
+    {
         question: 'Was kostet Statix?',
         answer:
-            'Bis zum 31. Dezember 2026 nichts: Registriere dich unter app.statix-app.de und erfasse dein erstes Spiel ohne Verpflichtung und ohne Kreditkarte. Ab dem 1. Januar 2027 bleibt die Basis kostenlos, dazu kommen bezahlte App-Stufen und Video-Stufen für alle Mannschaften, in denen du Cheftrainer bist – die Preise stehen auf der Preisseite. Wer bis dahin ein Konto anlegt, behält den Trainer-Plan kostenlos bis zum 30. Juni 2027. Wenn du erst schauen willst, probierst du die Live-Demo ganz ohne Account aus.',
+            'Der Einstieg nichts: Registriere dich unter app.statix-app.de und erfasse dein erstes Spiel ohne Kreditkarte. Die Basis bleibt dauerhaft kostenlos; dazu gibt es bezahlte App-Stufen und Video-Stufen für alle Mannschaften, in denen du Cheftrainer bist – die Preise stehen auf der Preisseite. Konten, die vor dem 1. Januar 2027 angelegt wurden, behalten den Trainer-Plan kostenlos bis zum 30. Juni 2027. Wenn du erst schauen willst, probierst du die Live-Demo ganz ohne Account aus.',
     },
     {
         question: 'Wer steckt hinter Statix?',

@@ -18,9 +18,8 @@ import {
   VIDEO_REQUEST_TIER_IDS,
 } from '@/features/video-anfrage/data/video-request-content';
 
-// Validation schema for the video access request. Name and e-mail are
-// required — the allowlist in the app is keyed by the address, so a request
-// without one cannot be acted on. Squad and message are optional: a coach who
+// Validation schema for the video request. Name and e-mail are required —
+// without an address there is nobody to answer. Squad and message are optional: a coach who
 // wants in should not have to write an essay first. Everything else mirrors
 // the contact form.
 const videoRequestSchema = z

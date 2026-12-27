@@ -19,14 +19,15 @@ import { useFeatureStatusCopy } from '../data/use-features';
  *
  * For anything not generally available the band opens with the status line, so
  * the limitation a reader most needs ("I cannot have this yet") is the first
- * one they read rather than the last.
+ * one they read rather than the last. A `videoTier` feature is available; which
+ * tier it takes is the first entry of its own list.
  * @returns A JSX element rendering the feature's boundaries on the paper panel ground.
  */
 export default function FeatureLimits({ feature }: { feature: Feature }) {
   const t = useTranslations('featuresPage.detail');
   const { hint } = useFeatureStatusCopy();
   const entries =
-    feature.status === 'live'
+    feature.status === 'live' || feature.status === 'videoTier'
       ? feature.limits
       : [hint[feature.status], ...feature.limits];
 

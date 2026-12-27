@@ -66,7 +66,11 @@ export default function FeatureIndexGroups() {
                     key={feature.slug}
                     tone='paper'
                     pin='magnet'
-                    pinColor={feature.status === 'live' ? 'marker' : 'opponent'}
+                    pinColor={
+                      feature.status === 'live' || feature.status === 'videoTier'
+                        ? 'marker'
+                        : 'opponent'
+                    }
                     className='group transition-transform duration-200 hover:-translate-y-0.5'>
                     <Link
                       href={featurePath(feature.slug)}

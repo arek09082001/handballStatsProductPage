@@ -335,7 +335,7 @@
       "faq": "FAQ",
       "newsletter": "Newsletter",
       "feedback": "Feedback",
-      "videoRequest": "Video-Freischaltung",
+      "videoRequest": "Video-Anfrage",
       "tacticsBoard": "Taktikboard",
       "handballStats": "Handball-Statistiken",
       "schedule": "Termine & Teilnahme",
@@ -1871,7 +1871,7 @@
         },
         {
           "question": "Gibt es eine kostenlose Handball-Statistik-App?",
-          "answer": "Ja. Die Basis-Stufe von Statix bleibt dauerhaft kostenlos – Live-Erfassung, Terminplan, Kaderkarten und Live-Ticker für eine Mannschaft, ohne Kreditkarte. Ab dem 1. Januar 2027 kommen bezahlte App- und Video-Stufen dazu; wer sich vorher registriert, behält den Trainer-Plan bis zum 30. Juni 2027 kostenlos. Was welche Stufe kostet, steht auf der Preisseite."
+          "answer": "Ja. Die Basis-Stufe von Statix bleibt dauerhaft kostenlos – Live-Erfassung, Terminplan, Kaderkarten und Live-Ticker für eine Mannschaft, ohne Kreditkarte. Seit dem 1. Januar 2027 gibt es dazu bezahlte App- und Video-Stufen; Konten, die vorher angelegt wurden, behalten den Trainer-Plan bis zum 30. Juni 2027 kostenlos. Was welche Stufe kostet, steht auf der Preisseite."
         },
         {
           "question": "Brauche ich technisches Vorwissen?",
@@ -1902,8 +1902,12 @@
           "answer": "Datenschutz ist eingebaut: Spielernamen werden pseudonymisiert, bevor Daten eine KI erreichen – die Analyse arbeitet mit neutralen Kürzeln statt echten Namen. KI-Berichte kannst du jederzeit wieder löschen, und du entscheidest selbst, welche Auswertungen du teilst."
         },
         {
+          "question": "Kann ich mit Statix auch Spielvideos auswerten?",
+          "answer": "Ja, mit einer Video-Stufe. Du lädst die Aufnahme hoch und stellst die beiden Anpfiffe ein – danach liegt jede live erfasste Aktion als Szene im Video. Du taggst weitere Szenen, suchst über alle Spiele, zeigst sie im Besprechungsmodus und schickst sie einzelnen Spielerinnen; je Szene siehst du, ob sie angesehen und verstanden wurde. Video Basis und Video Team buchst du auf der Preisseite."
+        },
+        {
           "question": "Was kostet Statix?",
-          "answer": "Bis zum 31. Dezember 2026 nichts: Registriere dich unter app.statix-app.de und erfasse dein erstes Spiel ohne Verpflichtung und ohne Kreditkarte. Ab dem 1. Januar 2027 bleibt die Basis kostenlos, dazu kommen bezahlte App-Stufen und Video-Stufen für alle Mannschaften, in denen du Cheftrainer bist – die Preise stehen auf der Preisseite. Wer bis dahin ein Konto anlegt, behält den Trainer-Plan kostenlos bis zum 30. Juni 2027. Wenn du erst schauen willst, probierst du die Live-Demo ganz ohne Account aus."
+          "answer": "Der Einstieg nichts: Registriere dich unter app.statix-app.de und erfasse dein erstes Spiel ohne Kreditkarte. Die Basis bleibt dauerhaft kostenlos; dazu gibt es bezahlte App-Stufen und Video-Stufen für alle Mannschaften, in denen du Cheftrainer bist – die Preise stehen auf der Preisseite. Konten, die vor dem 1. Januar 2027 angelegt wurden, behalten den Trainer-Plan kostenlos bis zum 30. Juni 2027. Wenn du erst schauen willst, probierst du die Live-Demo ganz ohne Account aus."
         },
         {
           "question": "Wer steckt hinter Statix?",
@@ -1939,10 +1943,14 @@
     },
     "more": {
       "kicker": "Und dann noch",
-      "title": "Turniere und dein Trainerteam",
+      "title": "Video, Turniere und dein Trainerteam",
       "description": "Was über das einzelne Spiel hinausgeht – ohne dass du dafür das Tool wechselst.",
       "linkLabel": "Alle Funktionen im Detail",
       "points": [
+        {
+          "title": "Videoanalyse",
+          "description": "Live erfasste Aktionen liegen als Szenen im Spielvideo. Taggen, über alle Spiele suchen, in der Kabine besprechen und Szenen an Spielerinnen schicken – mit einer Video-Stufe."
+        },
         {
           "title": "Turniere",
           "description": "Turnier mit mehreren Mannschaften anlegen, Live-Spiele direkt aus dem Spielplan starten – die Tabelle aktualisiert sich nach jedem Ergebnis von selbst."
@@ -2128,36 +2136,38 @@
     "missingCategory": "Bitte wähle aus, worum es geht."
   },
   "videoRequestPage": {
-    "metaTitle": "Video-Freischaltung anfragen",
-    "kicker": "Video-Beta",
-    "title": "Video für dein Konto freischalten lassen",
-    "description": "Video-Tagging, Livestream und die Analyse aus dem Bild sind fertig genug, um damit zu arbeiten – und laufen bis zum Start als geschlossene Beta, die wir je Konto von Hand freischalten. Eine Anfrage, eine Minute, und wir melden uns persönlich.",
-    "mailSubject": "Video-Freischaltung für mein Statix-Konto",
+    "metaTitle": "Video Analyse anfragen",
+    "kicker": "Video in Statix",
+    "title": "Video Analyse anfragen – oder eine Frage zum Video stellen",
+    "description": "Video Basis und Video Team buchst du direkt auf der Preisseite. Dieses Formular ist für alles andere: Video Analyse mit Laufwegen und Ballerkennung aus dem Bild, die noch in Arbeit ist, Video für den ganzen Verein oder eine Frage vor dem Kauf. Wir melden uns persönlich.",
+    "bookCta": "Video Basis oder Team buchen",
+    "mailSubject": "Frage zum Video in Statix",
     "contactLabel": "Wer fragt an?",
     "namePlaceholder": "Dein Name",
-    "emailPlaceholder": "E-Mail deines Statix-Kontos",
-    "emailHint": "Freigeschaltet wird das Konto mit genau dieser Adresse. Noch kein Konto? Registriere dich vorher kostenlos unter {app} – mit derselben Adresse.",
+    "emailPlaceholder": "Deine E-Mail-Adresse",
+    "emailHint": "Wenn du schon ein Statix-Konto hast, nimm am besten dessen Adresse. Ein Konto legst du kostenlos unter {app} an.",
     "teamLabel": "Mannschaft und Verein",
     "teamPlaceholder": "z. B. Damen 1, VfL Musterstadt",
-    "tierLabel": "Welche Video-Stufe hast du im Blick?",
+    "tierLabel": "Worum geht es?",
     "tiers": {
       "basis": "Video Basis",
       "team": "Video Team",
       "analyse": "Video Analyse",
+      "club": "Video für den Verein",
       "unsure": "Noch unklar"
     },
-    "tierHint": "Nur eine Richtung, keine Bestellung – was die Stufen unterscheidet, steht auf der <pricing>Preisseite</pricing>. In der Beta kostet das Video nichts.",
+    "tierHint": "Nur eine Anfrage, keine Bestellung. Video Basis und Video Team kannst du sofort selbst buchen – was die Stufen unterscheidet und kosten, steht auf der <pricing>Preisseite</pricing>.",
     "messageLabel": "Wie filmt ihr, was habt ihr vor?",
     "messagePlaceholder": "Ein Handy an der Mittellinie oder zwei? Spielvideos zum Nachbereiten, Livestream für die Eltern, Laufwege aus dem Bild? Alles, was uns hilft, euch richtig einzuschätzen.",
     "optional": "(optional)",
-    "button": "Freischaltung anfragen",
+    "button": "Anfrage senden",
     "pending": "Wird gesendet…",
     "privacyPrefix": "Ich akzeptiere die",
     "privacyLink": "Datenschutzhinweise",
     "privacySuffix": "und bin mit der Verarbeitung meiner Daten einverstanden.",
     "note": "Wir verwenden deine Angaben ausschließlich zur Bearbeitung deiner Anfrage.",
     "successTitle": "Anfrage gesendet!",
-    "successDescription": "Danke – eine Bestätigung ist unterwegs. Wir prüfen die Anfrage persönlich und melden uns, sobald dein Konto freigeschaltet ist.",
+    "successDescription": "Danke – eine Bestätigung ist unterwegs. Wir lesen jede Anfrage selbst und melden uns persönlich.",
     "errorTitle": "Senden fehlgeschlagen",
     "invalidEmail": "Bitte gib eine gültige E-Mail-Adresse ein.",
     "next": {
@@ -2168,17 +2178,17 @@
           "title": "Ein Mensch liest die Anfrage",
           "body": "Keine Warteschlange, kein Automat: Wir lesen, wer ihr seid und wie ihr filmt, und melden uns bei Rückfragen direkt."
         },
-        "enable": {
-          "title": "Dein Konto wird freigeschaltet",
-          "body": "Sobald ein Platz in der Beta frei ist, schalten wir das Video für das Konto mit deiner Adresse ein – für alle Mannschaften, in denen du Cheftrainer bist."
+        "answer": {
+          "title": "Du bekommst eine persönliche Antwort",
+          "body": "Zu Video Analyse sagen wir dir ehrlich, was schon läuft und was noch nicht. Für den Verein klären wir, wie viele Mannschaften filmen und wie viel Speicher ihr braucht."
         },
-        "feedback": {
-          "title": "Ihr gebt Rückmeldung",
-          "body": "Die Beta lebt davon, was aus der Halle zurückkommt. Was hakt, sagt ihr uns – und es landet in der nächsten Version."
+        "start": {
+          "title": "Du musst nicht warten",
+          "body": "Hochladen, taggen, besprechen und Szenen verschicken geht schon mit Video Basis, Panorama und Livestream mit Video Team – beides buchst du auf der Preisseite."
         }
       },
-      "taggingLink": "Was Video-Tagging heute kann",
-      "livestreamLink": "Was der Livestream heute kann"
+      "taggingLink": "Was Video-Tagging kann",
+      "livestreamLink": "Was der Livestream kann"
     }
   },
   "sportWaitlistPage": {
@@ -2264,7 +2274,7 @@
       "kicker": "Preise & Kosten",
       "titleLead": "Preise für die Handball-Statistik-App",
       "titleBrand": "Statix",
-      "lede": "Statix ist ein Produkt mit zwei Reglern: der App-Stufe – Basis bleibt dauerhaft kostenlos, Trainer kostet 79 €, Pro 149 € je Saison – und, wenn ihr filmt, einer Video-Stufe für alle Mannschaften, in denen du Cheftrainer bist. Buchbar ab dem {launchDate}. Wer sich vorher registriert, behält den Trainer-Plan kostenlos bis zum {founderFreeUntil}.",
+      "lede": "Statix ist ein Produkt mit zwei Reglern: der App-Stufe – Basis bleibt dauerhaft kostenlos, Trainer kostet 79 €, Pro 149 € je Saison – und, wenn ihr filmt, einer Video-Stufe für alle Mannschaften, in denen du Cheftrainer bist. Buchbar seit dem {launchDate}. Konten, die vorher angelegt wurden, behalten den Trainer-Plan kostenlos bis zum {founderFreeUntil}.",
       "ctaPrimary": "Jetzt kostenlos registrieren",
       "ctaSecondary": "Live-Demo ohne Account",
       "configureLink": "Oder gleich deinen Plan zusammenstellen",
@@ -2365,9 +2375,10 @@
             "name": "Video Basis",
             "audience": "Für Spielvideos als Wochenroutine",
             "highlights": [
-              "Tagging-Werkbank, Playlists, Sendungen",
-              "Mediathek für die Mannschaft, Besprechungsmodus",
-              "Video läuft synchron mit dem Protokoll"
+              "Live erfasste Aktionen liegen als Szenen im Video",
+              "Taggen, Playlists, Suche über alle Spiele, Aufstellungsfilter",
+              "Szenen an Spielerinnen – mit „angesehen“ und „verstanden“",
+              "Mediathek für die Mannschaft, Besprechungsmodus"
             ]
           },
           {
@@ -2386,15 +2397,12 @@
         "creditsMonth": "{credits} Credits im Monat",
         "noCredits": "ohne Credits",
         "creditsTitle": "Rechen-Credits",
-        "creditsText": "Ein Credit ist eine Stunde auf einer Grafikkarte in der EU – für Panorama, Schwenk-Fassung oder Panorama-Livestream. Probeläufe kosten nichts, endgültig gescheiterte Läufe werden gutgeschrieben.",
+        "creditsText": "Credits zahlen Rechenläufe auf einer Grafikkarte in der EU: Panorama, Schwenk-Fassung, Verkleinern und Spielstand-Einbrennen kosten je Lauf 1 Credit, die Schwenk-Fassung aus zwei 4K-Aufnahmen 3. Ein Livestream mit genähtem Panorama kostet 1 Credit je angefangener Sendestunde. Probeläufe und gescheiterte Läufe kosten nichts. Wer mitten in der Saison bucht, bekommt die enthaltenen Credits anteilig.",
         "creditPacks": "Nachkaufen ab Video Team: {smallCredits} Credits für {smallPrice}, {largeCredits} Credits für {largePrice}.",
-        "betaNote": "Das Video ist bis zum {launchDate} eine geschlossene Beta. Die Analyse aus dem Bild schlägt nur vor – sie legt nie selbst eine Szene oder einen Statistikeintrag an.",
-        "requestCta": "Video-Freischaltung anfragen",
-        "requestHint": "Du willst das Video schon vor dem Start nutzen? Frag die Freischaltung für dein Konto an – in der Beta kostet es nichts.",
         "soon": {
           "name": "Video Analyse",
           "badge": "Auf Anfrage · noch in Arbeit",
-          "text": "Laufwege, Heatmaps und Ballerkennung aus dem Bild bauen wir noch aus – zum 1. Januar gibt es diese Stufe nicht zu buchen. Wer sie testen möchte, fragt einfach an.",
+          "text": "Laufwege, Heatmaps und Ballerkennung aus dem Bild bauen wir noch aus – diese Stufe lässt sich noch nicht buchen. Wer sie testen möchte, fragt einfach an.",
           "cta": "Analyse anfragen"
         }
       },
@@ -2422,8 +2430,6 @@
         "buyLocked": "Buchbar ab {launchDate}",
         "register": "Kostenlos registrieren",
         "registerFounder": "Jetzt kostenlos registrieren und Bestandsschutz sichern",
-        "requestVideo": "Video-Freischaltung anfragen",
-        "requestVideoHint": "Bis zum Start läuft das Video als geschlossene Beta: Freischaltung je Konto, auf Anfrage und kostenlos.",
         "previewBadge": "Vorschau der Kasse",
         "mobileToday": "heute",
         "jump": "Übersicht"
@@ -2697,7 +2703,7 @@
       "video": {
         "id": "video",
         "title": "Video",
-        "note": "Jede Video-Stufe gilt für alle Mannschaften, in denen du Cheftrainer bist – Speicher und Credits teilen sie sich – und enthält App Basis. Die Analyse aus dem Bild läuft auf einer gemieteten Grafikkarte in der EU und schlägt nur vor – sie legt nie selbst eine Szene oder einen Statistikeintrag an.",
+        "note": "Jede Video-Stufe gilt für alle Mannschaften, in denen du Cheftrainer bist – Speicher und Credits teilen sie sich – und enthält App Basis. Panorama, Schwenk-Fassung und eingebrannter Spielstand werden auf einer gemieteten Grafikkarte in der EU gerechnet und kosten Credits.",
         "rows": [
           {
             "label": "Speicher für Aufnahmen",
@@ -2708,7 +2714,7 @@
           },
           {
             "label": "Rechen-Credits je Saison",
-            "hint": "Beim Monatsabo 3 bzw. 15 im Monat; ein Credit ist eine Stunde Grafikkarte",
+            "hint": "Beim Monatsabo 3 im Monat, mitten in der Saison anteilig; Panorama, Schwenk-Fassung, Verkleinern und Einbrennen je 1 Credit, Schwenk aus zwei 4K-Aufnahmen 3",
             "basis": false,
             "team": "40",
             "analyse": "180"
@@ -2722,6 +2728,27 @@
           },
           {
             "label": "Tagging-Werkbank, Playlists, Sendungen",
+            "basis": true,
+            "team": true,
+            "analyse": true
+          },
+          {
+            "label": "Suche über alle Spiele, Aufstellungsfilter",
+            "hint": "Szenen nach Aktion, Spielerin und danach, wer zusammen auf dem Feld stand – wenn die Wechsel mitgeschrieben sind",
+            "basis": true,
+            "team": true,
+            "analyse": true
+          },
+          {
+            "label": "Eigene Spielzüge mit Ausgang",
+            "hint": "Festhalten, ob ein Zug aufgegangen ist, und danach filtern",
+            "basis": true,
+            "team": true,
+            "analyse": true
+          },
+          {
+            "label": "Rückmeldung zu verschickten Szenen",
+            "hint": "Je Szene „angesehen“ und „verstanden“",
             "basis": true,
             "team": true,
             "analyse": true
@@ -2760,7 +2787,7 @@
           },
           {
             "label": "Livestream",
-            "hint": "Panorama live kostet Credits",
+            "hint": "Panorama live: 1 Credit je angefangener Sendestunde; ein Handy ohne Credits",
             "basis": false,
             "team": true,
             "analyse": true
@@ -2865,7 +2892,7 @@
       "items": [
         {
           "question": "Was kostet Statix?",
-          "answer": "Bis zum {founderDeadline} nichts. Ab dem {launchDate} gibt es zwei Regler: die App-Stufe – Basis bleibt dauerhaft kostenlos, Trainer kostet 79 € je Saison oder 9,90 € im Monat, Pro 149 € je Saison oder 14,90 € im Monat – und, wenn ihr filmt, eine Video-Stufe für alle Mannschaften, in denen du Cheftrainer bist (Speicher und Credits teilen sie sich): Video Basis 149 €, Video Team 399 € je Saison (14,90 € bzw. 39,90 € im Monat); Video Analyse mit Laufwegen und Ballerkennung ist noch in Arbeit und auf Anfrage. Neben einer Video-Stufe kostet die App-Stufe in der Saison nur den Paketpreis: Trainer 39 €, Pro 75 €. Alle Preise sind Endpreise."
+          "answer": "Seit dem {launchDate} gibt es zwei Regler: die App-Stufe – Basis bleibt dauerhaft kostenlos, Trainer kostet 79 € je Saison oder 9,90 € im Monat, Pro 149 € je Saison oder 14,90 € im Monat – und, wenn ihr filmt, eine Video-Stufe für alle Mannschaften, in denen du Cheftrainer bist (Speicher und Credits teilen sie sich): Video Basis 149 €, Video Team 399 € je Saison (14,90 € bzw. 39,90 € im Monat); Video Analyse mit Laufwegen und Ballerkennung ist noch in Arbeit und auf Anfrage. Neben einer Video-Stufe kostet die App-Stufe in der Saison nur den Paketpreis: Trainer 39 €, Pro 75 €. Alle Preise sind Endpreise."
         },
         {
           "question": "Ich nutze Statix schon – muss ich ab Januar zahlen?",
@@ -2893,7 +2920,7 @@
         },
         {
           "question": "Wofür brauche ich eine Video-Stufe, und was sind Rechen-Credits?",
-          "answer": "Für Mannschaften, die ihre Spiele filmen. Eine Video-Stufe gilt für alle Mannschaften, in denen du Cheftrainer bist – Speicher und Credits teilen sie sich. Video Basis bringt 100 GB Speicher, Tagging, Playlists, Sendungen und die Mediathek, synchron mit dem Protokoll. Video Team legt 300 GB, Panorama aus zwei Kameras, Schwenk-Fassung, Spielstand-Einblendung und Livestream dazu. Laufwege, Heatmaps und Ballerkennung (Video Analyse) sind noch in Arbeit und nur auf Anfrage. Die Auswertung aus dem Bild rechnet auf einer Grafikkarte; ein Credit ist eine Stunde davon. Enthalten sind 40 Credits je Saison bei Video Team (beim Monatsabo 3 im Monat), nachkaufen kannst du 10 für 19 € oder 30 für 49 €. Probeläufe kosten nichts, gescheiterte Läufe werden gutgeschrieben."
+          "answer": "Für Mannschaften, die ihre Spiele filmen. Eine Video-Stufe gilt für alle Mannschaften, in denen du Cheftrainer bist – Speicher und Credits teilen sie sich. Video Basis bringt 100 GB Speicher, Tagging, Suche über alle Spiele, Playlists, Sendungen mit Rückmeldung und die Mediathek, synchron mit dem Protokoll. Video Team bringt 300 GB statt 100 und legt Panorama aus zwei Kameras, Schwenk-Fassung, Spielstand-Einblendung und Livestream dazu. Laufwege, Heatmaps und Ballerkennung (Video Analyse) sind noch in Arbeit und nur auf Anfrage. Credits zahlen Rechenläufe auf einer Grafikkarte: Panorama, Schwenk-Fassung, Verkleinern und Spielstand-Einbrennen je 1 Credit, die Schwenk-Fassung aus zwei 4K-Aufnahmen 3, der Livestream mit genähtem Panorama 1 je angefangener Sendestunde. Enthalten sind 40 Credits je voller Saison bei Video Team (mitten in der Saison anteilig, beim Monatsabo 3 im Monat), nachkaufen kannst du 10 für 19 € oder 30 für 49 €. Probeläufe und gescheiterte Läufe kosten nichts."
         },
         {
           "question": "Wie kaufe ich einen Plan?",
@@ -2950,7 +2977,7 @@
       "titlePrefix": "Was ist",
       "titleBrand": "Statix",
       "titleSuffix": "?",
-      "lede": "Statix ist die Handball-Statistik-App für Trainer, Vereine und Teams: Spiele live per Tap erfassen – Tore, Würfe, Paraden, Strafen und Wechsel – und Wurfquoten, Wurfbilder, Spielerwerte und KI-Analysen automatisch auswerten. Entwickelt in Deutschland, direkt im Browser, offline-fähig in der Halle. Dazu Videoanalyse: Spielszenen taggen, mit der Mannschaft besprechen und an einzelne Spielerinnen schicken (Beta).",
+      "lede": "Statix ist die Handball-Statistik-App für Trainer, Vereine und Teams: Spiele live per Tap erfassen – Tore, Würfe, Paraden, Strafen und Wechsel – und Wurfquoten, Wurfbilder, Spielerwerte und KI-Analysen automatisch auswerten. Entwickelt in Deutschland, direkt im Browser, offline-fähig in der Halle. Dazu Videoanalyse: Spielszenen taggen, mit der Mannschaft besprechen und an einzelne Spielerinnen schicken – mit einer Video-Stufe.",
       "ctaFeatures": "Alle Funktionen ansehen",
       "trust": [
         "Made in Germany",
@@ -2992,8 +3019,12 @@
           "value": "Web-App im Browser – Smartphone, Tablet/iPad und Laptop, offline-fähig"
         },
         {
+          "label": "Sprachen",
+          "value": "Deutsch, Englisch, Spanisch, Französisch und Polnisch"
+        },
+        {
           "label": "Preis",
-          "value": "Basis dauerhaft kostenlos – bezahlte Stufen ab dem 1. Januar 2027, ab 79 € je Saison"
+          "value": "Basis dauerhaft kostenlos – App-Stufen ab 79 €, Video-Stufen ab 149 € je Saison (Endpreise)"
         },
         {
           "label": "Entwickler",
@@ -3078,7 +3109,7 @@
         },
         {
           "question": "Ist Statix kostenlos?",
-          "answer": "Bis zum 31. Dezember 2026 nichts: Registriere dich unter {appUrl} und erfasse dein erstes Spiel ohne Verpflichtung und ohne Kreditkarte. Ab dem 1. Januar 2027 bleibt Basis bei 0 €, Trainer kostet 79 € je Saison und Pro 149 €; wer filmt, nimmt eine Video-Stufe ab 149 € je Saison dazu – für alle Mannschaften, in denen du Cheftrainer bist. Wer sich vorher registriert, behält den Trainer-Plan die Saison 26/27 über kostenlos, also bis zum 30. Juni 2027, und danach einen Gründerpreis."
+          "answer": "Ja, in der Basis-Stufe: Sie bleibt dauerhaft bei 0 €. Registriere dich unter {appUrl} und erfasse dein erstes Spiel ohne Kreditkarte. Trainer kostet 79 € je Saison und Pro 149 €; wer filmt, nimmt eine Video-Stufe ab 149 € je Saison dazu – für alle Mannschaften, in denen du Cheftrainer bist. Konten, die vor dem 1. Januar 2027 angelegt wurden, behalten den Trainer-Plan die Saison 26/27 über kostenlos, also bis zum 30. Juni 2027, und danach einen Gründerpreis."
         },
         {
           "question": "Wie kann ich Statix testen?",
@@ -5018,16 +5049,19 @@
     "statusLabel": {
       "live": "Verfügbar",
       "beta": "In Arbeit",
-      "onRequest": "Auf Anfrage"
+      "onRequest": "Auf Anfrage",
+      "videoTier": "Video-Stufe"
     },
     "statusHint": {
       "live": "Fertig und für jedes Konto freigeschaltet.",
       "beta": "Wird gerade gebaut. Für ausgewählte Teams schon nutzbar, für alle anderen noch nicht sichtbar.",
-      "onRequest": "Fertig, wird aber für euch eingerichtet statt selbst angelegt."
+      "onRequest": "Fertig, wird aber für euch eingerichtet statt selbst angelegt.",
+      "videoTier": "Fertig und buchbar – gehört zu einer Video-Stufe, nicht zur kostenlosen Basis."
     },
     "stateNote": {
       "beta": "In Arbeit — wird gerade gebaut und ist noch nicht für alle Konten freigeschaltet.",
-      "onRequest": "Wird für den Verein eingerichtet statt selbst angelegt."
+      "onRequest": "Wird für den Verein eingerichtet statt selbst angelegt.",
+      "videoTier": "Buchbar als Teil einer Video-Stufe, nicht in der kostenlosen Basis enthalten."
     },
     "newLabel": "Neu",
     "items": [
@@ -5050,7 +5084,7 @@
           },
           {
             "term": "Erfassungstiefe",
-            "value": "Schnell, Normal oder Detailliert"
+            "value": "Schnell, Normal oder Detailliert – detailliert mit gezeichnetem Laufweg zum Wurf"
           },
           {
             "term": "Läuft auf",
@@ -5076,7 +5110,7 @@
           },
           {
             "title": "Wurfposition setzen, wenn Zeit ist",
-            "body": "Ein Tipp auf die Feldgrafik legt fest, woher geworfen wurde, ein zweiter, in welche Torecke. Beides ist optional: ohne die Position fehlt nur das Wurfbild, keine Zahl."
+            "body": "Ein Tipp auf die Feldgrafik legt fest, woher geworfen wurde, ein zweiter, in welche Torecke. Beides ist optional: ohne die Position fehlt nur das Wurfbild, keine Zahl. Im Detail-Modus wischst du stattdessen den Laufweg der Werferin aufs Feld: Das Ende der Linie ist der Wurfort."
           },
           {
             "title": "Nach dem Spiel geradeziehen",
@@ -5100,7 +5134,7 @@
         "limits": [
           "Die Gegnerin ist nicht nur Statistik-Rauschen: Bei der Live-Erfassung und beim Scouting erfasst Statix gegnerische Würfe mit Rückennummer, Wurfposition und Torecke – daraus entstehen Wurfbilder je Gegenspielerin. Wer nur das eigene Team erfassen will, lässt das einfach weg.",
           "Ein Spiel erfasst eine Person. Zwei Geräte gleichzeitig am selben Spiel sind nicht vorgesehen, weil zwei Erfassungen zwangsläufig auseinanderlaufen.",
-          "Die Live-Erfassung kommt von einem Menschen, der die Aktion gesehen hat. Die Analyse aus dem Videobild (Laufwege, Ball, Beta) schlägt nur vor und legt nie selbst einen Statistikeintrag an."
+          "Die Live-Erfassung kommt von einem Menschen, der die Aktion gesehen hat – auch der Laufweg zum Wurf ist gezeichnet, nicht gemessen. Laufwege und Ball aus dem Videobild (Video Analyse) sind noch in Arbeit, schlagen nur vor und legen nie selbst einen Statistikeintrag an."
         ],
         "faq": [
           {
@@ -5118,6 +5152,10 @@
           {
             "question": "Brauche ich ein Tablet?",
             "answer": "Nein. Statix läuft auf dem Handy genauso wie auf Tablet, iPad oder Laptop. Ein Tablet ist bequemer, weil mehr Kader auf einmal sichtbar ist — nötig ist es nicht."
+          },
+          {
+            "question": "Kann ich Laufwege miterfassen?",
+            "answer": "Ja, den Laufweg zum Wurf: Im Detail-Modus setzt du den Finger dort auf, wo der Weg der Werferin beginnt, und ziehst zum Wurfort. Statix merkt sich Weg und Wurfpunkt und leitet die Wurfzone für Wurfbild und xG daraus ab. Der Weg steht danach im Spielverlauf; die Karte mit allen Laufwegen je Spielerin gehört wie die Heatmaps zur App-Stufe Trainer. Wege ohne Wurf werden nicht erfasst."
           }
         ]
       },
@@ -5235,6 +5273,10 @@
           {
             "term": "Installation",
             "value": "Direkt aus dem Browser, ohne App-Store"
+          },
+          {
+            "term": "Sprachen",
+            "value": "Deutsch, Englisch, Spanisch, Französisch und Polnisch"
           }
         ],
         "steps": [
@@ -5381,8 +5423,8 @@
         ],
         "facts": [
           {
-            "term": "Stand",
-            "value": "Beta – im Aufbau, noch nicht für alle Konten"
+            "term": "Stufe",
+            "value": "Ab Video Team"
           },
           {
             "term": "Kameras",
@@ -5425,7 +5467,7 @@
         ],
         "capabilities": {
           "title": "Was zum Livestream noch dazugehört",
-          "intro": "Die Einblendung und das Panorama sind das, was man sieht. Drumherum steckt, was einen Spieltag in der Halle trägt – alles Teil derselben Beta.",
+          "intro": "Die Einblendung und das Panorama sind das, was man sieht. Drumherum steckt, was einen Spieltag in der Halle trägt – alles in derselben Stufe.",
           "groups": [
             {
               "name": "Aufnehmen & senden",
@@ -5564,7 +5606,7 @@
           }
         ],
         "limits": [
-          "Der Livestream ist im Aufbau und auf ausgewählte Konten begrenzt, solange er gebaut wird. Wer ihn noch nicht sieht, kann für dasselbe Spiel weiter den Live-Ticker veröffentlichen – je Spiel gibt es entweder Ticker oder Livestream.",
+          "Den Livestream gibt es ab Video Team, nicht in der kostenlosen Basis – dort veröffentlichst du für dasselbe Spiel den Live-Ticker. Je Spiel gibt es entweder Ticker oder Livestream. Das genähte Panorama verbraucht je angefangener Sendestunde einen Rechen-Credit und läuft höchstens vier Stunden; mit einem Handy streamst du ohne Credits.",
           "Live heißt nicht gleichzeitig: Mit einem Handy liegt das Bild einige Sekunden hinter der Halle, das genähte Panorama noch einmal 10 bis 20 Sekunden mehr, weil es erst auf einer Grafikkarte entsteht.",
           "Die Handys brauchen Upload, über WLAN oder Mobilfunk. Reicht er nicht, sinkt erst die Auflösung, dann die Bildrate – und ohne Netz nimmt das Handy weiter auf und lädt nach. Eine Steckdose oder Powerbank gehört über ein ganzes Spiel dazu.",
           "Einblendung und Quoten kommen aus der Live-Erfassung. Erfasst niemand mit, läuft das Bild, aber im Bild steht dann auch nichts, was nicht getippt wurde.",
@@ -5588,8 +5630,8 @@
             "answer": "Sie landet als Spielvideo in der Videobibliothek, schon mit der Spieluhr abgeglichen. Du kannst sofort zu jeder erfassten Aktion springen, das Spiel mit Spielstand-Einblendung ansehen oder herunterladen, Szenen taggen und Clips an Spielerinnen schicken."
           },
           {
-            "question": "Kann ich den Livestream heute schon nutzen?",
-            "answer": "Nur, wenn dein Konto für die Video-Beta freigeschaltet ist. Der Livestream wird gerade mit einigen Teams gebaut und getestet. Wenn ihr dabei sein wollt, frag die Freischaltung über die Seite „Video-Freischaltung anfragen“ an – ein kurzes Formular, wir melden uns persönlich."
+            "question": "Wie bekomme ich den Livestream?",
+            "answer": "Mit der Video-Stufe Video Team. Du stellst sie auf der Preisseite zusammen, meldest dich in der App an und bezahlst dort. Danach steht der Livestream in der Live-Regie aller Mannschaften, in denen du Cheftrainer bist."
           }
         ]
       },
@@ -5657,7 +5699,7 @@
         ],
         "limits": [
           "Statix rechnet aus dem, was erfasst wurde. Wer nur Tore tippt, bekommt keine Wurfquote — das ist keine Lücke, sondern Arithmetik.",
-          "Laufwege, Distanzen und Belastung misst Statix nicht. Dafür braucht es Sensoren, nicht einen Daumen an der Seitenlinie.",
+          "Distanzen, Tempo und Belastung misst Statix nicht. Dafür braucht es Sensoren, nicht einen Daumen an der Seitenlinie. Den Laufweg zum Wurf zeichnest du im Detail-Modus der Erfassung selbst ein.",
           "Ein Vergleich mit anderen Vereinen gibt es nicht. Die Bezugsgröße ist eure eigene Saison."
         ],
         "faq": [
@@ -6138,7 +6180,7 @@
         "name": "Video & Tagging",
         "short": "Video-Tagging",
         "headline": "Aus einer Aufnahme wird eine Frage",
-        "summary": "Spielaufnahmen hochladen, Szenen taggen, nach Aktion und Spielerin filtern und Zusammenschnitte an einzelne Spielerinnen schicken.",
+        "summary": "Spielaufnahmen hochladen, live erfasste Aktionen als Szenen im Video finden, taggen, über alle Spiele filtern und Zusammenschnitte an einzelne Spielerinnen schicken.",
         "tagline": "Die Aufnahme liegt ohnehin auf dem Handy. Getaggt wird daraus eine Frage, die man stellen kann: „alle Gegenstöße gegen 5:1“.",
         "intro": [
           "Video-Tagging ist die Werkbank neben der Statistik. Du lädst die Aufnahme eines Spiels hoch und legst Szenen darauf ab: Abschluss, Ballverlust, Abwehraktion, Parade, Strafe, Spielsituation. Jede Szene ist ein Intervall im Video plus die Angabe, was darin passiert ist — und wer.",
@@ -6147,8 +6189,8 @@
         ],
         "facts": [
           {
-            "term": "Stand",
-            "value": "Beta — im Aufbau, noch nicht für alle Konten"
+            "term": "Stufe",
+            "value": "Ab Video Basis; Spielstand-Einblendung, Panorama und Schwenk ab Video Team"
           },
           {
             "term": "Szenen",
@@ -6164,7 +6206,7 @@
           },
           {
             "term": "Weitergeben",
-            "value": "Clips an Spielerin oder Trainerteam, Mediathek für die Mannschaft"
+            "value": "Clips an Spielerin oder Trainerteam, mit „angesehen“ und „verstanden“ je Szene; Mediathek für die Mannschaft"
           },
           {
             "term": "Ohne Spiel nutzbar",
@@ -6191,7 +6233,7 @@
         ],
         "capabilities": {
           "title": "Der Videobereich kann mehr als taggen",
-          "intro": "Das Taggen ist die Werkbank. Drumherum liegt alles, was eine Aufnahme vom Handy bis in die Kabine braucht — und was danach mit ihr passiert. Alles davon gehört zur selben Beta.",
+          "intro": "Das Taggen ist die Werkbank. Drumherum liegt alles, was eine Aufnahme vom Handy bis in die Kabine braucht — und was danach mit ihr passiert. Was erst ab Video Team dabei ist, steht dabei; alles andere gehört schon zu Video Basis.",
           "groups": [
             {
               "name": "Aufnehmen",
@@ -6224,8 +6266,12 @@
               "intro": "Was die Werkbank über Aktion, Spielerin und Kontext hinaus kann.",
               "items": [
                 {
-                  "name": "Eigene Spielzüge",
-                  "body": "Das Spielzugbuch der Mannschaft: einmal benennen, am Video antippen und festhalten, ob der Zug aufgegangen ist."
+                  "name": "Live-Aktionen liegen schon im Video",
+                  "body": "Was du im Spiel erfasst hast – Tore, Würfe, Paraden, Strafen – liegt nach dem Einstellen der beiden Anpfiffe von selbst als Szene auf der Zeitachse. Bei einer Livestream-Aufzeichnung ist auch das schon erledigt."
+                },
+                {
+                  "name": "Eigene Spielzüge mit Ausgang",
+                  "body": "Das Spielzugbuch der Mannschaft: einmal benennen, am Video antippen und festhalten, ob der Zug aufgegangen ist. Der Filter zählt, wie oft er geklappt hat und wie oft nicht."
                 },
                 {
                   "name": "Eigene Tags",
@@ -6240,8 +6286,12 @@
                   "body": "Jeder Knopf sagt vorher, wie viele Szenen dahinterliegen. Wurf- und Torbild filtern nach Zone wie in der Statistik."
                 },
                 {
-                  "name": "Szenen über alle Spiele",
-                  "body": "Eine Frage an jedes Video der Saison statt an eines — gespeichert als Playlist der ganzen Mannschaft."
+                  "name": "Suche über alle Spiele",
+                  "body": "Alle 1gg1 einer Spielerin, aus jedem Spiel der Saison: eine Frage an alle Videos statt an eines. Die Treffer laufen Spiel für Spiel durch und lassen sich als Playlist speichern oder verschicken."
+                },
+                {
+                  "name": "Aufstellungsfilter",
+                  "body": "Wer stand zusammen auf dem Feld – und auf welchem Platz? Statix zeigt alle Aktionen mit dieser Aufstellung oder spielt die ganzen Minuten durch. Dafür müssen die Wechsel im Spiel mitgeschrieben sein."
                 },
                 {
                   "name": "Protokoll aus dem Video",
@@ -6255,7 +6305,7 @@
               "items": [
                 {
                   "name": "Spielstand-Einblendung",
-                  "body": "Stand, Spielminute und Trikotfarben über dem Bild wie bei einer Übertragung, dazu eine Karte bei Tor, Parade und Auszeit."
+                  "body": "Stand, Spielminute und Trikotfarben über dem Bild wie bei einer Übertragung, dazu eine Karte bei Tor, Parade und Auszeit. Ab Video Team."
                 },
                 {
                   "name": "Besprechungsmodus",
@@ -6266,8 +6316,8 @@
                   "body": "Wie viele Sekunden vor und nach einer Szene mitlaufen, stellst du einmal je Gerät ein."
                 },
                 {
-                  "name": "Sendungen",
-                  "body": "Szenen an eine Spielerin oder ans Trainerteam schicken, auf Wunsch das ganze Spiel und mit Download. Die Liste zeigt, wer geöffnet hat."
+                  "name": "Sendungen mit Rückmeldung",
+                  "body": "Einzelne Szenen oder eine ganze Auswahl an eine Spielerin oder ans Trainerteam schicken, auf Wunsch das ganze Spiel und mit Download. Du siehst je Szene, ob sie angesehen wurde – und ob die Spielerin auf „Verstanden“ getippt hat."
                 },
                 {
                   "name": "Mediathek der Mannschaft",
@@ -6275,18 +6325,28 @@
                 },
                 {
                   "name": "Herunterladen",
-                  "body": "Das ganze Video oder nur die Szenen einer Auswahl als MP4 — auf Wunsch mit eingebranntem Spielstand."
+                  "body": "Das ganze Video oder nur die Szenen einer Auswahl als MP4 — ab Video Team auf Wunsch mit eingebranntem Spielstand."
                 }
               ]
             },
             {
-              "name": "Auswertung aus dem Bild",
-              "intro": "Der jüngste Teil, gerechnet auf einer gemieteten Grafikkarte in der EU. Was er findet, sind Vorschläge.",
+              "name": "Mit zwei Kameras",
+              "intro": "Ab Video Team. Gerechnet auf einer gemieteten Grafikkarte in der EU, ein Lauf kostet Rechen-Credits.",
               "items": [
                 {
-                  "name": "Feldkalibrierung",
-                  "body": "Markante Punkte des Spielfelds im Standbild setzen — danach ist jeder Bildpunkt ein Ort in Feldmetern."
+                  "name": "Panorama aus zwei Kameras",
+                  "body": "Zwei Kameras, je eine Hallenhälfte, werden zu einem Bild des ganzen Felds vernäht."
                 },
+                {
+                  "name": "Schwenk-Fassung",
+                  "body": "Aus dem Panorama wird ein mitschwenkender Ausschnitt wie im Fernsehen, der dem Spielgeschehen von selbst folgt."
+                }
+              ]
+            },
+            {
+              "name": "Video Analyse: noch in Arbeit",
+              "intro": "Diese Stufe lässt sich noch nicht buchen, nur anfragen. Was sie im Bild findet, sind Vorschläge.",
+              "items": [
                 {
                   "name": "Laufwege & Heatmaps",
                   "body": "Jede Person im Bild wird verfolgt, mit Distanz, Tempo und Heatmap. Welche Spielerin es ist, schlägt Statix vor; du bestätigst."
@@ -6296,12 +6356,8 @@
                   "body": "Ballflüge werden erkannt und in Würfe und Pässe getrennt. Wo ein Wurf im Tor ankommt, wird als Zone vorgeschlagen."
                 },
                 {
-                  "name": "Panorama aus zwei Kameras",
-                  "body": "Zwei Kameras, je eine Hallenhälfte, werden zu einem Bild des ganzen Felds vernäht."
-                },
-                {
-                  "name": "Schwenk-Fassung",
-                  "body": "Aus dem Panorama wird ein mitschwenkender Ausschnitt wie im Fernsehen, geführt von den Laufwegen und vom Ball."
+                  "name": "Feldkalibrierung",
+                  "body": "Markante Punkte des Spielfelds im Standbild setzen — danach ist jeder Bildpunkt ein Ort in Feldmetern."
                 }
               ]
             }
@@ -6338,16 +6394,16 @@
           }
         ],
         "limits": [
-          "Das Feature ist im Aufbau. Es ist auf ausgewählte Konten begrenzt, solange es gebaut wird — nicht als Verkaufsstufe, sondern weil ein unfertiger Upload-Weg vor jedem Team echtes Geld und verwaiste Dateien produziert.",
+          "Video gehört nicht zur kostenlosen Basis. Hochladen, Taggen, Besprechen und Verschicken gibt es ab Video Basis, Spielstand-Einblendung, Panorama, Schwenk-Fassung und Livestream ab Video Team.",
           "Ein Tag bewegt keine Zahl. Die Statistik kommt aus der Live-Erfassung; getaggte Szenen sind eine Lesart des Videos. Einzige Ausnahme ist „Protokoll aus dem Video“ — und das lässt sich nur an einem Spiel einschalten, das noch kein Protokoll hat.",
           "Sprungmarken aus der Live-Erfassung, die Spielstand-Einblendung und Über- und Unterzahl gibt es nur für ein Video, das mit der Spieluhr abgeglichen ist.",
-          "Getaggt wird von Hand. Die Auswertung aus dem Bild erkennt Personen und Ballflüge, macht daraus aber nur Vorschläge — eine Szene oder einen Eintrag in der Statistik legt sie nie von selbst an.",
-          "Die Auswertung aus dem Bild braucht eine Feldkalibrierung, der Trefferpunkt im Tor zusätzlich die beiden oberen Torecken."
+          "Getaggt wird von Hand, dazu kommen die live erfassten Aktionen. Szenen aus dem Bild erkennt Statix nicht automatisch: Die Auswertung aus dem Bild (Video Analyse) ist noch in Arbeit und macht nur Vorschläge.",
+          "Der Aufstellungsfilter braucht mitgeschriebene Wechsel, die Spielstand-Einblendung ein erfasstes Spiel. Ohne Live-Erfassung bleibt das Taggen von Hand."
         ],
         "faq": [
           {
-            "question": "Kann ich Video-Tagging heute schon nutzen?",
-            "answer": "Nur, wenn dein Konto dafür freigeschaltet ist. Die Funktion wird gerade gebaut und läuft mit wenigen Teams, die Rückmeldung geben. Wenn ihr dabei sein wollt, frag die Freischaltung über die Seite „Video-Freischaltung anfragen“ an – ein kurzes Formular, wir melden uns persönlich."
+            "question": "Wie bekomme ich Video-Tagging?",
+            "answer": "Mit einer Video-Stufe, ab Video Basis. Du stellst sie auf der Preisseite zusammen, meldest dich in der App an und bezahlst dort; danach kannst du hochladen. Die Stufe gilt für alle Mannschaften, in denen du Cheftrainer bist, dein Co-Trainer arbeitet dort mit."
           },
           {
             "question": "Was ist der Unterschied zwischen einem Tag und einer erfassten Aktion?",
@@ -6356,6 +6412,10 @@
           {
             "question": "Sieht eine Spielerin das ganze Spiel, wenn ich ihr Szenen schicke?",
             "answer": "Nicht, wenn du ihr Szenen schickst: Eine Sendung liefert nur die Stücke des Videos, die diese Szenen abdecken. Für alles andere gibt es keine Adresse — nicht nur keinen Knopf, sondern keinen erreichbaren Ort. Das ganze Spiel sieht sie nur, wenn du es ihr ausdrücklich als ganzes Video schickst oder für die Mannschaft freigibst."
+          },
+          {
+            "question": "Merke ich, ob eine Spielerin ihre Szenen angesehen hat?",
+            "answer": "Ja. Eine Szene zählt als angesehen, wenn sie fast ganz durchgelaufen ist – nur öffnen reicht nicht. Zusätzlich kann die Spielerin auf „Verstanden“ tippen. Beides siehst du je Szene. Eine Antwort als Text gibt es nicht."
           },
           {
             "question": "Wie viel Speicher braucht ein Spiel?",
@@ -6377,8 +6437,8 @@
         ],
         "facts": [
           {
-            "term": "Stand",
-            "value": "Beta — im Aufbau, noch nicht für alle Konten"
+            "term": "Stufe",
+            "value": "Ab Video Basis"
           },
           {
             "term": "Einstieg",
@@ -6438,7 +6498,7 @@
           }
         ],
         "limits": [
-          "Der Besprechungsmodus gehört zur Video-Beta und ist auf ausgewählte Konten begrenzt, solange der Videobereich gebaut wird.",
+          "Der Besprechungsmodus gehört zu den Video-Stufen und ist ab Video Basis dabei, nicht in der kostenlosen Basis.",
           "Zeichnungen werden nicht gespeichert. Sie gehören zum Standbild und verschwinden, sobald das Video weiterläuft oder der Clip wechselt – eine vorbereitete Besprechung zeichnest du vor der Mannschaft neu.",
           "Ein verschickter Clip kommt ohne Zeichnung an. Wer die Zeichnungen weitergeben will, nimmt die Besprechung auf.",
           "Aufgenommen wird das Bild, nicht der Bildschirm – eine Folie oder ein zweites Fenster kommt nicht mit. Bis zum Hochladen liegt die Aufnahme im Speicher des Browsers; wird der Tab vorher geschlossen, ist sie weg.",
@@ -6459,8 +6519,8 @@
             "answer": "Über „Aufnehmen“: Bild, Zeichnungen und deine Stimme werden zu einem Video, das beim Spiel gespeichert wird. Ist es verarbeitet, schickst du es von seiner Seite aus an einzelne Spielerinnen oder gibst es für die Mannschaft frei."
           },
           {
-            "question": "Kann ich den Besprechungsmodus heute schon nutzen?",
-            "answer": "Nur, wenn dein Konto für die Video-Beta freigeschaltet ist. Der Videobereich wird gerade mit einigen Teams gebaut. Frag die Freischaltung über die Seite „Video-Freischaltung anfragen“ an – ein kurzes Formular, wir melden uns persönlich."
+            "question": "In welcher Stufe ist der Besprechungsmodus?",
+            "answer": "Ab Video Basis, zusammen mit Tagging, Playlists und Sendungen. Die Stufe buchst du auf der Preisseite; sie gilt für alle Mannschaften, in denen du Cheftrainer bist. Dein Co-Trainer nutzt sie dort mit."
           }
         ]
       },
@@ -7328,7 +7388,7 @@
         ],
         "limits": [
           "Sponsoren erscheinen nur, wo ein Spiel öffentlich ist – im Live-Ticker oder im Livestream. Ein privates Spiel zeigt keine Werbung.",
-          "Den Platz im Livestream-Bild gibt es nur mit dem Livestream, und der ist noch in der Beta.",
+          "Den Platz im Livestream-Bild gibt es nur mit dem Livestream, und der gehört zur Video-Stufe Video Team.",
           "Ihr verantwortet die Logos: frei von Rechten Dritter, keine Werbung für Glücksspiel, Alkohol oder Tabak. Eine Kennzeichnung wie „präsentiert von“ wird immer angezeigt.",
           "Statix vermittelt keine Sponsoren und führt keine Abrechnung. Wie viel ein Platz kostet, vereinbart ihr mit dem Sponsor."
         ],
@@ -7433,7 +7493,7 @@
       "titleLead": "Alle",
       "titleHighlight": "Funktionen",
       "titleTail": "von Statix",
-      "lede": "{count} Funktionen, jede mit eigener Seite: was sie macht, wie sie sich in der Halle anfühlt, echte Aufnahmen aus der App — und was sie ausdrücklich nicht kann. Einige davon werden gerade gebaut und stehen als solche gekennzeichnet dabei.",
+      "lede": "{count} Funktionen, jede mit eigener Seite: was sie macht, wie sie sich in der Halle anfühlt, echte Aufnahmen aus der App — und was sie ausdrücklich nicht kann. Was zu einer Video-Stufe gehört, ist gekennzeichnet.",
       "groupNavLabel": "Funktionsgruppen",
       "priceCta": "Was kostet das?",
       "groupCounter": "{index} von {total}",
@@ -7443,11 +7503,11 @@
       "faq": [
         {
           "question": "Sind alle Funktionen im kostenlosen Zugang enthalten?",
-          "answer": "Bis zum 31. Dezember 2026 ja: Statix ist noch nicht auf ein Abo umgestellt, also steht jede fertige Funktion jedem Konto offen. Ab dem 1. Januar 2027 gibt es drei App-Stufen und, für eine filmende Mannschaft, drei Video-Stufen — die Erfassung, der Terminplan und die Kaderkarten bleiben in jeder App-Stufe vollständig, die rechenintensiven Funktionen wandern in die bezahlten. Der Zuschnitt steht auf der Preisseite."
+          "answer": "Nein. Die Erfassung, der Terminplan und die Kaderkarten sind in jeder App-Stufe vollständig, auch in der kostenlosen Basis. Andere Funktionen gehören zu den App-Stufen Trainer oder Pro, und für eine filmende Mannschaft gibt es die Video-Stufen Video Basis und Video Team. Der Zuschnitt steht auf der Preisseite."
         },
         {
-          "question": "Was heißt „In Arbeit“ bei einer Funktion?",
-          "answer": "Dass sie gebaut wird und mit wenigen Teams läuft, die Rückmeldung geben. Ein neues Konto sieht sie nicht. Wir listen sie trotzdem, weil sie in der App sichtbar ist und weil eine Funktionsliste, die den Stand verschweigt, beim ersten Klick auffliegt."
+          "question": "Was heißt „Video-Stufe“ bei einer Funktion?",
+          "answer": "Dass sie fertig ist und zu einer Video-Stufe gehört, die du zusätzlich zur App-Stufe buchst. Tagging und Besprechung sind ab Video Basis dabei, der Livestream ab Video Team. Laufwege und Ballerkennung aus dem Bild (Video Analyse) sind noch in Arbeit und nur auf Anfrage."
         },
         {
           "question": "Was heißt „Auf Anfrage“?",
@@ -7476,8 +7536,8 @@
       "title": "Was gerade gebaut wird",
       "description": "Statix entsteht aus dem, was aus der Halle zurückkommt. Was noch nicht fertig ist, steht trotzdem hier — als das, was es ist.",
       "cardCta": "Was schon geht, und was noch nicht",
-      "contact": "Ihr wollt bei einer dieser Funktionen früh dabei sein und Rückmeldung geben? Die Warteliste ist ein kurzes Formular – <request>Freischaltung anfragen</request>.",
-      "requestCta": "Video-Freischaltung anfragen"
+      "contact": "Ihr wollt bei einer dieser Funktionen früh dabei sein und Rückmeldung geben? Schreibt uns über das kurze Formular – <request>Anfrage senden</request>.",
+      "requestCta": "Anfrage senden"
     },
     "detail": {
       "breadcrumbLabel": "Brotkrumen",
@@ -7485,7 +7545,7 @@
       "breadcrumbFeatures": "Funktionen",
       "groupFallback": "Funktion",
       "allFeaturesCta": "Alle Funktionen",
-      "requestCta": "Freischaltung anfragen",
+      "planCta": "Video-Stufe auswählen",
       "overviewKicker": "Worum es geht",
       "factsTitle": "Kurz gesagt",
       "shotsKicker": "Aus der App",
@@ -7775,9 +7835,9 @@
       "titleHighlight": "Handball-Videoanalyse",
       "titleTail": "vom Spielvideo zur Besprechung",
       "lede": "Handball-Videoanalyse heißt: das Spiel filmen, die entscheidenden Szenen markieren und sie der Mannschaft oder einer einzelnen Spielerin so zeigen, dass sich im nächsten Training etwas ändert. Hier steht, wie das ohne Analystenstab funktioniert – mit Handy, Stativ und einer Software, die Video und Statistik zusammenbringt.",
-      "ctaPrimary": "Zugang zur Video-Beta anfragen",
+      "ctaPrimary": "Video-Stufen und Preise",
       "ctaSecondary": "Statistik kostenlos starten",
-      "betaNote": "Die Video-Funktionen von Statix sind in einer geschlossenen Beta und werden auf Anfrage für einzelne Konten freigeschaltet. Die Live-Statistik ist für alle offen.",
+      "tierNote": "Die Video-Funktionen gehören zu den Video-Stufen Video Basis und Video Team. Die Live-Statistik ist in der Basis-Stufe dauerhaft kostenlos.",
       "trust": [
         "Mit Handy und Stativ",
         "Video und Statistik in einem",
@@ -7869,7 +7929,7 @@
           "name": "Handball-App mit Statistik und Video",
           "effort": "Die Statistik macht die Vorarbeit",
           "good": "Weil jede Aktion aus der Live-Erfassung schon eine Spielzeit hat, ist das Video nach dem Abgleich vorsortiert: Tore, Paraden und Fehlwürfe sind Sprungmarken, die Tags kommen aus dem Handball.",
-          "bad": "Der Vorsprung entsteht nur, wenn im Spiel Statistik geführt wurde. In Statix sind die Video-Funktionen noch in einer geschlossenen Beta.",
+          "bad": "Der Vorsprung entsteht nur, wenn im Spiel Statistik geführt wurde. In Statix ist Video eine eigene, bezahlte Stufe.",
           "linkLabel": "Video-Tagging in Statix ansehen"
         }
       ]
@@ -7877,7 +7937,7 @@
     "showcase": {
       "kicker": "So sieht es aus",
       "title": "Videoanalyse in Statix",
-      "description": "Drei Stationen aus der App: die Szenen als Spuren, die Besprechung im Vollbild und der Clip, der bei der Spielerin ankommt. Die Video-Funktionen sind in der Beta und werden auf Anfrage freigeschaltet.",
+      "description": "Drei Stationen aus der App: die Szenen als Spuren, die Besprechung im Vollbild und der Clip, der bei der Spielerin ankommt. Live erfasste Aktionen liegen schon im Video, die Suche läuft über alle Spiele, und je verschickter Szene siehst du „angesehen“ und „verstanden“. Alles davon ist ab Video Basis dabei.",
       "items": [
         {
           "label": "Die Spuren: eine Halbzeit, nach Aktion sortiert",
@@ -7913,11 +7973,15 @@
         },
         {
           "question": "Welche Software eignet sich für Handball-Videoanalyse?",
-          "answer": "Für den Einstieg reichen Handyvideo, ein Videoplayer und Notizen. Wer regelmäßig analysiert, braucht eine Software, die lange Aufnahmen hochlädt, Szenen mit Handball-Tags markiert, filtert, Zeichnen in der Besprechung erlaubt und Clips an Spielerinnen schickt. Statix verbindet das mit der Live-Statistik; die Video-Funktionen sind derzeit in einer geschlossenen Beta."
+          "answer": "Für den Einstieg reichen Handyvideo, ein Videoplayer und Notizen. Wer regelmäßig analysiert, braucht eine Software, die lange Aufnahmen hochlädt, Szenen mit Handball-Tags markiert, filtert, Zeichnen in der Besprechung erlaubt und Clips an Spielerinnen schickt. Statix verbindet das mit der Live-Statistik: Was im Spiel erfasst wurde, liegt danach als Szene im Video. Die Video-Funktionen buchst du als eigene Video-Stufe."
         },
         {
           "question": "Gibt es Handball-Videoanalyse kostenlos?",
-          "answer": "Ja, mit Einschränkungen: Mit dem Handy filmen, in einem kostenlosen Player abspielen und Spielzeiten auf einer Liste notieren kostet nichts außer Zeit. In Statix ist die Live-Statistik in der Basis-Stufe dauerhaft kostenlos; die Video-Funktionen gehören zu den kostenpflichtigen Video-Stufen und werden derzeit auf Anfrage freigeschaltet."
+          "answer": "Ja, mit Einschränkungen: Mit dem Handy filmen, in einem kostenlosen Player abspielen und Spielzeiten auf einer Liste notieren kostet nichts außer Zeit. In Statix ist die Live-Statistik in der Basis-Stufe dauerhaft kostenlos; die Video-Funktionen gehören zu den kostenpflichtigen Video-Stufen."
+        },
+        {
+          "question": "Was kostet die Videoanalyse in Statix?",
+          "answer": "Video Basis kostet 149 € je Saison oder 14,90 € im Monat, Video Team 399 € je Saison oder 39,90 € im Monat – jeweils für alle Mannschaften, in denen du Cheftrainer bist, App Basis inklusive. Eine Saison läuft vom 1. Juli bis zum 30. Juni und verlängert sich jeweils am 1. Juli; wer mittendrin bucht, zahlt zuerst den Rest nach angefangenen Monaten, von April bis Juni gibt es nur das Monatsabo. Es sind Endpreise; nach § 19 UStG wird keine Umsatzsteuer ausgewiesen. Was in welcher Stufe steckt, zeigt die Preisseite."
         },
         {
           "question": "Wo stelle ich die Kamera für eine Handball-Videoanalyse auf?",
@@ -7937,15 +8001,15 @@
         },
         {
           "question": "Erkennt Statix Szenen automatisch im Video?",
-          "answer": "Die Sprungmarken in Statix kommen aus der Live-Statistik, nicht aus dem Bild. Die Analyse aus dem Bild – Laufwege, Ballflug, Panorama aus zwei Kameras – ist der jüngste Teil der Beta und macht nur Vorschläge; eine Szene oder ein Statistikeintrag entsteht nie von selbst."
+          "answer": "Nein. Die Sprungmarken in Statix kommen aus der Live-Statistik, nicht aus dem Bild. Laufwege und Ballerkennung aus dem Bild (Video Analyse) sind noch in Arbeit, nur auf Anfrage und machen nur Vorschläge; eine Szene oder ein Statistikeintrag entsteht nie von selbst."
         }
       ]
     },
     "cta": {
-      "kicker": "Video-Beta",
+      "kicker": "Video in Statix",
       "title": "Erst die Statistik, dann jede Szene auf Knopfdruck",
-      "description": "Die Live-Statistik ist heute für alle kostenlos – und sie ist das, was später jede Szene im Video findet. Die Video-Funktionen schalten wir gerade für ausgewählte Konten frei.",
-      "linkLabel": "Zugang zur Video-Beta anfragen"
+      "description": "Die Live-Statistik ist in der Basis-Stufe kostenlos – und sie ist das, was später jede Szene im Video findet. Wenn ihr filmt, nimmst du eine Video-Stufe dazu.",
+      "linkLabel": "Video-Stufen und Preise ansehen"
     }
   },
   "fineCatalogPage": {

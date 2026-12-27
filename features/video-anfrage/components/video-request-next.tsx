@@ -10,14 +10,14 @@ import {
   SectionHeading,
 } from '@/features/landing-page/components/tactic';
 
-const STEP_IDS = ['read', 'enable', 'feedback'] as const;
+const STEP_IDS = ['read', 'answer', 'start'] as const;
 
 /**
  * What happens after the form — three steps, headed by magnets like a play on
- * the board, so a coach knows before sending that a person reads the request,
- * the account is enabled by hand and the beta expects feedback in return.
- * Below it, the two feature pages that say what the video can and cannot do
- * yet, because somebody who lands here from the pricing page may not have
+ * the board, so a coach knows before sending that a person reads the request
+ * and answers it, and that the bookable tiers need no request at all.
+ * Below it, the two feature pages that say what the video can and cannot do,
+ * because somebody who lands here from the pricing page may not have
  * read either.
  * @returns A JSX element rendering the steps and the links to the video pages.
  */

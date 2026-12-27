@@ -11,14 +11,13 @@ import {
   Grain,
   MarkerUnderline,
 } from '@/features/landing-page/components/tactic';
-import { VIDEO_ANALYSIS_REQUEST_PATH } from '../data/video-analysis-content';
+import { VIDEO_ANALYSIS_PLAN_PATH } from '../data/video-analysis-content';
 
 /**
  * Court hero for `/handball-videoanalyse`. The lede defines the term in its
  * first sentence and stays under 60 words, so a featured snippet or an answer
- * engine can lift it whole. The beta line sits directly under the buttons:
- * the primary action asks for access, and the visitor should know why before
- * clicking, not after.
+ * engine can lift it whole. The tier line sits directly under the buttons:
+ * the visitor should know that video is a paid tier before clicking, not after.
  * @returns A JSX element rendering the pillar hero on the court ground.
  */
 export default function VideoHeader() {
@@ -57,7 +56,7 @@ export default function VideoHeader() {
           <HeroActionButton
             variant='primary'
             icon={<Video className='size-4' />}
-            href={VIDEO_ANALYSIS_REQUEST_PATH}>
+            href={VIDEO_ANALYSIS_PLAN_PATH}>
             {t('ctaPrimary')}
           </HeroActionButton>
           <HeroActionButton
@@ -70,7 +69,7 @@ export default function VideoHeader() {
         </div>
 
         <p className='mx-auto mt-5 max-w-[52ch] text-sm leading-6 text-chalk/60'>
-          {t('betaNote')}
+          {t('tierNote')}
         </p>
 
         <div className='mt-7 flex flex-wrap items-center justify-center gap-2'>
