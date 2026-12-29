@@ -110,7 +110,7 @@ Unabhängig davon, wofür du dich entscheidest, gilt dieselbe Reihenfolge:
       kind: 'appBridge',
       title: 'Den App-Weg an einem Spiel ausprobieren',
       text:
-        'Ein Tap pro Aktion statt einer Zeile pro Aktion: Auswertung und Wurfbild stehen beim Schlusspfiff, offline in der Halle. Das erste Spiel erfasst du kostenlos – oder du siehst dir vorher die Live-Demo an.',
+        'Ein Tap pro Aktion statt einer Zeile pro Aktion: Die Auswertung steht beim Schlusspfiff, offline in der Halle. Das erste Spiel erfasst du kostenlos – oder du siehst dir vorher die Live-Demo an. Das Wurfbild kommt ab der Stufe Trainer dazu.',
       feature: 'live-erfassung',
       featureLabel: 'Live-Erfassung ansehen',
     },

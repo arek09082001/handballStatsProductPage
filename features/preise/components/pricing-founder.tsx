@@ -1,7 +1,6 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
-import { CLUB_CONFIG } from '@/lib/club-config';
 import {
   BoardCard,
   Grain,
@@ -14,8 +13,9 @@ import { usePriceFormat } from '../data/use-price-format';
 import { usePricingLabels } from '../data/use-pricing-labels';
 
 /**
- * The founder guarantee — the only thing on this page with an expiry date, and
- * therefore the only band that argues for acting today rather than in January.
+ * The founder rule, as information for the accounts it covers — those registered
+ * before 1 January 2027. The deadline has passed, so the band sells nothing: no
+ * button, and the text says that new accounts are not covered.
  *
  * It sits directly under the price board on purpose: "Trainer, 79 €" has to
  * carry a figure before "für dich 0 €" means anything. The note is pinned with
@@ -116,14 +116,6 @@ export default function PricingFounder({ sheet }: { sheet: PriceSheet }) {
             <p className='mt-5 text-[13px] leading-6 text-ink/70'>
               {t('cardNote', labels)}
             </p>
-
-            <a
-              href={CLUB_CONFIG.website.signupUrl}
-              target='_blank'
-              rel='noopener noreferrer'
-              className='mt-6 inline-flex h-12 w-full items-center justify-center rounded-xl bg-primary px-5 font-display text-[15px] font-bold tracking-tight text-white shadow-[0_14px_26px_-14px_hsl(22_90%_45%/0.85)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#ea580c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-paper active:scale-[0.99]'>
-              {t('cardCta')}
-            </a>
           </BoardCard>
 
           <ol className='flex flex-col gap-7'>

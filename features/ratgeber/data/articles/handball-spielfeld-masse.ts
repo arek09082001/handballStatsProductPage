@@ -77,7 +77,7 @@ Wenn du eine Aufstellung mit genau diesen Maßen zeichnen willst, nutz das koste
 
 ## Positionen und Würfe auf dem Feld auswerten
 
-Weil das Feld überall gleich vermessen ist, lassen sich Wurfpositionen sauber vergleichen. Mit **Statix**, der [Handball-Statistik-App mit Wurfbild](/), ordnest du jeden Wurf einer Zone auf dem Feld zu und erkennst im Wurfbild, aus welchen Bereichen eure Tore fallen. So werden abstrakte Linien zu konkreten Erkenntnissen über euer Spiel. Wie daraus Quoten je Zone entstehen, zeigt der Ratgeber [Wurfquote berechnen](/ratgeber/wurfquote-berechnen). Teste es kostenlos und ohne Account in der Live-Demo unter [demo.statix-app.de](https://demo.statix-app.de).`,
+Weil das Feld überall gleich vermessen ist, lassen sich Wurfpositionen sauber vergleichen. Mit **Statix**, der [Handball-Statistik-App mit Wurfbild](/), ordnest du jeden Wurf einer Zone auf dem Feld zu und erkennst im Wurfbild (ab der Stufe Trainer), aus welchen Bereichen eure Tore fallen. So werden abstrakte Linien zu konkreten Erkenntnissen über euer Spiel. Wie daraus Quoten je Zone entstehen, zeigt der Ratgeber [Wurfquote berechnen](/ratgeber/wurfquote-berechnen). Teste es kostenlos und ohne Account in der Live-Demo unter [demo.statix-app.de](https://demo.statix-app.de).`,
   faqs: [
     {
       question: 'Wie groß ist ein Handballfeld?',
@@ -110,7 +110,7 @@ Weil das Feld überall gleich vermessen ist, lassen sich Wurfpositionen sauber v
   ],
   cta: {
     title: 'Weißt du, aus welcher Zone eure Tore fallen?',
-    text: 'Mit Statix tippst du jeden Wurf auf das Feld und siehst nach dem Spiel sofort, wo eure Tore herkommen.',
+    text: 'Mit Statix tippst du jeden Wurf auf das Feld und siehst nach dem Spiel im Wurfbild, wo eure Tore herkommen. Erfassen kannst du kostenlos, das Wurfbild gibt es ab der Stufe Trainer.',
     buttonLabel: 'Kostenlos ausprobieren',
   },
   relatedSlugs: [

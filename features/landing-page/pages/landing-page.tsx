@@ -27,7 +27,7 @@ import { fetchLiveStats } from '../data/live-stats';
  * FIRST VIEWPORT: the court board — a marker headline in the attacking zone
  *   that names the payoff ("Handball-Statistiken, die zeigen, wo dein Spiel
  *   kippt"), free registration the primary action and the no‑account demo
- *   right beside it, the founder deadline under them, and a tablet + phone
+ *   right beside it, and a tablet + phone
  *   flying onto the board with what the tap turns into: the game‑flow curve
  *   and the quota rings (`HeroDevices`). The recording screen left the hero —
  *   it proves the tap, not the payoff, and the showcase below shows it.

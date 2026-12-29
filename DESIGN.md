@@ -107,9 +107,8 @@ picture — the tablet note's arrow drops into the chart onto a marker circle
 round the turn of the game, never at the app's chrome. The same choreography
 is the `HeroDevices` composition in remotion-statix, with the same rest poses.
 
-The one urgency device on the page is the founder deadline
-(`founder-countdown.tsx`): a magnet with the days left, the dated line on the
-server, gone once the date has passed. No price figure in it.
+The page has no urgency device. The founder countdown was removed when its
+deadline passed on 31 December 2026; an expired offer is not advertised.
 
 ## Ratgeber (Read surface)
 
@@ -163,8 +162,8 @@ one thing they came for.
   labels and table rows become texture. Phone captures group into their own row
   at `max-w-[19rem]`, which is the only size at which a 780×1688 shot means
   anything.
-- **Status is part of the card.** `live`, `beta` and `onRequest` render as one
-  badge component in three tones; `live` is a quiet ink/chalk chip on purpose,
+- **Status is part of the card.** `live`, `videoTier`, `beta` and `onRequest` render as one
+  badge component in four tones; `live` is a quiet ink/chalk chip on purpose,
   because on a page where fourteen of fifteen entries are finished, the ones
   that are not are the news.
 - **A drawn picture inside a real capture says so too.** The livestream shots
@@ -257,7 +256,7 @@ These refinements take precedence over the earlier hero-device choreography:
   On paper, text uses the darker marker-ink tone (HSL 22 85% 34%); the orange
   fill and decorative marker strokes keep the original primary colour.
 - On phones the short promise and registration/demo pair lead straight into the
-  real device captures; the trust notes and founder deadline follow the picture.
+  real device captures; the trust notes follow the picture.
   Product proof must be visible before an extra screen of assurances.
 - The hero devices are fully visible in their server-rendered rest pose. They
   retain a slow vertical float and gentle, bounded pointer lean, as requested.

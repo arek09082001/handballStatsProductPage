@@ -27,7 +27,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = createPageMetadata({
   title: 'Preise: Handball-Statistik-App für Trainer',
   description:
-    'Was kostet Statix? Basis 0 €, Trainer 79 €, Pro 149 € je Saison; Video ab 149 € für alle deine Mannschaften. Plan zusammenstellen, buchbar ab 1.1.2027. Wer vorher registriert, behält Trainer kostenlos bis 30.6.2027.',
+    'Was kostet Statix? Basis 0 €, Trainer 79 €, Pro 149 € je Saison; Video ab 149 € je Saison für alle deine Mannschaften. Endpreise. Plan zusammenstellen und buchen.',
   path: PRICING_PAGE_PATH,
   keywords: [
     'handball statistik app preise',
@@ -50,10 +50,9 @@ export const metadata: Metadata = createPageMetadata({
  *
  * Schema note: one product with two dials, so the `SoftwareApplication` node
  * carries one `Offer` per app tier and per video tier, each at its season
- * price. The paid offers are `PreOrder` with `priceValidFrom` on the payment
- * start — nothing can be bought before that date, and marking them `InStock`
- * today would promise a checkout that does not exist yet. The free tier stays
- * `InStock`, because it is real now. The figures here are the season prices of
+ * price. All of them are `InStock`, because the checkout is open since the
+ * payment start (`priceValidFrom`). "Video Analyse" has no offer: it is still
+ * being built and on request. The figures here are the season prices of
  * the app's catalog in words, like the copy; the package, founder and
  * mid-season prices are conditions, not offers, and live in the descriptions.
  * Still no `aggregateRating`: there are no reviews.
@@ -68,7 +67,7 @@ export default async function Page() {
       <PageSchema
         id='preise'
         name='Preise für die Handball-Statistik-App Statix'
-        description='Was Statix kostet: Basis dauerhaft kostenlos, Trainer 79 € und Pro 149 € je Saison, dazu Video-Stufen ab 149 € für alle Mannschaften, in denen du Cheftrainer bist – ab dem 1. Januar 2027, mit allen Funktionen und Grenzen je Stufe im Vergleich.'
+        description='Was Statix kostet: Basis dauerhaft kostenlos, Trainer 79 € und Pro 149 € je Saison, dazu Video-Stufen ab 149 € für alle Mannschaften, in denen du Cheftrainer bist – mit allen Funktionen und Grenzen je Stufe im Vergleich.'
         path={PRICING_PAGE_PATH}
         imagePath='/statsTableInGame.png'
         breadcrumbs={[
@@ -85,7 +84,7 @@ export default async function Page() {
           name: CLUB_CONFIG.name,
           alternateName: 'Statix Handball-Statistik-App',
           description:
-            'Handball-Statistik-App für Trainer, Vereine und Teams: Spiele live per Tap erfassen und automatisch auswerten. Mit dauerhaft kostenloser Basis-Stufe, bezahlten App-Stufen und Video-Stufen für alle Mannschaften eines Cheftrainers ab dem 1. Januar 2027.',
+            'Handball-Statistik-App für Trainer, Vereine und Teams: Spiele live per Tap erfassen und automatisch auswerten. Mit dauerhaft kostenloser Basis-Stufe, bezahlten App-Stufen und Video-Stufen für alle Mannschaften eines Cheftrainers.',
           applicationCategory: 'SportsApplication',
           applicationSubCategory: 'Handball-Statistik-App',
           operatingSystem: 'iOS, Android, Web',
@@ -116,10 +115,10 @@ export default async function Page() {
               name: 'Trainer',
               price: '79',
               priceCurrency: 'EUR',
-              availability: 'https://schema.org/PreOrder',
+              availability: 'https://schema.org/InStock',
               priceValidFrom,
               description:
-                'App-Stufe Trainer: drei Mannschaften mit je zwei Co-Trainern, die volle Saisonhistorie, Heatmaps, xG und Formkurve, Gegner-Scouting, Sponsoren im Live-Ticker. 79 € je Saison oder 9,90 € im Monat; mit einer Video-Stufe 39 € je Saison. Ab dem 1. Januar 2027.',
+                'App-Stufe Trainer: drei Mannschaften mit je zwei Co-Trainern, die volle Saisonhistorie, Heatmaps, xG und Formkurve, Gegner-Scouting, Sponsoren im Live-Ticker. 79 € je Saison oder 9,90 € im Monat; mit einer Video-Stufe 39 € je Saison.',
               url: pageUrl,
             },
             {
@@ -128,10 +127,10 @@ export default async function Page() {
               name: 'Pro',
               price: '149',
               priceCurrency: 'EUR',
-              availability: 'https://schema.org/PreOrder',
+              availability: 'https://schema.org/InStock',
               priceValidFrom,
               description:
-                'App-Stufe Pro: alles aus Trainer für fünf Mannschaften mit je fünf Co-Trainern, 500 Spiele und 40 KI-Analysen im Monat. 149 € je Saison oder 14,90 € im Monat; mit einer Video-Stufe 75 € je Saison. Ab dem 1. Januar 2027.',
+                'App-Stufe Pro: alles aus Trainer für fünf Mannschaften mit je fünf Co-Trainern, 500 Spiele und 40 KI-Analysen im Monat. 149 € je Saison oder 14,90 € im Monat; mit einer Video-Stufe 75 € je Saison.',
               url: pageUrl,
             },
             {
@@ -140,10 +139,10 @@ export default async function Page() {
               name: 'Video Basis',
               price: '149',
               priceCurrency: 'EUR',
-              availability: 'https://schema.org/PreOrder',
+              availability: 'https://schema.org/InStock',
               priceValidFrom,
               description:
-                'Video-Stufe für alle Mannschaften, in denen du Cheftrainer bist – Speicher und Credits teilen sie sich –, inklusive App Basis: 100 GB Speicher, Tagging-Werkbank, Playlists, Sendungen, Mediathek und Besprechungsmodus, synchron mit dem Protokoll. 149 € je Saison oder 14,90 € im Monat, ab dem 1. Januar 2027.',
+                'Video-Stufe für alle Mannschaften, in denen du Cheftrainer bist – Speicher und Credits teilen sie sich –, inklusive App Basis: 100 GB Speicher, live erfasste Aktionen als Szenen im Video, Tagging, Suche über alle Spiele, Aufstellungsfilter, eigene Spielzüge, Playlists, Szenen an Spielerinnen mit Rückmeldung, Mediathek und Besprechungsmodus. 149 € je Saison oder 14,90 € im Monat.',
               url: pageUrl,
             },
             {
@@ -152,10 +151,10 @@ export default async function Page() {
               name: 'Video Team',
               price: '399',
               priceCurrency: 'EUR',
-              availability: 'https://schema.org/PreOrder',
+              availability: 'https://schema.org/InStock',
               priceValidFrom,
               description:
-                'Video-Stufe für alle Mannschaften, in denen du Cheftrainer bist – Speicher und Credits teilen sie sich: alles aus Video Basis, 300 GB Speicher und 40 Rechen-Credits je Saison, dazu Panorama aus zwei Kameras, Schwenk-Fassung, Spielstand-Einblendung und Livestream. 399 € je Saison oder 39,90 € im Monat, ab dem 1. Januar 2027.',
+                'Video-Stufe für alle Mannschaften, in denen du Cheftrainer bist – Speicher und Credits teilen sie sich: alles aus Video Basis, 300 GB Speicher und 40 Rechen-Credits je Saison, dazu Panorama aus zwei Kameras, Schwenk-Fassung, Spielstand-Einblendung und Livestream. 399 € je Saison oder 39,90 € im Monat.',
               url: pageUrl,
             },
           ],

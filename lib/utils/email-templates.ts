@@ -338,13 +338,13 @@ export function generateFeedbackConfirmationEmail(
   };
 }
 
-// ─── Video access request ────────────────────────────────────────────────────
+// ─── Video request ────────────────────────────────────────────────────
 
 /**
- * Generate the notification sent to the team when somebody asks to have the
- * video beta enabled for their account. One card with who is asking, the
- * address the account runs on (the allowlist is keyed by it), the squad and
- * the tier they have in mind, then the free text — so the request can be
+ * Generate the notification sent to the team when somebody asks about video:
+ * the unfinished "Video Analyse" tier, video for a club, or a question before
+ * buying. One card with who is asking, the address, the squad and what it is
+ * about, then the free text — so the request can be
  * acted on from the inbox without a reply first.
  */
 export function generateVideoRequestNotificationEmail(
@@ -357,16 +357,16 @@ export function generateVideoRequestNotificationEmail(
   const safeSource = escapeHtml(data.sourceLabel);
   const safeMessage = escapeHtml(data.message.trim()).replace(/\n/g, '<br />');
   // Plain text, not HTML — see the feedback summary for why it is not escaped.
-  const subject = `Video-Freischaltung angefragt: ${data.name}`;
+  const subject = `Video-Anfrage (${data.tierLabel}): ${data.name}`;
 
   const content = `
-    ${eyebrow('Video-Freischaltung')}
-    ${heading(`${safeName} möchte die Video-Beta nutzen`)}
+    ${eyebrow('Video-Anfrage')}
+    ${heading(`${safeName} fragt zum Video an`)}
     ${infoCard(
       `<p style="margin:4px 0;font-size:14px;color:#374151;"><strong>Name:</strong> ${safeName}</p>
-       <p style="margin:4px 0;font-size:14px;color:#374151;"><strong>E-Mail (Konto):</strong> <a href="mailto:${safeEmail}" style="color:${ACCENT};text-decoration:none;">${safeEmail}</a></p>
+       <p style="margin:4px 0;font-size:14px;color:#374151;"><strong>E-Mail:</strong> <a href="mailto:${safeEmail}" style="color:${ACCENT};text-decoration:none;">${safeEmail}</a></p>
        <p style="margin:4px 0;font-size:14px;color:#374151;"><strong>Mannschaft / Verein:</strong> ${safeTeam || '<span style="color:#9ca3af;">keine Angabe</span>'}</p>
-       <p style="margin:4px 0;font-size:14px;color:#374151;"><strong>Gewünschte Stufe:</strong> ${safeTier}</p>
+       <p style="margin:4px 0;font-size:14px;color:#374151;"><strong>Worum es geht:</strong> ${safeTier}</p>
        ${
          safeSource
            ? `<p style="margin:4px 0;font-size:14px;color:#374151;"><strong>Angefragt über:</strong> ${safeSource}</p>`
@@ -380,8 +380,8 @@ export function generateVideoRequestNotificationEmail(
       }</p>
     </div>
     <p style="margin:0;font-size:13px;color:#9ca3af;line-height:1.6;">
-      Freischalten: das Konto zu dieser Adresse in der App auf die Video-Allowlist setzen.
-      Rückfragen direkt an
+      Video Basis und Video Team bucht das Konto selbst über die Preisseite; Video Analyse und Video für den Verein persönlich beantworten.
+      Antwort direkt an
       <a href="mailto:${safeEmail}" style="color:${ACCENT};text-decoration:none;font-weight:600;">${safeEmail}</a>.
     </p>
   `;
@@ -393,30 +393,30 @@ export function generateVideoRequestNotificationEmail(
 }
 
 /**
- * Generate the acknowledgement sent to the visitor who asked for video access.
- * It says what happens next — the request is read by a person, the account is
- * enabled by hand — and reminds them that the account has to exist under the
- * address they gave, because that is the one thing a request fails on.
+ * Generate the acknowledgement sent to the visitor who asked about video. It
+ * says what happens next — a person reads the request and answers it — and
+ * that Video Basis and Video Team need no request, because they are booked on
+ * the pricing page.
  */
 export function generateVideoRequestConfirmationEmail(
   data: VideoRequestConfirmationData
 ): { subject: string; htmlContent: string } {
   const safeName = escapeHtml(data.name);
   const safeTier = escapeHtml(data.tierLabel);
-  const appUrl = CLUB_CONFIG.website.signupUrl;
-  const subject = `Deine Anfrage zur Video-Freischaltung ist eingegangen – ${CLUB_CONFIG.name}`;
+  const pricingUrl = `${CLUB_CONFIG.website.url.replace(/\/$/, '')}/preise#plaene`;
+  const subject = `Deine Video-Anfrage ist eingegangen – ${CLUB_CONFIG.name}`;
 
   const content = `
-    ${eyebrow('Video-Freischaltung')}
+    ${eyebrow('Video-Anfrage')}
     ${heading(`Danke, ${safeName}!`)}
-    ${paragraph('Deine Anfrage, die Video-Funktionen von <strong>Statix</strong> für dein Konto freizuschalten, ist bei uns angekommen.', 12)}
-    ${paragraph('Das Video läuft noch als geschlossene Beta und wird von Hand freigeschaltet. Wir lesen jede Anfrage selbst und melden uns persönlich bei dir, sobald dein Konto an der Reihe ist.')}
+    ${paragraph('Deine Anfrage zum Video in <strong>Statix</strong> ist bei uns angekommen.', 12)}
+    ${paragraph('Wir lesen jede Anfrage selbst und melden uns persönlich bei dir. Video Analyse – Laufwege und Ballerkennung aus dem Bild – ist noch in Arbeit und lässt sich noch nicht buchen; wir sagen dir, was davon schon läuft.')}
     ${infoCard(
       `<h3 style="margin:0 0 10px;font-size:15px;color:#1e293b;">Deine Anfrage im Überblick</h3>
-       <p style="margin:4px 0;font-size:14px;color:#374151;"><strong>Gewünschte Stufe:</strong> ${safeTier}</p>
+       <p style="margin:4px 0;font-size:14px;color:#374151;"><strong>Worum es geht:</strong> ${safeTier}</p>
        <p style="margin:4px 0;font-size:14px;color:#374151;"><strong>Status:</strong> Eingegangen</p>`
     )}
-    ${paragraph(`Wichtig: Freigeschaltet wird das Statix-Konto mit genau der E-Mail-Adresse, an die diese Nachricht geht. Falls du noch kein Konto hast, <a href="${appUrl}" style="color:${ACCENT};text-decoration:underline;font-weight:600;">registriere dich kostenlos</a> mit dieser Adresse – dann können wir das Video direkt dort einschalten.`, 20)}
+    ${paragraph(`Hochladen, Taggen, Besprechen und Szenen verschicken geht schon mit Video Basis, Panorama und Livestream mit Video Team. Beides buchst du direkt auf der <a href="${pricingUrl}" style="color:${ACCENT};text-decoration:underline;font-weight:600;">Preisseite</a>.`, 20)}
     <p style="margin:0;font-size:13px;color:#9ca3af;line-height:1.6;">
       <strong style="color:#374151;">Hinweis:</strong> Diese E-Mail wurde automatisch erstellt. Bitte antworte nicht direkt auf diese Nachricht.
       Du erreichst uns unter

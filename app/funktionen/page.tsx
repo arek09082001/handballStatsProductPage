@@ -15,7 +15,7 @@ import { FEATURES_INDEX_FAQS } from '@/features/funktionen/data/index-content';
 export const metadata: Metadata = createPageMetadata({
   title: 'Alle Funktionen der Handball-Statistik-App Statix',
   description:
-    'Der vollständige Funktionsumfang von Statix: Live-Erfassung, Wurfbilder, KI-Analyse, Terminverwaltung mit Trainingsbeteiligung, Turniere, Live-Ticker, Vereinsbereich und das Video-Tagging im Aufbau — jede Funktion mit eigener Seite und echten Screenshots.',
+    'Der vollständige Funktionsumfang von Statix: Live-Erfassung, Wurfbilder, KI-Analyse, Terminverwaltung mit Trainingsbeteiligung, Turniere, Live-Ticker, Vereinsbereich, dazu Video-Tagging, Videobesprechung und Livestream in den Video-Stufen — jede Funktion mit eigener Seite und echten Screenshots.',
   path: FEATURES_PAGE_PATH,
   imagePath: '/heroImage.png',
   keywords: [

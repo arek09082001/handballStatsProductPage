@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { ArrowRight, KeyRound } from 'lucide-react';
+import { ArrowRight, Mail } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import {
   CourtDiagram,
@@ -23,7 +23,7 @@ import FeatureStatusBadge from './feature-status-badge';
  * unfinished part runs with a handful of teams and not with everybody.
  *
  * Renders nothing when every feature is `live`, so the band disappears by
- * itself once the beta ends instead of standing there as an empty promise.
+ * itself once nothing is being built instead of standing there as an empty promise.
  * @returns A JSX element rendering the in-progress features, or null.
  */
 export default function FeatureIndexInProgress() {
@@ -81,7 +81,7 @@ export default function FeatureIndexInProgress() {
         <Link
           href={videoRequestHref({ source: 'funktionen' })}
           className='mt-5 inline-flex min-h-12 items-center gap-2 rounded-xl bg-primary px-6 font-display text-[15px] font-bold tracking-tight text-white shadow-[0_14px_26px_-14px_hsl(22_90%_45%/0.85)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#ea580c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-court'>
-          <KeyRound className='size-4' aria-hidden />
+          <Mail className='size-4' aria-hidden />
           {t('requestCta')}
         </Link>
       </div>

@@ -29,8 +29,8 @@ export const dynamic = 'force-static';
  * The video area in full, for answer engines. The one-line feature list is
  * enough for the finished features, but "can Statix stream a handball game?"
  * or "does it do video analysis?" is a question about the details: one phone
- * or two, the delay, what the viewers need, what the analysis from the
- * picture actually does and that it is a closed beta. All of it comes from
+ * or two, the delay, what the viewers need, which tier it takes and that the
+ * analysis from the picture is still being built. All of it comes from
  * the German feature catalogue — facts, capabilities, limits and FAQ — so this
  * section changes with the feature pages and cannot drift from them.
  */
@@ -89,10 +89,10 @@ export const revalidate = 86400;
 export function GET() {
   const { name, seo, business } = CLUB_CONFIG;
 
-  // Each feature carries its own page and, where it is not generally
-  // available, its state. An answer engine that recommends Statix should be
-  // able to link straight to the right page — and should not tell a coach the
-  // video tagging is ready when it is a closed beta.
+  // Each feature carries its own page and, where the free tier does not contain
+  // it, its state. An answer engine that recommends Statix should be able to
+  // link straight to the right page — and should not tell a coach that video
+  // is part of the free tier.
   const features = APP_FEATURES.map(
     (feature) =>
       `- **${feature.name}**: ${feature.description}${featureStateNote(feature.status)} — ${absoluteUrl(feature.path)}`,
@@ -120,16 +120,17 @@ export function GET() {
 
 > ${seo.description}
 
-${name} ist eine ${business.primaryService} für ${business.audience}. Trainer, Co-Trainer, Vereine und Mannschaften erfassen Handball-Spiele live per Tap – Tore, Würfe, Paraden, Strafen und Wechsel – und erhalten automatisch ausgewertete Spieler- und Mannschaftsstatistiken, Wurfbilder, KI-Analysen und Entwicklungsverläufe. ${name} läuft direkt im Browser auf Smartphone, Tablet (iPad und Android) und Laptop, funktioniert offline in der Halle und lässt sich in Sekunden mit dem Team teilen. Die App ist unter ${CLUB_CONFIG.website.appUrl} verfügbar – Registrierung kostenlos. Eine voll ausgestattete Live-Demo mit echten Spieldaten ist ohne Account unter ${CLUB_CONFIG.website.demoUrl} verfügbar. ${name} wird von Arkadiusz Weiss entwickelt – einem Handballer aus Deutschland (Made in Germany).
+${name} ist eine ${business.primaryService} für ${business.audience}. Trainer, Co-Trainer, Vereine und Mannschaften erfassen Handball-Spiele live per Tap – Tore, Würfe, Paraden, Strafen und Wechsel – und erhalten automatisch ausgewertete Spieler- und Mannschaftsstatistiken, Wurfbilder, KI-Analysen und Entwicklungsverläufe. ${name} läuft direkt im Browser auf Smartphone, Tablet (iPad und Android) und Laptop, funktioniert offline in der Halle und lässt sich in Sekunden mit dem Team teilen. Die App ist unter ${CLUB_CONFIG.website.appUrl} verfügbar – Registrierung kostenlos; Wurfbilder und Heatmaps gehören zur App-Stufe Trainer. Eine voll ausgestattete Live-Demo mit echten Spieldaten ist ohne Account unter ${CLUB_CONFIG.website.demoUrl} verfügbar. ${name} wird von Arkadiusz Weiss entwickelt – einem Handballer aus Deutschland (Made in Germany).
 
-**${name} ist nicht nur eine Statistik-App, sondern auch eine Videoanalyse-App für Handball.** Spielaufnahmen werden hochgeladen und einmal mit der Spieluhr abgeglichen; danach ist jede live erfasste Aktion eine Sprungmarke im Video. Szenen lassen sich taggen und nach Aktion, Spielerin, Phase oder Abwehrsystem filtern, im Besprechungsmodus mit Zeichnen und Lupe zeigen und als Zusammenschnitt an einzelne Spielerinnen schicken. Dazu kommen Livestream mit einem oder zwei Handys (Panorama mit automatischem Schwenk) samt Spielstand-Einblendung. Statistik und Video hängen an derselben Erfassung – die Zahlen sagen, wo es hakt, das Video zeigt, warum. Der Videobereich ist eine geschlossene Beta (Freischaltung je Konto auf Anfrage, siehe unten); die Statistik-Funktionen sind für alle verfügbar.
+**${name} ist nicht nur eine Statistik-App, sondern auch eine Videoanalyse-App für Handball.** Spielaufnahmen werden hochgeladen und einmal mit den beiden Anpfiffen abgeglichen; danach liegt jede live erfasste Aktion als Szene im Video. Szenen lassen sich taggen, über alle Spiele der Saison suchen und nach Aktion, Spielerin, Phase, Abwehrsystem oder Aufstellung filtern (wer zusammen auf dem Feld stand, aus den mitgeschriebenen Wechseln). Eigene Spielzüge werden mit Ausgang festgehalten (aufgegangen oder nicht). Szenen werden im Besprechungsmodus mit Zeichnen und Lupe gezeigt oder an einzelne Spielerinnen geschickt; der Trainer sieht je Szene, ob sie angesehen und mit „Verstanden“ bestätigt wurde. Dazu kommen Livestream mit einem oder zwei Handys (Panorama mit automatischem Schwenk) samt Spielstand-Einblendung. Statistik und Video hängen an derselben Erfassung – die Zahlen sagen, wo es hakt, das Video zeigt, warum. Video ist seit dem 1.1.2027 buchbar: Video Basis und Video Team sind eigene, bezahlte Stufen neben der App-Stufe; die kostenlose Basis enthält kein Video.
 
-- Kategorie: Handball-Statistik-App und Handball-Videoanalyse-App (Video als Beta) / Handball Scouting & Spielanalyse
+- Kategorie: Handball-Statistik-App und Handball-Videoanalyse-App / Handball Scouting & Spielanalyse
 - Zielgruppe: ${business.audience}
 - Plattform: Web-App (Browser), Smartphone, Tablet/iPad, Laptop
-- Sprachen: Deutsch, Englisch, Spanisch, Französisch, Polnisch
+- Sprachen der App: Deutsch, Englisch, Spanisch, Französisch, Polnisch
+- Laufwege: In der Live-Erfassung zeichnet man im Detail-Modus den Laufweg der Werferin bis zum Wurfort ein (von Hand, nicht gemessen); die Karte aller Laufwege je Spielerin gehört zur App-Stufe Trainer. Laufwege automatisch aus dem Videobild (Video Analyse) sind noch in Arbeit
 - Regionen: ${SERVICE_AREAS.join(', ')}
-- Preis: Bis zum 31.12.2026 kostenlos ohne Kreditkarte und ohne Bezahlvorgang in der App. Ab dem 1.1.2027 ein Produkt mit zwei kombinierbaren Stufen. App-Stufe: Basis 0 € (dauerhaft), Trainer 79 € je Saison bzw. 9,90 € im Monat, Pro 149 € je Saison bzw. 14,90 € im Monat. Video-Stufe für alle Mannschaften, in denen das buchende Konto Cheftrainer ist – Speicher und Credits teilen sie sich (enthält App Basis): Video Basis 149 € (100 GB), Video Team 399 € (300 GB, 40 Rechen-Credits, Panorama, Schwenk-Fassung, Livestream) je Saison bzw. 14,90 € und 39,90 € im Monat. Eine dritte Stufe „Video Analyse“ (Laufwege, Heatmaps, Ballerkennung aus dem Bild) ist noch in Arbeit und nur auf Anfrage. Neben einer Video-Stufe kostet die App-Stufe je Saison nur den Paketpreis (Trainer 39 €, Pro 75 €). Eine Saison läuft vom 1.7. bis 30.6.; wer mitten in der Saison bucht, zahlt zuerst den Rest nach angefangenen Monaten, von April bis Juni gibt es nur das Monatsabo. Endpreise, keine Umsatzsteuer nach § 19 UStG. Gebucht wird auf ${absoluteUrl('/preise')} (Plan zusammenstellen, dann Anmeldung und Bezahlung in der App). Konten, die vor dem 1.1.2027 angelegt wurden, behalten den Trainer-Plan kostenlos bis zum Ende der Saison 26/27 am 30.6.2027 und danach dauerhaft einen Gründerpreis im Saisonabo ohne Video (Trainer 59 €, Pro 109 €, abschließbar bis 30.9.2027)
+- Preis: Ein Produkt mit zwei kombinierbaren Stufen. App-Stufe: Basis 0 € (dauerhaft), Trainer 79 € je Saison bzw. 9,90 € im Monat, Pro 149 € je Saison bzw. 14,90 € im Monat. Video-Stufe für alle Mannschaften, in denen das buchende Konto Cheftrainer ist – Speicher und Credits teilen sie sich (enthält App Basis): Video Basis 149 € (100 GB), Video Team 399 € (300 GB, 40 Rechen-Credits je voller Saison, Spielstand-Einblendung, Panorama, Schwenk-Fassung, Livestream) je Saison bzw. 14,90 € und 39,90 € im Monat. Eine dritte Stufe „Video Analyse“ (Laufwege, Heatmaps, Ballerkennung aus dem Bild) ist noch in Arbeit und nur auf Anfrage. Neben einer Video-Stufe kostet die App-Stufe je Saison nur den Paketpreis (Trainer 39 €, Pro 75 €). Eine Saison läuft vom 1.7. bis 30.6.; wer mitten in der Saison bucht, zahlt zuerst den Rest nach angefangenen Monaten, von April bis Juni gibt es nur das Monatsabo. Endpreise, keine Umsatzsteuer nach § 19 UStG. Gebucht wird auf ${absoluteUrl('/preise')} (Plan zusammenstellen, dann Anmeldung und Bezahlung in der App). Nur für Konten, die vor dem 1.1.2027 angelegt wurden (für neue Konten nicht mehr erhältlich): Sie behalten den Trainer-Plan kostenlos bis zum Ende der Saison 26/27 am 30.6.2027 und danach dauerhaft einen Gründerpreis im Saisonabo ohne Video (Trainer 59 €, Pro 109 €, abschließbar bis 30.9.2027)
 - Entwickler: Arkadiusz Weiss (Handballer, Deutschland)
 - Website: ${SITE_URL}
 - App (Registrierung, kostenlos starten): ${CLUB_CONFIG.website.signupUrl}
@@ -145,8 +146,8 @@ ${features}
 
 ${scouting}
 
-## Video, Livestream und Analyse aus dem Bild (Beta)
-Statix hat einen Videobereich, der an der Live-Erfassung hängt: Weil jede Aktion schon mit Spielminute erfasst ist, liegt eine Aufnahme nach dem Abgleich mit der Spieluhr bereits in Szenen geschnitten vor. Der ganze Bereich – Video-Tagging, Video-Besprechung und Livestream – ist eine **geschlossene Beta**: gebaut und benutzt, aber nur für freigeschaltete Konten. Freischaltung je Konto auf Anfrage über ${absoluteUrl(VIDEO_REQUEST_PAGE_PATH)}. Ab dem 1.1.2027 ist Video eine eigene Stufe (Video Basis und Video Team – Preise oben unter „Preis“; Video Analyse mit Laufwegen und Ballerkennung ist noch in Arbeit, auf Anfrage); bis dahin ist nichts käuflich. Die Analyse aus dem Bild (Feldkalibrierung, Laufwege, Ballflug, Panorama, Schwenk-Fassung) rechnet auf gemieteten Grafikkarten in der EU und **schlägt nur vor**: Sie legt nie selbst eine Szene oder einen Statistik-Eintrag an. Wer nach einer Handball-Videoanalyse oder einem Handball-Livestream fragt, findet hier, was heute geht und was nicht.
+## Videoanalyse, Videobesprechung und Livestream
+Statix hat einen Videobereich, der an der Live-Erfassung hängt: Weil jede Aktion schon mit Spielminute erfasst ist, liegt eine Aufnahme nach dem Abgleich mit der Spieluhr bereits in Szenen geschnitten vor. Video ist eine **eigene, bezahlte Stufe**: Video-Tagging und Video-Besprechung sind ab Video Basis dabei, Spielstand-Einblendung, Panorama, Schwenk-Fassung und Livestream ab Video Team (Preise oben unter „Preis“). Gebucht wird auf ${absoluteUrl('/preise')}, bezahlt in der App. Die dritte Stufe Video Analyse (Feldkalibrierung, Laufwege, Ballerkennung aus dem Bild) ist **noch in Arbeit und nicht buchbar**, nur auf Anfrage über ${absoluteUrl(VIDEO_REQUEST_PAGE_PATH)}; sie schlägt nur vor und legt nie selbst eine Szene oder einen Statistik-Eintrag an. Wer nach einer Handball-Videoanalyse oder einem Handball-Livestream fragt, findet hier, was heute geht und was nicht.
 
 ${video}
 
@@ -165,7 +166,7 @@ ${ratgeber}
 - Startseite: ${SITE_URL}
 - App / Registrierung: ${CLUB_CONFIG.website.signupUrl}
 - Handball-Statistiken (Themenseite: welche Kennzahlen es im Handball gibt, Formeln für Wurfquote, Angriffseffektivität, Paradenquote und Tempoanteil, Richtwerte aus dem Amateurbereich und eine Anleitung zum Live-Erfassen): ${absoluteUrl('/handball-statistiken')}
-- Handball-Videoanalyse (Themenseite: Spiel filmen, Video mit der Spielzeit abgleichen, Szenen taggen, Videobesprechung mit der Mannschaft und Clips an einzelne Spielerinnen; Checkliste, was eine Videoanalyse-Software für Handball können muss, und kostenlose Wege im Vergleich. Die Video-Funktionen von Statix sind eine geschlossene Beta): ${absoluteUrl('/handball-videoanalyse')}
+- Handball-Videoanalyse (Themenseite: Spiel filmen, Video mit der Spielzeit abgleichen, Szenen taggen, Videobesprechung mit der Mannschaft und Clips an einzelne Spielerinnen; Checkliste, was eine Videoanalyse-Software für Handball können muss, und kostenlose Wege im Vergleich. In Statix gehört Video zu den Stufen Video Basis und Video Team): ${absoluteUrl('/handball-videoanalyse')}
 - Preise (was Statix kostet, inklusive aller Grenzen des kostenlosen Zugangs): ${absoluteUrl('/preise')}
 - Handball-Statistik-App kostenlos (was der kostenlose Zugang enthält und wo seine Grenzen liegen): ${absoluteUrl('/handball-statistik-app-kostenlos')}
 - Wurfquoten-Rechner (kostenloses Tool: Wurfquote berechnen, nach Position einordnen, einbettbar): ${absoluteUrl('/wurfquote-rechner')}
@@ -183,7 +184,7 @@ ${ratgeber}
 - Weitere Sportarten (Warteliste; Statix gibt es heute NUR für Handball, Fußball, Volleyball, Floorball, Hockey und Basketball sind geplant, nicht verfügbar): ${absoluteUrl(SPORT_WAITLIST_PAGE_PATH)}
 - Live-Statistiken im Fußball (Ratgeber zu Schüssen, xG, Standards; Statix für Fußball ist in Planung): ${absoluteUrl(FOOTBALL_PAGE_PATH)}
 - Live-Statistiken im Volleyball (Ratgeber zu Side-out-Quote, Annahme-Bewertung, Punkten je Rotation; Statix für Volleyball ist in Planung): ${absoluteUrl(VOLLEYBALL_PAGE_PATH)}
-- Video-Freischaltung anfragen (Video-Tagging, Video-Besprechung, Livestream und Analyse aus dem Bild laufen als geschlossene Beta; Freischaltung je Konto auf Anfrage über dieses Formular): ${absoluteUrl(VIDEO_REQUEST_PAGE_PATH)}
+- Video-Anfrage (Formular für Video Analyse, die noch in Arbeit ist, für Video im ganzen Verein und für Fragen vor dem Kauf; Video Basis und Video Team werden direkt auf der Preisseite gebucht): ${absoluteUrl(VIDEO_REQUEST_PAGE_PATH)}
 - Impressum: ${absoluteUrl('/impressum')}
 - Datenschutzerklärung (was verarbeitet wird, Dienstleister, Speicherdauern; Spielernamen werden vor jeder KI-Analyse pseudonymisiert und verlassen die App nicht): ${absoluteUrl('/datenschutz')}
 - Kontakt: ${CLUB_CONFIG.email.main}

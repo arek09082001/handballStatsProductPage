@@ -12,7 +12,7 @@ import type { FreeStep } from '../data/free-content';
 const STEP_SHOTS = [
   { src: '/mobil-kader.png', width: 780, height: 1688 },
   { src: '/mobil-live-erfassung.png', width: 780, height: 1688 },
-  { src: '/mobil-wurfbild.png', width: 780, height: 1688 },
+  { src: '/mobil-spielerstatistiken.png', width: 780, height: 1688 },
 ] as const;
 
 /**

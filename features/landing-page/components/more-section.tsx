@@ -11,7 +11,7 @@ interface Point {
 }
 
 /**
- * "Und dann noch" — one band for everything past the single game: tournaments
+ * "Und dann noch" — one band for everything past the single game: video, tournaments
  * and the coaching staff. The live ticker left this band again for its own
  * (`live-ticker-section.tsx`, with a film); its old `#liveticker` anchor now
  * belongs to that section.
@@ -20,7 +20,7 @@ interface Point {
  * screenshots between them, roughly three viewports of scroll a visitor had to
  * cross before reaching the decision. A coach browsing on a phone does not need
  * to be sold on the tournament table before registering — they need to know it
- * exists. So the three collapse into three ruled entries and keep the one
+ * exists. So they collapse into three ruled entries and keep the one
  * visual that actually earns its place: the ticker a parent sees in the stands.
  *
  * The old `#tournament` and `#collaboration` anchors are kept as
@@ -50,7 +50,7 @@ export default function MoreSection() {
               description={t('description')}
             />
 
-            <div className='mt-10 grid gap-x-12 md:grid-cols-2'>
+            <div className='mt-10 grid gap-x-12 lg:grid-cols-3'>
               {points.map((point, index) => (
                 <div
                   key={point.title}

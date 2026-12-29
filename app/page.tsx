@@ -4,7 +4,7 @@ import { createPageMetadata, HOME_TITLE } from '@/lib/seo';
 export const metadata = createPageMetadata({
   title: HOME_TITLE,
   description:
-    'Statix ist die Handball-Statistik- und Videoanalyse-App für Trainer & Vereine: Statistiken live per Tap erfassen, Wurfquoten & Wurfbilder automatisch, Spielszenen im Video taggen und besprechen – offline, kostenlos starten.',
+    'Statix ist die Handball-Statistik- und Videoanalyse-App für Trainer & Vereine: Statistiken live per Tap erfassen, Wurfquoten & Wurfbilder automatisch, Spielszenen im Video taggen und besprechen – offline, Basis-Stufe kostenlos.',
   path: '/',
   absoluteTitle: true,
   keywords: [

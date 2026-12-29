@@ -30,7 +30,7 @@ export default function FreeScope() {
         />
 
         <div className='mt-10 overflow-x-auto'>
-          <table className='w-full min-w-[560px] border-collapse text-left text-[15px]'>
+          <table className='w-full border-collapse text-left text-[15px]'>
             <caption className='sr-only'>{t('caption')}</caption>
             <thead>
               <tr className='border-b-2 border-ink/25'>

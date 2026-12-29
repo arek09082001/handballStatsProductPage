@@ -211,7 +211,7 @@ export const CLUB_CONFIG = {
   seo: {
     // Default meta description
     description:
-      'Handball-Statistik & Videoanalyse in einer App: live per Tap erfassen, Wurfquoten & Wurfbilder automatisch, Spielszenen taggen und besprechen. Kostenlos starten.',
+      'Handball-Statistik & Videoanalyse in einer App: live per Tap erfassen, Wurfquoten & Wurfbilder automatisch, Spielszenen taggen und besprechen. Basis-Stufe kostenlos.',
 
     // Short description for social media
     shortDescription:
@@ -249,7 +249,7 @@ export const CLUB_CONFIG = {
       home: {
         title: 'Handball-Statistiken live erfassen & analysieren | Statix App',
         description:
-          'Handball-Statistik & Videoanalyse in einer App: live per Tap erfassen, Wurfquoten & Wurfbilder automatisch, Spielszenen taggen und besprechen. Kostenlos starten.',
+          'Handball-Statistik & Videoanalyse in einer App: live per Tap erfassen, Wurfquoten & Wurfbilder automatisch, Spielszenen taggen und besprechen. Basis-Stufe kostenlos.',
       },
       impressum: {
         title: 'Impressum',

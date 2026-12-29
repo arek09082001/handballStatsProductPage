@@ -27,7 +27,7 @@ export const PRICING_PAGE_PATH = '/preise';
  *    refuses anybody not on its preview list, so the flag is cosmetic). It
  *    hands over to the app — login or registration, then Stripe — and never
  *    takes payment details on this site. Before the launch the action is
- *    registration, which is what the founder guarantee rewards.
+ *    registration.
  *  - **The season rule lives in the app.** What a purchase mid-season costs is
  *    sent pre-computed (`rest`); this site only adds those values up.
  *  - **No VAT is shown.** Under the small-business rule (§ 19 UStG) none may be

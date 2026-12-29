@@ -335,7 +335,7 @@
       "faq": "FAQ",
       "newsletter": "Newsletter",
       "feedback": "Avis",
-      "videoRequest": "Accès vidéo",
+      "videoRequest": "Demande vidéo",
       "tacticsBoard": "Tableau tactique",
       "handballStats": "Statistiques de handball",
       "schedule": "Rendez-vous et présence",
@@ -1671,11 +1671,6 @@
       "noteTablet": "Là où le match a basculé",
       "notePhone": "Pourcentages immédiats"
     },
-    "founderOffer": {
-      "titleDated": "Offre fondateur jusqu’au 31 décembre 2026",
-      "titleCountdown": "Offre fondateur : encore {days, plural, one {# jour} other {# jours}}",
-      "text": "Inscrivez-vous maintenant : le plan Trainer gratuit jusqu’au 30 juin 2027, puis un prix fondateur permanent."
-    },
     "stats": {
       "srTitle": "Les statistiques de handball en un coup d’œil",
       "items": [
@@ -1871,7 +1866,7 @@
         },
         {
           "question": "Existe-t-il une application gratuite de statistiques de handball ?",
-          "answer": "Oui. Le niveau Base de Statix reste gratuit pour toujours – saisie en direct, calendrier, cartes d’effectif et direct pour une équipe, sans carte bancaire. À partir du 1er janvier 2027 s’ajoutent des niveaux payants d’application et de vidéo ; qui s’inscrit avant conserve la formule Entraîneur gratuitement jusqu’au 30 juin 2027. Le prix de chaque niveau figure sur la page des tarifs."
+          "answer": "Oui. Le niveau Base de Statix reste gratuit pour toujours – saisie en direct, calendrier, cartes d’effectif et direct pour une équipe, sans carte bancaire. Depuis le 1er janvier 2027, il existe aussi des niveaux payants d’application et de vidéo ; les comptes créés avant conservent la formule Entraîneur gratuitement jusqu’au 30 juin 2027. Le prix de chaque niveau figure sur la page des tarifs."
         },
         {
           "question": "Faut-il des compétences techniques ?",
@@ -1902,8 +1897,12 @@
           "answer": "La confidentialité est intégrée : les noms des joueurs sont pseudonymisés avant qu’aucune donnée n’atteigne une IA — l’analyse travaille avec des identifiants neutres plutôt qu’avec de vrais noms. Vous pouvez supprimer les rapports IA à tout moment et vous décidez quelles analyses vous partagez."
         },
         {
+          "question": "Puis-je aussi analyser des vidéos de match avec Statix ?",
+          "answer": "Oui, avec un niveau vidéo. Vous importez l’enregistrement et réglez les deux engagements – ensuite, chaque action saisie en direct devient une scène dans la vidéo. Vous taguez d’autres scènes, cherchez dans tous les matchs, les montrez en mode causerie et les envoyez à chaque joueuse ; pour chaque scène, vous voyez si elle a été vue et comprise. Vidéo Base et Vidéo Équipe se réservent sur la page des tarifs."
+        },
+        {
           "question": "Combien coûte Statix ?",
-          "answer": "Rien jusqu’au 31 décembre 2026 : inscrivez-vous sur app.statix-app.de et saisissez votre premier match sans engagement et sans carte bancaire. À partir du 1er janvier 2027, Base reste gratuit, et s’ajoutent des niveaux d’application payants ainsi que des niveaux vidéo pour toutes les équipes dont vous êtes l’entraîneur principal – les prix figurent sur la page des tarifs. Qui crée un compte avant cette date conserve la formule Entraîneur gratuitement jusqu’au 30 juin 2027. Pour regarder d’abord, essayez la démo en direct sans compte."
+          "answer": "Pour commencer, rien : inscrivez-vous sur app.statix-app.de et saisissez votre premier match sans carte bancaire. Base reste gratuit pour toujours ; s’y ajoutent des niveaux d’application payants et des niveaux vidéo pour toutes les équipes dont vous êtes l’entraîneur principal – les prix figurent sur la page des tarifs. Les comptes créés avant le 1er janvier 2027 conservent la formule Entraîneur gratuitement jusqu’au 30 juin 2027. Pour regarder d’abord, essayez la démo en direct sans compte."
         },
         {
           "question": "Qui est derrière Statix ?",
@@ -1930,7 +1929,7 @@
     },
     "finalCta": {
       "title": "Faites de votre prochain match le premier avec de vrais chiffres.",
-      "description": "Créez votre compte, ajoutez votre équipe et saisissez votre premier match en direct — statistiques en direct, cartes de tirs et analyse par IA. Directement dans votre navigateur, gratuit pour commencer.",
+      "description": "Créez votre compte, ajoutez votre équipe et saisissez votre premier match en direct — pourcentages de tir et valeurs de joueurs sont prêts au coup de sifflet final. Directement dans votre navigateur, gratuit pour commencer.",
       "primaryCta": "Commencer gratuitement",
       "note": "Fonctionne dans le navigateur — sur une tablette au bord du terrain comme sur un portable pour le débriefing.",
       "badge": "Statix est en ligne · démarrage gratuit",
@@ -1939,10 +1938,14 @@
     },
     "more": {
       "kicker": "Et aussi",
-      "title": "Tournois et ton staff",
+      "title": "Vidéo, tournois et ton staff",
       "description": "Tout ce qui va au-delà d’un seul match – sans changer d’outil.",
       "linkLabel": "Toutes les fonctionnalités en détail",
       "points": [
+        {
+          "title": "Analyse vidéo",
+          "description": "Les actions saisies en direct deviennent des scènes dans la vidéo du match. Taguer, chercher dans tous les matchs, débriefer au vestiaire et envoyer des scènes aux joueuses – avec un niveau vidéo."
+        },
         {
           "title": "Tournois",
           "description": "Montez un tournoi à plusieurs équipes et lancez des matchs en direct depuis le calendrier : le classement se met à jour tout seul après chaque résultat."
@@ -2024,7 +2027,7 @@
             "description": "Pendant chaque temps mort de l’équipe, juste sous le score."
           }
         ],
-        "note": "Les sponsors dans le ticker font partie du niveau Entraîneur – en t’inscrivant avant le 1er janvier 2027, tu l’as gratuitement jusqu’au 30 juin 2027.",
+        "note": "Les sponsors dans le ticker sont disponibles dès le niveau d’application Entraîneur.",
         "pricingLink": "Voir les tarifs"
       },
       "primaryCta": "Commencer gratuitement",
@@ -2128,36 +2131,38 @@
     "missingCategory": "Indiquez sur quoi porte votre avis."
   },
   "videoRequestPage": {
-    "metaTitle": "Demander l’accès à la vidéo",
-    "kicker": "Bêta vidéo",
-    "title": "Faire activer la vidéo pour ton compte",
-    "description": "Le tagging vidéo, le livestream et l’analyse à partir de l’image sont assez aboutis pour travailler avec – et tournent jusqu’au lancement en bêta fermée, activée à la main compte par compte. Une demande, une minute, et nous te répondons personnellement.",
-    "mailSubject": "Accès vidéo pour mon compte Statix",
+    "metaTitle": "Demander Vidéo Analyse",
+    "kicker": "La vidéo dans Statix",
+    "title": "Demander Vidéo Analyse – ou poser une question sur la vidéo",
+    "description": "Vidéo Base et Vidéo Équipe se réservent directement sur la page des tarifs. Ce formulaire sert à tout le reste : Vidéo Analyse, avec les déplacements et la détection du ballon à partir de l’image, encore en développement, la vidéo pour tout le club ou une question avant l’achat. Nous te répondons personnellement.",
+    "bookCta": "Réserver Vidéo Base ou Équipe",
+    "mailSubject": "Question sur la vidéo dans Statix",
     "contactLabel": "Qui fait la demande ?",
     "namePlaceholder": "Ton nom",
-    "emailPlaceholder": "E-mail de ton compte Statix",
-    "emailHint": "Nous activons le compte enregistré exactement sous cette adresse. Pas encore de compte ? Inscris-toi gratuitement sur {app} d’abord – avec la même adresse.",
+    "emailPlaceholder": "Ton adresse e-mail",
+    "emailHint": "Si tu as déjà un compte Statix, utilise de préférence son adresse. Tu peux créer un compte gratuitement sur {app}.",
     "teamLabel": "Équipe et club",
     "teamPlaceholder": "p. ex. Seniors F 1, VfL Musterstadt",
-    "tierLabel": "Quel niveau vidéo as-tu en vue ?",
+    "tierLabel": "De quoi s’agit-il ?",
     "tiers": {
       "basis": "Vidéo Base",
       "team": "Vidéo Équipe",
       "analyse": "Vidéo Analyse",
+      "club": "Vidéo pour le club",
       "unsure": "Pas encore sûr"
     },
-    "tierHint": "Une orientation, pas une commande – ce qui distingue les niveaux est sur la <pricing>page des tarifs</pricing>. Pendant la bêta, la vidéo ne coûte rien.",
+    "tierHint": "Une demande, pas une commande. Vidéo Base et Vidéo Équipe se réservent tout de suite, sans nous – ce qui distingue les niveaux et leurs prix figurent sur la <pricing>page des tarifs</pricing>.",
     "messageLabel": "Comment filmez-vous, que prévoyez-vous ?",
     "messagePlaceholder": "Un téléphone à la ligne médiane ou deux ? Des vidéos de match pour le débrief, un livestream pour les parents, des trajectoires à partir de l’image ? Tout ce qui nous aide à cerner vos besoins.",
     "optional": "(facultatif)",
-    "button": "Demander l’accès",
+    "button": "Envoyer la demande",
     "pending": "Envoi en cours…",
     "privacyPrefix": "J’accepte la",
     "privacyLink": "politique de confidentialité",
     "privacySuffix": "et consens au traitement de mes données.",
     "note": "Nous utilisons tes informations uniquement pour traiter ta demande.",
     "successTitle": "Demande envoyée !",
-    "successDescription": "Merci – une confirmation est en route. Nous lisons chaque demande nous-mêmes et te recontactons dès que ton compte est activé.",
+    "successDescription": "Merci – une confirmation est en route. Nous lisons chaque demande nous-mêmes et te répondons personnellement.",
     "errorTitle": "Échec de l’envoi",
     "invalidEmail": "Merci d’indiquer une adresse e-mail valide.",
     "next": {
@@ -2168,17 +2173,17 @@
           "title": "Une personne lit la demande",
           "body": "Pas de file d’attente, pas d’automate : nous lisons qui vous êtes et comment vous filmez, et vous contactons directement en cas de question."
         },
-        "enable": {
-          "title": "Ton compte est activé",
-          "body": "Dès qu’une place se libère dans la bêta, nous activons la vidéo pour le compte sous ton adresse – pour toutes les équipes dont tu es l’entraîneur principal."
+        "answer": {
+          "title": "Tu reçois une réponse personnelle",
+          "body": "Pour Vidéo Analyse, nous te disons honnêtement ce qui marche déjà et ce qui ne marche pas encore. Pour un club, nous voyons combien d’équipes filment et combien de stockage il vous faut."
         },
-        "feedback": {
-          "title": "Vous donnez votre retour",
-          "body": "La bêta vit de ce qui revient de la salle. Ce qui coince, vous nous le dites – et ça atterrit dans la version suivante."
+        "start": {
+          "title": "Tu n’as pas besoin d’attendre",
+          "body": "Importer, taguer, débriefer et envoyer des scènes est possible dès Vidéo Base, le panorama et le livestream avec Vidéo Équipe – les deux se réservent sur la page des tarifs."
         }
       },
-      "taggingLink": "Ce que le tagging vidéo sait faire aujourd’hui",
-      "livestreamLink": "Ce que le livestream sait faire aujourd’hui"
+      "taggingLink": "Ce que le tagging vidéo sait faire",
+      "livestreamLink": "Ce que le livestream sait faire"
     }
   },
   "sportWaitlistPage": {
@@ -2264,12 +2269,10 @@
       "kicker": "Tarifs et coûts",
       "titleLead": "Tarifs de l’application de statistiques de handball",
       "titleBrand": "Statix",
-      "lede": "Statix est un seul produit avec deux curseurs : le niveau d’application – Base reste gratuit pour toujours, Entraîneur coûte 79 € et Pro 149 € par saison – et, si vous filmez, un niveau vidéo pour toutes les équipes dont vous êtes l’entraîneur principal. Réservable à partir du {launchDate}. Qui s’inscrit avant conserve la formule Entraîneur gratuitement jusqu’au {founderFreeUntil}.",
+      "lede": "Statix est un seul produit avec deux curseurs : le niveau d’application – Base reste gratuit pour toujours, Entraîneur coûte 79 € et Pro 149 € par saison – et, si vous filmez, un niveau vidéo pour toutes les équipes dont vous êtes l’entraîneur principal. Réservable depuis le {launchDate}. Les comptes créés avant conservent la formule Entraîneur gratuitement jusqu’au {founderFreeUntil}.",
       "ctaPrimary": "S’inscrire gratuitement",
       "ctaSecondary": "Démo en direct sans compte",
       "configureLink": "Ou composez votre formule tout de suite",
-      "deadline": "Date limite : {founderDeadline}",
-      "deadlineNote": "· ensuite, seules les nouvelles inscriptions paient",
       "trust": [
         "Base reste à 0 € pour toujours",
         "Pas de carte pour commencer",
@@ -2278,10 +2281,10 @@
     },
     "why": {
       "kicker": "Un mot personnel",
-      "title": "Pourquoi Statix devient payant en janvier",
+      "title": "Pourquoi Statix est payant",
       "description": "Un projet de loisir utilisé par {coachCount} n’est plus un projet de loisir – en tout cas pas sur la facture.",
       "paragraph1": "Statix est né parce que j’en avais assez de la feuille de comptage au bord du terrain – pour ma propre équipe, le soir après l’entraînement. Aujourd’hui, {coachCount} y saisissent leurs matchs, et cela me fait plaisir à chaque fois.",
-      "paragraph2": "Sauf que la facture grandit avec chaque équipe : le serveur et la base de données tournent en permanence, chaque analyse par IA est un appel de modèle payant, chaque rapport partagé génère un PDF et envoie un e-mail, chaque vidéo de match occupe durablement de l’espace de stockage, et chaque analyse à partir de l’image coûte une heure de carte graphique. Je ne peux pas assumer cela à titre privé sur la durée. C’est pourquoi il y aura des niveaux payants à partir du {launchDate} – et la vidéo, ce qui coûte le plus, comme niveau à part plutôt que cachée dans la formule la plus chère.",
+      "paragraph2": "Sauf que la facture grandit avec chaque équipe : le serveur et la base de données tournent en permanence, chaque analyse par IA est un appel de modèle payant, chaque rapport partagé génère un PDF et envoie un e-mail, chaque vidéo de match occupe durablement de l’espace de stockage, et chaque analyse à partir de l’image coûte une heure de carte graphique. Je ne peux pas assumer cela à titre privé sur la durée. C’est pourquoi il y a des niveaux payants depuis le {launchDate} – et la vidéo, ce qui coûte le plus, comme niveau à part plutôt que cachée dans la formule la plus chère.",
       "paragraph3": "Ce qui n’arrivera pas : Statix ne va pas disparaître derrière une caisse. Les fonctions de base restent gratuites – limitées, certes, mais pleinement utilisables, pour qu’un entraîneur de jeunes avec une équipe puisse continuer à travailler avec. On paie ce qui coûte réellement du temps de calcul, du stockage et de l’envoi. Et la saisie elle-même n’est bridée dans aucune formule : un péage à la 58e minute ne coûte pas le client, il coûte la feuille de match.",
       "signatureRole": "Développeur de Statix, entraîneur de handball"
     },
@@ -2365,9 +2368,10 @@
             "name": "Vidéo Base",
             "audience": "Pour la vidéo de match comme routine hebdomadaire",
             "highlights": [
-              "Établi de marquage, playlists, envois aux joueuses",
-              "Médiathèque de l’équipe, mode briefing",
-              "La vidéo est synchronisée avec la feuille de match"
+              "Les actions saisies en direct deviennent des scènes dans la vidéo",
+              "Marquage, playlists, recherche dans tous les matchs, filtre par composition",
+              "Scènes envoyées aux joueuses – avec « vu » et « compris »",
+              "Médiathèque de l’équipe, mode briefing"
             ]
           },
           {
@@ -2386,15 +2390,12 @@
         "creditsMonth": "{credits} crédits par mois",
         "noCredits": "sans crédits",
         "creditsTitle": "Crédits de calcul",
-        "creditsText": "Un crédit correspond à une heure sur une carte graphique dans l’UE – pour le panorama, la version suivie, les déplacements ou la détection du ballon. Les essais ne coûtent rien, et les traitements définitivement échoués sont recrédités.",
+        "creditsText": "Les crédits paient des calculs sur une carte graphique dans l’UE : panorama, version suivie, réduction de taille et incrustation du score coûtent 1 crédit par traitement, la version suivie à partir de deux enregistrements 4K 3 crédits. Un livestream avec panorama assemblé coûte 1 crédit par heure de diffusion entamée. Les essais et les traitements échoués ne coûtent rien. En cas de réservation en cours de saison, les crédits inclus sont accordés au prorata.",
         "creditPacks": "Recharge à partir de Vidéo Équipe : {smallCredits} crédits pour {smallPrice}, {largeCredits} crédits pour {largePrice}.",
-        "betaNote": "La vidéo est une bêta fermée jusqu’au {launchDate}. L’analyse à partir de l’image ne fait que proposer – elle ne crée jamais d’elle-même une scène ou une entrée statistique.",
-        "requestCta": "Demander l’accès à la vidéo",
-        "requestHint": "Tu veux utiliser la vidéo avant le lancement ? Demande l’activation pour ton compte – pendant la bêta, elle ne coûte rien.",
         "soon": {
           "name": "Vidéo Analyse",
           "badge": "Sur demande · en cours",
-          "text": "Déplacements, cartes de chaleur et détection du ballon à partir de la vidéo sont encore en développement : ce niveau n'est pas disponible au 1er janvier. Pour l'essayer, demande-nous.",
+          "text": "Déplacements, cartes de chaleur et détection du ballon à partir de la vidéo sont encore en développement : ce niveau n’est pas encore disponible à la réservation. Pour l’essayer, demande-nous.",
           "cta": "Demander l'analyse"
         }
       },
@@ -2415,15 +2416,12 @@
         "launchNoteMonth": "Réservable à partir du {launchDate}. Le premier mois est dû à la réservation.",
         "fallbackNote": "Le paiement vous indique le montant pour le reste de la saison en cours.",
         "freeText": "L’application Base sans vidéo ne coûte rien – pas de carte, pas de date d’expiration. Vous pouvez ajouter la vidéo ou un niveau supérieur à tout moment.",
-        "founderNote": "Prix fondateur : les comptes inscrits avant le {founderDeadline} paient pour cet abonnement de saison {founder} au lieu de {standard}, durablement.",
+        "founderNote": "Prix fondateur : les comptes inscrits au plus tard le {founderDeadline} paient {founder} au lieu de {standard} pour cet abonnement de saison. Il ne s’applique pas aux nouveaux comptes.",
         "vatNote": "Prix finaux. En tant que micro-entrepreneur au sens du § 19 UStG, je ne facture pas de TVA.",
         "buy": "Passer au paiement",
         "buyHint": "La suite se passe dans l’application : connexion ou inscription, puis paiement via Stripe. Le montant affiché au paiement fait foi.",
         "buyLocked": "Réservable à partir du {launchDate}",
         "register": "S’inscrire gratuitement",
-        "registerFounder": "S’inscrire gratuitement et garder ses droits acquis",
-        "requestVideo": "Demander l’accès à la vidéo",
-        "requestVideoHint": "Jusqu’au lancement, la vidéo tourne en bêta fermée : activation compte par compte, sur demande et gratuite.",
         "previewBadge": "Aperçu du paiement",
         "mobileToday": "aujourd’hui",
         "jump": "Récapitulatif"
@@ -2431,10 +2429,10 @@
     },
     "founder": {
       "kicker": "Pour celles et ceux déjà présents",
-      "title": "Qui s’inscrit maintenant ne paie rien pour la saison 26/27 – et moins ensuite",
-      "description": "À partir du {launchDate}, seules les nouvelles inscriptions paient. Tout compte existant avant cette date conserve la formule Entraîneur jusqu’au {founderFreeUntil} – gratuitement, sans démarche et sans données de paiement. Ensuite, un prix fondateur s’applique durablement.",
+      "title": "Compte créé avant le {launchDate} ? Entraîneur reste gratuit jusqu’au {founderFreeUntil}",
+      "description": "Cette règle ne concerne que les comptes inscrits avant le {launchDate}. Ils conservent la formule Entraîneur jusqu’au {founderFreeUntil} – gratuitement, sans demande et sans données de paiement – puis paient un prix fondateur avec un abonnement de saison. Les nouveaux comptes commencent au niveau Base gratuit ; les prix ci-dessus s’appliquent à eux.",
       "cardTitle": "Droit acquis",
-      "cardDeadlineLabel": "Inscription jusqu’au",
+      "cardDeadlineLabel": "Inscription au plus tard le",
       "cardPlanLabel": "Votre formule",
       "cardPlanValue": "Entraîneur",
       "cardFreeUntilLabel": "Gratuit jusqu’au",
@@ -2445,18 +2443,17 @@
         "pro": "Pro {founder} <strike>{standard}</strike>"
       },
       "cardNote": "Ce n’est pas une période d’essai : rien n’est prélevé le {founderFreeUntil}, puisqu’aucune carte n’est enregistrée. Sans abonnement, votre compte continue ensuite en Base – rien n’est supprimé.",
-      "cardCta": "Créer un compte et en profiter",
       "closing": "La raison n’est pas une astuce marketing mais un calcul : les entraîneurs qui ont utilisé Statix pendant toute une saison valent, comme ambassadeurs, bien plus que ce qu’ils rapporteraient comme premiers payeurs. Et personne en pleine phase retour ne devrait retrouver sa saison derrière une caisse.",
       "steps": [
         {
           "number": 1,
-          "title": "S’inscrire avant le {founderDeadline}",
-          "text": "Une adresse e-mail suffit. Il n’y a aucun champ pour des données de paiement, parce que personne ne peut rien acheter avant le {launchDate}."
+          "title": "Pour les comptes créés jusqu’au {founderDeadline}",
+          "text": "C’est le jour de création de votre compte qui compte. Vous n’avez rien à demander ni à cliquer."
         },
         {
           "number": 2,
           "title": "Votre compte est réglé sur Entraîneur",
-          "text": "Pas comme période d’essai, mais comme valeur fixée. Le 1er janvier, seul le réglage par défaut des nouvelles inscriptions change – votre compte garde ce qu’il a."
+          "text": "Pas comme période d’essai, mais comme état fixe jusqu’à la fin de la saison. Depuis le {launchDate}, les nouveaux comptes commencent en Base."
         },
         {
           "number": 3,
@@ -2476,7 +2473,7 @@
       "description": "Complet, sans astérisque : chaque fonction et chaque limite, telles que l’application les appliquera dès le lancement – d’abord les niveaux d’application, puis les niveaux vidéo.",
       "included": "inclus",
       "notIncluded": "non inclus",
-      "limitsNote": "Les chiffres sont des plafonds, valables à partir du {launchDate}.",
+      "limitsNote": "Les chiffres sont des plafonds, valables depuis le {launchDate}.",
       "rowHeaderSr": "Fonction ou limite",
       "captionSuffix": "fonctions et limites par formule",
       "appHeading": "Niveaux d’application",
@@ -2573,7 +2570,7 @@
             },
             {
               "label": "Analyses IA",
-              "hint": "par mois, par compte et toutes équipes confondues",
+              "hint": "par mois, par compte et toutes équipes confondues ; en Base, une par semaine au maximum",
               "basis": "4",
               "trainer": "20",
               "pro": "40"
@@ -2697,7 +2694,7 @@
       "video": {
         "id": "video",
         "title": "Vidéo",
-        "note": "Chaque niveau vidéo s’applique à toutes les équipes dont vous êtes l’entraîneur principal – elles se partagent le stockage et les crédits – et inclut l’application Base. L’analyse à partir de l’image tourne sur une carte graphique louée dans l’UE et ne fait que proposer – elle ne crée jamais d’elle-même une scène ou une entrée statistique.",
+        "note": "Chaque niveau vidéo s’applique à toutes les équipes dont vous êtes l’entraîneur principal – elles se partagent le stockage et les crédits – et inclut l’application Base. Le panorama, la version suivie et le score incrusté sont calculés sur une carte graphique louée dans l’UE et coûtent des crédits.",
         "rows": [
           {
             "label": "Stockage des enregistrements",
@@ -2708,7 +2705,7 @@
           },
           {
             "label": "Crédits de calcul par saison",
-            "hint": "En mensuel 3 ou 15 par mois ; un crédit = une heure de GPU",
+            "hint": "En mensuel 3 par mois, au prorata en cours de saison ; panorama, version suivie, réduction et incrustation 1 crédit chacun, version suivie depuis deux enregistrements 4K 3",
             "basis": false,
             "team": "40",
             "analyse": "180"
@@ -2722,6 +2719,27 @@
           },
           {
             "label": "Établi de marquage, playlists, envois",
+            "basis": true,
+            "team": true,
+            "analyse": true
+          },
+          {
+            "label": "Recherche dans tous les matchs, filtre par composition",
+            "hint": "Scènes par action, par joueuse et selon qui était ensemble sur le terrain – si les changements ont été saisis",
+            "basis": true,
+            "team": true,
+            "analyse": true
+          },
+          {
+            "label": "Combinaisons de l’équipe avec leur issue",
+            "hint": "Noter si une combinaison a fonctionné et filtrer là-dessus",
+            "basis": true,
+            "team": true,
+            "analyse": true
+          },
+          {
+            "label": "Retour sur les scènes envoyées",
+            "hint": "« Vu » et « compris » pour chaque scène",
             "basis": true,
             "team": true,
             "analyse": true
@@ -2760,7 +2778,7 @@
           },
           {
             "label": "Diffusion en direct",
-            "hint": "Le panorama en direct coûte des crédits",
+            "hint": "Panorama en direct : 1 crédit par heure de diffusion entamée ; un seul téléphone, sans crédits",
             "basis": false,
             "team": true,
             "analyse": true
@@ -2865,14 +2883,14 @@
       "items": [
         {
           "question": "Combien coûte Statix ?",
-          "answer": "Rien jusqu’au {founderDeadline}. À partir du {launchDate}, il y a deux curseurs : le niveau d’application – Base reste gratuit pour toujours, Entraîneur coûte 79 € par saison ou 9,90 € par mois, Pro 149 € par saison ou 14,90 € par mois – et, si vous filmez, un niveau vidéo pour toutes les équipes dont vous êtes l’entraîneur principal (elles se partagent le stockage et les crédits) : Vidéo Base 149 €, Vidéo Équipe 399 €, Vidéo Analyse 849 € par saison (14,90 €, 39,90 € et 84,90 € par mois). À côté d’un niveau vidéo, le niveau d’application ne coûte que le prix du pack sur une saison : Entraîneur 39 €, Pro 75 €. Tous les prix sont des prix finaux."
+          "answer": "Depuis le {launchDate}, il y a deux curseurs : le niveau d’application – Base reste gratuit pour toujours, Entraîneur coûte 79 € par saison ou 9,90 € par mois, Pro 149 € par saison ou 14,90 € par mois – et, si vous filmez, un niveau vidéo pour toutes les équipes dont vous êtes l’entraîneur principal (elles se partagent le stockage et les crédits) : Vidéo Base 149 €, Vidéo Équipe 399 € par saison (14,90 € et 39,90 € par mois) ; Vidéo Analyse, avec les déplacements et la détection du ballon, est encore en développement et proposée sur demande. À côté d’un niveau vidéo, le niveau d’application ne coûte que le prix du pack sur une saison : Entraîneur 39 €, Pro 75 €. Tous les prix sont des prix finaux."
         },
         {
-          "question": "J’utilise déjà Statix – dois-je payer à partir de janvier ?",
+          "question": "J’ai créé mon compte avant 2027 – dois-je payer maintenant ?",
           "answer": "Non. Tout compte créé avant le {launchDate} conserve la formule Entraîneur gratuitement jusqu’au {founderFreeUntil} – soit toute la saison 26/27 en cours. Vous n’avez rien à faire, rien à cliquer et aucune donnée de paiement à enregistrer. Ensuite, un prix fondateur s’applique à vous durablement : 59 € au lieu de 79 € pour Entraîneur, 109 € au lieu de 149 € pour Pro, en abonnement de saison sans vidéo."
         },
         {
-          "question": "Que devient mon compte le 30 juin 2027 ?",
+          "question": "Que devient le 30 juin 2027 un compte créé avant 2027 ?",
           "answer": "Les droits acquis prennent fin, et rien n’est prélevé – aucune carte n’est enregistrée. Sans abonnement, votre compte continue en Base à partir du 1er juillet : rien n’est supprimé, les anciens matchs restent enregistrés et s’affichent flous, et ce qui dépasse les limites de Base reste consultable. Si vous voulez continuer avec Entraîneur ou Pro, souscrivez d’ici le {founderRedeemUntil} un abonnement de saison au prix fondateur – il reste acquis tant que l’abonnement n’est pas interrompu."
         },
         {
@@ -2893,11 +2911,11 @@
         },
         {
           "question": "À quoi sert un niveau vidéo, et que sont les crédits de calcul ?",
-          "answer": "À des équipes qui filment leurs matchs. Un niveau vidéo s’applique à toutes les équipes dont vous êtes l’entraîneur principal, qui se partagent le stockage et les crédits. Vidéo Base apporte 100 Go de stockage, le marquage, les playlists, les envois et la médiathèque, synchronisés avec la feuille de match. Vidéo Équipe ajoute 300 Go, le panorama à deux caméras, la version suivie, l’incrustation du score et la diffusion en direct ; Vidéo Analyse 500 Go, les déplacements, les cartes de chaleur et la détection du ballon. L’analyse à partir de l’image tourne sur une carte graphique ; un crédit en représente une heure. Vidéo Équipe inclut 40 crédits par saison et Vidéo Analyse 180 (3 et 15 par mois en mensuel) ; vous pouvez en recharger 10 pour 19 € ou 30 pour 49 €. Les essais ne coûtent rien, les traitements échoués sont recrédités."
+          "answer": "À des équipes qui filment leurs matchs. Un niveau vidéo s’applique à toutes les équipes dont vous êtes l’entraîneur principal, qui se partagent le stockage et les crédits. Vidéo Base apporte 100 Go de stockage, le marquage, la recherche dans tous les matchs, les playlists, les envois avec retour et la médiathèque, synchronisés avec la feuille de match. Vidéo Équipe apporte 300 Go au lieu de 100, le panorama à deux caméras, la version suivie, l’incrustation du score et la diffusion en direct. Les déplacements, les cartes de chaleur et la détection du ballon (Vidéo Analyse) sont encore en développement et uniquement sur demande. Les crédits paient des calculs sur une carte graphique : panorama, version suivie, réduction de taille et incrustation du score coûtent 1 crédit chacun, la version suivie à partir de deux enregistrements 4K 3 crédits, la diffusion en direct avec panorama assemblé 1 par heure entamée. Vidéo Équipe inclut 40 crédits par saison complète (au prorata en cours de saison, 3 par mois en mensuel) ; vous pouvez en recharger 10 pour 19 € ou 30 pour 49 €. Les essais et les traitements échoués ne coûtent rien."
         },
         {
           "question": "Comment acheter une formule ?",
-          "answer": "Vous la composez ici sur la page et cliquez sur « Passer au paiement ». Le bouton vous mène dans l’application : vous vous y connectez ou vous inscrivez, votre sélection vous attend, puis vous payez via Stripe. La réservation est possible à partir du {launchDate} ; d’ici là, une inscription gratuite vous garantit vos droits acquis."
+          "answer": "Vous la composez ici sur la page et cliquez sur « Passer au paiement ». Le bouton vous mène dans l’application : vous vous y connectez ou vous inscrivez, votre sélection vous attend, puis vous payez via Stripe."
         },
         {
           "question": "Est-ce que je perds des données si je reste en Base ?",
@@ -2918,9 +2936,9 @@
       ]
     },
     "cta": {
-      "kicker": "Maintenant ou à partir de janvier",
-      "title": "Jusqu’au {founderDeadline}, chaque inscription compte",
-      "description": "S’inscrire ne coûte rien et prend une minute – il n’y a aucun champ pour des données de paiement. Qui crée un compte aujourd’hui conserve la formule Entraîneur gratuitement jusqu’au {founderFreeUntil}, puis le prix fondateur. Vous préférez d’abord regarder ? La démo en direct tourne avec de vraies données de match, sans compte.",
+      "kicker": "Commencer gratuitement",
+      "title": "Saisir d’abord, décider ensuite",
+      "description": "L’inscription est gratuite, prend une minute et ne demande aucune donnée de paiement. Vous commencez en Base, qui reste gratuit pour toujours, et ne réservez un niveau que lorsque vous en avez besoin. Envie de regarder d’abord ? La démo en direct tourne avec de vraies données de match, sans compte.",
       "linkLabel": "S’abonner à la newsletter et être informé en premier"
     }
   },
@@ -2950,7 +2968,7 @@
       "titlePrefix": "Qu’est-ce que",
       "titleBrand": "Statix",
       "titleSuffix": " ?",
-      "lede": "Statix est l’application de statistiques de handball pour les entraîneurs, les clubs et les équipes : saisissez les matchs en direct d’un geste – buts, tirs, arrêts, exclusions et changements – et obtenez automatiquement pourcentages de tir, cartes de tirs, valeurs de joueurs et analyses par IA. Développée en Allemagne, directement dans le navigateur, utilisable hors ligne dans la salle. Et l’analyse vidéo : taguer les actions du match, les analyser avec l’équipe et envoyer des clips à chaque joueuse (bêta).",
+      "lede": "Statix est l’application de statistiques de handball pour les entraîneurs, les clubs et les équipes : saisissez les matchs en direct d’un geste – buts, tirs, arrêts, exclusions et changements – et obtenez automatiquement pourcentages de tir, cartes de tirs, valeurs de joueurs et analyses par IA. Développée en Allemagne, directement dans le navigateur, utilisable hors ligne dans la salle. Et l’analyse vidéo : taguer les actions du match, les analyser avec l’équipe et envoyer des clips à chaque joueuse – avec un niveau vidéo.",
       "ctaFeatures": "Voir toutes les fonctions",
       "trust": [
         "Fabriqué en Allemagne",
@@ -2992,8 +3010,12 @@
           "value": "Application web dans le navigateur – smartphone, tablette/iPad et ordinateur portable, utilisable hors ligne"
         },
         {
+          "label": "Langues",
+          "value": "Allemand, anglais, espagnol, français et polonais"
+        },
+        {
           "label": "Prix",
-          "value": "Base gratuite pour toujours – formules payantes à partir du 1er janvier 2027, dès 79 € par saison"
+          "value": "Base gratuite pour toujours – niveaux d’application dès 79 €, niveaux vidéo dès 149 € par saison (prix finaux)"
         },
         {
           "label": "Développeur",
@@ -3078,7 +3100,7 @@
         },
         {
           "question": "Statix est-il gratuit ?",
-          "answer": "Rien jusqu’au 31 décembre 2026 : inscrivez-vous sur {appUrl} et saisissez votre premier match sans engagement et sans carte bancaire. À partir du 1er janvier 2027, Base reste à 0 €, Entraîneur coûte 79 € par saison et Pro 149 € ; si vous filmez, vous ajoutez un niveau vidéo à partir de 149 € par saison, pour toutes les équipes dont vous êtes l’entraîneur principal. Qui s’inscrit avant conserve la formule Entraîneur gratuitement pendant toute la saison 26/27, soit jusqu’au 30 juin 2027, puis un prix fondateur."
+          "answer": "Oui, au niveau Base : il reste à 0 € pour toujours. Inscrivez-vous sur {appUrl} et saisissez votre premier match sans carte bancaire. Entraîneur coûte 79 € par saison et Pro 149 € ; si vous filmez, vous ajoutez un niveau vidéo à partir de 149 € par saison, pour toutes les équipes dont vous êtes l’entraîneur principal. Les comptes créés avant le 1er janvier 2027 conservent la formule Entraîneur gratuitement pendant toute la saison 26/27, soit jusqu’au 30 juin 2027, puis un prix fondateur."
         },
         {
           "question": "Comment puis-je essayer Statix ?",
@@ -3383,7 +3405,7 @@
       "kicker": "Pour les entraîneurs de jeunes",
       "titleLead": "Des statistiques de handball pour les",
       "titleHighlight": "entraîneurs de jeunes",
-      "lede": "Vous coachez, vous changez, vous parlez – et vous devriez en plus prendre des notes. Statix en fait un geste par action. Après le match, vous voyez qui progresse, vos joueurs voient leurs propres valeurs dans l’album de cartes, et les parents suivent la rencontre en direct. Pour l’instant, cela ne coûte rien.",
+      "lede": "Vous coachez, vous changez, vous parlez – et vous devriez en plus prendre des notes. Statix en fait un geste par action. Après le match, vous voyez qui progresse, vos joueurs voient leurs propres valeurs dans l’album de cartes, et les parents suivent la rencontre en direct. Le niveau Base est gratuit pour toujours.",
       "trust": [
         "Un geste par action",
         "Actuellement 0 €",
@@ -3457,7 +3479,7 @@
         },
         {
           "question": "« Est-ce que cela coûte de l’argent au club ? »",
-          "answer": "Pas pour l’instant. Statix est utilisable gratuitement, sans carte bancaire et sans paiement dans l’application. Vous n’avez donc à demander à personne pour commencer samedi."
+          "answer": "Pas pour commencer. Le niveau Base est gratuit pour toujours et ne demande pas de carte bancaire : une équipe, 20 joueuses et joueurs, 10 matchs enregistrés. Vous n’avez donc à demander à personne pour commencer samedi."
         }
       ],
       "links": "Ce que couvre exactement l’accès gratuit se trouve sous <free>application de statistiques de handball gratuite</free>. Si vous voulez mettre plusieurs équipes du club au même niveau, lisez <clubs>Statix pour les clubs</clubs>. Et qui veut d’abord commencer sur papier prend le <template>modèle Excel gratuit</template>."
@@ -3485,7 +3507,7 @@
         },
         {
           "question": "Une application de statistiques de handball est-elle gratuite pour les entraîneurs de jeunes ?",
-          "answer": "Oui, pour l’instant Statix ne coûte rien : pas de paiement, pas de carte bancaire, pas de période d’essai avec date d’expiration. La démo en direct fonctionne même totalement sans compte."
+          "answer": "Oui, au niveau Base : 0 € pour toujours, sans carte bancaire, sans période d’essai avec date d’expiration, pour une équipe. Davantage d’équipes, les adjoints et les cartes de tirs relèvent du niveau payant Entraîneur. La démo en direct fonctionne même totalement sans compte."
         },
         {
           "question": "Que faire des chiffres à l’entraînement ?",
@@ -3598,7 +3620,7 @@
       "titleLead": "Utiliser l’application de statistiques de handball",
       "titleHighlight": "gratuitement",
       "titleTail": "",
-      "lede": "Oui – Statix est une application de statistiques de handball gratuite. Vous saisissez les matchs en direct d’un geste, obtenez automatiquement pourcentages de tir, cartes de tirs et valeurs de joueurs, et les partagez avec l’équipe. Sans carte bancaire, sans période d’essai avec date d’expiration. La démo en direct tourne même totalement sans compte, dans le navigateur.",
+      "lede": "Oui – au niveau Base, Statix est une application de statistiques de handball gratuite. Vous saisissez les matchs en direct d’un geste, obtenez automatiquement pourcentages de tir et valeurs de joueurs par match, et les partagez sous forme de rapport. Pour une équipe, sans carte bancaire, sans date d’expiration. La démo en direct tourne même totalement sans compte, dans le navigateur.",
       "trust": [
         "Sans carte bancaire",
         "Démo sans compte",
@@ -3615,36 +3637,40 @@
       "noLimit": "sans limite",
       "rows": [
         {
-          "feature": "Saisir et analyser les matchs en direct",
-          "limit": "200 matchs par équipe"
+          "feature": "Saisir et enregistrer les matchs en direct",
+          "limit": "10 matchs, les 5 derniers en détail"
         },
         {
           "feature": "Gérer l’effectif",
-          "limit": "25 joueurs par équipe"
+          "limit": "20 joueuses et joueurs"
         },
         {
           "feature": "Équipes sur votre compte",
-          "limit": "3 équipes"
+          "limit": "1 équipe"
         },
         {
-          "feature": "Inviter le staff",
-          "limit": "5 entraîneurs par équipe, invitations en attente comprises"
+          "feature": "Inviter des adjoints",
+          "limit": "non inclus – dès le niveau d’application Entraîneur"
         },
         {
-          "feature": "Pourcentages de tir, valeurs de joueurs, cartes de tirs",
-          "limit": "sans limite"
+          "feature": "Pourcentages de tir et valeurs de joueurs par match",
+          "limit": "dans les 5 derniers matchs"
+        },
+        {
+          "feature": "Cartes de tirs, cartes de chaleur et xG",
+          "limit": "non inclus – dès le niveau d’application Entraîneur"
         },
         {
           "feature": "Tournois avec classement et calendrier",
-          "limit": "10 tournois par équipe"
+          "limit": "3 tournois"
         },
         {
-          "feature": "Bilan face aux adversaires",
-          "limit": "60 adversaires par équipe"
+          "feature": "Bilan face aux adversaires et scouting",
+          "limit": "non inclus – dès le niveau d’application Entraîneur"
         },
         {
           "feature": "Sondages joueurs",
-          "limit": "20 sondages par équipe"
+          "limit": "non inclus – dès le niveau d’application Entraîneur"
         },
         {
           "feature": "Direct public",
@@ -3660,18 +3686,18 @@
         },
         {
           "feature": "Analyses IA (match, équipe, joueur, tournoi)",
-          "limit": "3 en 24 heures, 25 en 30 jours, 1 à la fois"
+          "limit": "1 par semaine, 4 par mois"
         },
         {
-          "feature": "Partager des rapports en PDF",
-          "limit": "3 en 24 heures"
+          "feature": "Partager des rapports en PDF ou par lien",
+          "limit": "4 par mois"
         },
         {
           "feature": "Démo en direct sans compte",
           "limit": "sans limite"
         }
       ],
-      "closing": "Les quotas d’analyses IA et de rapports partagés fonctionnent en fenêtres glissantes : une analyse cesse de compter exactement 24 heures ou 30 jours après son lancement – il n’y a pas de remise à zéro fixe à minuit. Les rapports supprimés ne rendent pas le quota ; les joueurs, matchs ou tournois supprimés libèrent en revanche leur place. Ce qu’un abonnement changerait plus tard à cela se trouve sur la page <pricing>tarifs de l’application de statistiques de handball</pricing>."
+      "closing": "Aucune limite ne s’applique pendant un match en cours : elle est vérifiée à la création, et une saisie commencée va toujours jusqu’au bout. Les matchs plus anciens restent enregistrés mais s’affichent floutés. Vous saisissez aussi la position de tir et la zone du but en Base ; la carte de tirs qui en découle est affichée par le niveau Entraîneur. Ce que les niveaux payants ajoutent et coûtent se trouve sur la page <pricing>tarifs de l’application de statistiques de handball</pricing>."
     },
     "demo": {
       "kicker": "Zéro effort",
@@ -3685,7 +3711,7 @@
     "why": {
       "kicker": "Pas de piège",
       "title": "Pourquoi il existe une version gratuite",
-      "paragraph": "J’ai construit Statix parce que j’étais moi-même sur le banc et qu’il me manquait les chiffres. Une application qu’il faut acheter avant de savoir si elle fonctionne dans la salle, je ne l’aurais jamais essayée – et vous non plus, probablement. Elle est donc gratuite tant qu’elle grandit : j’ai besoin d’entraîneurs qui l’utilisent vraiment et me disent ce qui manque. Plus tard, un abonnement portera l’exploitation, mais qui commence aujourd’hui ne paie rien aujourd’hui et sera prévenu à l’avance si quelque chose change."
+      "paragraph": "J’ai construit Statix parce que j’étais moi-même sur le banc et qu’il me manquait les chiffres. Une application qu’il faut acheter avant de savoir si elle fonctionne dans la salle, je ne l’aurais jamais essayée – et vous non plus, probablement. Le niveau Base reste donc gratuit : vous devez pouvoir saisir un vrai match avant de penser à l’argent. Ce sont les niveaux payants qui portent l’exploitation, pour celles et ceux qui ont besoin de plus d’équipes, de toute la saison ou d’une analyse plus poussée."
     },
     "alternatives": {
       "kicker": "Comparaison honnête",
@@ -3710,7 +3736,7 @@
           "name": "Statix",
           "cost": "Base 0 € pour toujours",
           "good": "Un geste par action, analyse prête au coup de sifflet final, utilisable hors ligne, partageable par lien.",
-          "bad": "Il vous faut un téléphone ou une tablette et un compte. Des quotas journaliers s’appliquent aux analyses IA et aux rapports partagés."
+          "bad": "Il vous faut un téléphone ou une tablette et un compte. En Base, les matchs, analyses IA et rapports partagés sont limités ; cartes de tirs et adjoints arrivent avec le niveau Entraîneur."
         }
       ],
       "closing": "Si vous voulez rester au tableur, prenez-en un qui calcule déjà : notre <template>modèle Excel gratuit de statistiques de handball</template> contient effectif, feuille de match, analyse, carte de tirs et feuille de saison avec des formules toutes faites – téléchargement sans inscription. Pour un pourcentage isolé, le <calculator>calculateur de pourcentage de tir</calculator> suffit, et le guide explique comment <guide>tenir proprement une statistique de handball</guide>.",
@@ -3732,7 +3758,7 @@
             "values": [
               "Dessinées à la main",
               "Non",
-              "Automatiques par joueuse et zone"
+              "Automatiques par joueuse et zone, dès le niveau Entraîneur"
             ]
           },
           {
@@ -3748,7 +3774,7 @@
             "values": [
               "Photo de la feuille",
               "Fichier par e-mail, versions divergentes",
-              "Équipe commune, jusqu'à 5 entraîneurs"
+              "Rapport en PDF ou par lien ; équipe commune dès le niveau Entraîneur"
             ]
           },
           {
@@ -3764,7 +3790,7 @@
             "values": [
               "0 €",
               "0 €",
-              "Basis gratuit pour toujours"
+              "Base gratuit pour toujours"
             ]
           }
         ]
@@ -3777,7 +3803,7 @@
       "items": [
         {
           "question": "Existe-t-il une application de statistiques de handball vraiment gratuite ?",
-          "answer": "Oui. Jusqu’au 31 décembre 2026, Statix est utilisable gratuitement avec toutes ses fonctions, et ensuite le niveau Base reste gratuit pour toujours : saisir les matchs en direct, les analyser, planifier les rendez-vous, fiches d’effectif, direct public. Il n’y a aucun paiement dans l’application et aucune demande de carte bancaire."
+          "answer": "Oui. Le niveau Base de Statix reste gratuit pour toujours : saisir et analyser les matchs en direct, planifier les rendez-vous, fiches d’effectif, direct public – pour une équipe et sans carte bancaire. Pour aller plus loin, vous réservez un niveau payant ; Base ne devient jamais de lui-même un abonnement."
         },
         {
           "question": "L'application de statistiques de handball fonctionne-t-elle hors ligne ?",
@@ -3785,7 +3811,7 @@
         },
         {
           "question": "Mon entraîneur adjoint peut-il participer ?",
-          "answer": "Oui. Tu invites ton adjoint dans l'équipe par lien – jusqu'à 5 entraîneurs par équipe en accès gratuit. Vous voyez les mêmes matchs, le même effectif et les mêmes analyses, sans vous envoyer de fichiers."
+          "answer": "Dès le niveau Entraîneur : tu y invites par e-mail deux adjoints par équipe, cinq avec Pro, et vous voyez les mêmes matchs, le même effectif et les mêmes analyses. En Base, tu travailles seul et partages des rapports en PDF ou par lien, quatre par mois."
         },
         {
           "question": "Existe-t-il une application Android ?",
@@ -3793,11 +3819,11 @@
         },
         {
           "question": "Qu'est-ce que les xGoals ?",
-          "answer": "Les xGoals (buts attendus, xG) indiquent combien de buts les tirs d'un match auraient dû produire selon la position de tir. Une joueuse au-dessus de son xG tire mieux parti de ses occasions ; l'équivalent pour les gardiennes, ce sont les arrêts attendus. Statix calcule les deux en direct, par match et par saison."
+          "answer": "Les xGoals (buts attendus, xG) indiquent combien de buts les tirs d'un match auraient dû produire selon la position de tir. Une joueuse au-dessus de son xG tire mieux parti de ses occasions ; l'équivalent pour les gardiennes, ce sont les arrêts attendus. Statix calcule les deux en direct, par match et par saison. Le xG fait partie du niveau d’application Entraîneur, pas du niveau Base gratuit."
         },
         {
           "question": "Dois-je enregistrer des données de paiement pour l’utilisation gratuite ?",
-          "answer": "Non. Il n’y a dans l’application ni paiement ni champ pour des données bancaires. Pour votre propre équipe, une adresse e-mail suffit ; pour la démo en direct, même pas."
+          "answer": "Non. Pour le niveau Base, une adresse e-mail suffit ; pour la démo en direct, même pas. Vous ne saisissez des données de paiement que si vous réservez vous-même un niveau payant."
         },
         {
           "question": "Que puis-je essayer sans compte ?",
@@ -3805,11 +3831,11 @@
         },
         {
           "question": "Quelles sont les limites de l’accès gratuit ?",
-          "answer": "Jusqu’au 31 décembre 2026 : par équipe 25 joueurs, 200 matchs, 10 tournois, 60 adversaires, 20 sondages et 5 entraîneurs, invitations en attente comprises ; par compte 3 équipes. Plus 3 analyses IA en 24 heures et 25 en 30 jours (une à la fois) ainsi que 3 rapports partagés en 24 heures. À partir du 1er janvier 2027, les limites du niveau Base s’appliquent aux nouveaux comptes : une équipe, 20 joueurs, 10 matchs dont les cinq derniers en profondeur complète, 3 tournois ainsi que 4 analyses IA et 4 rapports partagés par mois."
+          "answer": "Une équipe, 20 joueuses et joueurs, 10 matchs enregistrés dont les cinq derniers en détail, 3 tournois, une analyse IA par semaine et quatre au maximum par mois, ainsi que quatre rapports partagés par mois. Ne sont pas inclus : adjoints, cartes de tirs, cartes de chaleur et xG, scouting des adversaires et sondages ; ils relèvent du niveau Entraîneur."
         },
         {
           "question": "Statix restera-t-il gratuit ?",
-          "answer": "Oui. À partir du 1er janvier 2027, l’accès gratuit s’appelle Base et reste à 0 € pour toujours : toute la saisie en direct, le calendrier complet, les fiches d’effectif et le direct public, pour une équipe. À partir de là, on paie ce qui coûte vraiment de l’argent – les analyses IA en plus grand nombre, l’analyse vidéo, les rapports partagés et plusieurs équipes. Qui s’inscrit avant le 1er janvier 2027 conserve la formule Entraîneur gratuitement jusqu’à la fin de la saison 26/27, le 30 juin 2027."
+          "answer": "Oui. L’accès gratuit s’appelle Base et reste à 0 € pour toujours : toute la saisie en direct, le calendrier complet, les fiches d’effectif et le direct public, pour une équipe. On paie ce qui coûte vraiment de l’argent – les analyses IA en plus grand nombre, l’analyse vidéo, les rapports partagés en plus grand nombre et plusieurs équipes. Les comptes inscrits avant le 1er janvier 2027 conservent la formule Entraîneur gratuitement jusqu’au 30 juin 2027 ; cela ne vaut pas pour les nouveaux comptes."
         },
         {
           "question": "Une application gratuite a-t-elle un sens pour un club ?",
@@ -3830,7 +3856,7 @@
       "items": [
         {
           "title": "Créer l'équipe et l'effectif",
-          "text": "Saisis ton e-mail, nomme l'équipe et ajoute les joueuses avec leur numéro. Invite ton entraîneur adjoint par lien.",
+          "text": "Saisis ton e-mail, nomme l'équipe et ajoute les joueuses avec leur numéro. Il n'en faut pas plus avant le premier match.",
           "alt": "Application de statistiques de handball : créer l'effectif avec les numéros sur le téléphone",
           "label": "Créer l'effectif"
         },
@@ -3841,10 +3867,10 @@
           "label": "Saisie en direct"
         },
         {
-          "title": "Lire cartes de tirs et pourcentages",
-          "text": "Au coup de sifflet final, pourcentages de réussite, cartes de tirs par joueuse et arrêts de la gardienne sont prêts. Partage par lien, sans ressaisie.",
-          "alt": "Carte de tirs dans l'application de statistiques de handball : tirs par position et zone du but",
-          "label": "Carte de tirs"
+          "title": "Lire pourcentages et valeurs",
+          "text": "Au coup de sifflet final, buts, tirs, pourcentages et arrêts de chaque joueuse sont prêts. Partage en PDF ou par lien, sans ressaisie.",
+          "alt": "Application de statistiques de handball : buts, tirs et pourcentage par joueur sur téléphone",
+          "label": "Valeurs de joueurs"
         }
       ]
     }
@@ -4026,7 +4052,7 @@
       "description": "Les mêmes actions, saisies d’un geste plutôt qu’écrites – et l’analyse est prête quand la sirène retentit.",
       "paragraph": "Au fond, Statix, c’est la même idée que ce modèle : une ligne par action. Sauf que la ligne est un geste sur le téléphone, que la position du tir suit et se transforme en carte de tirs, et qu’après le match plus personne ne ressaisit quoi que ce soit. Hors ligne dans la salle, cela fonctionne aussi – les données remontent dès qu’il y a du réseau.",
       "statsLink": "Quels indicateurs vont ensemble – et quelle valeur de référence est normale chez les amateurs – se trouve dans l’aperçu <stats>statistiques de handball</stats>.",
-      "costLink": "Ce que cela coûte est sur la page <pricing>tarifs de l’application de statistiques de handball</pricing> – en bref : actuellement rien. Jusqu’où vous allez <free>gratuitement</free> y est détaillé. Et si vous voulez d’abord savoir ce que fait l’application : <brand>qu’est-ce que Statix ?</brand>",
+      "costLink": "Ce que cela coûte est sur la page <pricing>tarifs de l’application de statistiques de handball</pricing> – en bref : Base est gratuit pour toujours. Jusqu’où vous allez <free>gratuitement</free> y est détaillé. Et si vous voulez d’abord savoir ce que fait l’application : <brand>qu’est-ce que Statix ?</brand>",
       "screenshotAlt": "Statistiques de joueurs et pourcentages de tir dans l’application Statix plutôt que dans un tableur Excel",
       "screenshotLabel": "L’analyse dès le coup de sifflet final"
     },
@@ -4393,7 +4419,7 @@
     "cta": {
       "kicker": "Plutôt que des bâtons",
       "title": "Vos chiffres naissent pendant le match, pas après",
-      "description": "Saisissez chaque action d’un geste – pourcentages de tir, carte de tirs et valeurs de joueurs sont prêts au coup de sifflet final. Inscription gratuite, ou regardez d’abord la démo en direct avec de vraies données de match.",
+      "description": "Saisissez chaque action d’un geste – pourcentages de tir et valeurs de joueurs sont prêts au coup de sifflet final. Inscription gratuite, ou regardez d’abord la démo en direct avec de vraies données de match. Les cartes de tirs s’ajoutent à partir du niveau Entraîneur.",
       "linkLabel": "Ce que comprend l’accès gratuit"
     }
   },
@@ -4543,7 +4569,7 @@
           "text": "Une valeur issue d’un match est un instantané. Seule la courbe sur plusieurs matchs montre si quelque chose change – vers le haut comme vers le bas."
         }
       ],
-      "closing": "Quels indicateurs existent à côté du pourcentage de tir et comment ils s’articulent se trouve dans l’aperçu <stats>statistiques de handball : saisir, calculer, comprendre</stats>. La version détaillée sur le pourcentage de tir est dans le guide : <rate>calculer le pourcentage de tir au handball – formule, exemples et repères</rate>. Comment juger équitablement un gardien se trouve dans <keeper>évaluer la performance du gardien avec des statistiques</keeper>. Et si vous ne voulez plus rassembler à la main pourcentage et carte de tirs : Statix saisit les deux en direct d’un geste – <free>gratuitement, avec une démo en direct sans compte</free>."
+      "closing": "Quels indicateurs existent à côté du pourcentage de tir et comment ils s’articulent se trouve dans l’aperçu <stats>statistiques de handball : saisir, calculer, comprendre</stats>. La version détaillée sur le pourcentage de tir est dans le guide : <rate>calculer le pourcentage de tir au handball – formule, exemples et repères</rate>. Comment juger équitablement un gardien se trouve dans <keeper>évaluer la performance du gardien avec des statistiques</keeper>. Et si vous ne voulez plus calculer le pourcentage à la main : Statix saisit chaque tir en direct d’un geste – <free>gratuitement, avec une démo en direct sans compte</free> ; la carte de tirs arrive avec le niveau Entraîneur."
     },
     "embed": {
       "kicker": "Pour votre site",
@@ -4588,7 +4614,7 @@
     "cta": {
       "kicker": "Plutôt que du calcul mental",
       "title": "Des pourcentages qui se calculent tout seuls",
-      "description": "Dans Statix, le pourcentage de tir naît au moment de la saisie – par joueur, par poste, avec la carte de tirs à côté. Inscrivez-vous gratuitement et saisissez vous-même, ou jetez d’abord un œil à la démo en direct sans compte.",
+      "description": "Dans Statix, le pourcentage de tir naît au moment de la saisie – par joueur et par poste. Inscrivez-vous gratuitement et saisissez vous-même, ou jetez d’abord un œil à la démo en direct sans compte. La carte de tirs arrive avec le niveau Entraîneur.",
       "linkLabel": "Utiliser Statix gratuitement"
     }
   },
@@ -4792,7 +4818,7 @@
     "cta": {
       "kicker": "Après le dessin",
       "title": "Si la combinaison a marché, ce sont les chiffres qui le disent",
-      "description": "Dans Statix, vous saisissez chaque action en direct d’un geste et voyez après le match de quelles situations viennent vos buts – carte de tirs comprise. Inscrivez-vous gratuitement, ou jetez d’abord un œil à la démo en direct sans compte.",
+      "description": "Dans Statix, vous saisissez chaque action en direct d’un geste et retrouvez buts, tirs et pourcentages prêts après le match. Inscrivez-vous gratuitement, ou jetez d’abord un œil à la démo en direct sans compte. De quelles zones viennent vos buts, la carte de tirs le montre à partir du niveau Entraîneur.",
       "linkLabel": "Ou calculez d’abord le pourcentage de tir"
     },
     "tool": {
@@ -5018,16 +5044,19 @@
     "statusLabel": {
       "live": "Disponible",
       "beta": "En cours",
-      "onRequest": "Sur demande"
+      "onRequest": "Sur demande",
+      "videoTier": "Niveau vidéo"
     },
     "statusHint": {
       "live": "Terminé et activé pour tous les comptes.",
       "beta": "En cours de construction. Déjà utilisable par des équipes choisies, pas encore visible pour les autres.",
-      "onRequest": "Terminé, mais mis en place pour vous plutôt que créé par vous-même."
+      "onRequest": "Terminé, mais mis en place pour vous plutôt que créé par vous-même.",
+      "videoTier": "Terminé et disponible – fait partie d’un niveau vidéo, pas du niveau Base gratuit."
     },
     "stateNote": {
       "beta": "En cours — en construction et pas encore activée pour tous les comptes.",
-      "onRequest": "Configuré pour le club plutôt que créé soi-même."
+      "onRequest": "Configuré pour le club plutôt que créé soi-même.",
+      "videoTier": "Disponible dans un niveau vidéo, non incluse dans le niveau Base gratuit."
     },
     "newLabel": "Nouveau",
     "items": [
@@ -5050,7 +5079,7 @@
           },
           {
             "term": "Niveau de saisie",
-            "value": "Rapide, normal ou détaillé"
+            "value": "Rapide, normal ou détaillé – en détaillé, avec la course vers le tir dessinée"
           },
           {
             "term": "Fonctionne sur",
@@ -5076,7 +5105,7 @@
           },
           {
             "title": "Poser la position de tir quand il y a le temps",
-            "body": "Un geste sur le schéma du terrain fixe d’où le tir est parti, un second dans quel coin du but. Les deux sont facultatifs : sans la position, seule la carte de tirs manque, aucun chiffre."
+            "body": "Un geste sur le schéma du terrain fixe d’où le tir est parti, un second dans quel coin du but. Les deux sont facultatifs : sans la position, seule la carte de tirs manque, aucun chiffre. En mode détaillé, vous tracez à la place la course de la tireuse sur le terrain : la fin de la ligne est l’endroit du tir."
           },
           {
             "title": "Remettre au propre après le match",
@@ -5100,7 +5129,7 @@
         "limits": [
           "L’adversaire n’est pas qu’un bruit de fond : pendant la saisie en direct et en scouting, Statix saisit les tirs adverses avec numéro de maillot, position de tir et coin du but – avec des cartes de tirs par joueuse adverse. Si tu ne veux suivre que ton équipe, tu l’ignores simplement.",
           "Un match est saisi par une personne. Deux appareils en même temps sur le même match ne sont pas prévus, car deux saisies finissent toujours par diverger.",
-          "La saisie en direct vient d’une personne qui a vu l’action. L’analyse à partir de l’image vidéo (courses, ballon, bêta) ne fait que proposer et ne crée jamais seule une entrée statistique."
+          "La saisie en direct vient d’une personne qui a vu l’action – la course vers le tir est elle aussi dessinée, pas mesurée. Les courses et le ballon à partir de l’image (Vidéo Analyse) sont encore en développement, ne font que proposer et ne créent jamais seuls une entrée statistique."
         ],
         "faq": [
           {
@@ -5118,6 +5147,10 @@
           {
             "question": "Ai-je besoin d’une tablette ?",
             "answer": "Non. Statix fonctionne sur téléphone comme sur tablette, iPad ou ordinateur portable. Une tablette est plus confortable parce qu’on voit plus d’effectif d’un coup — nécessaire, elle ne l’est pas."
+          },
+          {
+            "question": "Puis-je aussi saisir les courses ?",
+            "answer": "Oui, la course vers le tir : en mode détaillé, vous posez le doigt là où commence la course de la tireuse et vous le glissez jusqu’à l’endroit du tir. Statix retient la course et le point de tir et en déduit la zone pour la carte de tirs et le xG. La course figure ensuite dans le déroulé du match ; la carte de toutes les courses par joueuse fait partie, comme les cartes de chaleur, du niveau d’application Entraîneur. Les courses sans tir ne sont pas saisies."
           }
         ]
       },
@@ -5235,6 +5268,10 @@
           {
             "term": "Installation",
             "value": "Directement depuis le navigateur, sans magasin d’applications"
+          },
+          {
+            "term": "Langues",
+            "value": "Allemand, anglais, espagnol, français et polonais"
           }
         ],
         "steps": [
@@ -5381,8 +5418,8 @@
         ],
         "facts": [
           {
-            "term": "État",
-            "value": "Bêta – en construction, pas encore pour tous les comptes"
+            "term": "Niveau",
+            "value": "Dès Vidéo Équipe"
           },
           {
             "term": "Caméras",
@@ -5425,7 +5462,7 @@
         ],
         "capabilities": {
           "title": "Ce qui va avec le livestream",
-          "intro": "L'incrustation et le panorama, c'est ce qu'on voit. Autour, il y a tout ce qui fait tenir une journée de match à la salle – le tout dans la même bêta.",
+          "intro": "L'incrustation et le panorama, c'est ce qu'on voit. Autour, il y a tout ce qui fait tenir une journée de match à la salle – le tout dans le même niveau.",
           "groups": [
             {
               "name": "Filmer & diffuser",
@@ -5564,7 +5601,7 @@
           }
         ],
         "limits": [
-          "Le livestream est en construction et limité à des comptes sélectionnés le temps qu'il se construise. Si tu ne le vois pas encore, tu peux continuer à publier le live-score pour le même match – pour chaque match, c'est soit le ticker, soit le livestream.",
+          "Le livestream est disponible dès Vidéo Équipe, pas dans le niveau Base gratuit – où tu publies le live-score pour le même match. Pour chaque match, c'est soit le ticker, soit le livestream. Le panorama assemblé consomme un crédit de calcul par heure de diffusion entamée et dure quatre heures au maximum ; avec un seul téléphone, tu diffuses sans crédits.",
           "Direct ne veut pas dire simultané : avec un téléphone, l'image a quelques secondes de retard sur la salle, et le panorama assemblé encore 10 à 20 secondes de plus, parce qu'il est d'abord calculé sur une carte graphique.",
           "Les téléphones ont besoin d'upload, en Wi-Fi ou en réseau mobile. S'il ne suffit pas, c'est d'abord la résolution qui baisse, puis la fréquence d'images – et sans réseau, le téléphone continue d'enregistrer et envoie le reste plus tard. Sur tout un match, prévois une prise ou une batterie externe.",
           "L'incrustation et les pourcentages viennent de la saisie live. Si personne ne saisit, l'image tourne, mais rien de ce qui n'a pas été tapé n'apparaît à l'image.",
@@ -5588,8 +5625,8 @@
             "answer": "Il arrive comme vidéo de match dans la vidéothèque, déjà synchronisé avec le chrono du match. Tu peux tout de suite sauter à chaque action saisie, regarder ou télécharger le match avec l'incrustation du score, taguer des séquences et envoyer des clips aux joueuses."
           },
           {
-            "question": "Est-ce que je peux déjà utiliser le livestream aujourd'hui ?",
-            "answer": "Seulement si ton compte a accès à la bêta vidéo. Le livestream est en cours de construction et de test avec quelques équipes. Si vous voulez en être, demandez l’activation sur la page « Demander l’accès à la vidéo » – un court formulaire, et nous vous répondons personnellement."
+            "question": "Comment obtenir le livestream ?",
+            "answer": "Avec le niveau Vidéo Équipe. Tu le composes sur la page des tarifs, tu te connectes à l’application et tu paies là-bas. Ensuite, le livestream est disponible pour toutes les équipes dont tu es l’entraîneur principal."
           }
         ]
       },
@@ -5657,7 +5694,7 @@
         ],
         "limits": [
           "Statix calcule à partir de ce qui a été saisi. Qui ne touche que les buts n'obtient pas de pourcentage de tir — ce n'est pas une lacune, c'est de l'arithmétique.",
-          "Statix ne mesure ni les courses, ni les distances, ni la charge. Cela demande des capteurs, pas un pouce au bord du terrain.",
+          "Statix ne mesure ni les distances, ni la vitesse, ni la charge. Cela demande des capteurs, pas un pouce au bord du terrain. La course vers le tir, vous la dessinez vous-même dans le mode de saisie détaillé.",
           "Il n'y a pas de comparaison avec d'autres clubs. La référence, c'est votre propre saison."
         ],
         "faq": [
@@ -5749,7 +5786,7 @@
           },
           {
             "question": "Existe-t-il un modèle de carte des tirs en PDF ?",
-            "answer": "Oui. Cette page propose un modèle gratuit et imprimable en PDF : demi-terrain avec 8 zones, but avec 9 zones, champs pour joueuse, match et date et un décompte par zone. Statix crée la carte automatiquement pendant la saisie en direct."
+            "answer": "Oui. Cette page propose un modèle gratuit et imprimable en PDF : demi-terrain avec 8 zones, but avec 9 zones, champs pour joueuse, match et date et un décompte par zone. À partir du niveau Entraîneur, Statix crée la carte automatiquement pendant la saisie en direct."
           },
           {
             "question": "Combien de temps prend la saisie avec la position de tir ?",
@@ -6138,7 +6175,7 @@
         "name": "Vidéo & tagging",
         "short": "Tagging vidéo",
         "headline": "Un enregistrement devient une question",
-        "summary": "Importez les enregistrements de match, taguez les scènes, filtrez par action et par joueuse et envoyez des montages à des joueuses précises.",
+        "summary": "Importer des vidéos de match, retrouver dans la vidéo les actions saisies en direct, taguer, filtrer dans tous les matchs et envoyer des montages à chaque joueuse.",
         "tagline": "L'enregistrement est de toute façon sur le téléphone. Tagué, il devient une question que l'on peut poser : « toutes les contre-attaques contre une 5-1 ».",
         "intro": [
           "Le tagging vidéo est l'établi qui accompagne la statistique. Vous importez l'enregistrement d'un match et y déposez des scènes : tir, perte de balle, action défensive, arrêt, exclusion, situation de jeu. Chaque scène est un intervalle dans la vidéo, plus l'indication de ce qui s'y est passé — et de qui.",
@@ -6147,8 +6184,8 @@
         ],
         "facts": [
           {
-            "term": "État",
-            "value": "Bêta — en construction, pas encore pour tous les comptes"
+            "term": "Niveau",
+            "value": "Dès Vidéo Base ; score incrusté, panorama et version suivie dès Vidéo Équipe"
           },
           {
             "term": "Scènes",
@@ -6164,7 +6201,7 @@
           },
           {
             "term": "Transmettre",
-            "value": "Clips à une joueuse ou au staff, vidéothèque pour l'équipe"
+            "value": "Clips à une joueuse ou au staff, avec « vu » et « compris » par scène ; vidéothèque pour l’équipe"
           },
           {
             "term": "Utilisable sans match",
@@ -6191,7 +6228,7 @@
         ],
         "capabilities": {
           "title": "L'espace vidéo fait plus que taguer",
-          "intro": "Le tagging est l'établi. Autour, il y a tout ce dont un enregistrement a besoin entre le téléphone et le vestiaire — et ce qui lui arrive ensuite. Tout cela fait partie de la même bêta.",
+          "intro": "Le tagging est l'établi. Autour, il y a tout ce dont un enregistrement a besoin entre le téléphone et le vestiaire — et ce qui lui arrive ensuite. Ce qui commence avec Vidéo Équipe est signalé ; tout le reste est déjà dans Vidéo Base.",
           "groups": [
             {
               "name": "Enregistrer",
@@ -6224,8 +6261,12 @@
               "intro": "Ce que l'établi fait au-delà de l'action, de la joueuse et du contexte.",
               "items": [
                 {
-                  "name": "Combinaisons de l'équipe",
-                  "body": "Le cahier de combinaisons de l'équipe : nommer une fois, toucher sur la vidéo et noter si la combinaison a fonctionné."
+                  "name": "Les actions saisies en direct sont déjà dans la vidéo",
+                  "body": "Ce que vous avez saisi pendant le match – buts, tirs, arrêts, exclusions – se place tout seul comme scène sur la ligne de temps dès que les deux engagements sont réglés. Pour l'enregistrement d'un livestream, même cela est déjà fait."
+                },
+                {
+                  "name": "Combinaisons de l'équipe avec leur issue",
+                  "body": "Le cahier de combinaisons de l'équipe : nommer une fois, toucher sur la vidéo et noter si la combinaison a fonctionné. Le filtre compte combien de fois elle a réussi et combien de fois non."
                 },
                 {
                   "name": "Tags personnels",
@@ -6240,8 +6281,12 @@
                   "body": "Chaque bouton indique à l'avance combien de scènes se trouvent derrière. Les cartes de tirs et de but filtrent par zone, comme dans les statistiques."
                 },
                 {
-                  "name": "Scènes de tous les matchs",
-                  "body": "Une question posée à chaque vidéo de la saison plutôt qu'à une seule — enregistrée comme playlist de toute l'équipe."
+                  "name": "Recherche dans tous les matchs",
+                  "body": "Tous les un contre un d'une joueuse, dans chaque match de la saison : une question posée à toutes les vidéos plutôt qu'à une seule. Les résultats défilent match après match et peuvent être enregistrés en playlist ou envoyés."
+                },
+                {
+                  "name": "Filtre par composition",
+                  "body": "Qui était ensemble sur le terrain – et à quel poste ? Statix montre toutes les actions avec cette composition ou joue les minutes entières. Il faut pour cela que les changements aient été saisis pendant le match."
                 },
                 {
                   "name": "Feuille de match depuis la vidéo",
@@ -6255,7 +6300,7 @@
               "items": [
                 {
                   "name": "Score incrusté",
-                  "body": "Score, minute de jeu et couleurs des maillots sur l'image comme à la télévision, avec une carte pour les buts, arrêts et temps morts."
+                  "body": "Score, minute de jeu et couleurs des maillots sur l'image comme à la télévision, avec une carte pour les buts, arrêts et temps morts. Dès Vidéo Équipe."
                 },
                 {
                   "name": "Mode causerie",
@@ -6266,8 +6311,8 @@
                   "body": "Le nombre de secondes jouées avant et après une scène se règle une fois par appareil."
                 },
                 {
-                  "name": "Envois",
-                  "body": "Envoyer des scènes à une joueuse ou au staff, si besoin le match entier et avec téléchargement. La liste montre qui a ouvert."
+                  "name": "Envois avec retour",
+                  "body": "Envoyer des scènes isolées ou toute une sélection à une joueuse ou au staff, si besoin le match entier et avec téléchargement. Pour chaque scène, vous voyez si elle a été regardée – et si la joueuse a touché « Compris »."
                 },
                 {
                   "name": "Vidéothèque de l'équipe",
@@ -6275,18 +6320,28 @@
                 },
                 {
                   "name": "Télécharger",
-                  "body": "La vidéo entière ou seulement les scènes d'une sélection en MP4 — avec le score incrusté si vous le souhaitez."
+                  "body": "La vidéo entière ou seulement les scènes d'une sélection en MP4 — dès Vidéo Équipe, avec le score incrusté si vous le souhaitez."
                 }
               ]
             },
             {
-              "name": "Analyse de l'image",
-              "intro": "La partie la plus récente, calculée sur une carte graphique louée dans l'UE. Ce qu'elle trouve, ce sont des propositions.",
+              "name": "Avec deux caméras",
+              "intro": "Dès Vidéo Équipe. Calculé sur une carte graphique louée dans l'UE ; un traitement coûte des crédits de calcul.",
               "items": [
                 {
-                  "name": "Calibrage du terrain",
-                  "body": "Placer des points marquants du terrain sur une image fixe — ensuite chaque pixel est un endroit en mètres de terrain."
+                  "name": "Panorama à deux caméras",
+                  "body": "Deux caméras, une par moitié de salle, sont assemblées en une image de tout le terrain."
                 },
+                {
+                  "name": "Version qui suit le jeu",
+                  "body": "Le panorama devient un cadre comme à la télévision, qui suit le jeu tout seul."
+                }
+              ]
+            },
+            {
+              "name": "Vidéo Analyse : encore en développement",
+              "intro": "Ce niveau ne se réserve pas encore, il se demande. Ce qu'il trouve dans l'image, ce sont des propositions.",
+              "items": [
                 {
                   "name": "Déplacements et cartes de chaleur",
                   "body": "Chaque personne à l'image est suivie, avec distance, vitesse et carte de chaleur. Statix propose de quelle joueuse il s'agit ; vous confirmez."
@@ -6296,12 +6351,8 @@
                   "body": "Les trajectoires du ballon sont détectées et séparées en tirs et en passes. L'endroit où un tir arrive dans le but est proposé comme zone."
                 },
                 {
-                  "name": "Panorama à deux caméras",
-                  "body": "Deux caméras, une par moitié de salle, sont assemblées en une image de tout le terrain."
-                },
-                {
-                  "name": "Version qui suit le jeu",
-                  "body": "Le panorama devient un cadre qui suit l'action comme à la télévision, guidé par les déplacements et le ballon."
+                  "name": "Calibrage du terrain",
+                  "body": "Placer des points marquants du terrain sur une image fixe — ensuite chaque pixel est un endroit en mètres de terrain."
                 }
               ]
             }
@@ -6338,16 +6389,16 @@
           }
         ],
         "limits": [
-          "La fonction est en construction. Elle est limitée à des comptes sélectionnés le temps qu'elle se construise — non comme palier commercial, mais parce qu'un chemin d'import inachevé devant chaque équipe produit de l'argent réel et des fichiers orphelins.",
+          "La vidéo ne fait pas partie du niveau Base gratuit. Importer, taguer, débriefer et envoyer est possible dès Vidéo Base ; score incrusté, panorama, version suivie et livestream dès Vidéo Équipe.",
           "Un tag ne bouge aucun chiffre. La statistique vient de la saisie en direct ; les scènes taguées sont une lecture de la vidéo. Seule exception : « feuille de match depuis la vidéo » — et elle ne peut être activée que sur un match qui n'a pas encore de feuille.",
           "Les points de repère issus de la saisie en direct, le score incrusté et la supériorité ou l'infériorité n'existent que pour une vidéo calée sur le chronomètre.",
-          "Le tagging se fait à la main. L'analyse de l'image détecte les personnes et les trajectoires du ballon, mais n'en fait que des propositions — elle ne crée jamais d'elle-même une scène ou une entrée dans les statistiques.",
-          "L'analyse de l'image a besoin d'un calibrage du terrain ; le point d'impact dans le but a besoin en plus des deux coins supérieurs du but."
+          "Le tagging se fait à la main, en plus des actions saisies en direct. Statix ne détecte pas automatiquement les scènes dans l'image : l'analyse de l'image (Vidéo Analyse) est encore en développement et ne fait que des propositions.",
+          "Le filtre par composition a besoin des changements saisis, le score incrusté d'un match saisi. Sans saisie en direct, il reste le tagging à la main."
         ],
         "faq": [
           {
-            "question": "Puis-je déjà utiliser le tagging vidéo ?",
-            "answer": "Seulement si votre compte y a accès. La fonction est en cours de construction et tourne avec quelques équipes qui donnent leur retour. Si vous voulez en faire partie, demandez l’activation sur la page « Demander l’accès à la vidéo » – un court formulaire, et nous vous répondons personnellement."
+            "question": "Comment obtenir le tagging vidéo ?",
+            "answer": "Avec un niveau vidéo, dès Vidéo Base. Vous le composez sur la page des tarifs, vous vous connectez à l’application et vous payez là-bas ; ensuite, vous pouvez importer vos vidéos. Le niveau vaut pour toutes les équipes dont vous êtes l’entraîneur principal, et votre adjoint y travaille aussi."
           },
           {
             "question": "Quelle différence entre un tag et une action saisie ?",
@@ -6356,6 +6407,10 @@
           {
             "question": "Une joueuse voit-elle tout le match si je lui envoie des scènes ?",
             "answer": "Pas si vous lui envoyez des scènes : un envoi ne livre que les morceaux de vidéo que couvrent ces scènes. Pour tout le reste, il n'y a pas d'adresse — non pas seulement pas de bouton, mais aucun endroit accessible. Elle ne voit le match entier que si vous le lui envoyez expressément comme vidéo complète ou le mettez à disposition de l'équipe."
+          },
+          {
+            "question": "Est-ce que je vois si une joueuse a regardé ses scènes ?",
+            "answer": "Oui. Une scène compte comme vue quand elle a défilé presque en entier – l'ouvrir ne suffit pas. La joueuse peut aussi toucher « Compris ». Vous voyez les deux pour chaque scène. Il n'y a pas de réponse par texte."
           },
           {
             "question": "Quelle place prend un match ?",
@@ -6377,8 +6432,8 @@
         ],
         "facts": [
           {
-            "term": "État",
-            "value": "Bêta — en construction, pas encore pour tous les comptes"
+            "term": "Niveau",
+            "value": "Dès Vidéo Base"
           },
           {
             "term": "Accès",
@@ -6438,7 +6493,7 @@
           }
         ],
         "limits": [
-          "Le mode causerie fait partie de la bêta vidéo et reste limité à des comptes sélectionnés tant que l’espace vidéo se construit.",
+          "Le mode causerie fait partie des niveaux vidéo et est inclus dès Vidéo Base, pas dans le niveau Base gratuit.",
           "Les dessins ne sont pas sauvegardés. Ils appartiennent à l’image fixe et disparaissent dès que la vidéo repart ou que le clip change – une causerie préparée se redessine devant l’équipe.",
           "Un clip envoyé arrive sans dessin. Pour transmettre les dessins, enregistrez la causerie.",
           "C’est l’image qui est enregistrée, pas l’écran – une diapositive ou une deuxième fenêtre n’y figurent pas. Jusqu’au téléversement, l’enregistrement reste dans la mémoire du navigateur ; si l’onglet est fermé avant, il est perdu.",
@@ -6459,8 +6514,8 @@
             "answer": "Par « Enregistrer » : l’image, les dessins et votre voix deviennent une vidéo rangée avec le match. Une fois traitée, vous l’envoyez depuis sa page à des joueuses précises ou la partagez avec l’équipe."
           },
           {
-            "question": "Puis-je utiliser le mode causerie dès aujourd’hui ?",
-            "answer": "Seulement si votre compte a accès à la bêta vidéo. L’espace vidéo est en construction avec quelques équipes. Demandez l’activation sur la page « Demander l’accès à la vidéo » – un court formulaire, et nous vous répondons personnellement."
+            "question": "Dans quel niveau se trouve le mode causerie ?",
+            "answer": "Dès Vidéo Base, avec le tagging, les playlists et les envois. Le niveau se réserve sur la page des tarifs ; il vaut pour toutes les équipes dont vous êtes l’entraîneur principal. Votre adjoint l’utilise aussi dans ces équipes."
           }
         ]
       },
@@ -7328,7 +7383,7 @@
         ],
         "limits": [
           "Les sponsors n'apparaissent que là où un match est public — dans le live-score ou dans le livestream. Un match privé n'affiche aucune publicité.",
-          "L'emplacement dans l'image du livestream n'existe qu'avec le livestream, qui est encore en bêta.",
+          "L'emplacement dans l'image du livestream n'existe qu'avec le livestream, qui fait partie du niveau Vidéo Équipe.",
           "Vous êtes responsables des logos : libres de droits de tiers, pas de publicité pour les jeux d'argent, l'alcool ou le tabac. Une mention comme « présenté par » est toujours affichée.",
           "Statix ne démarche pas de sponsors et ne gère aucune facturation. Le prix d'un emplacement, vous le convenez avec le sponsor."
         ],
@@ -7433,7 +7488,7 @@
       "titleLead": "Toutes les",
       "titleHighlight": "fonctions",
       "titleTail": "de Statix",
-      "lede": "{count} fonctions, chacune avec sa propre page : ce qu'elle fait, ce qu'elle donne dans la salle, de vraies captures de l'application — et ce qu'elle ne sait expressément pas faire. Certaines sont en construction et sont signalées comme telles.",
+      "lede": "{count} fonctions, chacune avec sa propre page : ce qu'elle fait, ce qu'elle donne dans la salle, de vraies captures de l'application — et ce qu'elle ne sait expressément pas faire. Ce qui relève d'un niveau vidéo est signalé.",
       "groupNavLabel": "Groupes de fonctions",
       "priceCta": "Combien ça coûte ?",
       "groupCounter": "{index} sur {total}",
@@ -7443,11 +7498,11 @@
       "faq": [
         {
           "question": "Toutes les fonctions sont-elles comprises dans l'accès gratuit ?",
-          "answer": "Jusqu’au 31 décembre 2026, oui : Statix n’est pas encore passé à un abonnement, donc chaque fonction terminée est ouverte à tous les comptes. À partir du 1er janvier 2027, il y a trois niveaux d’application et, pour une équipe qui filme, trois niveaux vidéo — la saisie, le calendrier et les cartes d’effectif restent complets dans chaque niveau d’application, les fonctions gourmandes en calcul passent dans les niveaux payants. Le découpage figure sur la page des tarifs."
+          "answer": "Non. La saisie, le calendrier et les cartes d’effectif sont complets dans chaque niveau d’application, y compris le niveau Base gratuit. D’autres fonctions relèvent des niveaux Entraîneur ou Pro, et pour une équipe qui filme, il y a les niveaux vidéo Vidéo Base et Vidéo Équipe. Le découpage figure sur la page des tarifs."
         },
         {
-          "question": "Que veut dire « En cours » sur une fonction ?",
-          "answer": "Qu'elle est en construction et tourne avec quelques équipes qui donnent leur retour. Un nouveau compte ne la voit pas. Nous la listons quand même, parce qu'elle est visible dans l'application et parce qu'une liste de fonctions qui tait son état se fait démasquer au premier clic."
+          "question": "Que veut dire « Niveau vidéo » sur une fonction ?",
+          "answer": "Qu’elle est terminée et relève d’un niveau vidéo, à réserver en plus du niveau d’application. Le tagging et la causerie sont inclus dès Vidéo Base, le livestream dès Vidéo Équipe. Les déplacements et la détection du ballon à partir de l’image (Vidéo Analyse) sont encore en développement et uniquement sur demande."
         },
         {
           "question": "Que veut dire « Sur demande » ?",
@@ -7476,8 +7531,8 @@
       "title": "Ce qui est en construction",
       "description": "Statix naît de ce qui remonte de la salle. Ce qui n'est pas encore terminé figure quand même ici — pour ce que c'est.",
       "cardCta": "Ce qui marche déjà, et ce qui ne marche pas encore",
-      "contact": "Vous voulez être parmi les premiers sur l’une de ces fonctions et donner votre retour ? La liste d’attente est un court formulaire – <request>demander l’accès</request>.",
-      "requestCta": "Demander l’accès à la vidéo"
+      "contact": "Vous voulez être parmi les premiers sur l’une de ces fonctions et donner votre retour ? Écrivez-nous avec le court formulaire – <request>envoyer une demande</request>.",
+      "requestCta": "Envoyer une demande"
     },
     "detail": {
       "breadcrumbLabel": "Fil d'Ariane",
@@ -7485,7 +7540,7 @@
       "breadcrumbFeatures": "Fonctions",
       "groupFallback": "Fonction",
       "allFeaturesCta": "Toutes les fonctions",
-      "requestCta": "Demander l’accès",
+      "planCta": "Choisir un niveau vidéo",
       "overviewKicker": "De quoi il s'agit",
       "factsTitle": "En bref",
       "shotsKicker": "Depuis l'application",
@@ -7685,7 +7740,7 @@
       "authorLink": "En savoir plus sur Statix",
       "ctaKicker": "Disponible maintenant",
       "ctaTitle": "La statistique handball sans paperasse",
-      "ctaDescription": "Saisissez buts, tirs et arrêts en direct d'une touche et laissez Statix calculer tout seul les pourcentages de tir, les cartes de tirs et les tendances des joueuses – hors ligne dans la salle. Inscrivez-vous gratuitement et essayez avec votre équipe."
+      "ctaDescription": "Saisissez buts, tirs et arrêts en direct d'une touche et laissez Statix calculer tout seul les pourcentages de tir – hors ligne dans la salle. Inscrivez-vous gratuitement et essayez avec votre équipe. Les cartes de tirs et les courbes de forme arrivent avec le niveau Entraîneur."
     },
     "related": {
       "default": {
@@ -7775,9 +7830,9 @@
       "titleHighlight": "Analyse vidéo handball",
       "titleTail": "de la vidéo du match au débrief",
       "lede": "L'analyse vidéo au handball consiste à filmer le match, à repérer les actions décisives et à les montrer à l'équipe ou à une seule joueuse de sorte que quelque chose change au prochain entraînement. Voici comment faire sans cellule d'analystes : avec un téléphone, un trépied et un logiciel qui réunit vidéo et statistiques.",
-      "ctaPrimary": "Demander l'accès à la bêta vidéo",
+      "ctaPrimary": "Niveaux vidéo et tarifs",
       "ctaSecondary": "Démarrer les statistiques gratuitement",
-      "betaNote": "Les fonctions vidéo de Statix sont en bêta fermée et sont activées sur demande pour certains comptes. Les statistiques en direct sont ouvertes à tous.",
+      "tierNote": "Les fonctions vidéo font partie des niveaux Vidéo Base et Vidéo Équipe. Les statistiques en direct sont gratuites pour toujours dans le niveau Base.",
       "trust": [
         "Avec téléphone et trépied",
         "Vidéo et statistiques réunies",
@@ -7869,7 +7924,7 @@
           "name": "Application de handball avec statistiques et vidéo",
           "effort": "Les statistiques font le travail préparatoire",
           "good": "Comme chaque action saisie en direct a déjà son temps de jeu, la vidéo est triée dès la synchronisation : buts, arrêts et tirs manqués sont des repères, et les tags viennent du handball.",
-          "bad": "L'avance n'existe que si des statistiques ont été tenues pendant le match. Dans Statix, les fonctions vidéo sont encore en bêta fermée.",
+          "bad": "L'avance n'existe que si des statistiques ont été tenues pendant le match. Dans Statix, la vidéo est un niveau à part, payant.",
           "linkLabel": "Voir le tagging vidéo dans Statix"
         }
       ]
@@ -7877,7 +7932,7 @@
     "showcase": {
       "kicker": "En images",
       "title": "L'analyse vidéo dans Statix",
-      "description": "Trois étapes dans l'application : les actions sous forme de pistes, le débrief en plein écran et le clip qui arrive chez la joueuse. Les fonctions vidéo sont en bêta et activées sur demande.",
+      "description": "Trois étapes dans l'application : les actions sous forme de pistes, le débrief en plein écran et le clip qui arrive chez la joueuse. Les actions saisies en direct sont déjà dans la vidéo, la recherche couvre tous les matchs, et pour chaque scène envoyée tu vois « vu » et « compris ». Tout cela dès Vidéo Base.",
       "items": [
         {
           "label": "Les pistes : une mi-temps, triée par action",
@@ -7913,11 +7968,15 @@
         },
         {
           "question": "Quel logiciel choisir pour l'analyse vidéo au handball ?",
-          "answer": "Pour débuter, une vidéo de téléphone, un lecteur et des notes suffisent. Pour analyser régulièrement, il faut un logiciel qui téléverse de longues vidéos, tague les actions avec des termes de handball, filtre, permet de dessiner pendant le débrief et envoie des clips aux joueuses. Statix associe cela aux statistiques en direct ; les fonctions vidéo sont actuellement en bêta fermée."
+          "answer": "Pour débuter, une vidéo de téléphone, un lecteur et des notes suffisent. Pour analyser régulièrement, il faut un logiciel qui téléverse de longues vidéos, tague les actions avec des termes de handball, filtre, permet de dessiner pendant le débrief et envoie des clips aux joueuses. Statix associe cela aux statistiques en direct : ce qui a été saisi pendant le match devient une scène dans la vidéo. Les fonctions vidéo se réservent comme niveau vidéo à part."
         },
         {
           "question": "Existe-t-il une analyse vidéo de handball gratuite ?",
-          "answer": "Oui, avec des limites : filmer au téléphone, regarder dans un lecteur gratuit et noter les temps de jeu sur une liste ne coûte que du temps. Dans Statix, les statistiques en direct sont gratuites pour toujours dans le niveau Basis ; les fonctions vidéo font partie des niveaux vidéo payants et sont actuellement activées sur demande."
+          "answer": "Oui, avec des limites : filmer au téléphone, regarder dans un lecteur gratuit et noter les temps de jeu sur une liste ne coûte que du temps. Dans Statix, les statistiques en direct sont gratuites pour toujours dans le niveau Base ; les fonctions vidéo font partie des niveaux vidéo payants."
+        },
+        {
+          "question": "Combien coûte l’analyse vidéo dans Statix ?",
+          "answer": "Vidéo Base coûte 149 € par saison ou 14,90 € par mois, Vidéo Équipe 399 € par saison ou 39,90 € par mois – à chaque fois pour toutes les équipes dont tu es l’entraîneur principal, application Base incluse. Une saison va du 1er juillet au 30 juin et se renouvelle chaque 1er juillet ; en réservant en cours de saison, tu paies d’abord le reste par mois entamés, et d’avril à juin seul l’abonnement mensuel est proposé. Ce sont des prix finaux ; selon le § 19 UStG, aucune TVA n’est indiquée. Le contenu de chaque niveau figure sur la page des tarifs."
         },
         {
           "question": "Où placer la caméra pour l'analyse vidéo au handball ?",
@@ -7937,15 +7996,15 @@
         },
         {
           "question": "Statix détecte-t-il automatiquement les actions dans la vidéo ?",
-          "answer": "Les repères de Statix viennent des statistiques en direct, pas de l'image. L'analyse à partir de l'image (courses, trajectoire du ballon, panorama à deux caméras) est la partie la plus récente de la bêta et ne fait que des suggestions ; aucune action ni aucune donnée statistique n'est jamais créée toute seule."
+          "answer": "Non. Les repères de Statix viennent des statistiques en direct, pas de l'image. Les courses et la détection du ballon à partir de l'image (Vidéo Analyse) sont encore en développement, uniquement sur demande, et ne font que des suggestions ; aucune action ni aucune donnée statistique n'est jamais créée toute seule."
         }
       ]
     },
     "cta": {
-      "kicker": "Bêta vidéo",
+      "kicker": "La vidéo dans Statix",
       "title": "D'abord les statistiques, puis chaque action en un clic",
-      "description": "Les statistiques en direct sont gratuites pour tous dès aujourd'hui, et ce sont elles qui retrouvent ensuite chaque action dans la vidéo. Nous activons actuellement les fonctions vidéo pour des comptes sélectionnés.",
-      "linkLabel": "Demander l'accès à la bêta vidéo"
+      "description": "Les statistiques en direct sont gratuites dans le niveau Base, et ce sont elles qui retrouvent ensuite chaque action dans la vidéo. Si vous filmez, tu ajoutes un niveau vidéo.",
+      "linkLabel": "Voir les niveaux vidéo et tarifs"
     }
   },
   "fineCatalogPage": {

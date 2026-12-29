@@ -7,11 +7,11 @@ import { useFeatureStatusCopy } from '../data/use-features';
 /**
  * The one place the site says how far along a feature is.
  *
- * It exists because the alternative was worse in both directions: hiding
- * Video-Tagging until it is finished means the site contradicts an app a coach
- * can already see, and listing it beside the finished features means the site
- * promises something a new account does not get. So it is listed, and it wears
- * its state — on the index card, in the hero and above the FAQ.
+ * It exists because the alternative was worse in both directions: hiding a
+ * feature a new account does not get means the site contradicts the app, and
+ * listing it beside the others without a word means the site promises something
+ * the free tier does not contain. So it is listed, and it wears its state — on
+ * the index card and in the hero.
  *
  * `live` renders as a quiet chalk/ink chip rather than a green "available"
  * badge: on a page where fourteen of fifteen entries are finished, the ones
@@ -26,6 +26,11 @@ const TONE = {
   live: {
     paper: 'border-ink/15 bg-ink/[0.04] text-ink/60',
     court: 'border-chalk/20 bg-chalk/[0.06] text-chalk/65',
+    dot: 'bg-success',
+  },
+  videoTier: {
+    paper: 'border-primary/40 bg-primary/10 text-[#9a3d05]',
+    court: 'border-primary/50 bg-primary/15 text-primary',
     dot: 'bg-success',
   },
   beta: {

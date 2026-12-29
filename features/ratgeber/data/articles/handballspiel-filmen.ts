@@ -21,7 +21,7 @@ export const handballspielFilmen: Article = {
   category: 'Kennzahlen & Analyse',
   archetype: 'entscheidung',
   datePublished: '2026-11-21',
-  dateModified: '2026-11-21',
+  dateModified: '2027-01-01',
   readingTimeMinutes: 7,
   excerpt:
     'Für eine Videoanalyse brauchst du kein Kamerateam. Du brauchst eine Aufnahme, auf der man Abwehr und Laufwege erkennt – und die entscheidet sich an Höhe, Position und Akku, nicht am Preis der Kamera.',
@@ -136,7 +136,7 @@ Film das nächste Heimspiel mit einem Handy auf dem höchsten Punkt, den du find
       after: 'Dein nächster Schritt',
       kind: 'appBridge',
       title: 'Aus der Aufnahme wird eine Analyse',
-      text: 'In Statix gleichst du das Video einmal mit der Spieluhr ab – danach ist jede erfasste Aktion eine Sprungmarke. Szenen taggen, filtern und an einzelne Spielerinnen schicken; die Video-Funktionen laufen als geschlossene Beta und werden auf Anfrage freigeschaltet.',
+      text: 'In Statix gleichst du das Video einmal mit der Spieluhr ab – danach ist jede erfasste Aktion eine Sprungmarke. Szenen taggen, filtern und an einzelne Spielerinnen schicken; je Szene siehst du, ob sie angesehen und verstanden wurde. Die Video-Funktionen gehören zu den Video-Stufen von Statix.',
       feature: 'video-tagging',
       featureLabel: 'Video-Tagging ansehen',
     },

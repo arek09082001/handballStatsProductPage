@@ -10,14 +10,13 @@ import {
 } from '@/features/kostenlos/data/free-content';
 
 export const metadata: Metadata = createPageMetadata({
-  title: 'Handball Statistik App kostenlos – mit Wurfbildern',
+  title: 'Handball Statistik App kostenlos – live erfassen',
   description:
-    'Kostenlose Handball Statistik App: Spiele live per Tap erfassen, Wurfbilder und Wurfquoten automatisch, offline in der Halle, mit Co-Trainer teilen. Ohne Kreditkarte.',
+    'Kostenlose Handball Statistik App: Spiele live per Tap erfassen, Wurfquoten automatisch, offline in der Halle. Für eine Mannschaft, ohne Kreditkarte.',
   path: FREE_PAGE_PATH,
   keywords: [
     'handball statistik app kostenlos',
     'handball statistik app',
-    'wurfbilder handball app',
     'kostenlose handball statistik app',
     'handball statistik kostenlos erfassen',
     'gratis handball app',
@@ -45,7 +44,7 @@ export default function Page() {
       <PageSchema
         id='handball-statistik-app-kostenlos'
         name='Handball-Statistik-App kostenlos nutzen'
-        description='Was bei Statix kostenlos ist und wo die Grenzen liegen: Spiele live erfassen, Wurfquoten und Wurfbilder auswerten, Berichte teilen – ohne Kreditkarte, mit Live-Demo ohne Account.'
+        description='Was bei Statix kostenlos ist und wo die Grenzen liegen: Spiele live erfassen, Wurfquoten und Spielerwerte je Spiel, Berichte teilen – für eine Mannschaft, ohne Kreditkarte, mit Live-Demo ohne Account.'
         path={FREE_PAGE_PATH}
         imagePath='/recordStatsInGame.png'
         breadcrumbs={[

@@ -47,8 +47,8 @@ export const metadata: Metadata = createPageMetadata({
  * Schema is WebPage + Breadcrumb + HowTo + ItemList + FAQPage, all built from
  * the same German bundle the page renders, so the markup can never claim a
  * step, criterion or answer the visible page does not show. Deliberately no
- * `SoftwareApplication` and no `offers` here: the video area is a closed beta,
- * and the site-wide application node already describes the product.
+ * `SoftwareApplication` and no `offers` here: the offers live on `/preise`, and
+ * the site-wide application node already describes the product.
  */
 export default function Page() {
   const pageUrl = absoluteUrl(VIDEO_ANALYSIS_PAGE_PATH);

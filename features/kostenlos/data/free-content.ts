@@ -32,13 +32,11 @@ export interface FreeStep {
 
 /**
  * The honest scope table in German, for whatever the server needs it for: what
- * a free account gets **until 31.12.2026**. Every cap in the bundle is the
- * value the app enforces today.
- *
- * From 1.1.2027 the free tier becomes "Basis" and its caps tighten (one squad,
- * 20 players, 10 games); those numbers live under `pricingPage.compare` and are
- * stated on `/preise`. Two dates, two tables — do not merge them, and when a
- * limit changes in the app, change it in whichever of the two actually moved.
+ * the free tier "Basis" contains since 1.1.2027. The caps are the app's
+ * `PLAN_LIMITS.basis` (`lib/limits.ts`) and what it leaves out is
+ * `PAID_FEATURES` (`lib/billing/features.ts`), both in the app repo. The same
+ * figures stand under `pricingPage.compare` for `/preise` — when a limit
+ * changes in the app, change both.
  */
 export const FREE_SCOPE: FreeScopeRow[] = DE_MESSAGES.freePage.scope.rows;
 
