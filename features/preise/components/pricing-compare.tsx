@@ -21,7 +21,7 @@ import { usePricingLabels } from '../data/use-pricing-labels';
 interface TierColumn<Row> {
   key: keyof Row & string;
   label: string;
-  /** The season price, so the header still answers "was kostet das" mid-page. */
+  /** The price per month, so the header still answers "was kostet das" mid-page. */
   price: string;
   featured?: boolean;
 }
@@ -101,6 +101,7 @@ function CompareTable<Row extends CompareRowBase>({
   columns,
   captionSuffix,
   rowHeaderSr,
+  priceLabel,
   includedLabel,
   notIncludedLabel,
 }: {
@@ -108,6 +109,7 @@ function CompareTable<Row extends CompareRowBase>({
   columns: readonly TierColumn<Row>[];
   captionSuffix: string;
   rowHeaderSr: string;
+  priceLabel: string;
   includedLabel: string;
   notIncludedLabel: string;
 }) {
@@ -134,8 +136,11 @@ function CompareTable<Row extends CompareRowBase>({
         </colgroup>
         <thead>
           <tr className='border-b-2 border-ink/25'>
-            <th scope='col' className='py-2.5 pr-3 text-left font-normal'>
-              <span className='sr-only'>{rowHeaderSr}</span>
+            <th
+              scope='col'
+              className='py-2.5 pr-3 text-left align-bottom text-[13px] font-normal text-ink/70'>
+              <span className='sr-only'>{rowHeaderSr}, </span>
+              {priceLabel}
             </th>
             {columns.map((column) => (
               <th
@@ -232,13 +237,13 @@ export default function PricingCompare({ sheet }: { sheet: PriceSheet }) {
     {
       key: 'trainer',
       label: nameOf(appCopy, 'trainer'),
-      price: format.euro(sheet.app.trainer.standard.season),
+      price: format.euro(sheet.app.trainer.month),
       featured: true,
     },
     {
       key: 'pro',
       label: nameOf(appCopy, 'pro'),
-      price: format.euro(sheet.app.pro.standard.season),
+      price: format.euro(sheet.app.pro.month),
     },
   ];
   const videoColumns: readonly TierColumn<VideoCompareRow>[] = (
@@ -246,12 +251,13 @@ export default function PricingCompare({ sheet }: { sheet: PriceSheet }) {
   ).map((id) => ({
     key: id,
     label: nameOf(videoCopy, id),
-    price: format.euro(sheet.video[id].season),
+    price: format.euro(sheet.video[id].month),
   }));
 
   const tableProps = {
     captionSuffix: t('captionSuffix'),
     rowHeaderSr: t('rowHeaderSr'),
+    priceLabel: t('priceLabel'),
     includedLabel,
     notIncludedLabel,
   };

@@ -2269,7 +2269,7 @@
       "kicker": "Tarifs et coûts",
       "titleLead": "Tarifs de l’application de statistiques de handball",
       "titleBrand": "Statix",
-      "lede": "Statix est un seul produit avec deux curseurs : le niveau d’application – Base reste gratuit pour toujours, Entraîneur coûte 79 € et Pro 149 € par saison – et, si vous filmez, un niveau vidéo pour toutes les équipes dont vous êtes l’entraîneur principal. Réservable depuis le {launchDate}. Les comptes créés avant conservent la formule Entraîneur gratuitement jusqu’au {founderFreeUntil}.",
+      "lede": "Statix est un seul produit avec deux curseurs : le niveau d’application – Base reste gratuit pour toujours, Entraîneur coûte 9,90 € et Pro 14,90 € par mois, moins avec la saison – et, si vous filmez, un niveau vidéo pour toutes les équipes dont vous êtes l’entraîneur principal. Réservable depuis le {launchDate}. Les comptes créés avant conservent la formule Entraîneur gratuitement jusqu’au {founderFreeUntil}.",
       "ctaPrimary": "S’inscrire gratuitement",
       "ctaSecondary": "Démo en direct sans compte",
       "configureLink": "Ou composez votre formule tout de suite",
@@ -2300,13 +2300,19 @@
         "seasonHint": "1er juillet – 30 juin",
         "month": "Mensuel",
         "monthHint": "résiliable chaque mois",
-        "seasonClosed": "Pendant les trois derniers mois de la saison, seul l’abonnement mensuel est proposé."
+        "seasonClosed": "Pendant les trois derniers mois de la saison, seul l’abonnement mensuel est proposé.",
+        "save": "−{percent} %"
       },
       "price": {
         "perSeason": "par saison",
         "perMonth": "par mois",
         "forever": "pour toujours",
-        "packNote": "en pack – <strike>{instead}</strike> seul"
+        "monthlyCancel": "résiliable chaque mois",
+        "seasonTotal": "{price} par saison",
+        "seasonPack": "<strike>{instead}</strike> {price} par saison",
+        "seasonOffer": "Saison : {price}, {percent} % d’économie",
+        "seasonSaving": "{percent} % de moins qu’au mois",
+        "pack": "Prix pack"
       },
       "app": {
         "title": "Niveau d’application",
@@ -2318,7 +2324,7 @@
             "audience": "Pour l’entraîneur d’une équipe",
             "highlights": [
               "Saisie en direct sans aucune restriction",
-              "Calendrier, cartes d’effectif et caisse au complet",
+              "Calendrier, cartes d’effectif et caisse d’équipe",
               "1 équipe, 20 joueuses et joueurs, 10 matchs",
               "4 analyses IA et 4 rapports partagés par mois"
             ]
@@ -2328,10 +2334,12 @@
             "name": "Entraîneur",
             "audience": "Pour qui analyse vraiment après le match",
             "highlights": [
-              "Chaque match reste visible en détail",
+              "Tout ce que contient Base",
               "Cartes de chaleur, xG, courbe de forme, records",
-              "3 équipes avec 2 adjoints chacune",
+              "Chaque match reste visible en détail",
+              "Caisse d’équipe : l’IA lit vos reçus",
               "Scouting adverse, rapport PDF, sponsors dans le direct",
+              "3 équipes avec 2 adjoints chacune",
               "20 analyses IA et 30 rapports partagés par mois"
             ],
             "recommended": true
@@ -2424,7 +2432,12 @@
         "register": "S’inscrire gratuitement",
         "previewBadge": "Aperçu du paiement",
         "mobileToday": "aujourd’hui",
-        "jump": "Récapitulatif"
+        "jump": "Récapitulatif",
+        "nudge": {
+          "month": "Avec la saison, tu économises {amount} par an.",
+          "season": "Tu économises {amount} par an par rapport au mois.",
+          "switch": "Choisir la saison"
+        }
       }
     },
     "founder": {
@@ -2606,6 +2619,13 @@
               "label": "Catalogue d’amendes et caisse d’équipe",
               "hint": "avec le compte de chaque joueuse",
               "basis": true,
+              "trainer": true,
+              "pro": true
+            },
+            {
+              "label": "Lecture des reçus par l’IA",
+              "hint": "photo ou PDF ; montant, date et motif sont proposés",
+              "basis": false,
               "trainer": true,
               "pro": true
             },
@@ -2811,7 +2831,8 @@
           }
         ]
       },
-      "videoSoon": "Déplacements, cartes de chaleur, distances et détection du ballon sont encore en cours et ne font pas partie des niveaux réservables – sur demande."
+      "videoSoon": "Déplacements, cartes de chaleur, distances et détection du ballon sont encore en cours et ne font pas partie des niveaux réservables – sur demande.",
+      "priceLabel": "Prix par mois"
     },
     "club": {
       "kicker": "Pour la caisse du club",
@@ -2839,7 +2860,7 @@
           "aspect": "Coût",
           "paper": "Un bloc, un stylo",
           "excel": "Le plus souvent déjà là",
-          "statix": "0 € ou 79 € par saison"
+          "statix": "0 € ou dès 9,90 € par mois"
         },
         {
           "aspect": "Pendant le match",
@@ -2883,7 +2904,7 @@
       "items": [
         {
           "question": "Combien coûte Statix ?",
-          "answer": "Depuis le {launchDate}, il y a deux curseurs : le niveau d’application – Base reste gratuit pour toujours, Entraîneur coûte 79 € par saison ou 9,90 € par mois, Pro 149 € par saison ou 14,90 € par mois – et, si vous filmez, un niveau vidéo pour toutes les équipes dont vous êtes l’entraîneur principal (elles se partagent le stockage et les crédits) : Vidéo Base 149 €, Vidéo Équipe 399 € par saison (14,90 € et 39,90 € par mois) ; Vidéo Analyse, avec les déplacements et la détection du ballon, est encore en développement et proposée sur demande. À côté d’un niveau vidéo, le niveau d’application ne coûte que le prix du pack sur une saison : Entraîneur 39 €, Pro 75 €. Tous les prix sont des prix finaux."
+          "answer": "Depuis le {launchDate}, il y a deux curseurs : le niveau d’application – Base reste gratuit pour toujours, Entraîneur coûte 9,90 € par mois ou 79 € par saison, Pro 14,90 € par mois ou 149 € par saison – et, si vous filmez, un niveau vidéo pour toutes les équipes dont vous êtes l’entraîneur principal (elles se partagent le stockage et les crédits) : Vidéo Base 149 €, Vidéo Équipe 399 € par saison (14,90 € et 39,90 € par mois) ; Vidéo Analyse, avec les déplacements et la détection du ballon, est encore en développement et proposée sur demande. À côté d’un niveau vidéo, le niveau d’application ne coûte que le prix du pack sur une saison : Entraîneur 39 €, Pro 75 €. Tous les prix sont des prix finaux."
         },
         {
           "question": "J’ai créé mon compte avant 2027 – dois-je payer maintenant ?",
@@ -2899,7 +2920,7 @@
         },
         {
           "question": "Qu’est-ce qui reste gratuit ?",
-          "answer": "Toute la saisie en direct, le calendrier complet avec réponses et absences, l’abonnement au calendrier, les cartes d’effectif avec HPI, tiers et autocollants, le catalogue d’amendes et la caisse d’équipe, le direct public et l’analyse de vos matchs. La formule Base est limitée à une équipe, 20 joueuses et joueurs, 10 matchs enregistrés, les cinq derniers matchs en détail, 3 tournois ainsi que quatre analyses IA et quatre rapports partagés par mois."
+          "answer": "Toute la saisie en direct, le calendrier complet avec réponses et absences, l’abonnement au calendrier, les cartes d’effectif avec HPI, tiers et autocollants, le catalogue d’amendes et la caisse d’équipe, le direct public et l’analyse de vos matchs. La lecture des reçus par l’IA fait partie d’Entraîneur. La formule Base est limitée à une équipe, 20 joueuses et joueurs, 10 matchs enregistrés, les cinq derniers matchs en détail, 3 tournois ainsi que quatre analyses IA et quatre rapports partagés par mois."
         },
         {
           "question": "Saison ou mensuel – quelle différence ?",

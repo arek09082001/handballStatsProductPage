@@ -13,8 +13,12 @@ interface PricingPlanOptionProps {
   amount: string;
   /** What the figure buys ("je Saison", "dauerhaft"). */
   unit: string;
-  /** One line under the figure — the package price, storage and credits. */
+  /** The line under the figure: the term, or the season total that is charged. */
   note?: ReactNode;
+  /** What the season costs or saves, on a line of its own. */
+  saving?: ReactNode;
+  /** Storage and credits of a video tier. */
+  extra?: ReactNode;
   highlights: readonly string[];
   recommendedLabel?: string;
 }
@@ -37,6 +41,8 @@ export default function PricingPlanOption({
   amount,
   unit,
   note,
+  saving,
+  extra,
   highlights,
   recommendedLabel,
 }: PricingPlanOptionProps) {
@@ -51,7 +57,7 @@ export default function PricingPlanOption({
       // announces "Trainer, radio button, checked, 79 € je Saison" instead of
       // reading the whole card — the highlights stay readable by browsing.
       aria-labelledby={`${id}-name`}
-      aria-describedby={`${id}-price ${id}-note`}
+      aria-describedby={`${id}-price ${id}-note ${id}-saving`}
       className={cn(
         'group relative flex h-full w-full flex-col rounded-2xl border p-5 text-left transition-[border-color,background-color,box-shadow,transform] duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/70 focus-visible:ring-offset-2 focus-visible:ring-offset-court sm:p-6',
         checked
@@ -97,9 +103,24 @@ export default function PricingPlanOption({
       </span>
       <span
         id={`${id}-note`}
-        className='mt-1.5 block min-h-5 text-[13px] leading-5 text-chalk/70'>
+        className='mt-1.5 block min-h-5 text-[14px] leading-5 text-chalk/80'>
         {note}
       </span>
+      {/* Reserved in both cadences: switching must not move the list below. */}
+      <span
+        id={`${id}-saving`}
+        className={cn(
+          'mt-0.5 block min-h-5 text-[13px] font-semibold leading-5 text-[hsl(142_60%_66%)]',
+          // The app tiers stand three abreast, where the line wraps.
+          !extra && 'sm:min-h-10',
+        )}>
+        {saving}
+      </span>
+      {extra ? (
+        <span className='mt-2 block text-[13px] leading-5 text-chalk/70'>
+          {extra}
+        </span>
+      ) : null}
 
       <span className='mt-4 flex flex-col gap-2 border-t border-chalk/10 pt-4'>
         {highlights.map((item) => (

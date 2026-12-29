@@ -2269,7 +2269,7 @@
       "kicker": "Precios y costes",
       "titleLead": "Precios de la app de estadísticas de balonmano",
       "titleBrand": "Statix",
-      "lede": "Statix es un producto con dos reguladores: el nivel de app – Básico sigue siendo gratis para siempre, Entrenador cuesta 79 € y Pro 149 € por temporada – y, si grabáis, un nivel de vídeo para todos los equipos en los que eres entrenador jefe. Contratable desde el {launchDate}. Las cuentas creadas antes conservan el plan Entrenador gratis hasta el {founderFreeUntil}.",
+      "lede": "Statix es un producto con dos reguladores: el nivel de app – Básico sigue siendo gratis para siempre, Entrenador cuesta 9,90 € y Pro 14,90 € al mes, menos con la temporada – y, si grabáis, un nivel de vídeo para todos los equipos en los que eres entrenador jefe. Contratable desde el {launchDate}. Las cuentas creadas antes conservan el plan Entrenador gratis hasta el {founderFreeUntil}.",
       "ctaPrimary": "Regístrate gratis ahora",
       "ctaSecondary": "Demo en directo sin cuenta",
       "configureLink": "O configura tu plan ahora mismo",
@@ -2300,13 +2300,19 @@
         "seasonHint": "1 de julio – 30 de junio",
         "month": "Mensual",
         "monthHint": "cancelable cada mes",
-        "seasonClosed": "En los últimos tres meses de la temporada solo existe la suscripción mensual."
+        "seasonClosed": "En los últimos tres meses de la temporada solo existe la suscripción mensual.",
+        "save": "−{percent} %"
       },
       "price": {
         "perSeason": "por temporada",
         "perMonth": "al mes",
         "forever": "para siempre",
-        "packNote": "en el paquete – <strike>{instead}</strike> por separado"
+        "monthlyCancel": "cancelable cada mes",
+        "seasonTotal": "{price} por temporada",
+        "seasonPack": "<strike>{instead}</strike> {price} por temporada",
+        "seasonOffer": "Temporada: {price}, ahorra {percent} %",
+        "seasonSaving": "{percent} % menos que al mes",
+        "pack": "Precio de paquete"
       },
       "app": {
         "title": "Nivel de app",
@@ -2318,7 +2324,7 @@
             "audience": "Para el entrenador de un equipo",
             "highlights": [
               "Registro en directo sin ninguna restricción",
-              "Calendario, cartas de plantilla y caja completos",
+              "Calendario, cartas de plantilla y caja del equipo",
               "1 equipo, 20 jugadoras/es, 10 partidos",
               "4 análisis con IA y 4 informes compartidos al mes"
             ]
@@ -2328,10 +2334,12 @@
             "name": "Entrenador",
             "audience": "Para quien de verdad analiza después del partido",
             "highlights": [
-              "Cada partido sigue visible con todo detalle",
+              "Todo lo de Básico",
               "Mapas de calor, xG, curva de forma, récords",
-              "3 equipos con 2 asistentes cada uno",
+              "Cada partido sigue visible con todo detalle",
+              "Caja del equipo: la IA lee vuestros recibos",
               "Scouting del rival, informe PDF, patrocinadores en el ticker",
+              "3 equipos con 2 asistentes cada uno",
               "20 análisis con IA y 30 informes compartidos al mes"
             ],
             "recommended": true
@@ -2424,7 +2432,12 @@
         "register": "Registrarse gratis",
         "previewBadge": "Vista previa del pago",
         "mobileToday": "hoy",
-        "jump": "Resumen"
+        "jump": "Resumen",
+        "nudge": {
+          "month": "Con la temporada ahorras {amount} al año.",
+          "season": "Ahorras {amount} al año frente al pago mensual.",
+          "switch": "Elegir temporada"
+        }
       }
     },
     "founder": {
@@ -2606,6 +2619,13 @@
               "label": "Catálogo de multas y caja del equipo",
               "hint": "incluida la cuenta de cada jugadora",
               "basis": true,
+              "trainer": true,
+              "pro": true
+            },
+            {
+              "label": "Leer recibos con IA",
+              "hint": "foto o PDF; propone importe, fecha y concepto",
+              "basis": false,
               "trainer": true,
               "pro": true
             },
@@ -2811,7 +2831,8 @@
           }
         ]
       },
-      "videoSoon": "Recorridos, mapas de calor, distancias y detección del balón aún están en desarrollo y no forman parte de los niveles contratables – bajo petición."
+      "videoSoon": "Recorridos, mapas de calor, distancias y detección del balón aún están en desarrollo y no forman parte de los niveles contratables – bajo petición.",
+      "priceLabel": "Precio al mes"
     },
     "club": {
       "kicker": "Para la caja del club",
@@ -2839,7 +2860,7 @@
           "aspect": "Coste",
           "paper": "Un bloc y un bolígrafo",
           "excel": "Normalmente ya lo tienes",
-          "statix": "0 € o 79 € por temporada"
+          "statix": "0 € o desde 9,90 € al mes"
         },
         {
           "aspect": "Durante el partido",
@@ -2883,7 +2904,7 @@
       "items": [
         {
           "question": "¿Cuánto cuesta Statix?",
-          "answer": "Desde el {launchDate} hay dos reguladores: el nivel de app – Básico sigue siendo gratis para siempre, Entrenador cuesta 79 € por temporada o 9,90 € al mes, Pro 149 € por temporada o 14,90 € al mes – y, si grabáis, un nivel de vídeo para todos los equipos en los que eres entrenador jefe (comparten almacenamiento y créditos): Vídeo Básico 149 €, Vídeo Equipo 399 € por temporada (14,90 € y 39,90 € al mes); Vídeo Análisis, con recorridos y detección del balón, aún está en desarrollo y bajo petición. Junto a un nivel de vídeo, el nivel de app solo cuesta el precio de paquete en la temporada: Entrenador 39 €, Pro 75 €. Todos los precios son precios finales."
+          "answer": "Desde el {launchDate} hay dos reguladores: el nivel de app – Básico sigue siendo gratis para siempre, Entrenador cuesta 9,90 € al mes o 79 € por temporada, Pro 14,90 € al mes o 149 € por temporada – y, si grabáis, un nivel de vídeo para todos los equipos en los que eres entrenador jefe (comparten almacenamiento y créditos): Vídeo Básico 149 €, Vídeo Equipo 399 € por temporada (14,90 € y 39,90 € al mes); Vídeo Análisis, con recorridos y detección del balón, aún está en desarrollo y bajo petición. Junto a un nivel de vídeo, el nivel de app solo cuesta el precio de paquete en la temporada: Entrenador 39 €, Pro 75 €. Todos los precios son precios finales."
         },
         {
           "question": "Creé mi cuenta antes de 2027: ¿tengo que pagar ahora?",
@@ -2899,7 +2920,7 @@
         },
         {
           "question": "¿Qué sigue siendo gratis?",
-          "answer": "Todo el registro en directo, el calendario completo con confirmaciones y ausencias, la suscripción de calendario, las cartas de plantilla con HPI, tiers y pegatinas, el catálogo de multas y la caja del equipo, el ticker público en directo y el análisis de tus partidos. En Básico están limitados un equipo, 20 jugadoras/es, 10 partidos guardados, los últimos cinco partidos con todo detalle, 3 torneos y cuatro análisis con IA y cuatro informes compartidos al mes."
+          "answer": "Todo el registro en directo, el calendario completo con confirmaciones y ausencias, la suscripción de calendario, las cartas de plantilla con HPI, tiers y pegatinas, el catálogo de multas y la caja del equipo, el ticker público en directo y el análisis de tus partidos. La lectura de recibos con IA forma parte de Entrenador. En Básico están limitados un equipo, 20 jugadoras/es, 10 partidos guardados, los últimos cinco partidos con todo detalle, 3 torneos y cuatro análisis con IA y cuatro informes compartidos al mes."
         },
         {
           "question": "Temporada o mensual: ¿cuál es la diferencia?",
