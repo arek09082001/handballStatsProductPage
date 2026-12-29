@@ -21,9 +21,9 @@ const PAID_OFFERS_VALID_FROM = '2027-01-01';
 const PAID_OFFERS = [
   {
     name: 'Trainer',
-    price: '79',
+    price: '99',
     description:
-      'App-Stufe Trainer: 79 € je Saison oder 9,90 € im Monat.',
+      'App-Stufe Trainer: 99 € je Saison oder 9,90 € im Monat.',
   },
   {
     name: 'Pro',

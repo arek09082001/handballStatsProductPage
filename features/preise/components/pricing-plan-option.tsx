@@ -99,7 +99,15 @@ export default function PricingPlanOption({
           className='price-swap font-display text-[2rem] font-extrabold leading-none tracking-[-0.035em] tabular-nums text-chalk'>
           {amount}
         </span>
-        <span className='text-[15px] font-medium text-chalk/65'>{unit}</span>
+        {/* Three abreast the unit has no room beside "14,90 €": on its own line
+            on every card, so the rules below stay level. */}
+        <span
+          className={cn(
+            'text-[15px] font-medium text-chalk/65',
+            !extra && 'sm:basis-full',
+          )}>
+          {unit}
+        </span>
       </span>
       <span
         id={`${id}-note`}
@@ -109,11 +117,7 @@ export default function PricingPlanOption({
       {/* Reserved in both cadences: switching must not move the list below. */}
       <span
         id={`${id}-saving`}
-        className={cn(
-          'mt-0.5 block min-h-5 text-[13px] font-semibold leading-5 text-[hsl(142_60%_66%)]',
-          // The app tiers stand three abreast, where the line wraps.
-          !extra && 'sm:min-h-10',
-        )}>
+        className='mt-0.5 block min-h-10 text-[13px] font-semibold leading-5 text-[hsl(142_60%_66%)]'>
         {saving}
       </span>
       {extra ? (

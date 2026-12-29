@@ -2310,8 +2310,8 @@
         "monthlyCancel": "wypowiedzenie co miesiąc",
         "seasonTotal": "{price} za sezon",
         "seasonPack": "<strike>{instead}</strike> {price} za sezon",
-        "seasonOffer": "Sezon: {price}, {percent}% taniej",
-        "seasonSaving": "{percent}% taniej niż miesięcznie",
+        "seasonOffer": "Sezon: {price}",
+        "seasonFree": "{months, plural, one {# miesiąc gratis} few {# miesiące gratis} many {# miesięcy gratis} other {# miesiąca gratis}}",
         "pack": "Cena pakietowa"
       },
       "app": {
@@ -2476,7 +2476,7 @@
         {
           "number": 4,
           "title": "Potem na stałe cena założycielska",
-          "text": "Z subskrypcją sezonową bez wideo płacisz za plan Trener 59 € zamiast 79 €, a za Pro 109 € zamiast 149 € – dopóki subskrypcja trwa bez przerwy. Możesz ją wykupić do {founderRedeemUntil}. Z wideo i tak obowiązuje tańsza cena pakietowa."
+          "text": "Z subskrypcją sezonową bez wideo płacisz za plan Trener 59 € zamiast 99 €, a za Pro 109 € zamiast 149 € – dopóki subskrypcja trwa bez przerwy. Możesz ją wykupić do {founderRedeemUntil}. Z wideo i tak obowiązuje tańsza cena pakietowa."
         }
       ]
     },
@@ -2492,7 +2492,7 @@
       "appHeading": "Poziomy aplikacji",
       "videoHeading": "Poziomy wideo",
       "closing": "Limity nigdy nie zadziałają w środku meczu: to, czy kolejny mecz mieści się w puli, sprawdzane jest przy jego tworzeniu, a nie w przerwie. Rozpoczęte rejestrowanie zawsze dobiega końca i zawsze zostaje zapisane.",
-      "videoClosing": "Z poziomem wideo poziom aplikacji kosztuje w sezonie tylko cenę pakietową: Trener 39 € zamiast 79 €, Pro 75 € zamiast 149 €. Przy rozliczeniu miesięcznym nie ma rabatów. Od Wideo Drużyna można dokupić kredyty obliczeniowe: 10 kredytów za 19 €, 30 kredytów za 49 €.",
+      "videoClosing": "Z poziomem wideo poziom aplikacji kosztuje w sezonie tylko cenę pakietową: Trener 39 € zamiast 99 €, Pro 75 € zamiast 149 €. Przy rozliczeniu miesięcznym nie ma rabatów. Od Wideo Drużyna można dokupić kredyty obliczeniowe: 10 kredytów za 19 €, 30 kredytów za 49 €.",
       "groups": [
         {
           "id": "erfassen",
@@ -2839,7 +2839,7 @@
       "title": "Ile kosztuje Statix dla klubu?",
       "description": "Pytanie, które pada w zarządzie, zanim ktokolwiek otworzy aplikację.",
       "coachTitle": "Jeden trener, kilka drużyn",
-      "coachParagraph1": "Do tego nie potrzeba umowy klubowej. Konto Trener obsługuje trzy drużyny – juniorzy, kobiety, mężczyźni, jak to u was wygląda – po dwóch asystentów każda, za 79 € za sezon. To mniej niż licencja klubowa typowych aplikacji organizacyjnych, a w pakiecie są statystyki, mapy rzutów i AI. Jeśli nagrywacie mecze, dochodzi poziom wideo – obejmuje wszystkie trzy drużyny, które dzielą się jego miejscem i kredytami.",
+      "coachParagraph1": "Do tego nie potrzeba umowy klubowej. Konto Trener obsługuje trzy drużyny – juniorzy, kobiety, mężczyźni, jak to u was wygląda – po dwóch asystentów każda, za 99 € za sezon. To mniej niż licencja klubowa typowych aplikacji organizacyjnych, a w pakiecie są statystyki, mapy rzutów i AI. Jeśli nagrywacie mecze, dochodzi poziom wideo – obejmuje wszystkie trzy drużyny, które dzielą się jego miejscem i kredytami.",
       "coachParagraph2": "W klubie często da się to sfinansować w całości: od poziomu Trener w publicznej relacji na żywo może pojawić się sponsor, a partner bandowy z reguły pokrywa tę kwotę sam.",
       "clubTitle": "Cały klub: na zapytanie",
       "clubParagraph1": "Kto chce zebrać wszystkie drużyny pod jednym dachem – przegląd klubu, analiza dla całego klubu, ścieżki zawodników przez wszystkie roczniki – dostaje strefę klubową. Jako punkt odniesienia dla budżetu: około 390 € za sezon dla pięciu drużyn, stopniowane według wielkości. Wideo dla całego klubu – gdy jego drużyny mają różnych trenerów głównych – zaczyna się od 1490 € za sezon, z 1 TB miejsca i 300 kredytami obliczeniowymi wspólnymi dla wszystkich drużyn.",
@@ -2904,11 +2904,11 @@
       "items": [
         {
           "question": "Ile kosztuje Statix?",
-          "answer": "Od {launchDate} są dwa suwaki: poziom aplikacji – Baza pozostaje bezpłatna na zawsze, Trener kosztuje 9,90 € miesięcznie lub 79 € za sezon, Pro 14,90 € miesięcznie lub 149 € za sezon – oraz, jeśli nagrywacie mecze, poziom wideo dla wszystkich drużyn, w których jesteś trenerem głównym (dzielą się miejscem i kredytami): Wideo Baza 149 €, Wideo Drużyna 399 € za sezon (14,90 € i 39,90 € miesięcznie); Wideo Analiza z trasami biegu i wykrywaniem piłki jest jeszcze w przygotowaniu i dostępna na zapytanie. Obok poziomu wideo poziom aplikacji kosztuje w sezonie tylko cenę pakietową: Trener 39 €, Pro 75 €. Wszystkie ceny są cenami końcowymi."
+          "answer": "Od {launchDate} są dwa suwaki: poziom aplikacji – Baza pozostaje bezpłatna na zawsze, Trener kosztuje 9,90 € miesięcznie lub 99 € za sezon, Pro 14,90 € miesięcznie lub 149 € za sezon – oraz, jeśli nagrywacie mecze, poziom wideo dla wszystkich drużyn, w których jesteś trenerem głównym (dzielą się miejscem i kredytami): Wideo Baza 149 €, Wideo Drużyna 399 € za sezon (14,90 € i 39,90 € miesięcznie); Wideo Analiza z trasami biegu i wykrywaniem piłki jest jeszcze w przygotowaniu i dostępna na zapytanie. Obok poziomu wideo poziom aplikacji kosztuje w sezonie tylko cenę pakietową: Trener 39 €, Pro 75 €. Wszystkie ceny są cenami końcowymi."
         },
         {
           "question": "Moje konto powstało przed 2027 rokiem – czy muszę teraz płacić?",
-          "answer": "Nie. Każde konto założone przed {launchDate} zachowuje plan Trener za darmo do {founderFreeUntil} – czyli trwający sezon 26/27 w całości. Nie musisz nic robić, niczego klikać ani zapisywać danych do płatności. Potem obowiązuje Cię stała cena założycielska: 59 € zamiast 79 € za Trener, 109 € zamiast 149 € za Pro, jako subskrypcja sezonowa bez wideo."
+          "answer": "Nie. Każde konto założone przed {launchDate} zachowuje plan Trener za darmo do {founderFreeUntil} – czyli trwający sezon 26/27 w całości. Nie musisz nic robić, niczego klikać ani zapisywać danych do płatności. Potem obowiązuje Cię stała cena założycielska: 59 € zamiast 99 € za Trener, 109 € zamiast 149 € za Pro, jako subskrypcja sezonowa bez wideo."
         },
         {
           "question": "Co stanie się 30 czerwca 2027 z kontem sprzed 2027 roku?",
@@ -2924,7 +2924,7 @@
         },
         {
           "question": "Sezon czy miesięcznie – jaka jest różnica?",
-          "answer": "Sezon trwa od 1 lipca do 30 czerwca, odnawia się co roku 1 lipca i można go wypowiedzieć na koniec sezonu. Jest tańszy – Trener 79 € zamiast 118,80 €, Pro 149 € zamiast 178,80 € – i tylko w sezonie obowiązuje cena pakietowa obok poziomu wideo oraz cena założycielska. Subskrypcja miesięczna odnawia się co miesiąc i można ją wypowiedzieć co miesiąc, ale bez rabatów. Aplikacja i wideo zawsze rozliczane są w tym samym rytmie."
+          "answer": "Sezon trwa od 1 lipca do 30 czerwca, odnawia się co roku 1 lipca i można go wypowiedzieć na koniec sezonu. Jest tańszy – Trener 99 € zamiast 118,80 €, Pro 149 € zamiast 178,80 € – i tylko w sezonie obowiązuje cena pakietowa obok poziomu wideo oraz cena założycielska. Subskrypcja miesięczna odnawia się co miesiąc i można ją wypowiedzieć co miesiąc, ale bez rabatów. Aplikacja i wideo zawsze rozliczane są w tym samym rytmie."
         },
         {
           "question": "Dołączam w trakcie sezonu – ile płacę?",
@@ -3036,7 +3036,7 @@
         },
         {
           "label": "Cena",
-          "value": "Baza bezpłatna na zawsze – poziomy aplikacji od 79 €, poziomy wideo od 149 € za sezon (ceny końcowe)"
+          "value": "Baza bezpłatna na zawsze – poziomy aplikacji od 99 €, poziomy wideo od 149 € za sezon (ceny końcowe)"
         },
         {
           "label": "Twórca",
@@ -3121,7 +3121,7 @@
         },
         {
           "question": "Czy Statix jest bezpłatny?",
-          "answer": "Tak, na poziomie Baza: pozostaje na stałe na 0 €. Zarejestruj się na {appUrl} i zarejestruj swój pierwszy mecz bez karty kredytowej. Trener kosztuje 79 € za sezon, a Pro 149 €; kto nagrywa mecze, dokłada poziom wideo od 149 € za sezon – dla wszystkich drużyn, w których jest trenerem głównym. Konta założone przed 1 stycznia 2027 zachowują plan Trener za darmo przez cały sezon 26/27, czyli do 30 czerwca 2027, a potem cenę założycielską."
+          "answer": "Tak, na poziomie Baza: pozostaje na stałe na 0 €. Zarejestruj się na {appUrl} i zarejestruj swój pierwszy mecz bez karty kredytowej. Trener kosztuje 99 € za sezon, a Pro 149 €; kto nagrywa mecze, dokłada poziom wideo od 149 € za sezon – dla wszystkich drużyn, w których jest trenerem głównym. Konta założone przed 1 stycznia 2027 zachowują plan Trener za darmo przez cały sezon 26/27, czyli do 30 czerwca 2027, a potem cenę założycielską."
         },
         {
           "question": "Jak mogę wypróbować Statix?",
