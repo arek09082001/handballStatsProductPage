@@ -20,8 +20,29 @@ export interface PlanSelection {
 export const DEFAULT_SELECTION: PlanSelection = {
   app: 'trainer',
   video: 'none',
-  cadence: 'season',
+  cadence: 'month',
 };
+
+const MONTHS_PER_SEASON = 12;
+
+/** Rounded UP: a share per month must never read lower than what is charged. */
+export function monthlyShare(seasonCents: number): number {
+  return Math.ceil(seasonCents / MONTHS_PER_SEASON);
+}
+
+/**
+ * What a full season saves against twelve monthly payments, in percent.
+ * Rounded DOWN for the same reason; `null` when nothing is saved.
+ */
+export function savingPercent(
+  monthCents: number,
+  seasonCents: number,
+): number | null {
+  const year = monthCents * MONTHS_PER_SEASON;
+  if (year <= 0) return null;
+  const percent = Math.floor(((year - seasonCents) * 100) / year);
+  return percent > 0 ? percent : null;
+}
 
 /** Which season price of an app tier applies. */
 export type AppVariant = 'standard' | 'pack';
@@ -121,6 +142,20 @@ export function quotePlan(selection: PlanSelection, sheet: PriceSheet): PlanQuot
       : null;
 
   return { lines, free: lines.length === 0, recurring, today, founder };
+}
+
+/**
+ * What the season saves on THIS selection against twelve monthly payments;
+ * `null` when nothing paid is selected or nothing is saved.
+ */
+export function seasonSaving(
+  selection: PlanSelection,
+  sheet: PriceSheet,
+): { amount: number; percent: number | null } | null {
+  const month = quotePlan({ ...selection, cadence: 'month' }, sheet).recurring;
+  const season = quotePlan({ ...selection, cadence: 'season' }, sheet).recurring;
+  const amount = month * MONTHS_PER_SEASON - season;
+  return amount > 0 ? { amount, percent: savingPercent(month, season) } : null;
 }
 
 /**

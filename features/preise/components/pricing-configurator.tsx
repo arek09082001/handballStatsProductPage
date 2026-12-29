@@ -22,7 +22,10 @@ import {
 } from '../data/price-sheet';
 import {
   DEFAULT_SELECTION,
+  monthlyShare,
   quotePlan,
+  savingPercent,
+  seasonSaving,
   type PlanSelection,
 } from '../data/plan-selection';
 import { useCheckoutGate } from '../data/use-checkout-gate';
@@ -39,7 +42,7 @@ interface TierCopy {
   recommended?: boolean;
 }
 
-const CADENCES: readonly Cadence[] = ['season', 'month'];
+const CADENCES: readonly Cadence[] = ['month', 'season'];
 
 /** One numbered step of the configurator, headed by a magnet like a play on the board. */
 function ConfiguratorStep({
@@ -86,6 +89,9 @@ function ConfiguratorStep({
  * cadence changes every figure below it and the video choice changes the app's
  * figure (the package price), never the other way round.
  *
+ * It opens on the MONTH, the smallest amount, with the season's saving on the
+ * switch and on every card (decided 2026-12-29).
+ *
  * Every figure comes from the app's price list (`sheet`); nothing here knows a
  * price. The summary beside it is sticky from `lg`, and on a phone a slim bar
  * pinned to the bottom of the viewport carries the running total down to it,
@@ -98,10 +104,7 @@ export default function PricingConfigurator({ sheet }: { sheet: PriceSheet }) {
   const gate = useCheckoutGate(sheet);
 
   const seasonOpen = sheet.season.purchaseOpen;
-  const [selection, setSelection] = useState<PlanSelection>(() => ({
-    ...DEFAULT_SELECTION,
-    cadence: seasonOpen ? 'season' : 'month',
-  }));
+  const [selection, setSelection] = useState<PlanSelection>(DEFAULT_SELECTION);
   const quote = useMemo(() => quotePlan(selection, sheet), [selection, sheet]);
   const season = selection.cadence === 'season';
 
@@ -143,31 +146,64 @@ export default function PricingConfigurator({ sheet }: { sheet: PriceSheet }) {
 
   const unit = season ? t('price.perSeason') : t('price.perMonth');
   const withVideo = selection.video !== 'none';
+  const saving = seasonSaving(selection, sheet);
+
+  /**
+   * The big figure is always per month. On a season it is the season's share,
+   * so the total that is actually charged stands right below it.
+   */
+  const figure = (monthCents: number, seasonCents: number, listCents?: number) => {
+    const percent = savingPercent(monthCents, seasonCents);
+    const total = format.euro(seasonCents);
+    if (!season) {
+      return {
+        amount: format.euro(monthCents),
+        unit: t('price.perMonth'),
+        note: t('price.monthlyCancel'),
+        saving:
+          seasonOpen && percent !== null
+            ? t('price.seasonOffer', { price: total, percent })
+            : null,
+      };
+    }
+    return {
+      amount: format.euro(monthlyShare(seasonCents)),
+      unit: t('price.perMonth'),
+      note: (
+        <strong className='font-bold text-chalk'>
+          {listCents === undefined
+            ? t('price.seasonTotal', { price: total })
+            : t.rich('price.seasonPack', {
+                price: total,
+                instead: format.euro(listCents),
+                strike: (chunks) => (
+                  <s className='font-normal text-chalk/65'>{chunks}</s>
+                ),
+              })}
+        </strong>
+      ),
+      saving: [
+        listCents === undefined ? null : t('price.pack'),
+        percent === null ? null : t('price.seasonSaving', { percent }),
+      ]
+        .filter(Boolean)
+        .join(' · '),
+    };
+  };
 
   const appFigure = (id: AppTierId) => {
     if (id === 'basis') {
-      return { amount: format.euro(0), unit: t('price.forever'), note: null };
+      return { amount: format.euro(0), unit: t('price.forever') };
     }
     const prices = sheet.app[id];
-    if (!season) {
-      return { amount: format.euro(prices.month), unit, note: null };
-    }
-    if (withVideo) {
-      return {
-        amount: format.euro(prices.pack.season),
-        unit,
-        note: t.rich('price.packNote', {
-          instead: format.euro(prices.standard.season),
-          strike: (chunks) => <s className='text-chalk/55'>{chunks}</s>,
-        }),
-      };
-    }
-    return { amount: format.euro(prices.standard.season), unit, note: null };
+    return withVideo
+      ? figure(prices.month, prices.pack.season, prices.standard.season)
+      : figure(prices.month, prices.standard.season);
   };
 
   const videoFigure = (id: VideoTierId) => {
     if (id === 'none') {
-      return { amount: format.euro(0), unit: '', note: t('video.noneNote') };
+      return { amount: format.euro(0), unit: '', extra: t('video.noneNote') };
     }
     const prices = sheet.video[id];
     const credits = prices.credits[selection.cadence];
@@ -178,9 +214,8 @@ export default function PricingConfigurator({ sheet }: { sheet: PriceSheet }) {
           ? t('video.creditsSeason', { credits })
           : t('video.creditsMonth', { credits });
     return {
-      amount: format.euro(season ? prices.season : prices.month),
-      unit,
-      note: `${t('video.storage', { gb: prices.storageGb })} · ${creditsText}`,
+      ...figure(prices.month, prices.season),
+      extra: `${t('video.storage', { gb: prices.storageGb })} · ${creditsText}`,
     };
   };
 
@@ -246,6 +281,13 @@ export default function PricingConfigurator({ sheet }: { sheet: PriceSheet }) {
                       )}>
                       <span className='font-display text-base font-bold tracking-tight'>
                         {t(`cadence.${cadence}`)}
+                        {cadence === 'season' &&
+                        seasonOpen &&
+                        saving?.percent != null ? (
+                          <span className='ml-2 inline-block rounded-full bg-chalk px-2 align-[1px] font-sans text-[13px] font-bold leading-5 tracking-normal tabular-nums text-[hsl(142_72%_20%)]'>
+                            {t('cadence.save', { percent: saving.percent })}
+                          </span>
+                        ) : null}
                       </span>
                       <span
                         className={cn(
@@ -283,9 +325,7 @@ export default function PricingConfigurator({ sheet }: { sheet: PriceSheet }) {
                       radio={appRadio(id, index)}
                       name={tier.name}
                       audience={tier.audience}
-                      amount={figure.amount}
-                      unit={figure.unit}
-                      note={figure.note}
+                      {...figure}
                       highlights={tier.highlights}
                       recommendedLabel={
                         tier.recommended ? t('recommended') : undefined
@@ -314,9 +354,7 @@ export default function PricingConfigurator({ sheet }: { sheet: PriceSheet }) {
                       radio={videoRadio(id, index)}
                       name={tier.name}
                       audience={tier.audience}
-                      amount={figure.amount}
-                      unit={figure.unit}
-                      note={figure.note}
+                      {...figure}
                       highlights={tier.highlights}
                     />
                   );
@@ -412,6 +450,14 @@ export default function PricingConfigurator({ sheet }: { sheet: PriceSheet }) {
               format={format}
               appName={appName}
               videoName={videoName}
+              seasonOffer={
+                seasonOpen && saving
+                  ? {
+                      amount: saving.amount,
+                      onSwitch: () => setCadence('season'),
+                    }
+                  : undefined
+              }
             />
           </aside>
         </div>

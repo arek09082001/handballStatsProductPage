@@ -16,8 +16,8 @@ import { usePricingLabels } from '../data/use-pricing-labels';
  * A price rise on a free tool is a trust event, and trust is not restored by a
  * feature grid. It is restored by naming the reason (the bill grows with every
  * squad), the limit (this cannot be carried privately) and the promise that
- * follows from it (the core stays free). Deliberately short — the numbers are
- * two bands further down.
+ * follows from it (the core stays free). Deliberately short, and
+ * after the numbers.
  * @returns A JSX element rendering the operator's note on the paper ground.
  */
 export default function PricingWhy() {

@@ -2269,7 +2269,7 @@
       "kicker": "Preise & Kosten",
       "titleLead": "Preise für die Handball-Statistik-App",
       "titleBrand": "Statix",
-      "lede": "Statix ist ein Produkt mit zwei Reglern: der App-Stufe – Basis bleibt dauerhaft kostenlos, Trainer kostet 79 €, Pro 149 € je Saison – und, wenn ihr filmt, einer Video-Stufe für alle Mannschaften, in denen du Cheftrainer bist. Buchbar seit dem {launchDate}. Konten, die vorher angelegt wurden, behalten den Trainer-Plan kostenlos bis zum {founderFreeUntil}.",
+      "lede": "Statix ist ein Produkt mit zwei Reglern: der App-Stufe – Basis bleibt dauerhaft kostenlos, Trainer kostet 9,90 €, Pro 14,90 € im Monat, mit der Saison weniger – und, wenn ihr filmt, einer Video-Stufe für alle Mannschaften, in denen du Cheftrainer bist. Buchbar seit dem {launchDate}. Konten, die vorher angelegt wurden, behalten den Trainer-Plan kostenlos bis zum {founderFreeUntil}.",
       "ctaPrimary": "Jetzt kostenlos registrieren",
       "ctaSecondary": "Live-Demo ohne Account",
       "configureLink": "Oder gleich deinen Plan zusammenstellen",
@@ -2300,13 +2300,19 @@
         "seasonHint": "1. Juli – 30. Juni",
         "month": "Monatlich",
         "monthHint": "monatlich kündbar",
-        "seasonClosed": "In den letzten drei Monaten der Saison gibt es nur das Monatsabo."
+        "seasonClosed": "In den letzten drei Monaten der Saison gibt es nur das Monatsabo.",
+        "save": "−{percent} %"
       },
       "price": {
         "perSeason": "je Saison",
         "perMonth": "im Monat",
         "forever": "dauerhaft",
-        "packNote": "im Paket – <strike>{instead}</strike> einzeln"
+        "monthlyCancel": "monatlich kündbar",
+        "seasonTotal": "{price} je Saison",
+        "seasonPack": "<strike>{instead}</strike> {price} je Saison",
+        "seasonOffer": "Saison: {price}, {percent} % sparen",
+        "seasonSaving": "{percent} % günstiger als monatlich",
+        "pack": "Paketpreis"
       },
       "app": {
         "title": "App-Stufe",
@@ -2318,7 +2324,7 @@
             "audience": "Für den Trainer einer Mannschaft",
             "highlights": [
               "Live-Erfassung ohne jede Beschneidung",
-              "Terminplan, Kaderkarten und Kasse vollständig",
+              "Terminplan, Kaderkarten und Mannschaftskasse",
               "1 Mannschaft, 20 Spieler:innen, 10 Spiele",
               "4 KI-Analysen und 4 geteilte Berichte im Monat"
             ]
@@ -2328,10 +2334,12 @@
             "name": "Trainer",
             "audience": "Für alle, die nach dem Spiel wirklich auswerten",
             "highlights": [
-              "Jedes Spiel bleibt in voller Tiefe sichtbar",
+              "Alles aus Basis",
               "Heatmaps, xG, Formkurve, Rekorde",
-              "3 Mannschaften mit je 2 Co-Trainern",
+              "Jedes Spiel bleibt in voller Tiefe sichtbar",
+              "Mannschaftskasse: Die KI liest eure Belege aus",
               "Gegner-Scouting, PDF-Bericht, Sponsoren im Ticker",
+              "3 Mannschaften mit je 2 Co-Trainern",
               "20 KI-Analysen und 30 geteilte Berichte im Monat"
             ],
             "recommended": true
@@ -2424,7 +2432,12 @@
         "register": "Kostenlos registrieren",
         "previewBadge": "Vorschau der Kasse",
         "mobileToday": "heute",
-        "jump": "Übersicht"
+        "jump": "Übersicht",
+        "nudge": {
+          "month": "Mit der Saison sparst du {amount} im Jahr.",
+          "season": "Du sparst {amount} im Jahr gegenüber monatlich.",
+          "switch": "Saison wählen"
+        }
       }
     },
     "founder": {
@@ -2606,6 +2619,13 @@
               "label": "Strafenkatalog und Mannschaftskasse",
               "hint": "inklusive Konto jeder Spielerin",
               "basis": true,
+              "trainer": true,
+              "pro": true
+            },
+            {
+              "label": "Belege per KI auslesen",
+              "hint": "Foto oder PDF; Betrag, Datum und Zweck werden vorgeschlagen",
+              "basis": false,
               "trainer": true,
               "pro": true
             },
@@ -2811,7 +2831,8 @@
           }
         ]
       },
-      "videoSoon": "Laufwege, Heatmaps, Distanzen und Ballerkennung aus dem Bild sind noch in Arbeit und nicht Teil der buchbaren Stufen – auf Anfrage."
+      "videoSoon": "Laufwege, Heatmaps, Distanzen und Ballerkennung aus dem Bild sind noch in Arbeit und nicht Teil der buchbaren Stufen – auf Anfrage.",
+      "priceLabel": "Preis im Monat"
     },
     "club": {
       "kicker": "Für die Vereinskasse",
@@ -2839,7 +2860,7 @@
           "aspect": "Kosten",
           "paper": "Ein Block, ein Stift",
           "excel": "Meist schon vorhanden",
-          "statix": "0 € oder 79 € je Saison"
+          "statix": "0 € oder ab 9,90 € im Monat"
         },
         {
           "aspect": "Während des Spiels",
@@ -2883,7 +2904,7 @@
       "items": [
         {
           "question": "Was kostet Statix?",
-          "answer": "Seit dem {launchDate} gibt es zwei Regler: die App-Stufe – Basis bleibt dauerhaft kostenlos, Trainer kostet 79 € je Saison oder 9,90 € im Monat, Pro 149 € je Saison oder 14,90 € im Monat – und, wenn ihr filmt, eine Video-Stufe für alle Mannschaften, in denen du Cheftrainer bist (Speicher und Credits teilen sie sich): Video Basis 149 €, Video Team 399 € je Saison (14,90 € bzw. 39,90 € im Monat); Video Analyse mit Laufwegen und Ballerkennung ist noch in Arbeit und auf Anfrage. Neben einer Video-Stufe kostet die App-Stufe in der Saison nur den Paketpreis: Trainer 39 €, Pro 75 €. Alle Preise sind Endpreise."
+          "answer": "Seit dem {launchDate} gibt es zwei Regler: die App-Stufe – Basis bleibt dauerhaft kostenlos, Trainer kostet 9,90 € im Monat oder 79 € je Saison, Pro 14,90 € im Monat oder 149 € je Saison – und, wenn ihr filmt, eine Video-Stufe für alle Mannschaften, in denen du Cheftrainer bist (Speicher und Credits teilen sie sich): Video Basis 149 €, Video Team 399 € je Saison (14,90 € bzw. 39,90 € im Monat); Video Analyse mit Laufwegen und Ballerkennung ist noch in Arbeit und auf Anfrage. Neben einer Video-Stufe kostet die App-Stufe in der Saison nur den Paketpreis: Trainer 39 €, Pro 75 €. Alle Preise sind Endpreise."
         },
         {
           "question": "Ich habe mein Konto vor 2027 angelegt – muss ich jetzt zahlen?",
@@ -2899,7 +2920,7 @@
         },
         {
           "question": "Was bleibt kostenlos?",
-          "answer": "Die ganze Live-Erfassung, der komplette Terminplan mit Zu- und Absagen, Abwesenheiten und Kalenderabo, die Kaderkarten mit HPI, Tiers und Stickern, Strafenkatalog und Mannschaftskasse, der öffentliche Live-Ticker und die Auswertung deiner Spiele. Begrenzt sind in der Basis eine Mannschaft, 20 Spieler:innen, 10 gespeicherte Spiele, die letzten fünf Spiele in voller Tiefe, 3 Turniere sowie vier KI-Analysen und vier geteilte Berichte im Monat."
+          "answer": "Die ganze Live-Erfassung, der komplette Terminplan mit Zu- und Absagen, Abwesenheiten und Kalenderabo, die Kaderkarten mit HPI, Tiers und Stickern, Strafenkatalog und Mannschaftskasse, der öffentliche Live-Ticker und die Auswertung deiner Spiele. Das Auslesen von Belegen per KI gehört zu Trainer. Begrenzt sind in der Basis eine Mannschaft, 20 Spieler:innen, 10 gespeicherte Spiele, die letzten fünf Spiele in voller Tiefe, 3 Turniere sowie vier KI-Analysen und vier geteilte Berichte im Monat."
         },
         {
           "question": "Saison oder monatlich – was ist der Unterschied?",

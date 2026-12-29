@@ -19,15 +19,14 @@ import { usePricingLabels } from '../data/use-pricing-labels';
  * purchase: the visitor puts a plan together here and the buy button hands
  * over to the app (login or registration, then Stripe).
  *
- * The section order follows the questions a coach arrives with, in the order a
- * price announcement creates them: why is there a price at all, what does my
- * plan cost (the configurator), what happens to the account I already have,
- * what exactly is in each tier, what does a club pay — then the honest
- * comparison against the Zettel, the FAQ and the demo.
+ * Prices come first: whoever opens this page wants the figure, so the
+ * configurator follows the hero directly, then what exactly is in each tier.
+ * After that the smaller questions: the account somebody already has, what a
+ * club pays, why there is a price at all — then the honest comparison against
+ * the Zettel, the FAQ and the demo.
  *
- * Ground rhythm alternates court → paper throughout (see DESIGN.md), with the
- * configurator on the dark court as the page's scoreboard and the founder
- * guarantee on paper as the note pinned next to it.
+ * Hero and configurator share the dark court as one scoreboard unit (the
+ * exception DESIGN.md allows); everything below stands on paper.
  *
  * `sheet` is the app's price list, read on the server (or its static
  * fallback); every figure the page computes with comes from it.
@@ -47,11 +46,11 @@ export default function PreisePage({ sheet }: { sheet: PriceSheet }) {
   return (
     <div className='flex w-full flex-col items-center justify-center bg-paper'>
       <PricingHeader />
-      <PricingWhy />
       <PricingConfigurator sheet={sheet} />
-      <PricingFounder sheet={sheet} />
       <PricingCompare sheet={sheet} />
+      <PricingFounder sheet={sheet} />
       <PricingClub />
+      <PricingWhy />
       <PricingAlternative />
       <TestimonialQuote index={0} />
       <BoardFaq

@@ -2269,7 +2269,7 @@
       "kicker": "Pricing & costs",
       "titleLead": "Pricing for the handball statistics app",
       "titleBrand": "Statix",
-      "lede": "Statix is one product with two dials: the app tier – Basic stays free forever, Coach costs €79 and Pro €149 per season – and, if you film, a video tier for every team you lead as head coach. Bookable since {launchDate}. Accounts created before then keep the Coach plan free until {founderFreeUntil}.",
+      "lede": "Statix is one product with two dials: the app tier – Basic stays free forever, Coach costs €9.90 and Pro €14.90 per month, less with a season – and, if you film, a video tier for every team you lead as head coach. Bookable since {launchDate}. Accounts created before then keep the Coach plan free until {founderFreeUntil}.",
       "ctaPrimary": "Register free now",
       "ctaSecondary": "Live demo, no account",
       "configureLink": "Or put your plan together right away",
@@ -2300,13 +2300,19 @@
         "seasonHint": "1 July – 30 June",
         "month": "Monthly",
         "monthHint": "cancel monthly",
-        "seasonClosed": "In the last three months of the season only the monthly subscription is available."
+        "seasonClosed": "In the last three months of the season only the monthly subscription is available.",
+        "save": "−{percent}%"
       },
       "price": {
         "perSeason": "per season",
         "perMonth": "per month",
         "forever": "forever",
-        "packNote": "bundled – <strike>{instead}</strike> on its own"
+        "monthlyCancel": "cancel any month",
+        "seasonTotal": "{price} per season",
+        "seasonPack": "<strike>{instead}</strike> {price} per season",
+        "seasonOffer": "Season: {price}, save {percent}%",
+        "seasonSaving": "{percent}% less than monthly",
+        "pack": "Bundle price"
       },
       "app": {
         "title": "App tier",
@@ -2318,7 +2324,7 @@
             "audience": "For the coach of one team",
             "highlights": [
               "Live recording without any restriction",
-              "Schedule, squad cards and team kitty in full",
+              "Schedule, squad cards and team kitty",
               "1 team, 20 players, 10 matches",
               "4 AI analyses and 4 shared reports per month"
             ]
@@ -2328,10 +2334,12 @@
             "name": "Coach",
             "audience": "For everyone who really analyses after the match",
             "highlights": [
-              "Every match stays visible in full depth",
+              "Everything in Basic",
               "Heatmaps, xG, form curve, records",
-              "3 teams with 2 assistant coaches each",
+              "Every match stays visible in full depth",
+              "Team kitty: AI reads your receipts",
               "Opponent scouting, PDF report, sponsors in the ticker",
+              "3 teams with 2 assistant coaches each",
               "20 AI analyses and 30 shared reports per month"
             ],
             "recommended": true
@@ -2424,7 +2432,12 @@
         "register": "Register for free",
         "previewBadge": "Checkout preview",
         "mobileToday": "today",
-        "jump": "Summary"
+        "jump": "Summary",
+        "nudge": {
+          "month": "With the season you save {amount} a year.",
+          "season": "You save {amount} a year compared with monthly.",
+          "switch": "Choose season"
+        }
       }
     },
     "founder": {
@@ -2606,6 +2619,13 @@
               "label": "Fine catalogue and team kitty",
               "hint": "including each player’s own account",
               "basis": true,
+              "trainer": true,
+              "pro": true
+            },
+            {
+              "label": "Read receipts with AI",
+              "hint": "photo or PDF; amount, date and purpose are suggested",
+              "basis": false,
               "trainer": true,
               "pro": true
             },
@@ -2811,7 +2831,8 @@
           }
         ]
       },
-      "videoSoon": "Player tracks, heatmaps, distances and ball detection from the footage are still in progress and not part of the bookable tiers – on request."
+      "videoSoon": "Player tracks, heatmaps, distances and ball detection from the footage are still in progress and not part of the bookable tiers – on request.",
+      "priceLabel": "Price per month"
     },
     "club": {
       "kicker": "For the club treasury",
@@ -2839,7 +2860,7 @@
           "aspect": "Cost",
           "paper": "A pad and a pen",
           "excel": "Usually already there",
-          "statix": "€0 or €79 per season"
+          "statix": "€0 or from €9.90 per month"
         },
         {
           "aspect": "During the match",
@@ -2883,7 +2904,7 @@
       "items": [
         {
           "question": "What does Statix cost?",
-          "answer": "Since {launchDate} there are two dials: the app tier – Basic stays free forever, Coach costs €79 per season or €9.90 per month, Pro €149 per season or €14.90 per month – and, if you film, a video tier for every team you lead as head coach (they share storage and credits): Video Basic €149, Video Team €399 per season (€14.90 and €39.90 per month); Video Analysis with running paths and ball detection is still in progress and available on request. Next to a video tier the app tier costs only the bundle price on a season: Coach €39, Pro €75. All prices are end prices."
+          "answer": "Since {launchDate} there are two dials: the app tier – Basic stays free forever, Coach costs €9.90 per month or €79 per season, Pro €14.90 per month or €149 per season – and, if you film, a video tier for every team you lead as head coach (they share storage and credits): Video Basic €149, Video Team €399 per season (€14.90 and €39.90 per month); Video Analysis with running paths and ball detection is still in progress and available on request. Next to a video tier the app tier costs only the bundle price on a season: Coach €39, Pro €75. All prices are end prices."
         },
         {
           "question": "I created my account before 2027 – do I have to pay now?",
@@ -2899,7 +2920,7 @@
         },
         {
           "question": "What stays free?",
-          "answer": "All of live recording, the complete schedule with RSVPs, absences and calendar subscription, the squad cards with HPI, tiers and stickers, the fine catalogue and team kitty, the public live ticker and the analysis of your matches. Basic is limited to one team, 20 players, 10 saved matches, the last five matches in full depth, 3 tournaments and four AI analyses and four shared reports per month."
+          "answer": "All of live recording, the complete schedule with RSVPs, absences and calendar subscription, the squad cards with HPI, tiers and stickers, the fine catalogue and team kitty, the public live ticker and the analysis of your matches. Reading receipts with AI is part of Coach. Basic is limited to one team, 20 players, 10 saved matches, the last five matches in full depth, 3 tournaments and four AI analyses and four shared reports per month."
         },
         {
           "question": "Season or monthly – what is the difference?",

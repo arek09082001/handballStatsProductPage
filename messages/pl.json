@@ -2269,7 +2269,7 @@
       "kicker": "Ceny i koszty",
       "titleLead": "Ceny aplikacji do statystyk piłki ręcznej",
       "titleBrand": "Statix",
-      "lede": "Statix to jeden produkt z dwoma suwakami: poziom aplikacji – Baza pozostaje bezpłatna na zawsze, Trener kosztuje 79 €, a Pro 149 € za sezon – oraz, jeśli nagrywacie mecze, poziom wideo dla wszystkich drużyn, w których jesteś trenerem głównym. Do wykupienia od {launchDate}. Konta założone wcześniej zachowują plan Trener za darmo do {founderFreeUntil}.",
+      "lede": "Statix to jeden produkt z dwoma suwakami: poziom aplikacji – Baza pozostaje bezpłatna na zawsze, Trener kosztuje 9,90 €, a Pro 14,90 € miesięcznie, w sezonie taniej – oraz, jeśli nagrywacie mecze, poziom wideo dla wszystkich drużyn, w których jesteś trenerem głównym. Do wykupienia od {launchDate}. Konta założone wcześniej zachowują plan Trener za darmo do {founderFreeUntil}.",
       "ctaPrimary": "Zarejestruj się za darmo",
       "ctaSecondary": "Demo na żywo bez konta",
       "configureLink": "Albo od razu skomponuj swój plan",
@@ -2300,13 +2300,19 @@
         "seasonHint": "1 lipca – 30 czerwca",
         "month": "Miesięcznie",
         "monthHint": "wypowiedzenie co miesiąc",
-        "seasonClosed": "W ostatnich trzech miesiącach sezonu dostępna jest tylko subskrypcja miesięczna."
+        "seasonClosed": "W ostatnich trzech miesiącach sezonu dostępna jest tylko subskrypcja miesięczna.",
+        "save": "−{percent}%"
       },
       "price": {
         "perSeason": "za sezon",
         "perMonth": "miesięcznie",
         "forever": "na zawsze",
-        "packNote": "w pakiecie – <strike>{instead}</strike> osobno"
+        "monthlyCancel": "wypowiedzenie co miesiąc",
+        "seasonTotal": "{price} za sezon",
+        "seasonPack": "<strike>{instead}</strike> {price} za sezon",
+        "seasonOffer": "Sezon: {price}, {percent}% taniej",
+        "seasonSaving": "{percent}% taniej niż miesięcznie",
+        "pack": "Cena pakietowa"
       },
       "app": {
         "title": "Poziom aplikacji",
@@ -2318,7 +2324,7 @@
             "audience": "Dla trenera jednej drużyny",
             "highlights": [
               "Rejestrowanie na żywo bez żadnych ograniczeń",
-              "Terminarz, karty kadry i kasa w całości",
+              "Terminarz, karty kadry i kasa drużyny",
               "1 drużyna, 20 zawodniczek i zawodników, 10 meczów",
               "4 analizy AI i 4 udostępnione raporty miesięcznie"
             ]
@@ -2328,10 +2334,12 @@
             "name": "Trener",
             "audience": "Dla wszystkich, którzy naprawdę analizują po meczu",
             "highlights": [
-              "Każdy mecz pozostaje widoczny w pełnej głębi",
+              "Wszystko z planu Baza",
               "Mapy ciepła, xG, krzywa formy, rekordy",
-              "3 drużyny, po 2 asystentów każda",
+              "Każdy mecz pozostaje widoczny w pełnej głębi",
+              "Kasa drużyny: AI odczytuje paragony",
               "Scouting rywala, raport PDF, sponsorzy w relacji",
+              "3 drużyny, po 2 asystentów każda",
               "20 analiz AI i 30 udostępnionych raportów miesięcznie"
             ],
             "recommended": true
@@ -2424,7 +2432,12 @@
         "register": "Zarejestruj się za darmo",
         "previewBadge": "Podgląd płatności",
         "mobileToday": "dziś",
-        "jump": "Podsumowanie"
+        "jump": "Podsumowanie",
+        "nudge": {
+          "month": "Z sezonem oszczędzasz {amount} rocznie.",
+          "season": "Oszczędzasz {amount} rocznie w porównaniu z płatnością miesięczną.",
+          "switch": "Wybierz sezon"
+        }
       }
     },
     "founder": {
@@ -2606,6 +2619,13 @@
               "label": "Katalog kar i kasa drużyny",
               "hint": "z kontem każdej zawodniczki",
               "basis": true,
+              "trainer": true,
+              "pro": true
+            },
+            {
+              "label": "Odczytywanie paragonów przez AI",
+              "hint": "zdjęcie lub PDF; proponuje kwotę, datę i cel",
+              "basis": false,
               "trainer": true,
               "pro": true
             },
@@ -2811,7 +2831,8 @@
           }
         ]
       },
-      "videoSoon": "Ścieżki ruchu, mapy cieplne, dystanse i wykrywanie piłki są jeszcze w przygotowaniu i nie wchodzą w skład dostępnych poziomów – na zapytanie."
+      "videoSoon": "Ścieżki ruchu, mapy cieplne, dystanse i wykrywanie piłki są jeszcze w przygotowaniu i nie wchodzą w skład dostępnych poziomów – na zapytanie.",
+      "priceLabel": "Cena miesięcznie"
     },
     "club": {
       "kicker": "Dla klubowej kasy",
@@ -2839,7 +2860,7 @@
           "aspect": "Koszt",
           "paper": "Blok i długopis",
           "excel": "Zwykle już jest",
-          "statix": "0 € albo 79 € za sezon"
+          "statix": "0 € albo od 9,90 € miesięcznie"
         },
         {
           "aspect": "W trakcie meczu",
@@ -2883,7 +2904,7 @@
       "items": [
         {
           "question": "Ile kosztuje Statix?",
-          "answer": "Od {launchDate} są dwa suwaki: poziom aplikacji – Baza pozostaje bezpłatna na zawsze, Trener kosztuje 79 € za sezon lub 9,90 € miesięcznie, Pro 149 € za sezon lub 14,90 € miesięcznie – oraz, jeśli nagrywacie mecze, poziom wideo dla wszystkich drużyn, w których jesteś trenerem głównym (dzielą się miejscem i kredytami): Wideo Baza 149 €, Wideo Drużyna 399 € za sezon (14,90 € i 39,90 € miesięcznie); Wideo Analiza z trasami biegu i wykrywaniem piłki jest jeszcze w przygotowaniu i dostępna na zapytanie. Obok poziomu wideo poziom aplikacji kosztuje w sezonie tylko cenę pakietową: Trener 39 €, Pro 75 €. Wszystkie ceny są cenami końcowymi."
+          "answer": "Od {launchDate} są dwa suwaki: poziom aplikacji – Baza pozostaje bezpłatna na zawsze, Trener kosztuje 9,90 € miesięcznie lub 79 € za sezon, Pro 14,90 € miesięcznie lub 149 € za sezon – oraz, jeśli nagrywacie mecze, poziom wideo dla wszystkich drużyn, w których jesteś trenerem głównym (dzielą się miejscem i kredytami): Wideo Baza 149 €, Wideo Drużyna 399 € za sezon (14,90 € i 39,90 € miesięcznie); Wideo Analiza z trasami biegu i wykrywaniem piłki jest jeszcze w przygotowaniu i dostępna na zapytanie. Obok poziomu wideo poziom aplikacji kosztuje w sezonie tylko cenę pakietową: Trener 39 €, Pro 75 €. Wszystkie ceny są cenami końcowymi."
         },
         {
           "question": "Moje konto powstało przed 2027 rokiem – czy muszę teraz płacić?",
@@ -2899,7 +2920,7 @@
         },
         {
           "question": "Co pozostaje bezpłatne?",
-          "answer": "Całe rejestrowanie na żywo, pełny terminarz z potwierdzeniami i nieobecnościami, subskrypcja kalendarza, karty kadry z HPI, tierami i naklejkami, katalog kar i kasa drużyny, publiczna relacja na żywo i analiza Twoich meczów. W planie Baza limitowane są: jedna drużyna, 20 zawodniczek i zawodników, 10 zapisanych meczów, ostatnie pięć meczów w pełnej głębi, 3 turnieje oraz cztery analizy AI i cztery udostępnione raporty miesięcznie."
+          "answer": "Całe rejestrowanie na żywo, pełny terminarz z potwierdzeniami i nieobecnościami, subskrypcja kalendarza, karty kadry z HPI, tierami i naklejkami, katalog kar i kasa drużyny, publiczna relacja na żywo i analiza Twoich meczów. Odczytywanie paragonów przez AI należy do planu Trener. W planie Baza limitowane są: jedna drużyna, 20 zawodniczek i zawodników, 10 zapisanych meczów, ostatnie pięć meczów w pełnej głębi, 3 turnieje oraz cztery analizy AI i cztery udostępnione raporty miesięcznie."
         },
         {
           "question": "Sezon czy miesięcznie – jaka jest różnica?",

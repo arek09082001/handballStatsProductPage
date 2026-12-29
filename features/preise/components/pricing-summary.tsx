@@ -29,6 +29,8 @@ interface PricingSummaryProps {
   format: PriceFormat;
   appName: (id: PlanSelection['app']) => string;
   videoName: (id: PlanSelection['video']) => string;
+  /** What the season saves on this selection, and the way there. */
+  seasonOffer?: { amount: number; onSwitch: () => void };
 }
 
 /**
@@ -55,6 +57,7 @@ export default function PricingSummary({
   format,
   appName,
   videoName,
+  seasonOffer,
 }: PricingSummaryProps) {
   const t = useTranslations('pricingPage.configurator');
   const labels = usePricingLabels();
@@ -137,6 +140,25 @@ export default function PricingSummary({
             </div>
           ))}
         </dl>
+
+        {/* Same height in both cadences. */}
+        {seasonOffer ? (
+          <div className='mt-4 flex min-h-[5.5rem] flex-col justify-center rounded-lg bg-success/10 px-3 py-2 text-[14px] leading-5 text-ink'>
+            <p>
+              {t(season ? 'summary.nudge.season' : 'summary.nudge.month', {
+                amount: format.euro(seasonOffer.amount),
+              })}
+            </p>
+            {!season ? (
+              <button
+                type='button'
+                onClick={seasonOffer.onSwitch}
+                className='-mb-2 inline-flex min-h-11 items-center self-start rounded font-bold text-[hsl(142_72%_20%)] underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/60'>
+                {t('summary.nudge.switch')}
+              </button>
+            ) : null}
+          </div>
+        ) : null}
 
         <div aria-live='polite' className='mt-5'>
           {quote.free ? (
