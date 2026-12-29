@@ -22,9 +22,10 @@ import {
 } from '../data/price-sheet';
 import {
   DEFAULT_SELECTION,
+  freeMonths,
   monthlyShare,
   quotePlan,
-  savingPercent,
+  seasonDiscount,
   seasonSaving,
   type PlanSelection,
 } from '../data/plan-selection';
@@ -147,23 +148,33 @@ export default function PricingConfigurator({ sheet }: { sheet: PriceSheet }) {
   const unit = season ? t('price.perSeason') : t('price.perMonth');
   const withVideo = selection.video !== 'none';
   const saving = seasonSaving(selection, sheet);
+  const discount = seasonDiscount(sheet);
 
   /**
    * The big figure is always per month. On a season it is the season's share,
    * so the total that is actually charged stands right below it.
    */
   const figure = (monthCents: number, seasonCents: number, listCents?: number) => {
-    const percent = savingPercent(monthCents, seasonCents);
+    // The same discount on every card; the package price is its own reason.
+    const months = freeMonths(monthCents, seasonCents);
+    const reason =
+      listCents !== undefined
+        ? t('price.pack')
+        : months !== null
+          ? t('price.seasonFree', { months })
+          : null;
     const total = format.euro(seasonCents);
     if (!season) {
       return {
         amount: format.euro(monthCents),
         unit: t('price.perMonth'),
         note: t('price.monthlyCancel'),
-        saving:
-          seasonOpen && percent !== null
-            ? t('price.seasonOffer', { price: total, percent })
-            : null,
+        saving: seasonOpen ? (
+          <>
+            <span className='block'>{t('price.seasonOffer', { price: total })}</span>
+            {reason}
+          </>
+        ) : null,
       };
     }
     return {
@@ -182,12 +193,7 @@ export default function PricingConfigurator({ sheet }: { sheet: PriceSheet }) {
               })}
         </strong>
       ),
-      saving: [
-        listCents === undefined ? null : t('price.pack'),
-        percent === null ? null : t('price.seasonSaving', { percent }),
-      ]
-        .filter(Boolean)
-        .join(' · '),
+      saving: reason,
     };
   };
 
@@ -283,9 +289,9 @@ export default function PricingConfigurator({ sheet }: { sheet: PriceSheet }) {
                         {t(`cadence.${cadence}`)}
                         {cadence === 'season' &&
                         seasonOpen &&
-                        saving?.percent != null ? (
+                        discount !== null ? (
                           <span className='ml-2 inline-block rounded-full bg-chalk px-2 align-[1px] font-sans text-[13px] font-bold leading-5 tracking-normal tabular-nums text-[hsl(142_72%_20%)]'>
-                            {t('cadence.save', { percent: saving.percent })}
+                            {t('cadence.save', { percent: discount })}
                           </span>
                         ) : null}
                       </span>
@@ -451,9 +457,9 @@ export default function PricingConfigurator({ sheet }: { sheet: PriceSheet }) {
               appName={appName}
               videoName={videoName}
               seasonOffer={
-                seasonOpen && saving
+                seasonOpen && saving !== null
                   ? {
-                      amount: saving.amount,
+                      amount: saving,
                       onSwitch: () => setCadence('season'),
                     }
                   : undefined

@@ -31,8 +31,9 @@ export function monthlyShare(seasonCents: number): number {
 }
 
 /**
- * What a full season saves against twelve monthly payments, in percent.
- * Rounded DOWN for the same reason; `null` when nothing is saved.
+ * What a full season saves against twelve monthly payments, in percent,
+ * rounded to the nearest: ten months instead of twelve is 16.67, so 17.
+ * `null` when nothing is saved.
  */
 export function savingPercent(
   monthCents: number,
@@ -40,8 +41,36 @@ export function savingPercent(
 ): number | null {
   const year = monthCents * MONTHS_PER_SEASON;
   if (year <= 0) return null;
-  const percent = Math.floor(((year - seasonCents) * 100) / year);
+  const percent = Math.round(((year - seasonCents) * 100) / year);
   return percent > 0 ? percent : null;
+}
+
+/** Whole monthly payments the season saves; a started month does not count. */
+export function freeMonths(
+  monthCents: number,
+  seasonCents: number,
+): number | null {
+  if (monthCents <= 0) return null;
+  const months = Math.floor(
+    (monthCents * MONTHS_PER_SEASON - seasonCents) / monthCents,
+  );
+  return months > 0 ? months : null;
+}
+
+/**
+ * The season discount on the switch: ONE figure, whatever is selected. It is
+ * the smallest across all tiers, so it holds for each of them; the package
+ * price is named as a discount of its own.
+ */
+export function seasonDiscount(sheet: PriceSheet): number | null {
+  const pairs = [
+    ...Object.values(sheet.app).map((tier) => [tier.month, tier.standard.season]),
+    ...Object.values(sheet.video).map((tier) => [tier.month, tier.season]),
+  ];
+  return (
+    Math.min(...pairs.map(([month, season]) => savingPercent(month, season) ?? 0)) ||
+    null
+  );
 }
 
 /** Which season price of an app tier applies. */
@@ -145,17 +174,17 @@ export function quotePlan(selection: PlanSelection, sheet: PriceSheet): PlanQuot
 }
 
 /**
- * What the season saves on THIS selection against twelve monthly payments;
+ * What the season saves in cents on THIS selection against twelve monthly payments;
  * `null` when nothing paid is selected or nothing is saved.
  */
 export function seasonSaving(
   selection: PlanSelection,
   sheet: PriceSheet,
-): { amount: number; percent: number | null } | null {
+): number | null {
   const month = quotePlan({ ...selection, cadence: 'month' }, sheet).recurring;
   const season = quotePlan({ ...selection, cadence: 'season' }, sheet).recurring;
   const amount = month * MONTHS_PER_SEASON - season;
-  return amount > 0 ? { amount, percent: savingPercent(month, season) } : null;
+  return amount > 0 ? amount : null;
 }
 
 /**

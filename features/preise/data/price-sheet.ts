@@ -111,7 +111,7 @@ const seasonOnly = (season: number): SeasonPrice => ({ season, rest: null });
 /**
  * The static copy the page renders when the app cannot be reached — at build
  * time in a sandbox, or during an outage. Same figures as the app's catalog on
- * 2026-10-05; deliberately WITHOUT any `rest`, so the "today" line disappears
+ * 2026-12-29; deliberately WITHOUT any `rest`, so the "today" line disappears
  * instead of showing an amount nobody computed.
  */
 export const FALLBACK_PRICE_SHEET: PriceSheet = {
@@ -128,7 +128,7 @@ export const FALLBACK_PRICE_SHEET: PriceSheet = {
   },
   app: {
     trainer: {
-      standard: seasonOnly(7900),
+      standard: seasonOnly(9900),
       pack: seasonOnly(3900),
       founder: seasonOnly(5900),
       month: 990,

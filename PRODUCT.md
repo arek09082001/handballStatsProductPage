@@ -222,7 +222,7 @@ The scope itself:
   clickable early — harmless, because the app refuses anybody not on its
   internal preview list. Everywhere else the action stays registration.
 - **One product, two dials, and the figures are decided.** App tier: Basis 0 €
-  (permanent), Trainer 79 € per season or 9,90 € per month, Pro 149 € per
+  (permanent), Trainer 99 € per season or 9,90 € per month, Pro 149 € per
   season or 14,90 € per month. Video tier, for EVERY team in which the buying
   account is head coach (`team_members.role = 'head_coach'`) — those teams
   share one pool of storage and credits; a team with several head coaches
@@ -263,7 +263,7 @@ The scope itself:
   the 26/27 season, and not a day of the season after it. Nothing is charged
   then, because no card is stored. After that, founders keep a **permanent
   founder price** on a season subscription without video — Trainer 59 €
-  instead of 79 €, Pro 109 € instead of 149 € — for as long as it runs without
+  instead of 99 €, Pro 109 € instead of 149 € — for as long as it runs without
   interruption; it can be taken until 30.9.2027. Do not weaken or quietly drop
   either half. Since 1.1.2027 it is **information for those accounts, never an
   offer**: no countdown, no "register now", and say that new accounts are not

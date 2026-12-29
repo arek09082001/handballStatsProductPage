@@ -2310,8 +2310,8 @@
         "monthlyCancel": "cancel any month",
         "seasonTotal": "{price} per season",
         "seasonPack": "<strike>{instead}</strike> {price} per season",
-        "seasonOffer": "Season: {price}, save {percent}%",
-        "seasonSaving": "{percent}% less than monthly",
+        "seasonOffer": "Season: {price}",
+        "seasonFree": "{months, plural, one {# month free} other {# months free}}",
         "pack": "Bundle price"
       },
       "app": {
@@ -2476,7 +2476,7 @@
         {
           "number": 4,
           "title": "Then a founder price for good",
-          "text": "With a season subscription without video you pay €59 instead of €79 for Coach and €109 instead of €149 for Pro – for as long as the subscription runs without interruption. You can take it out until {founderRedeemUntil}. With video the cheaper bundle price applies anyway."
+          "text": "With a season subscription without video you pay €59 instead of €99 for Coach and €109 instead of €149 for Pro – for as long as the subscription runs without interruption. You can take it out until {founderRedeemUntil}. With video the cheaper bundle price applies anyway."
         }
       ]
     },
@@ -2492,7 +2492,7 @@
       "appHeading": "App tiers",
       "videoHeading": "Video tiers",
       "closing": "The limits never bite mid-match: whether another match fits your quota is checked when you create it, not at half time. A recording that has started always runs to the end and is always saved.",
-      "videoClosing": "With a video tier the app tier costs only the bundle price on a season: Coach €39 instead of €79, Pro €75 instead of €149. Monthly there are no discounts. Compute credits can be topped up from Video Team: 10 credits for €19, 30 credits for €49.",
+      "videoClosing": "With a video tier the app tier costs only the bundle price on a season: Coach €39 instead of €99, Pro €75 instead of €149. Monthly there are no discounts. Compute credits can be topped up from Video Team: 10 credits for €19, 30 credits for €49.",
       "groups": [
         {
           "id": "erfassen",
@@ -2839,7 +2839,7 @@
       "title": "What does Statix cost a club?",
       "description": "The question the committee asks before anyone opens the app.",
       "coachTitle": "One coach, several teams",
-      "coachParagraph1": "That needs no club contract. A Coach account carries three teams – under-18s, women, men, however it is cut at your club – with two assistant coaches each, for €79 per season. That is less than a club licence for the usual organisation apps, and it brings statistics, shot maps and AI along with it. If you film, add a video tier – it covers all three teams, which share its storage and credits.",
+      "coachParagraph1": "That needs no club contract. A Coach account carries three teams – under-18s, women, men, however it is cut at your club – with two assistant coaches each, for €99 per season. That is less than a club licence for the usual organisation apps, and it brings statistics, shot maps and AI along with it. If you film, add a video tier – it covers all three teams, which share its storage and credits.",
       "coachParagraph2": "In a club that can often be paid for entirely: from the Coach tier upwards a sponsor may appear in the public live ticker, and a perimeter-board partner usually covers the amount on their own.",
       "clubTitle": "The whole club: on request",
       "clubParagraph1": "If you want to bring every team under one roof – a club overview, club-wide analysis, player careers across the youth levels – you get the club area. As a guide for your budget: around €390 per season for five teams, staggered by size. Video for the whole club – when its teams have different head coaches – starts at €1,490 per season, with 1 TB of storage and 300 compute credits shared by all teams.",
@@ -2904,11 +2904,11 @@
       "items": [
         {
           "question": "What does Statix cost?",
-          "answer": "Since {launchDate} there are two dials: the app tier – Basic stays free forever, Coach costs €9.90 per month or €79 per season, Pro €14.90 per month or €149 per season – and, if you film, a video tier for every team you lead as head coach (they share storage and credits): Video Basic €149, Video Team €399 per season (€14.90 and €39.90 per month); Video Analysis with running paths and ball detection is still in progress and available on request. Next to a video tier the app tier costs only the bundle price on a season: Coach €39, Pro €75. All prices are end prices."
+          "answer": "Since {launchDate} there are two dials: the app tier – Basic stays free forever, Coach costs €9.90 per month or €99 per season, Pro €14.90 per month or €149 per season – and, if you film, a video tier for every team you lead as head coach (they share storage and credits): Video Basic €149, Video Team €399 per season (€14.90 and €39.90 per month); Video Analysis with running paths and ball detection is still in progress and available on request. Next to a video tier the app tier costs only the bundle price on a season: Coach €39, Pro €75. All prices are end prices."
         },
         {
           "question": "I created my account before 2027 – do I have to pay now?",
-          "answer": "No. Every account created before {launchDate} keeps the Coach plan free until {founderFreeUntil} – the whole of the current 26/27 season. You do not have to do anything, click anything or store any payment details. After that a permanent founder price applies to you: €59 instead of €79 for Coach, €109 instead of €149 for Pro, as a season subscription without video."
+          "answer": "No. Every account created before {launchDate} keeps the Coach plan free until {founderFreeUntil} – the whole of the current 26/27 season. You do not have to do anything, click anything or store any payment details. After that a permanent founder price applies to you: €59 instead of €99 for Coach, €109 instead of €149 for Pro, as a season subscription without video."
         },
         {
           "question": "What happens on 30 June 2027 to an account from before 2027?",
@@ -2924,7 +2924,7 @@
         },
         {
           "question": "Season or monthly – what is the difference?",
-          "answer": "A season runs from 1 July to 30 June, renews every 1 July and can be cancelled to the end of the season. It is cheaper – Coach €79 instead of €118.80, Pro €149 instead of €178.80 – and only on a season do you get the bundle price next to a video tier and the founder price. Monthly renews every month and can be cancelled monthly, but without any discount. App and video always run on the same cadence."
+          "answer": "A season runs from 1 July to 30 June, renews every 1 July and can be cancelled to the end of the season. It is cheaper – Coach €99 instead of €118.80, Pro €149 instead of €178.80 – and only on a season do you get the bundle price next to a video tier and the founder price. Monthly renews every month and can be cancelled monthly, but without any discount. App and video always run on the same cadence."
         },
         {
           "question": "I am joining mid-season – what do I pay?",
@@ -3036,7 +3036,7 @@
         },
         {
           "label": "Price",
-          "value": "Basic free forever – app tiers from €79, video tiers from €149 per season (end prices)"
+          "value": "Basic free forever – app tiers from €99, video tiers from €149 per season (end prices)"
         },
         {
           "label": "Developer",
@@ -3121,7 +3121,7 @@
         },
         {
           "question": "Is Statix free?",
-          "answer": "Yes, in the Basic tier: it stays at €0 for good. Register at {appUrl} and record your first match with no credit card. Coach costs €79 per season and Pro €149; if you film, you add a video tier from €149 per season – for every team you lead as head coach. Accounts created before 1 January 2027 keep the Coach plan free for the whole 26/27 season, that is until 30 June 2027, and a founder price after that."
+          "answer": "Yes, in the Basic tier: it stays at €0 for good. Register at {appUrl} and record your first match with no credit card. Coach costs €99 per season and Pro €149; if you film, you add a video tier from €149 per season – for every team you lead as head coach. Accounts created before 1 January 2027 keep the Coach plan free for the whole 26/27 season, that is until 30 June 2027, and a founder price after that."
         },
         {
           "question": "How can I try Statix?",

@@ -2310,8 +2310,8 @@
         "monthlyCancel": "cancelable cada mes",
         "seasonTotal": "{price} por temporada",
         "seasonPack": "<strike>{instead}</strike> {price} por temporada",
-        "seasonOffer": "Temporada: {price}, ahorra {percent} %",
-        "seasonSaving": "{percent} % menos que al mes",
+        "seasonOffer": "Temporada: {price}",
+        "seasonFree": "{months, plural, one {# mes gratis} other {# meses gratis}}",
         "pack": "Precio de paquete"
       },
       "app": {
@@ -2476,7 +2476,7 @@
         {
           "number": 4,
           "title": "Después, precio de fundador para siempre",
-          "text": "Con una suscripción de temporada sin vídeo pagas 59 € en lugar de 79 € por Entrenador y 109 € en lugar de 149 € por Pro, mientras la suscripción siga sin interrupción. Puedes contratarla hasta el {founderRedeemUntil}. Con vídeo se aplica de todos modos el precio de paquete, más barato."
+          "text": "Con una suscripción de temporada sin vídeo pagas 59 € en lugar de 99 € por Entrenador y 109 € en lugar de 149 € por Pro, mientras la suscripción siga sin interrupción. Puedes contratarla hasta el {founderRedeemUntil}. Con vídeo se aplica de todos modos el precio de paquete, más barato."
         }
       ]
     },
@@ -2492,7 +2492,7 @@
       "appHeading": "Niveles de app",
       "videoHeading": "Niveles de vídeo",
       "closing": "Los límites nunca actúan en mitad del partido: si cabe otro partido en tu cupo se comprueba al crearlo, no en el descanso. Un registro ya iniciado siempre llega al final y siempre se guarda.",
-      "videoClosing": "Con un nivel de vídeo, el nivel de app solo cuesta el precio de paquete en la temporada: Entrenador 39 € en lugar de 79 €, Pro 75 € en lugar de 149 €. En la modalidad mensual no hay descuentos. A partir de Vídeo Equipo se pueden recargar créditos: 10 créditos por 19 €, 30 créditos por 49 €.",
+      "videoClosing": "Con un nivel de vídeo, el nivel de app solo cuesta el precio de paquete en la temporada: Entrenador 39 € en lugar de 99 €, Pro 75 € en lugar de 149 €. En la modalidad mensual no hay descuentos. A partir de Vídeo Equipo se pueden recargar créditos: 10 créditos por 19 €, 30 créditos por 49 €.",
       "groups": [
         {
           "id": "erfassen",
@@ -2839,7 +2839,7 @@
       "title": "¿Cuánto cuesta Statix para un club?",
       "description": "La pregunta que se hace en la junta directiva antes de que nadie abra la app.",
       "coachTitle": "Un entrenador, varios equipos",
-      "coachParagraph1": "Para eso no hace falta un contrato de club. Una cuenta Entrenador soporta tres equipos —juvenil, femenino, masculino, como esté organizado en vuestro club— con dos entrenadores asistentes cada uno, por 79 € por temporada. Es menos que una licencia de club de las apps de organización habituales, y además trae estadísticas, mapas de tiro e IA. Si grabáis, se añade un nivel de vídeo, que vale para los tres equipos: comparten su almacenamiento y sus créditos.",
+      "coachParagraph1": "Para eso no hace falta un contrato de club. Una cuenta Entrenador soporta tres equipos —juvenil, femenino, masculino, como esté organizado en vuestro club— con dos entrenadores asistentes cada uno, por 99 € por temporada. Es menos que una licencia de club de las apps de organización habituales, y además trae estadísticas, mapas de tiro e IA. Si grabáis, se añade un nivel de vídeo, que vale para los tres equipos: comparten su almacenamiento y sus créditos.",
       "coachParagraph2": "En el club a menudo se puede financiar por completo: a partir del nivel Entrenador puede aparecer un patrocinador en el marcador público en directo, y un patrocinador de valla suele cubrir el importe él solo.",
       "clubTitle": "Todo el club: bajo consulta",
       "clubParagraph1": "Quien quiera reunir todos los equipos bajo un mismo techo —una vista general del club, análisis para todo el club, trayectorias de jugadores a través de las categorías— obtiene el área de club. Como referencia para el presupuesto: unos 390 € por temporada para cinco equipos, escalonado según el tamaño. El vídeo para todo el club —cuando sus equipos tienen distintos entrenadores jefe— empieza en 1.490 € por temporada, con 1 TB de almacenamiento y 300 créditos de cálculo compartidos por todos los equipos.",
@@ -2904,11 +2904,11 @@
       "items": [
         {
           "question": "¿Cuánto cuesta Statix?",
-          "answer": "Desde el {launchDate} hay dos reguladores: el nivel de app – Básico sigue siendo gratis para siempre, Entrenador cuesta 9,90 € al mes o 79 € por temporada, Pro 14,90 € al mes o 149 € por temporada – y, si grabáis, un nivel de vídeo para todos los equipos en los que eres entrenador jefe (comparten almacenamiento y créditos): Vídeo Básico 149 €, Vídeo Equipo 399 € por temporada (14,90 € y 39,90 € al mes); Vídeo Análisis, con recorridos y detección del balón, aún está en desarrollo y bajo petición. Junto a un nivel de vídeo, el nivel de app solo cuesta el precio de paquete en la temporada: Entrenador 39 €, Pro 75 €. Todos los precios son precios finales."
+          "answer": "Desde el {launchDate} hay dos reguladores: el nivel de app – Básico sigue siendo gratis para siempre, Entrenador cuesta 9,90 € al mes o 99 € por temporada, Pro 14,90 € al mes o 149 € por temporada – y, si grabáis, un nivel de vídeo para todos los equipos en los que eres entrenador jefe (comparten almacenamiento y créditos): Vídeo Básico 149 €, Vídeo Equipo 399 € por temporada (14,90 € y 39,90 € al mes); Vídeo Análisis, con recorridos y detección del balón, aún está en desarrollo y bajo petición. Junto a un nivel de vídeo, el nivel de app solo cuesta el precio de paquete en la temporada: Entrenador 39 €, Pro 75 €. Todos los precios son precios finales."
         },
         {
           "question": "Creé mi cuenta antes de 2027: ¿tengo que pagar ahora?",
-          "answer": "No. Toda cuenta creada antes del {launchDate} conserva el plan Entrenador gratis hasta el {founderFreeUntil}, es decir, la temporada 26/27 completa. No tienes que hacer nada, ni pulsar nada, ni guardar datos de pago. Después se te aplica un precio de fundador permanente: 59 € en lugar de 79 € por Entrenador y 109 € en lugar de 149 € por Pro, como suscripción de temporada sin vídeo."
+          "answer": "No. Toda cuenta creada antes del {launchDate} conserva el plan Entrenador gratis hasta el {founderFreeUntil}, es decir, la temporada 26/27 completa. No tienes que hacer nada, ni pulsar nada, ni guardar datos de pago. Después se te aplica un precio de fundador permanente: 59 € en lugar de 99 € por Entrenador y 109 € en lugar de 149 € por Pro, como suscripción de temporada sin vídeo."
         },
         {
           "question": "¿Qué pasa el 30 de junio de 2027 con una cuenta anterior a 2027?",
@@ -2924,7 +2924,7 @@
         },
         {
           "question": "Temporada o mensual: ¿cuál es la diferencia?",
-          "answer": "Una temporada va del 1 de julio al 30 de junio, se renueva cada 1 de julio y se puede cancelar para el final de la temporada. Es más barata – Entrenador 79 € en lugar de 118,80 €, Pro 149 € en lugar de 178,80 € – y solo en la temporada existen el precio de paquete junto a un nivel de vídeo y el precio de fundador. La mensual se renueva cada mes y se puede cancelar mensualmente, pero sin descuentos. App y vídeo siguen siempre el mismo ritmo."
+          "answer": "Una temporada va del 1 de julio al 30 de junio, se renueva cada 1 de julio y se puede cancelar para el final de la temporada. Es más barata – Entrenador 99 € en lugar de 118,80 €, Pro 149 € en lugar de 178,80 € – y solo en la temporada existen el precio de paquete junto a un nivel de vídeo y el precio de fundador. La mensual se renueva cada mes y se puede cancelar mensualmente, pero sin descuentos. App y vídeo siguen siempre el mismo ritmo."
         },
         {
           "question": "Empiezo a mitad de temporada, ¿qué pago?",
@@ -3036,7 +3036,7 @@
         },
         {
           "label": "Precio",
-          "value": "Básico gratuito para siempre; niveles de app desde 79 €, niveles de vídeo desde 149 € por temporada (precios finales)"
+          "value": "Básico gratuito para siempre; niveles de app desde 99 €, niveles de vídeo desde 149 € por temporada (precios finales)"
         },
         {
           "label": "Desarrollador",
@@ -3121,7 +3121,7 @@
         },
         {
           "question": "¿Statix es gratuito?",
-          "answer": "Sí, en el nivel Básico: se queda en 0 € para siempre. Regístrate en {appUrl} y registra tu primer partido sin tarjeta de crédito. Entrenador cuesta 79 € por temporada y Pro 149 €; si grabáis, añadís un nivel de vídeo desde 149 € por temporada para todos los equipos en los que eres entrenador jefe. Las cuentas creadas antes del 1 de enero de 2027 conservan el plan Entrenador gratis durante toda la temporada 26/27, es decir, hasta el 30 de junio de 2027, y después un precio de fundador."
+          "answer": "Sí, en el nivel Básico: se queda en 0 € para siempre. Regístrate en {appUrl} y registra tu primer partido sin tarjeta de crédito. Entrenador cuesta 99 € por temporada y Pro 149 €; si grabáis, añadís un nivel de vídeo desde 149 € por temporada para todos los equipos en los que eres entrenador jefe. Las cuentas creadas antes del 1 de enero de 2027 conservan el plan Entrenador gratis durante toda la temporada 26/27, es decir, hasta el 30 de junio de 2027, y después un precio de fundador."
         },
         {
           "question": "¿Cómo puedo probar Statix?",

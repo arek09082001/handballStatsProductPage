@@ -2310,8 +2310,8 @@
         "monthlyCancel": "résiliable chaque mois",
         "seasonTotal": "{price} par saison",
         "seasonPack": "<strike>{instead}</strike> {price} par saison",
-        "seasonOffer": "Saison : {price}, {percent} % d’économie",
-        "seasonSaving": "{percent} % de moins qu’au mois",
+        "seasonOffer": "Saison : {price}",
+        "seasonFree": "{months, plural, one {# mois offert} other {# mois offerts}}",
         "pack": "Prix pack"
       },
       "app": {
@@ -2476,7 +2476,7 @@
         {
           "number": 4,
           "title": "Ensuite, un prix fondateur pour de bon",
-          "text": "Avec un abonnement de saison sans vidéo, vous payez 59 € au lieu de 79 € pour Entraîneur et 109 € au lieu de 149 € pour Pro – tant que l’abonnement court sans interruption. Vous pouvez le souscrire jusqu’au {founderRedeemUntil}. Avec la vidéo, c’est de toute façon le prix du pack, plus avantageux, qui s’applique."
+          "text": "Avec un abonnement de saison sans vidéo, vous payez 59 € au lieu de 99 € pour Entraîneur et 109 € au lieu de 149 € pour Pro – tant que l’abonnement court sans interruption. Vous pouvez le souscrire jusqu’au {founderRedeemUntil}. Avec la vidéo, c’est de toute façon le prix du pack, plus avantageux, qui s’applique."
         }
       ]
     },
@@ -2492,7 +2492,7 @@
       "appHeading": "Niveaux d’application",
       "videoHeading": "Niveaux vidéo",
       "closing": "Les limites n’interviennent jamais en plein match : la question de savoir si un match supplémentaire entre dans le quota est vérifiée à la création, pas à la mi-temps. Une saisie commencée va toujours jusqu’au bout et est toujours enregistrée.",
-      "videoClosing": "Avec un niveau vidéo, le niveau d’application ne coûte que le prix du pack sur une saison : Entraîneur 39 € au lieu de 79 €, Pro 75 € au lieu de 149 €. En mensuel, il n’y a pas de remise. Les crédits de calcul peuvent être rechargés à partir de Vidéo Équipe : 10 crédits pour 19 €, 30 crédits pour 49 €.",
+      "videoClosing": "Avec un niveau vidéo, le niveau d’application ne coûte que le prix du pack sur une saison : Entraîneur 39 € au lieu de 99 €, Pro 75 € au lieu de 149 €. En mensuel, il n’y a pas de remise. Les crédits de calcul peuvent être rechargés à partir de Vidéo Équipe : 10 crédits pour 19 €, 30 crédits pour 49 €.",
       "groups": [
         {
           "id": "erfassen",
@@ -2839,7 +2839,7 @@
       "title": "Combien coûte Statix pour un club ?",
       "description": "La question posée au comité directeur avant que quiconque n’ouvre l’application.",
       "coachTitle": "Un entraîneur, plusieurs équipes",
-      "coachParagraph1": "Pour cela, aucun contrat de club n’est nécessaire. Un compte Entraîneur porte trois équipes – moins de 18 ans, féminines, masculins, selon votre organisation – avec deux entraîneurs adjoints chacune, pour 79 € par saison. C’est moins qu’une licence de club des applications d’organisation habituelles, et cela apporte en plus les statistiques, les cartes de tirs et l’IA. Si vous filmez, ajoutez un niveau vidéo – il couvre les trois équipes, qui se partagent son stockage et ses crédits.",
+      "coachParagraph1": "Pour cela, aucun contrat de club n’est nécessaire. Un compte Entraîneur porte trois équipes – moins de 18 ans, féminines, masculins, selon votre organisation – avec deux entraîneurs adjoints chacune, pour 99 € par saison. C’est moins qu’une licence de club des applications d’organisation habituelles, et cela apporte en plus les statistiques, les cartes de tirs et l’IA. Si vous filmez, ajoutez un niveau vidéo – il couvre les trois équipes, qui se partagent son stockage et ses crédits.",
       "coachParagraph2": "Dans un club, cela se finance souvent entièrement : à partir du niveau Entraîneur, un sponsor peut apparaître dans le direct public, et un partenaire panneautique couvre en règle générale le montant à lui seul.",
       "clubTitle": "Le club entier : sur demande",
       "clubParagraph1": "Qui veut réunir toutes ses équipes sous un même toit – une vue d’ensemble du club, une analyse à l’échelle du club, des parcours de joueurs à travers les catégories de jeunes – obtient l’espace club. Comme repère budgétaire : environ 390 € par saison pour cinq équipes, échelonné selon la taille. La vidéo pour tout le club – quand ses équipes ont des entraîneurs principaux différents – commence à 1 490 € par saison, avec 1 To de stockage et 300 crédits de calcul partagés par toutes les équipes.",
@@ -2904,11 +2904,11 @@
       "items": [
         {
           "question": "Combien coûte Statix ?",
-          "answer": "Depuis le {launchDate}, il y a deux curseurs : le niveau d’application – Base reste gratuit pour toujours, Entraîneur coûte 9,90 € par mois ou 79 € par saison, Pro 14,90 € par mois ou 149 € par saison – et, si vous filmez, un niveau vidéo pour toutes les équipes dont vous êtes l’entraîneur principal (elles se partagent le stockage et les crédits) : Vidéo Base 149 €, Vidéo Équipe 399 € par saison (14,90 € et 39,90 € par mois) ; Vidéo Analyse, avec les déplacements et la détection du ballon, est encore en développement et proposée sur demande. À côté d’un niveau vidéo, le niveau d’application ne coûte que le prix du pack sur une saison : Entraîneur 39 €, Pro 75 €. Tous les prix sont des prix finaux."
+          "answer": "Depuis le {launchDate}, il y a deux curseurs : le niveau d’application – Base reste gratuit pour toujours, Entraîneur coûte 9,90 € par mois ou 99 € par saison, Pro 14,90 € par mois ou 149 € par saison – et, si vous filmez, un niveau vidéo pour toutes les équipes dont vous êtes l’entraîneur principal (elles se partagent le stockage et les crédits) : Vidéo Base 149 €, Vidéo Équipe 399 € par saison (14,90 € et 39,90 € par mois) ; Vidéo Analyse, avec les déplacements et la détection du ballon, est encore en développement et proposée sur demande. À côté d’un niveau vidéo, le niveau d’application ne coûte que le prix du pack sur une saison : Entraîneur 39 €, Pro 75 €. Tous les prix sont des prix finaux."
         },
         {
           "question": "J’ai créé mon compte avant 2027 – dois-je payer maintenant ?",
-          "answer": "Non. Tout compte créé avant le {launchDate} conserve la formule Entraîneur gratuitement jusqu’au {founderFreeUntil} – soit toute la saison 26/27 en cours. Vous n’avez rien à faire, rien à cliquer et aucune donnée de paiement à enregistrer. Ensuite, un prix fondateur s’applique à vous durablement : 59 € au lieu de 79 € pour Entraîneur, 109 € au lieu de 149 € pour Pro, en abonnement de saison sans vidéo."
+          "answer": "Non. Tout compte créé avant le {launchDate} conserve la formule Entraîneur gratuitement jusqu’au {founderFreeUntil} – soit toute la saison 26/27 en cours. Vous n’avez rien à faire, rien à cliquer et aucune donnée de paiement à enregistrer. Ensuite, un prix fondateur s’applique à vous durablement : 59 € au lieu de 99 € pour Entraîneur, 109 € au lieu de 149 € pour Pro, en abonnement de saison sans vidéo."
         },
         {
           "question": "Que devient le 30 juin 2027 un compte créé avant 2027 ?",
@@ -2924,7 +2924,7 @@
         },
         {
           "question": "Saison ou mensuel – quelle différence ?",
-          "answer": "Une saison va du 1er juillet au 30 juin, se renouvelle chaque 1er juillet et se résilie pour la fin de la saison. Elle est moins chère – Entraîneur 79 € au lieu de 118,80 €, Pro 149 € au lieu de 178,80 € – et seule la saison donne droit au prix du pack à côté d’un niveau vidéo et au prix fondateur. Le mensuel se renouvelle chaque mois et se résilie mensuellement, mais sans aucune remise. Application et vidéo suivent toujours le même rythme."
+          "answer": "Une saison va du 1er juillet au 30 juin, se renouvelle chaque 1er juillet et se résilie pour la fin de la saison. Elle est moins chère – Entraîneur 99 € au lieu de 118,80 €, Pro 149 € au lieu de 178,80 € – et seule la saison donne droit au prix du pack à côté d’un niveau vidéo et au prix fondateur. Le mensuel se renouvelle chaque mois et se résilie mensuellement, mais sans aucune remise. Application et vidéo suivent toujours le même rythme."
         },
         {
           "question": "Je commence en cours de saison – combien je paie ?",
@@ -3036,7 +3036,7 @@
         },
         {
           "label": "Prix",
-          "value": "Base gratuite pour toujours – niveaux d’application dès 79 €, niveaux vidéo dès 149 € par saison (prix finaux)"
+          "value": "Base gratuite pour toujours – niveaux d’application dès 99 €, niveaux vidéo dès 149 € par saison (prix finaux)"
         },
         {
           "label": "Développeur",
@@ -3121,7 +3121,7 @@
         },
         {
           "question": "Statix est-il gratuit ?",
-          "answer": "Oui, au niveau Base : il reste à 0 € pour toujours. Inscrivez-vous sur {appUrl} et saisissez votre premier match sans carte bancaire. Entraîneur coûte 79 € par saison et Pro 149 € ; si vous filmez, vous ajoutez un niveau vidéo à partir de 149 € par saison, pour toutes les équipes dont vous êtes l’entraîneur principal. Les comptes créés avant le 1er janvier 2027 conservent la formule Entraîneur gratuitement pendant toute la saison 26/27, soit jusqu’au 30 juin 2027, puis un prix fondateur."
+          "answer": "Oui, au niveau Base : il reste à 0 € pour toujours. Inscrivez-vous sur {appUrl} et saisissez votre premier match sans carte bancaire. Entraîneur coûte 99 € par saison et Pro 149 € ; si vous filmez, vous ajoutez un niveau vidéo à partir de 149 € par saison, pour toutes les équipes dont vous êtes l’entraîneur principal. Les comptes créés avant le 1er janvier 2027 conservent la formule Entraîneur gratuitement pendant toute la saison 26/27, soit jusqu’au 30 juin 2027, puis un prix fondateur."
         },
         {
           "question": "Comment puis-je essayer Statix ?",

@@ -2310,8 +2310,8 @@
         "monthlyCancel": "monatlich kündbar",
         "seasonTotal": "{price} je Saison",
         "seasonPack": "<strike>{instead}</strike> {price} je Saison",
-        "seasonOffer": "Saison: {price}, {percent} % sparen",
-        "seasonSaving": "{percent} % günstiger als monatlich",
+        "seasonOffer": "Saison: {price}",
+        "seasonFree": "{months, plural, one {# Monat geschenkt} other {# Monate geschenkt}}",
         "pack": "Paketpreis"
       },
       "app": {
@@ -2476,7 +2476,7 @@
         {
           "number": 4,
           "title": "Danach dauerhaft zum Gründerpreis",
-          "text": "Mit einem Saisonabo ohne Video zahlst du für Trainer 59 € statt 79 € und für Pro 109 € statt 149 € – so lange, wie das Abo ohne Unterbrechung läuft. Abschließen kannst du es bis zum {founderRedeemUntil}. Mit Video gilt ohnehin der günstigere Paketpreis."
+          "text": "Mit einem Saisonabo ohne Video zahlst du für Trainer 59 € statt 99 € und für Pro 109 € statt 149 € – so lange, wie das Abo ohne Unterbrechung läuft. Abschließen kannst du es bis zum {founderRedeemUntil}. Mit Video gilt ohnehin der günstigere Paketpreis."
         }
       ]
     },
@@ -2492,7 +2492,7 @@
       "appHeading": "App-Stufen",
       "videoHeading": "Video-Stufen",
       "closing": "Die Grenzen greifen nie mitten im Spiel: Ob noch ein Spiel ins Kontingent passt, wird beim Anlegen geprüft, nicht in der Halbzeitpause. Eine begonnene Erfassung läuft immer zu Ende und wird immer gespeichert.",
-      "videoClosing": "Mit einer Video-Stufe kostet die App-Stufe in der Saison nur den Paketpreis: Trainer 39 € statt 79 €, Pro 75 € statt 149 €. Monatlich gibt es keine Rabatte. Rechen-Credits lassen sich ab Video Team nachkaufen: 10 Credits für 19 €, 30 Credits für 49 €.",
+      "videoClosing": "Mit einer Video-Stufe kostet die App-Stufe in der Saison nur den Paketpreis: Trainer 39 € statt 99 €, Pro 75 € statt 149 €. Monatlich gibt es keine Rabatte. Rechen-Credits lassen sich ab Video Team nachkaufen: 10 Credits für 19 €, 30 Credits für 49 €.",
       "groups": [
         {
           "id": "erfassen",
@@ -2839,7 +2839,7 @@
       "title": "Was kostet Statix für einen Verein?",
       "description": "Die Frage, die im Vorstand gestellt wird, bevor irgendjemand die App öffnet.",
       "coachTitle": "Ein Trainer, mehrere Mannschaften",
-      "coachParagraph1": "Dafür braucht es keinen Vereinsvertrag. Ein Trainer-Konto trägt drei Mannschaften – A-Jugend, Damen, Herren, wie es bei euch zugeschnitten ist – mit je zwei Co-Trainern, für 79 € je Saison. Das ist weniger als eine Vereinslizenz der üblichen Organisations-Apps und bringt Statistik, Wurfbilder und KI mit. Wer filmt, bucht eine Video-Stufe dazu – sie gilt für alle drei Mannschaften, Speicher und Credits teilen sie sich.",
+      "coachParagraph1": "Dafür braucht es keinen Vereinsvertrag. Ein Trainer-Konto trägt drei Mannschaften – A-Jugend, Damen, Herren, wie es bei euch zugeschnitten ist – mit je zwei Co-Trainern, für 99 € je Saison. Das ist weniger als eine Vereinslizenz der üblichen Organisations-Apps und bringt Statistik, Wurfbilder und KI mit. Wer filmt, bucht eine Video-Stufe dazu – sie gilt für alle drei Mannschaften, Speicher und Credits teilen sie sich.",
       "coachParagraph2": "Refinanzieren lässt sich das im Verein oft komplett: Ab der Trainer-Stufe darf im öffentlichen Live-Ticker ein Sponsor stehen, und ein Bandenpartner trägt den Betrag in aller Regel allein.",
       "clubTitle": "Der ganze Verein: auf Anfrage",
       "clubParagraph1": "Wer alle Mannschaften unter ein Dach holen will – eine Vereinsübersicht, vereinsweite Auswertung, Spielerlaufbahnen über die Jugenden hinweg –, bekommt den Vereinsbereich. Als Anhaltspunkt für den Haushalt: rund 390 € je Saison für fünf Mannschaften, nach Größe gestaffelt. Video für den ganzen Verein – wenn seine Mannschaften verschiedene Cheftrainer haben – gibt es ab 1.490 € je Saison, mit 1 TB Speicher und 300 Rechen-Credits für alle Mannschaften gemeinsam.",
@@ -2904,11 +2904,11 @@
       "items": [
         {
           "question": "Was kostet Statix?",
-          "answer": "Seit dem {launchDate} gibt es zwei Regler: die App-Stufe – Basis bleibt dauerhaft kostenlos, Trainer kostet 9,90 € im Monat oder 79 € je Saison, Pro 14,90 € im Monat oder 149 € je Saison – und, wenn ihr filmt, eine Video-Stufe für alle Mannschaften, in denen du Cheftrainer bist (Speicher und Credits teilen sie sich): Video Basis 149 €, Video Team 399 € je Saison (14,90 € bzw. 39,90 € im Monat); Video Analyse mit Laufwegen und Ballerkennung ist noch in Arbeit und auf Anfrage. Neben einer Video-Stufe kostet die App-Stufe in der Saison nur den Paketpreis: Trainer 39 €, Pro 75 €. Alle Preise sind Endpreise."
+          "answer": "Seit dem {launchDate} gibt es zwei Regler: die App-Stufe – Basis bleibt dauerhaft kostenlos, Trainer kostet 9,90 € im Monat oder 99 € je Saison, Pro 14,90 € im Monat oder 149 € je Saison – und, wenn ihr filmt, eine Video-Stufe für alle Mannschaften, in denen du Cheftrainer bist (Speicher und Credits teilen sie sich): Video Basis 149 €, Video Team 399 € je Saison (14,90 € bzw. 39,90 € im Monat); Video Analyse mit Laufwegen und Ballerkennung ist noch in Arbeit und auf Anfrage. Neben einer Video-Stufe kostet die App-Stufe in der Saison nur den Paketpreis: Trainer 39 €, Pro 75 €. Alle Preise sind Endpreise."
         },
         {
           "question": "Ich habe mein Konto vor 2027 angelegt – muss ich jetzt zahlen?",
-          "answer": "Nein. Jedes Konto, das vor dem {launchDate} angelegt wurde, behält den Trainer-Plan kostenlos bis zum {founderFreeUntil} – also die laufende Saison 26/27 komplett zu Ende. Du musst dafür nichts tun, nichts anklicken und keine Zahlungsdaten hinterlegen. Danach gilt für dich dauerhaft ein Gründerpreis: 59 € statt 79 € für Trainer, 109 € statt 149 € für Pro, als Saisonabo ohne Video."
+          "answer": "Nein. Jedes Konto, das vor dem {launchDate} angelegt wurde, behält den Trainer-Plan kostenlos bis zum {founderFreeUntil} – also die laufende Saison 26/27 komplett zu Ende. Du musst dafür nichts tun, nichts anklicken und keine Zahlungsdaten hinterlegen. Danach gilt für dich dauerhaft ein Gründerpreis: 59 € statt 99 € für Trainer, 109 € statt 149 € für Pro, als Saisonabo ohne Video."
         },
         {
           "question": "Was passiert am 30. Juni 2027 mit einem Konto von vor 2027?",
@@ -2924,7 +2924,7 @@
         },
         {
           "question": "Saison oder monatlich – was ist der Unterschied?",
-          "answer": "Eine Saison läuft vom 1. Juli bis zum 30. Juni, verlängert sich jeweils am 1. Juli und ist zum Saisonende kündbar. Sie ist günstiger – Trainer 79 € statt 118,80 €, Pro 149 € statt 178,80 € –, und nur in der Saison gibt es den Paketpreis neben einer Video-Stufe und den Gründerpreis. Monatlich verlängert sich jeden Monat und ist monatlich kündbar, dafür ohne Rabatte. App und Video laufen immer im selben Rhythmus."
+          "answer": "Eine Saison läuft vom 1. Juli bis zum 30. Juni, verlängert sich jeweils am 1. Juli und ist zum Saisonende kündbar. Sie ist günstiger – Trainer 99 € statt 118,80 €, Pro 149 € statt 178,80 € –, und nur in der Saison gibt es den Paketpreis neben einer Video-Stufe und den Gründerpreis. Monatlich verlängert sich jeden Monat und ist monatlich kündbar, dafür ohne Rabatte. App und Video laufen immer im selben Rhythmus."
         },
         {
           "question": "Ich steige mitten in der Saison ein – was zahle ich?",
@@ -3036,7 +3036,7 @@
         },
         {
           "label": "Preis",
-          "value": "Basis dauerhaft kostenlos – App-Stufen ab 79 €, Video-Stufen ab 149 € je Saison (Endpreise)"
+          "value": "Basis dauerhaft kostenlos – App-Stufen ab 99 €, Video-Stufen ab 149 € je Saison (Endpreise)"
         },
         {
           "label": "Entwickler",
@@ -3121,7 +3121,7 @@
         },
         {
           "question": "Ist Statix kostenlos?",
-          "answer": "Ja, in der Basis-Stufe: Sie bleibt dauerhaft bei 0 €. Registriere dich unter {appUrl} und erfasse dein erstes Spiel ohne Kreditkarte. Trainer kostet 79 € je Saison und Pro 149 €; wer filmt, nimmt eine Video-Stufe ab 149 € je Saison dazu – für alle Mannschaften, in denen du Cheftrainer bist. Konten, die vor dem 1. Januar 2027 angelegt wurden, behalten den Trainer-Plan die Saison 26/27 über kostenlos, also bis zum 30. Juni 2027, und danach einen Gründerpreis."
+          "answer": "Ja, in der Basis-Stufe: Sie bleibt dauerhaft bei 0 €. Registriere dich unter {appUrl} und erfasse dein erstes Spiel ohne Kreditkarte. Trainer kostet 99 € je Saison und Pro 149 €; wer filmt, nimmt eine Video-Stufe ab 149 € je Saison dazu – für alle Mannschaften, in denen du Cheftrainer bist. Konten, die vor dem 1. Januar 2027 angelegt wurden, behalten den Trainer-Plan die Saison 26/27 über kostenlos, also bis zum 30. Juni 2027, und danach einen Gründerpreis."
         },
         {
           "question": "Wie kann ich Statix testen?",

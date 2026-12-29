@@ -161,7 +161,7 @@ export const SITE_LINKS = [
         name: 'Preise',
         path: '/preise',
         description:
-            'Was die Handball-Statistik-App Statix kostet: Basis dauerhaft 0 €, Trainer 79 € und Pro 149 € je Saison, Video-Stufen ab 149 € für alle Mannschaften, in denen du Cheftrainer bist – mit Plan-Konfigurator und allen Funktionen und Grenzen je Stufe im Vergleich.',
+            'Was die Handball-Statistik-App Statix kostet: Basis dauerhaft 0 €, Trainer 99 € und Pro 149 € je Saison, Video-Stufen ab 149 € für alle Mannschaften, in denen du Cheftrainer bist – mit Plan-Konfigurator und allen Funktionen und Grenzen je Stufe im Vergleich.',
     },
     {
         name: 'Erfahrungen',
