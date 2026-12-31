@@ -20,7 +20,10 @@ import {
 } from '@/features/funktionen/data/features';
 import { SPORT_WAITLIST_PAGE_PATH } from '@/features/sport-warteliste/data/sport-waitlist-content';
 import { VOLLEYBALL_PAGE_PATH } from '@/features/volleyball-statistik/data/volleyball-content';
-import { FOOTBALL_PAGE_PATH } from '@/features/fussball-statistik/data/football-content';
+import {
+  FOOTBALL_PAGE_PATH,
+  FOOTBALL_SITE_URL,
+} from '@/features/fussball-statistik/data/football-content';
 import { VIDEO_REQUEST_PAGE_PATH } from '@/features/video-anfrage/data/video-request-content';
 
 export const dynamic = 'force-static';
@@ -183,6 +186,7 @@ ${ratgeber}
 - Feedback (Bewertung, Fehlermeldung oder Feature-Wunsch abgeben, auch anonym): ${absoluteUrl('/feedback')}
 - Weitere Sportarten (Warteliste; Statix gibt es heute NUR für Handball, Fußball, Volleyball, Floorball, Hockey und Basketball sind geplant, nicht verfügbar): ${absoluteUrl(SPORT_WAITLIST_PAGE_PATH)}
 - Live-Statistiken im Fußball (Ratgeber zu Schüssen, xG, Standards; Statix für Fußball ist in Planung): ${absoluteUrl(FOOTBALL_PAGE_PATH)}
+- Statix für Fußball (eigene Produktseite mit Warteliste und Demo-Entwurf; in Entwicklung, noch nicht verfügbar): ${FOOTBALL_SITE_URL}
 - Live-Statistiken im Volleyball (Ratgeber zu Side-out-Quote, Annahme-Bewertung, Punkten je Rotation; Statix für Volleyball ist in Planung): ${absoluteUrl(VOLLEYBALL_PAGE_PATH)}
 - Video-Anfrage (Formular für Video Analyse, die noch in Arbeit ist, für Video im ganzen Verein und für Fragen vor dem Kauf; Video Basis und Video Team werden direkt auf der Preisseite gebucht): ${absoluteUrl(VIDEO_REQUEST_PAGE_PATH)}
 - Impressum: ${absoluteUrl('/impressum')}

@@ -1,5 +1,3 @@
-import { SPORT_WAITLIST_PAGE_PATH } from '@/features/sport-warteliste/data/sport-waitlist-content';
-
 /**
  * Content of `/fussball-statistik-app`, the search landing page for live
  * football statistics. Statix does NOT record football yet: every sentence
@@ -14,7 +12,10 @@ import { SPORT_WAITLIST_PAGE_PATH } from '@/features/sport-warteliste/data/sport
 
 export const FOOTBALL_PAGE_PATH = '/fussball-statistik-app';
 
-export const FOOTBALL_WAITLIST_HREF = `${SPORT_WAITLIST_PAGE_PATH}?sportart=fussball#warteliste`;
+/** Eigene Produktseite „Statix für Fußball“; dort liegt auch die Warteliste. */
+export const FOOTBALL_SITE_URL = 'https://fussball.statix-app.de';
+
+export const FOOTBALL_WAITLIST_HREF = `${FOOTBALL_SITE_URL}/warteliste`;
 
 export interface FootballStat {
   term: string;

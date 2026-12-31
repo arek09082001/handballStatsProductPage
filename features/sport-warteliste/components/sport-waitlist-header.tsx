@@ -1,6 +1,8 @@
 'use client';
 
+import { ArrowRight } from 'lucide-react';
 import { useTranslations } from 'next-intl';
+import { FOOTBALL_SITE_URL } from '@/features/fussball-statistik/data/football-content';
 import {
   BoardKicker,
   CourtDiagram,
@@ -37,6 +39,13 @@ export default function SportWaitlistHeader() {
         <p className='mx-auto mt-5 max-w-[58ch] text-base leading-7 text-chalk/75 sm:text-lg sm:leading-8'>
           {t('description')}
         </p>
+
+        <a
+          href={FOOTBALL_SITE_URL}
+          className='mt-6 inline-flex items-center gap-1.5 rounded text-sm font-semibold text-chalk underline decoration-primary decoration-2 underline-offset-4 transition-colors duration-200 hover:text-chalk/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 sm:text-base'>
+          {t('footballLink')}
+          <ArrowRight className='size-4 shrink-0' aria-hidden />
+        </a>
       </div>
     </header>
   );

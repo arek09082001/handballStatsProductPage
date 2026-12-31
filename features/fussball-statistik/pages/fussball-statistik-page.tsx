@@ -11,6 +11,7 @@ import {
 import FootballMockups from '../components/football-mockups';
 import {
   FOOTBALL_FAQS,
+  FOOTBALL_SITE_URL,
   FOOTBALL_STAT_GROUPS,
   FOOTBALL_WAITLIST_HREF,
 } from '../data/football-content';
@@ -32,6 +33,9 @@ const STEPS = [
 
 const CTA_CLASS =
   'inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-primary px-6 font-display text-sm font-bold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#ea580c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50';
+
+const SITE_LINK_CLASS =
+  'inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-chalk/30 px-6 font-display text-sm font-bold text-chalk transition-colors duration-200 hover:border-chalk/60 hover:bg-chalk/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50';
 
 /**
  * `/fussball-statistik-app`: which live statistics matter in amateur football
@@ -56,10 +60,15 @@ export default function FussballStatistikPage() {
             Statix macht das heute im Handball. Für Fußball bauen wir es gerade auf und suchen
             Mannschaften, die es als Erste testen.
           </p>
-          <Link href={FOOTBALL_WAITLIST_HREF} className={`${CTA_CLASS} mt-8`}>
-            Auf die Warteliste für Fußball
-            <ArrowRight className='size-4' aria-hidden />
-          </Link>
+          <div className='mt-8 flex flex-col justify-center gap-3 sm:flex-row'>
+            <a href={FOOTBALL_WAITLIST_HREF} className={CTA_CLASS}>
+              Auf die Warteliste für Fußball
+              <ArrowRight className='size-4' aria-hidden />
+            </a>
+            <a href={FOOTBALL_SITE_URL} className={SITE_LINK_CLASS}>
+              Statix für Fußball ansehen
+            </a>
+          </div>
         </div>
       </header>
 
@@ -145,10 +154,15 @@ export default function FussballStatistikPage() {
             Trag dich ein. Je mehr Mannschaften sich melden, desto früher kommt Fußball –
             und die ersten testen kostenlos mit.
           </p>
-          <Link href={FOOTBALL_WAITLIST_HREF} className={`${CTA_CLASS} mt-8`}>
-            Auf die Warteliste
-            <ArrowRight className='size-4' aria-hidden />
-          </Link>
+          <div className='mt-8 flex flex-col justify-center gap-3 sm:flex-row'>
+            <a href={FOOTBALL_WAITLIST_HREF} className={CTA_CLASS}>
+              Auf die Warteliste
+              <ArrowRight className='size-4' aria-hidden />
+            </a>
+            <a href={FOOTBALL_SITE_URL} className={SITE_LINK_CLASS}>
+              Statix für Fußball ansehen
+            </a>
+          </div>
         </div>
       </section>
     </div>
